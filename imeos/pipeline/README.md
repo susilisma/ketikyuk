@@ -28,6 +28,7 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 - `curated/summaries/<ID>.json` — 人工审核过的中文摘要，字段同 `summarize.SCHEMA`，会覆盖 AI 版本。
 - `classify.py` — 主题正则与行业权重；`PROFILES` 可加新的客户画像。
 - `state/` 进入 git（元数据小），`state/text/` 与 `cache/` 不进 git（由 Actions cache 保存）。
+- 详情页每 30 天复查一次。内容没变时不改写 `state/bpk/*.json`，复查时间记在 `cache/bpk_checked.json`；这个文件丢了也没关系，只是会按 `fetched_at` 多复查一轮。
 
 ## 已知限制
 

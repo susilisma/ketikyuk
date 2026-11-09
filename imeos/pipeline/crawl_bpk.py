@@ -181,11 +181,47 @@ def fetch_detail(bpk_id, slug):
     return parse_detail(bpk_id, slug, r.text) if r else None
 
 
+# When each record was last re-checked, kept out of git (cache/ is ignored). Without it every
+# 30-day refresh rewrote hundreds of committed state files whose only change was fetched_at.
+CHECKED_FILE = HERE / "cache" / "bpk_checked.json"
+_checked = None
+
+
+def checked():
+    global _checked
+    if _checked is None:
+        try:
+            _checked = json.loads(CHECKED_FILE.read_text("utf8"))
+        except (OSError, ValueError):
+            _checked = {}
+    return _checked
+
+
+def mark_checked(bpk_id):
+    checked()[str(bpk_id)] = dt.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
+    CHECKED_FILE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = CHECKED_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(_checked, separators=(",", ":")), "utf8")
+    tmp.replace(CHECKED_FILE)
+
+
+def last_checked(old):
+    """Most recent of the committed fetched_at and the local re-check time (ISO strings sort)."""
+    return max(old["fetched_at"], checked().get(str(old["bpk_id"]), ""))
+
+
+def _content(rec):
+    return {k: v for k, v in json.loads(json.dumps(rec)).items() if k != "fetched_at"}
+
+
 def save(rec):
+    """Write a record; leave the committed file untouched when only fetched_at would change."""
     STATE.mkdir(parents=True, exist_ok=True)
     path = STATE / f"{rec['bpk_id']}.json"
     old = json.loads(path.read_text("utf8")) if path.exists() else None
-    path.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf8")
+    if old is None or _content(old) != _content(rec):
+        path.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf8")
+    mark_checked(rec["bpk_id"])
     return old
 
 
@@ -199,7 +235,7 @@ def crawl(jenis_list, years, refresh_days=30, log=print):
                 path = STATE / f"{bpk_id}.json"
                 if path.exists():
                     old = json.loads(path.read_text("utf8"))
-                    age = dt.datetime.utcnow() - dt.datetime.fromisoformat(old["fetched_at"].rstrip("Z"))
+                    age = dt.datetime.utcnow() - dt.datetime.fromisoformat(last_checked(old).rstrip("Z"))
                     if age.days < refresh_days:
                         continue
                 rec = fetch_detail(bpk_id, slug)

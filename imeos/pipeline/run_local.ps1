@@ -16,6 +16,8 @@ $logDir = Join-Path $PSScriptRoot "logs"
 New-Item -ItemType Directory -Force $logDir | Out-Null
 $log = Join-Path $logDir ("run_" + (Get-Date -Format "yyyy-MM-dd") + ".log")
 $env:PYTHONIOENCODING = "utf8"
+# Redirected stdout is block-buffered, so the log stayed empty for the whole crawl; flush each line.
+$env:PYTHONUNBUFFERED = "1"
 
 function Say($msg) { Add-Content -Path $log -Encoding UTF8 -Value "$(Get-Date -Format 'HH:mm:ss')  $msg" }
 function Run($exe, [string[]]$argv) {
