@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2020-13",
+ "source": "bpk",
+ "bpk_id": 174031,
+ "url": "https://peraturan.bpk.go.id/Details/174031/permenkumham-no-13-tahun-2020",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2020,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 13 Tahun 2020 tentang Pelaksanaan Konfirmasi Status Wajib Pajak bagi Layanan Publik Tertentu di Kementerian Hukum dan Hak Asasi Manusia",
+ "about": "Pelaksanaan Konfirmasi Status Wajib Pajak bagi Layanan Publik Tertentu di Kementerian Hukum dan Hak Asasi Manusia",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PERIZINAN, PELAYANAN PUBLIK - PERPAJAKAN",
+ "field": "Alias",
+ "date_enacted": "2020-04-07",
+ "date_promulgated": "2020-04-14",
+ "date_effective": "2020-04-14",
+ "gazette": "BN.2020/No.372, peraturan.go.id : 5 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 360022,
+   "label": "Permenkum No. 24 Tahun 2026",
+   "about": "Layanan di Bidang Badan Usaha"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 14 April 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/167226/13%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:20:32Z"
+}

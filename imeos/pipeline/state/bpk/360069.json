@@ -1,0 +1,48 @@
+{
+ "id": "PERMENPERIN-2026-10",
+ "source": "bpk",
+ "bpk_id": 360069,
+ "url": "https://peraturan.bpk.go.id/Details/360069/permenperin-no-10-tahun-2026-pencabutan-peraturan-menteri-perindustrian-nomor-25",
+ "form": "PERMENPERIN",
+ "form_long": "Peraturan Menteri Perindustrian",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2026,
+ "title": "Peraturan Menteri Perindustrian Nomor 10 Tahun 2026 tentang Pencabutan Peraturan Menteri Perindustrian Nomor 25 Tahun 2024 tentang Pemberlakuan Standar Nasional Indonesia Untuk Sodium Tripolifosfat Mutu Teknis Secara Wajib",
+ "about": "Pencabutan Peraturan Menteri Perindustrian Nomor 25 Tahun 2024 tentang Pemberlakuan Standar Nasional Indonesia Untuk Sodium Tripolifosfat Mutu Teknis Secara Wajib",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "PERINDUSTRIAN - STANDAR / PEDOMAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-05-25",
+ "date_promulgated": "2026-06-04",
+ "date_effective": "2026-06-04",
+ "gazette": "BN.2026 (350/3 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERMENPERIN-2024-25",
+   "target_bpk_id": 295678,
+   "label": "Permenperin No. 25 Tahun 2024",
+   "about": "Pemberlakuan Standar Nasional Indonesia Untuk Sodium Tripolifosfat Mutu Teknis Secara Wajib"
+  }
+ ],
+ "abstract": "a. bahwa pemberlakuan standar nasional Indonesia secara wajib untuk sodium tripolifosfat sebagaimana diatur dalam Peraturan Menteri Perindustrian Nomor 25 Tahun 2024 tentang Pemberlakuan Standar Nasional Indonesia untuk Sodium Tripolifosfat Mutu Teknis Secara Wajib sudah tidak sesuai dengan kebijakan standardisasi industri, sehingga perlu dicabut;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Perindustrian tentang Pencabutan Peraturan Menteri Perindustrian Nomor 25 Tahun 2024 tentang Pemberlakuan Standar Nasional Indonesia untuk Sodium Tripolifosfat Mutu Teknis Secara Wajib;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 3 Tahun 2014, Undang-Undang Nomor 20 Tahun 2014, Peraturan Pemerintah Nomor 2 Tahun 2017, Peraturan Pemerintah Nomor 34 Tahun 2018, Peraturan Pemerintah Nomor 28 Tahun 2021, Peraturan Presiden Nomor 167 Tahun 2024, Peraturan Menteri Perindustrian Nomor 45 Tahun 2022 dan Peraturan Menteri Perindustrian Nomor 1 Tahun 2025\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Perindustrian Nomor 25 Tahun 2024 tentang Pemberlakuan Standar Nasional Indonesia untuk\nSodium Tripolifosfat Mutu Teknis Secara Wajib",
+ "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 04 Juni 2026.\nPeraturan Menteri Perindustrian Nomor 25 Tahun 2024\ntentang Pemberlakuan Standar Nasional Indonesia untuk\nSodium Tripolifosfat Mutu Teknis Secara Wajib dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PERMENPERIN-2024-25",
+  "UU-2008-39",
+  "UU-2014-3",
+  "UU-2014-20",
+  "PP-2017-2",
+  "PP-2018-34",
+  "PP-2021-28",
+  "PERPRES-2024-167",
+  "PERMENPERIN-2022-45",
+  "PERMENPERIN-2025-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425664/permenperin-no-10-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:19:21Z"
+}

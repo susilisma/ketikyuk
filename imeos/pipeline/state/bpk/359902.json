@@ -1,0 +1,44 @@
+{
+ "id": "PERMENPERIN-2019-2",
+ "source": "bpk",
+ "bpk_id": 359902,
+ "url": "https://peraturan.bpk.go.id/Details/359902/permenperin-no-2-tahun-2019-tata-cara-penyampaian-data-industri-data-kawasan-ind",
+ "form": "PERMENPERIN",
+ "form_long": "Peraturan Menteri Perindustrian",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2019,
+ "title": "Peraturan Menteri Perindustrian Nomor 2 Tahun 2019 tentang Tata Cara Penyampaian Data Industri, Data Kawasan Industri, Data Lain, Informasi Industri dan Informasi Lain Melalui Sistem Informasi Industri Nasional",
+ "about": "Tata Cara Penyampaian Data Industri, Data Kawasan Industri, Data Lain, Informasi Industri dan Informasi Lain Melalui Sistem Informasi Industri Nasional",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "PERINDUSTRIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2019-02-18",
+ "date_promulgated": "2019-02-22",
+ "date_effective": "2019-02-22",
+ "gazette": "BN.2019 (192/39 hlm)",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENPERIN-2025-13",
+   "target_bpk_id": 321126,
+   "label": "Permenperin No. 13 Tahun 2025",
+   "about": "Tata Cara Penyampaian Data Industri, Data Kawasan Industri, Data Lain, Informasi Industri, dan Informasi Lain melalui Sistem Informasi Industri Nasional"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 51 Peraturan\nPemerintah Nomor 2 Tahun 2017 tentang Pembangunan\nSarana dan Prasarana Industri, perlu menetapkan Peraturan\nMenteri Perindustrian tentang Tata Cara Penyampaian Data\nIndustri, Data Kawasan Industri, Data Lain, Informasi\nIndustri, dan Informasi Lain melalui Sistem Informasi Industri\nNasional;\nUndang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 3 Tahun 2014, Peraturan Pemerintah Nomor 2 Tahun 2017, Peraturan Presiden Nomor 29 Tahun 2015, Peraturan Menteri Perindustrian Nomor 42/M-IND/PER/6/2016 dan Peraturan Menteri Perindustrian Nomor 35 Tahun 2018\nPeraturan ini mengatur tentang ketentuan umum, penyampaian data insudtri dan data lain oleh perusahaan industri, penyampaian data kawasan industri dan data lain oleh perusahaan kawasan industri, verifikasi dan validasi, penyampaian informasi industri dan informasi lain dan ketentuan penutup.",
+ "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 22 Februari 2019.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2014-3",
+  "PP-2017-2",
+  "PERPRES-2015-29",
+  "PERMENPERIN-2016-42",
+  "PERMENPERIN-2018-35"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425486/Nomor%202%20Tahun%202019.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:19:40Z"
+}

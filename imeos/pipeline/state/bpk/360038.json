@@ -1,0 +1,42 @@
+{
+ "id": "PERMENDAG-2026-27",
+ "source": "bpk",
+ "bpk_id": 360038,
+ "url": "https://peraturan.bpk.go.id/Details/360038/permendag-no-27-tahun-2026-perubahan-atas-peraturan-menteri-perdagangan-nomor-28",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 27 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 28 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis di Lingkungan Kementerian Perdagangan",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 28 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis di Lingkungan Kementerian Perdagangan",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-29",
+ "date_promulgated": "2026-11-04",
+ "date_effective": null,
+ "gazette": "BN.2026 (767/21 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2025-28",
+   "target_bpk_id": 331220,
+   "label": "Permendag No. 28 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Di Lingkungan Kementerian Perdagangan"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan jangkauan pelayanan\nteknis di bidang pengembangan ekspor dan\nmendukung peningkatan kinerja ekspor nasional, perlu\nmembentuk unit pelaksana teknis bidang\npengembangan ekspor di lingkungan Kementerian\nPerdagangan;\nb. bahwa pembentukan unit pelaksana teknis di\nlingkungan Kementerian Perdagangan telah mendapat\npersetujuan tertulis dari Menteri Pendayagunaan\nAparatur Negara dan Reformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu\nmenetapkan Peraturan Menteri Perdagangan tentang\nPerubahan atas Peraturan Menteri Perdagangan Nomor\n28 Tahun 2025 tentang Organisasi dan Tata Kerja Unit\nPelaksana Teknis di Lingkungan Kementerian\nPerdagangan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara\nRepublik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 168 Tahun 2024, Peraturan Menteri Perdagangan Nomor 6 Tahun 2025 dan Peraturan Menteri Perdagangan Nomor 28 Tahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Perdagangan\nNomor 28 Tahun 2025 tentang Organisasi dan Tata Kerja\nUnit Pelaksana Teknis di Lingkungan Kementerian\nPerdagangan yaitu tentang UPT di lingkungan Kementerian, UPT bidang pengembangan ekspor, balai pengembangan ekspor, UPT bidang pengembangan sumber daya manusia, UPT bidang standardisasi dan pengendalian mutu dan lampiran I dan lampiran II.\nPeraturan ini mulai berlaku sejak tanggal 4 Januari 2027.",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal .\nPeraturan Menteri Perdagangan\nNomor 28 Tahun 2025 tentang Organisasi dan Tata Kerja\nUnit Pelaksana Teknis di Lingkungan Kementerian\nPerdagangan diubah sebagian",
+ "citations": [
+  "PERMENDAG-2025-28",
+  "UU-2008-39",
+  "PERPRES-2024-168",
+  "PERMENDAG-2025-6"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425633/permendag-no-27-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:19:01Z"
+}

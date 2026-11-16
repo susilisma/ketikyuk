@@ -1,0 +1,46 @@
+{
+ "id": "PERMENDAG-2026-28",
+ "source": "bpk",
+ "bpk_id": 360039,
+ "url": "https://peraturan.bpk.go.id/Details/360039/permendag-no-28-tahun-2026-pencabutan-peraturan-menteri-perdagangan-nomor-99-tah",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "28",
+ "number_raw": "28",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 28 Tahun 2026 tentang Pencabutan Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penylenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset)",
+ "about": "Pencabutan Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penylenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset)",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-02",
+ "date_promulgated": "2026-11-04",
+ "date_effective": "2026-11-04",
+ "gazette": "BN.2026 (769/3 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERMENDAG-2018-99",
+   "target_bpk_id": 128487,
+   "label": "Permendag No. 99 Tahun 2018",
+   "about": "Kebijakan Umum Penyelenggaraan Perdangan Berjangka Aset Kripto (Crypto Asset)"
+  }
+ ],
+ "abstract": "a. bahwa dengan beralihnya tugas pengaturan dan pengawasan kegiatan aset keuangan digital termasuk aset kripto dari Badan Pengawas Perdagangan Berjangka Komoditi kepada Otoritas Jasa Keuangan berdasarkan Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan sebagaimana telah diubah dengan Undang-Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan dan Peraturan Pemerintah Nomor 49 Tahun 2024 tentang Peralihan Tugas Pengaturan dan Pengawasan Aset Keuangan Digital Termasuk Aset Kripto serta Derivatif Keuangan, perlu mencabut Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penyelenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset);\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Perdagangan tentang Pencabutan Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penyelenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset);\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 32 Tahun 1997, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 4 Tahun 2023, Peraturan Pemerintah Nomor 49 Tahun 2024, Peraturan Presiden Nomor 168 Tahun 2024 dan Peraturan Menteri Perdagangan Nomor 6 Tahun 2025\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penyelenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset)",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal 04 November 2026.\nPeraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penyelenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset)",
+ "citations": [
+  "UU-2023-4",
+  "UU-2026-4",
+  "PP-2024-49",
+  "PERMENDAG-2018-99",
+  "UU-1997-32",
+  "UU-2008-39",
+  "PERPRES-2024-168",
+  "PERMENDAG-2025-6"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425634/permendag-no-28-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:18:54Z"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PERMENDAG-2026-23",
+ "source": "bpk",
+ "bpk_id": 360032,
+ "url": "https://peraturan.bpk.go.id/Details/360032/permendag-no-23-tahun-2026-perubahan-atas-peraturan-menteri-perdagangan-nomor-24",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "23",
+ "number_raw": "23",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 23 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 24 Tahun 2025 tentang Kebijakan dan Pengaturan Impor Barang Dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 24 Tahun 2025 tentang Kebijakan dan Pengaturan Impor Barang Dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-09",
+ "date_promulgated": "2026-09-09",
+ "date_effective": "2026-10-09",
+ "gazette": "BN.2025 (623/248 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2025-24",
+   "target_bpk_id": 330412,
+   "label": "Permendag No. 24 Tahun 2025",
+   "about": "Kebijakan dan Pengaturan Impor Barang dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun"
+  }
+ ],
+ "abstract": "a. bahwa untuk efektivitas kebijakan dan pengaturan impor barang elektronik tidak baru untuk kebutuhan industri guna mendorong pertumbuhan ekonomi dan kemudahan berusaha serta meningkatkan iklim investasi yang kondusif di Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam, perlu mengubah Peraturan Menteri Perdagangan Nomor 24 Tahun 2025 tentang Kebijakan dan Pengaturan Impor Barang dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Perdagangan tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 24 Tahun 2025 tentang Kebijakan dan Pengaturan Impor Barang dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 10 Tahun 1995, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 7 Tahun 2014, Peraturan Pemerintah Nomor 29 Tahun 2021, Peraturan Pemerintah Nomor 41 Tahun 2021, Peraturan Presiden Nomor 168 Tahun 2024, Peraturan Menteri Perdagangan Nomor 6 Tahun 2025 dan Peraturan Menteri Perdagangan Nomor 16 Tahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Perdagangan Nomor 24 Tahun 2025 tentang Kebijakan dan Pengaturan Impor Barang dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun yaitu tentang Barang Dalam Keadaan Tidak Baru dan Limbah Non B3",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal 09 Oktober 2026.\nPeraturan Menteri Perdagangan Nomor 24 Tahun 2025 tentang Kebijakan dan Pengaturan Impor Barang dalam Keadaan Tidak Baru dan Limbah Non Bahan Berbahaya dan Beracun diubah sebagian",
+ "citations": [
+  "PERMENDAG-2025-24",
+  "UU-1995-10",
+  "UU-2008-39",
+  "UU-2014-7",
+  "PP-2021-29",
+  "PP-2021-41",
+  "PERPRES-2024-168",
+  "PERMENDAG-2025-6",
+  "PERMENDAG-2025-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425627/permendag-no-23-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:18:53Z"
+}

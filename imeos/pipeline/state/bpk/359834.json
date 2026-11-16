@@ -1,0 +1,32 @@
+{
+ "id": "PERATURANBI-2026-10",
+ "source": "bpk",
+ "bpk_id": 359834,
+ "url": "https://peraturan.bpk.go.id/Details/359834/peraturan-bi-no-10-tahun-2026-pengaturan-data-sistem-pembayaran",
+ "form": "PERATURANBI",
+ "form_long": "Peraturan Bank Indonesia",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2026,
+ "title": "Peraturan Bank Indonesia Nomor 10 Tahun 2026 tentang Pengaturan Data Sistem Pembayaran",
+ "about": "Pengaturan Data Sistem Pembayaran",
+ "issuer": "Bank Indonesia",
+ "subject": "PERBANKAN, LEMBAGA KEUANGAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-29",
+ "date_promulgated": "2026-10-29",
+ "date_effective": "2026-10-29",
+ "gazette": "BN.2026 (37/45 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [],
+ "abstract": "a. bahwa untuk memelihara stabilitas sistem pembayaran\ndalam mendukung pertumbuhan ekonomi yang\nberkelanjutan merupakan salah satu tujuan Bank\nIndonesia;\nb. bahwa perluasan adopsi layanan ekonomi dan keuangan\ndigital menghadapi sejumlah tantangan yang memerlukan\nrespons kebijakan secara tepat dan terukur sejalan\ndengan inisiatif utama dalam Blueprint Sistem\nPembayaran Indonesia sehingga diperlukan infrastruktur\ndata sistem pembayaran untuk memperkuat manajemen\nrisiko industri sistem pembayaran dan integritas transaksi\npembayaran, guna mewujudkan struktur industri sistem\npembayaran yang berdaya tahan;\nc. bahwa infrastruktur data sistem pembayaran\nsebagaimana dimaksud dalam huruf b perlu didukung\ndengan pengaturan tata kelola dalam pemrosesan data\ntermasuk pertukaran data sistem pembayaran;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud\ndalam huruf a, huruf b, dan huruf c, perlu menetapkan\nPeraturan Bank Indonesia tentang Pengaturan Data\nSistem Pembayaran;\nUndang-Undang Nomor 23 Tahun 1999 dan Undang-Undang Nomor 4 Tahun 2023\nPeraturan ini mengatur tentang ketentuan umum, kerangka penganturan, elemen data sistem pembayaran, tata kelola pemrosesan data sistem pembayaran, pertukaran data sistem pembayaran, infrastruktur data sistem pembayaran, koordinasi dan kerja sama, pelaporan, pengawasan dan pemantauan, ketentuan lain-lain dan ketentuan penutup",
+ "note": "Peraturan Bank Indonesia ini mulai berlaku pada tanggal 29 Oktober 2026.",
+ "citations": [
+  "UU-1999-23",
+  "UU-2023-4"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425416/peraturan-bi-no-10-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:23:03Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENDAG-2026-26",
+ "source": "bpk",
+ "bpk_id": 360037,
+ "url": "https://peraturan.bpk.go.id/Details/360037/permendag-no-26-tahun-2026-perubahan-atas-peraturan-menteri-perdagangan-nomor-1",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "26",
+ "number_raw": "26",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 26 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-22",
+ "date_promulgated": "2026-10-29",
+ "date_effective": "2026-11-12",
+ "gazette": "BN.2026 (734/11 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2026-1",
+   "target_bpk_id": 343099,
+   "label": "Permendag No. 1 Tahun 2026",
+   "about": "Peraturan Menteri Perdagangan Republik Indonesia Nomor 1 Tahun 2026 Tentang Ketentuan Karet Alam Spesifikasi Teknis Yang Akan Diekspor"
+  }
+ ],
+ "abstract": "a. bahwa untuk memberikan kepastian hukum dan mendukung kelancaran ekspor karet alam spesifikasi teknis, perlu melakukan perubahan Peraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Perdagangan tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 7 Tahun 2014, Peraturan Pemerintah Nomor 29 Tahun 2021, Peraturan Presiden Nomor 168 Tahun 2024, Peraturan Menteri Perdagangan Nomor 6 Tahun 2025 dan Peraturan Menteri Perdagangan Nomor 1 Tahun 2026\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor yaitu tentang ketentuan umum, permohonan perubahan TPP SIR secara elektronik, Pengajuan permohonan perpanjangan TPP SIR dan Pemenuhan TPP SIR.",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal 12 November 2026.\nPeraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor diubah sebagian",
+ "citations": [
+  "PERMENDAG-2026-1",
+  "UU-2008-39",
+  "UU-2014-7",
+  "PP-2021-29",
+  "PERPRES-2024-168",
+  "PERMENDAG-2025-6"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425632/permendag-no-26-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:18:58Z"
+}

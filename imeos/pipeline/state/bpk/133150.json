@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKUMHAM-2018-8",
+ "source": "bpk",
+ "bpk_id": 133150,
+ "url": "https://peraturan.bpk.go.id/Details/133150/permenkumham-no-8-tahun-2018",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2018,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 8 Tahun 2018 tentang Biaya Jasa Hukum Untuk Pendirian Perseroan Terbatas Bagi Usaha Mikro, Kecil, dan Menengah",
+ "about": "Biaya Jasa Hukum Untuk Pendirian Perseroan Terbatas Bagi Usaha Mikro, Kecil, dan Menengah",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2018-03-15",
+ "date_promulgated": "2018-03-20",
+ "date_effective": "2018-03-20",
+ "gazette": "BN.2018/NO.397, peraturan.go.id: 6 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 360022,
+   "label": "Permenkum No. 24 Tahun 2026",
+   "about": "Layanan di Bidang Badan Usaha"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133186,
+   "label": "Permenkumham No. 3 Tahun 2017",
+   "about": "Biaya Jasa Hukum Notaris untuk Pendirian Perseroan Terbatas bagi Usaha Mikro, Kecil dan Menengah"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 20 Maret 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/123938/Permenkumham%20Nomor%208%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:20:33Z"
+}

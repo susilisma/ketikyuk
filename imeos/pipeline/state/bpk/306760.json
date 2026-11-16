@@ -17,8 +17,16 @@
  "date_promulgated": "2024-09-24",
  "date_effective": "2024-09-24",
  "gazette": "BN.2024 (576)/71 hlm",
- "status_bpk": "Berlaku",
- "relations": [],
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENPERIN-2026-15",
+   "target_bpk_id": 360059,
+   "label": "Permenperin No. 15 Tahun 2026",
+   "about": "Program Restrukturisasi Mesin dan/atau Peralatan pada Sektor Industri Argo"
+  }
+ ],
  "abstract": "a. bahwa untuk meningkatkan kontribusi terhadap pertumbuhan ekonomi nasional, perlu mendorong program hilirisasi untuk meningkatkan nilai tambah, penguatan struktur serta daya saing bagi industri makanan dan industri minuman;\nb. bahwa untuk meningkatkan nilai tambah, penguatan struktur, serta daya saing bagi industri makanan dan industri minuman, perlu melaksanakan program restrukturisai mesin dan/atau peralatan pada industri makanan dan industri minuman;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaskud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Perindustrian tentang Program Restrukturisasi Mesin dan/atau Peralatan pada Industri Makanan dan Industri Minuman;\nPasal 17 ayat (3) UUD 1945, UU Nomor 39 Tahun 2008, UU Nomor 3 Tahun 2014, PP Nomor 14 Tahun 2015, PP Nomor 2 Tahun 2017, PP Nomor 28 Tahun 2021, Perpres Nomor 107 Tahun 2020, Permen Perindustrian Nomor 45 Tahun 2020 dan Permen Perindustrian Nomor 8 Tahun 2023\nPeraturan ini mengatur tentang ketentuan umum, penyelenggaraan program restrukturisasi mesin dan/atau peralatan pada perindustrian makanan dan industri minuman, lembaga pengelola program restrukturisasi dan tim teknis, monitoring dan evaluasi, pelaporan, sanksi administratif dan ketentuan penutup",
  "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 24 September 2024.",
  "citations": [
@@ -32,5 +40,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/367048/2024pmperin040.pdf"
  ],
- "fetched_at": "2026-09-14T06:39:38Z"
+ "fetched_at": "2026-11-16T04:19:18Z"
 }

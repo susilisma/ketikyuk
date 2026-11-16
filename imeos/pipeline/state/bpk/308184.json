@@ -20,6 +20,13 @@
  "status_bpk": "Berlaku",
  "relations": [
   {
+   "type": "Diubah dengan",
+   "target": "PERMENPERIN-2026-21",
+   "target_bpk_id": 360053,
+   "label": "Permenperin No. 21 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perindustrian Nomor 61 Tahun 2024 tentang  Pemberlakuan Standar Nasional Indonesia Untuk Tepung Terigu Sebagai Bahan Makanan Secara Wajib"
+  },
+  {
    "type": "Mencabut",
    "target": "PERMENPERIN-2021-1",
    "target_bpk_id": 166787,
@@ -44,5 +51,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/368626/2024pmperin061.pdf"
  ],
- "fetched_at": "2026-09-14T06:39:11Z"
+ "fetched_at": "2026-11-16T04:19:25Z"
 }

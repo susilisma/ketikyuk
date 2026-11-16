@@ -1,0 +1,37 @@
+{
+ "id": "PERMENDAG-2018-99",
+ "source": "bpk",
+ "bpk_id": 128487,
+ "url": "https://peraturan.bpk.go.id/Details/128487/permendag-no-99-tahun-2018",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "99",
+ "number_raw": "99",
+ "year": 2018,
+ "title": "Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penyelenggaraan Perdangan Berjangka Aset Kripto (Crypto Asset)",
+ "about": "Kebijakan Umum Penyelenggaraan Perdangan Berjangka Aset Kripto (Crypto Asset)",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN",
+ "field": "Alias",
+ "date_enacted": "2018-09-20",
+ "date_promulgated": "2018-10-02",
+ "date_effective": "2018-10-02",
+ "gazette": "BN 2018/NO 1395; KEMENDAG.GO.ID : 4 HLM.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENDAG-2026-28",
+   "target_bpk_id": 360039,
+   "label": "Permendag No. 28 Tahun 2026",
+   "about": "Pencabutan Peraturan Menteri Perdagangan Nomor 99 Tahun 2018 tentang Kebijakan Umum Penylenggaraan Perdagangan Berjangka Aset Kripto (Crypto Asset)"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal 02 Oktober 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/119430/Permendag%20No.%2099%20Tahun%202018.PDF"
+ ],
+ "fetched_at": "2026-11-16T04:18:55Z"
+}

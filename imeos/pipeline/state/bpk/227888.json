@@ -12,13 +12,20 @@
  "about": "Program Restrukturisasi Mesin dan/atau Peralatan Industri Pengolahan Kayu",
  "issuer": "Kementerian Perindustrian",
  "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PERINDUSTRIAN",
- "field": "",
+ "field": "Alias",
  "date_enacted": "2022-09-05",
  "date_promulgated": "2022-09-07",
  "date_effective": "2022-09-07",
  "gazette": "BN.2022/No.871, http://jdih.kemenperin.go.id: 16 hlm",
- "status_bpk": "Berlaku",
+ "status_bpk": "Tidak Berlaku",
  "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENPERIN-2026-15",
+   "target_bpk_id": 360059,
+   "label": "Permenperin No. 15 Tahun 2026",
+   "about": "Program Restrukturisasi Mesin dan/atau Peralatan pada Sektor Industri Argo"
+  },
   {
    "type": "Diubah sebagian dengan",
    "target": "PERMENPERIN-2024-31",
@@ -33,5 +40,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/269339/Permenperin%2042%20Tahun%202022.pdf"
  ],
- "fetched_at": "2026-09-14T06:39:49Z"
+ "fetched_at": "2026-11-16T04:19:19Z"
 }

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENPERIN-2023-2",
+ "source": "bpk",
+ "bpk_id": 244737,
+ "url": "https://peraturan.bpk.go.id/Details/244737/permenperin-no-2-tahun-2023",
+ "form": "PERMENPERIN",
+ "form_long": "Peraturan Menteri Perindustrian",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2023,
+ "title": "Peraturan Menteri Perindustrian Nomor 2 Tahun 2023 tentang Pedoman Pelaksanaan Pemanfaatan Bahan Baku dengan Tarif Bea Masuk melalui User Specific Duty Free Scheme dalam rangka Persetujuan antara Republik Indonesia dan Jepang Mengenai Suatu Kemitraan Ekonomi (Agreement Between The Republic Of Indonesia and Japan For An Economic Partnership)",
+ "about": "Pedoman Pelaksanaan Pemanfaatan Bahan Baku dengan Tarif Bea Masuk melalui User Specific Duty Free Scheme dalam rangka Persetujuan antara Republik Indonesia dan Jepang Mengenai Suatu Kemitraan Ekonomi (Agreement Between The Republic Of Indonesia and Japan For An Economic Partnership)",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2023-01-02",
+ "date_promulgated": "2023-01-03",
+ "date_effective": "2023-01-03",
+ "gazette": "BN.2023/No.8, http://jdih.kemenperin.go.id: 25 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": "PERMENPERIN-2026-23",
+   "target_bpk_id": 360056,
+   "label": "Permenperin No. 23 Tahun 2026",
+   "about": "Perubahan Kedua atas Peraturan Menteri Perindustrian Nomor 2 Tahun 2023 tentang Pedoman Pelaksanaan Pemanfaatan Bahan Baku dengan Tarif Bea Masuk Melalui User Specific Duty Free Scheme Dalam Rangka Persetujuan Antara Republik Indonesia dan Jepang Mengenai Suatu Kemitraan Ekonomi (Agreement Between The Republik Of Indonesia And Japan For An Economic Partnership)"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERMENPERIN-2020-23",
+   "target_bpk_id": 167003,
+   "label": "Permenperin No. 23 Tahun 2020",
+   "about": "Pelaksanaan Pemanfaatan Tarif Bea Masuk Dengan Skema USer Specific Duty Free Scheme Dalam Rangka Persetujuan Antara Republik Indonesia Dengan Jepang Mengenai Suatu Kemitraan Ekonomi Pada Masa Kedaruratan Kesehatan Masyarakat Corona Virus Disease 2019"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 03 Januari 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/300648/2023pmperin02.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:19:31Z"
+}

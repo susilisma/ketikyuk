@@ -1,0 +1,52 @@
+{
+ "id": "PERMENPERIN-2026-15",
+ "source": "bpk",
+ "bpk_id": 360059,
+ "url": "https://peraturan.bpk.go.id/Details/360059/permenperin-no-15-tahun-2026-program-restrukturisasi-mesin-danatau-peralatan-pad",
+ "form": "PERMENPERIN",
+ "form_long": "Peraturan Menteri Perindustrian",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2026,
+ "title": "Peraturan Menteri Perindustrian Nomor 15 Tahun 2026 tentang Program Restrukturisasi Mesin dan/atau Peralatan pada Sektor Industri Argo",
+ "about": "Program Restrukturisasi Mesin dan/atau Peralatan pada Sektor Industri Argo",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "PERINDUSTRIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-06-10",
+ "date_promulgated": "2026-06-23",
+ "date_effective": "2026-06-23",
+ "gazette": "BN.2026 (416/91 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERMENPERIN-2024-40",
+   "target_bpk_id": 306760,
+   "label": "Permenperin No. 40 Tahun 2024",
+   "about": "Program Restrukturisasi Mesin dan/atau Peralatan pada Industri Makanan dan Industri Minuman"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERMENPERIN-2022-42",
+   "target_bpk_id": 227888,
+   "label": "Permenperin No. 42 Tahun 2022",
+   "about": "Program Restrukturisasi Mesin dan/atau Peralatan Industri Pengolahan Kayu"
+  }
+ ],
+ "abstract": "a. bahwa untuk memperkuat kontribusi sektor industri\nagro pada perekonomian nasional perlu dilakukan\nprogram peningkatan nilai tambah, penguatan\nstruktur, dan daya saing bagi sektor industri agro;\nb. bahwa untuk mewujudkan program peningkatan nilai\ntambah, penguatan struktur, dan daya saing bagi\nsektor industri agro, perlu melaksanakan program\nrestrukturisasi mesin dan/atau peralatan pada sektor\nindustri agro;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu\nmenetapkan Peraturan Menteri Perindustrian tentang\nProgram Restrukturisasi Mesin dan/atau Peralatan\npada Sektor Industri Agro;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 3 Tahun 2014, Peraturan Pemerintah Nomor 14 Tahun 2015, Peraturan Pemerintah Nomor 28 Tahun 2021, Peraturan Presiden Nomor 167 Tahun 2024, Peraturan Menteri Perindustrian Nomor 45 Tahun 2020 dan Peraturan Menteri Perindustrian Nomor 1 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, penyelenggaraan program restrukturisasi mesin dan/atau peralatan pada sektor industri argo, lembaga pengelola program restrukturisasi dan tim teknis, pelaporan, monitoring dan evaluasi, sanksi administratif dan ketentuan penutup",
+ "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 23 Juni 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Peraturan Menteri Perindustrian Nomor 42 Tahun 2022 tentang Program Restrukturisasi Mesin dan/atau Peralatan pada Industri Pengolahan Kayu\nb. Peraturan Menteri Perindustrian Nomor 40 Tahun 2024 tentang Program Restrukturisasi Mesin dan/atau Peralatan pada Industri Makanan dan Industri Minuman",
+ "citations": [
+  "UU-2008-39",
+  "UU-2014-3",
+  "PP-2015-14",
+  "PP-2021-28",
+  "PERPRES-2024-167",
+  "PERMENPERIN-2020-45",
+  "PERMENPERIN-2025-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425654/permenperin-no-15-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-16T04:19:17Z"
+}
