@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKES-2021-35",
+ "source": "bpk",
+ "bpk_id": 218261,
+ "url": "https://peraturan.bpk.go.id/Details/218261/permenkes-no-35-tahun-2021",
+ "form": "PERMENKES",
+ "form_long": "Peraturan Menteri Kesehatan",
+ "number": "35",
+ "number_raw": "35",
+ "year": 2021,
+ "title": "Peraturan Menteri Kesehatan Nomor 35 Tahun 2021 tentang Besaran, Persyaratan, dan Tata Cara Pengenaan Tarif Penerimaan Negara Bukan Pajak Sampai Dengan Rp0,00 (Nol Rupiah) atau 0% (Nol Persen) pada Unit Pelayanan Kesehatan Kementerian Kesehatan",
+ "about": "Besaran, Persyaratan, dan Tata Cara Pengenaan Tarif Penerimaan Negara Bukan Pajak Sampai Dengan Rp0,00 (Nol Rupiah) atau 0% (Nol Persen) pada Unit Pelayanan Kesehatan Kementerian Kesehatan",
+ "issuer": "Kementerian Kesehatan",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK",
+ "field": "Alias",
+ "date_enacted": "2021-12-29",
+ "date_promulgated": "2021-12-31",
+ "date_effective": "2021-12-31",
+ "gazette": "BN.2021/No.1507, peraturan.go.id: 13 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENKES-2026-15",
+   "target_bpk_id": 360263,
+   "label": "Permenkes No. 15 Tahun 2026",
+   "about": "Besaran, Persyaratan, dan Tata Cara Pengenaan Tarif sampai dengan Rp0,00 (Nol Rupiah) atau 0% (Nol Persen) atas Jenis Penerimaan Negara Bukan Pajak pada Kementerian Kesehatan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kesehatan ini mulai berlaku pada tanggal 31 Desember 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/212654/Permenkes%20Nomor%2035%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-11-23T03:54:27Z"
+}

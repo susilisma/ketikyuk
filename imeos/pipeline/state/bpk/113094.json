@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKES-2016-45",
+ "source": "bpk",
+ "bpk_id": 113094,
+ "url": "https://peraturan.bpk.go.id/Details/113094/permenkes-no-45-tahun-2016",
+ "form": "PERMENKES",
+ "form_long": "Peraturan Menteri Kesehatan",
+ "number": "45",
+ "number_raw": "45",
+ "year": 2016,
+ "title": "Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri Di Lingkungan Kementerian Kesehatan",
+ "about": "Pedoman Administrasi Perjalanan Dinas Luar Negeri Di Lingkungan Kementerian Kesehatan",
+ "issuer": "Kementerian Kesehatan",
+ "subject": "APBN - KESEHATAN - PENGELOLAAN KEUANGAN NEGARA / DAERAH - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2016-09-02",
+ "date_promulgated": "2016-09-21",
+ "date_effective": "2016-09-21",
+ "gazette": "BN.2016/NO. 1424, kemenkes.go.id : 23 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENKES-2026-16",
+   "target_bpk_id": 360264,
+   "label": "Permenkes No. 16 Tahun 2026",
+   "about": "Pencabutan Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri di Lingkungan Kementerian Kesehatan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kesehatan ini mulai berlaku pada tanggal 21 September 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/104040/Permenkes%20Nomor%2045%20Tahun%202016.pdf"
+ ],
+ "fetched_at": "2026-11-23T03:54:33Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENPERIN-2026-20",
+ "source": "bpk",
+ "bpk_id": 360335,
+ "url": "https://peraturan.bpk.go.id/Details/360335/permenperin-no-20-tahun-2026-perubahan-atas-peraturan-menteri-perindustrian-nomo",
+ "form": "PERMENPERIN",
+ "form_long": "Peraturan Menteri Perindustrian",
+ "number": "20",
+ "number_raw": "20",
+ "year": 2026,
+ "title": "Peraturan Menteri Perindustrian Nomor 20 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perindustrian Nomor 25 Tahun 2025 tentang Penghargaan Industri Halal Indonesia",
+ "about": "Perubahan atas Peraturan Menteri Perindustrian Nomor 25 Tahun 2025 tentang Penghargaan Industri Halal Indonesia",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "PERINDUSTRIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-07-15",
+ "date_promulgated": "2026-07-28",
+ "date_effective": "2026-07-28",
+ "gazette": "BN.2026 (516/8 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENPERIN-2025-25",
+   "target_bpk_id": 321280,
+   "label": "Permenperin No. 25 Tahun 2025",
+   "about": "Penghargaan Industri Halal Indonesia"
+  }
+ ],
+ "abstract": "a. bahwa untuk memperkuat ekosistem industri halal\nnasional melalui peningkatan partisipasi para pengguna\ndan produsen yang mendukung dan berperan aktif dalam\nmenumbuhkan, mengembangkan, dan memberdayakan\nindustri halal nasional, perlu mengubah ketentuan\nPeraturan Menteri Perindustrian Nomor 25 Tahun 2025\ntentang Penghargaan Industri Halal Indonesia;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud\ndalam huruf a, perlu menetapkan Peraturan Menteri\nPerindustrian tentang Perubahan atas Peraturan Menteri\nPerindustrian Nomor 25 Tahun 2025 tentang Penghargaan\nIndustri Halal Indonesia;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang 39 Tahun 2008, Undang-Undang Nomor 3 Tahun 2014, Undang-Undang Nomor 33 Tahun 2014, Peraturan Pemerintah Nomor 42 Tahun 2024, Peraturan Presiden Nomor 167 Tahun 2024, Peraturan Menteri Perindustrian Nomor 1 Tahun 2025 dan Peraturan Menteri Perindustrian Nomor 25 Tahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Perindustrian\nNomor 25 Tahun 2025 tentang Penghargaan Industri Halal Indonesia yaitu tentang ketentuan umum, Pemberian IHYA, Tim juri,Tahapan penyelenggaraan IHYA dan Persyaratan administrasi",
+ "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 28 Juli 2026.\nPeraturan Menteri Perindustrian Nomor 25 Tahun 2025 tentang Penghargaan Industri Halal Indonesia diubah sebagian",
+ "citations": [
+  "PERMENPERIN-2025-25",
+  "UU-2014-3",
+  "UU-2014-33",
+  "PP-2024-42",
+  "PERPRES-2024-167",
+  "PERMENPERIN-2025-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425974/permenperin-no-20-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-23T03:52:52Z"
+}

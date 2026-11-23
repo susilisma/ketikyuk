@@ -1,0 +1,48 @@
+{
+ "id": "PERMENPERIN-2026-24",
+ "source": "bpk",
+ "bpk_id": 360388,
+ "url": "https://peraturan.bpk.go.id/Details/360388/permenperin-no-24-tahun-2026-perubahan-atas-peraturan-menteri-perindustrian-nomo",
+ "form": "PERMENPERIN",
+ "form_long": "Peraturan Menteri Perindustrian",
+ "number": "24",
+ "number_raw": "24",
+ "year": 2026,
+ "title": "Peraturan Menteri Perindustrian Nomor 24 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perindustrian Nomor 9 Tahun 225 tentang Pemberlakuan Standar Nasional untuk Ban Secara Wajib",
+ "about": "Perubahan atas Peraturan Menteri Perindustrian Nomor 9 Tahun 225 tentang Pemberlakuan Standar Nasional untuk Ban Secara Wajib",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "PERINDUSTRIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-03",
+ "date_promulgated": "2026-09-17",
+ "date_effective": "2026-09-17",
+ "gazette": "BN.2026 (612/49 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENPERIN-2025-9",
+   "target_bpk_id": 321105,
+   "label": "Permenperin No. 9 Tahun 2025",
+   "about": "Pemberlakuan Standar Nasional Indonesia untuk Ban Secara Wajib"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan efektivitas pelaksanaan\npemberlakuan standar nasional Indonesia untuk\nban secara wajib, perlu menyesuaikan pengaturan\npada Peraturan Menteri Perindustrian Nomor 9 Tahun\n2025 tentang Pemberlakuan Standar Nasional\nIndonesia untuk Ban Secara Wajib;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Perindustrian tentang Perubahan atas\nPeraturan Menteri Perindustrian Nomor 9 Tahun 2025\ntentang Pemberlakuan Standar Nasional Indonesia\nuntuk Ban Secara Wajib;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 3 Tahun 2014, Undang-Undang Nomor 20 Tahun 2014, Peraturan Pemerintah Nomor 2 Tahun 2017, Peraturan Pemerintah Nomor 34 Tahun 2018, Peraturan Pemerintah Nomor 28 Tahun 2021, Peraturan Presiden Nomor 167 Tahun 2024, Peraturan Menteri Perindustrian Nomor 45 Tahun 2022, Peraturan Menteri Perindustrian Nomor 1 Tahun 2025 dan Peraturan Menteri Perindustrian Nomor 9 Tahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri\nPerindustrian Nomor 9 Tahun 2025 tentang Pemberlakuan Standar Nasional Indonesia untuk Ban secara Wajib yaitu tentang Perusahaan Industri, Produsen di Luar Negeri dan legislasi",
+ "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 17 September 2026.\nPeraturan Menteri\nPerindustrian Nomor 9 Tahun 2025 tentang Pemberlakuan Standar Nasional Indonesia untuk Ban secara Wajib",
+ "citations": [
+  "PERMENPERIN-2025-9",
+  "UU-2008-39",
+  "UU-2014-3",
+  "UU-2014-20",
+  "PP-2017-2",
+  "PP-2018-34",
+  "PP-2021-28",
+  "PERPRES-2024-167",
+  "PERMENPERIN-2022-45",
+  "PERMENPERIN-2025-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426084/permenperin-no-24-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-11-23T03:52:55Z"
+}

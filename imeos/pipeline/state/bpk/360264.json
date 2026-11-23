@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKES-2026-16",
+ "source": "bpk",
+ "bpk_id": 360264,
+ "url": "https://peraturan.bpk.go.id/Details/360264/permenkes-no-16-tahun-2026-pencabutan-peraturan-menteri-kesehatan-nomor-45-tahun",
+ "form": "PERMENKES",
+ "form_long": "Peraturan Menteri Kesehatan",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2026,
+ "title": "Peraturan Menteri Kesehatan Nomor 16 Tahun 2026 tentang Pencabutan Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri di Lingkungan Kementerian Kesehatan",
+ "about": "Pencabutan Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri di Lingkungan Kementerian Kesehatan",
+ "issuer": "Kementerian Kesehatan",
+ "subject": "STANDAR / PEDOMAN - PEMBENTUKAN PRODUK HUKUM",
+ "field": "HUKUM TATA NEGARA",
+ "date_enacted": "2026-11-02",
+ "date_promulgated": "2026-11-04",
+ "date_effective": "2026-11-04",
+ "gazette": "BN 2026 Nomor 768",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERMENKES-2016-45",
+   "target_bpk_id": 113094,
+   "label": "Permenkes No. 45 Tahun 2016",
+   "about": "Pedoman Administrasi Perjalanan Dinas Luar Negeri  Di Lingkungan Kementerian Kesehatan"
+  }
+ ],
+ "abstract": "Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri di Lingkungan Kementerian Kesehatan sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi, sehingga perlu dicabut;\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;\n2. Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara;\n3. Peraturan Presiden Nomor 161 Tahun 2024 tentang Kementerian Kesehatan;\n4. Peraturan Menteri Kesehatan Nomor 21 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kesehatan sebagaimana telah diubah dengan Peraturan Menteri Kesehatan Nomor 17 Tahun 2025 tentang Perubahan atas Peraturan Menteri Kesehatan Nomor 21 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kesehatan.\nPeraturan Menteri ini mengatur mengenai pencabutan Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri di Lingkungan Kementerian Kesehatan karena sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi. Dengan berlakunya Peraturan Menteri ini, Peraturan Menteri Kesehatan Nomor 45 Tahun 2016 dicabut dan dinyatakan tidak berlaku. Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
+ "note": "Peraturan Menteri Kesehatan ini mulai berlaku pada tanggal 04 November 2026.\nPeraturan Menteri Kesehatan Nomor 45 Tahun 2016 tentang Pedoman Administrasi Perjalanan Dinas Luar Negeri di Lingkungan Kementerian Kesehatan (Berita Negara Republik Indonesia Tahun 2016 Nomor 1424)",
+ "citations": [
+  "PERMENKES-2016-45",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-161",
+  "PERMENKES-2024-21",
+  "PERMENKES-2025-17"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425886/Permenkes%20Nomor%2016%20tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-11-23T03:54:32Z"
+}
