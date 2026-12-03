@@ -1,0 +1,45 @@
+{
+ "id": "PERMENDAG-2026-29",
+ "source": "bpk",
+ "bpk_id": 360801,
+ "url": "https://peraturan.bpk.go.id/Details/360801/permendag-no-29-tahun-2026-struktur-organisasi-unit-akuntansi-dan-penanggung-jaw",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "29",
+ "number_raw": "29",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 29 Tahun 2026 tentang Struktur Organisasi Unit Akuntansi dan Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara pada Kementerian Perdagangan",
+ "about": "Struktur Organisasi Unit Akuntansi dan Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara pada Kementerian Perdagangan",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "PENGELOLAAN BARANG MILIK NEGARA / DAERAH - STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-04",
+ "date_promulgated": "2026-11-12",
+ "date_effective": "2026-11-12",
+ "gazette": "BN.2026 (789/19 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERMENDAG-2018-88",
+   "target_bpk_id": 131849,
+   "label": "Permendag No. 88 Tahun 2018",
+   "about": "Struktur Organisasi Unit Akuntansi, Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara dan Operator Sistem Akuntansi Instansi di Lingkungan Kementerian Perdagangan"
+  }
+ ],
+ "abstract": "a. bahwa dengan adanya perubahan struktur organisasi di\nKementerian Perdagangan perlu melakukan\npenyempurnaan pada struktur organisasi unit\nakuntansi keuangan dan unit akuntansi barang milik\nnegara pada Kementerian Perdagangan;\nb. bahwa Peraturan Menteri Perdagangan Nomor 88 Tahun\n2018 tentang Struktur Organisasi Unit Akuntansi,\nPenanggung Jawab Pelaporan Keuangan/Barang Milik\nNegara dan Operator Sistem Akuntansi Instansi di\nLingkungan Kementerian Perdagangan sebagaimana\ntelah diubah dengan Peraturan Menteri Perdagangan\nNomor 60 Tahun 2019 tentang Perubahan atas\nPeraturan Menteri Perdagangan Nomor 88 Tahun 2018\ntentang Struktur Organisasi Unit Akuntansi,\nPenanggung Jawab Pelaporan Keuangan/Barang Milik\nNegara dan Operator Sistem Akuntansi Instansi di\nLingkungan Kementerian Perdagangan sudah tidak\nsesuai dengan perkembangan hukum dan kebutuhan\norganisasi, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan\nPeraturan Menteri Perdagangan tentang Struktur\nOrganisasi Unit Akuntansi dan Penanggung Jawab\nPelaporan Keuangan/Barang Milik Negara pada\nKementerian Perdagangan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 8 Tahun 2006, Peraturan Pemerintah Nomor 71 Tahun 2010, Peraturan Presiden Nomor 168 Tahun 2024 dan Peraturan Menteri Perdagangan Nomor 6 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, sistem akuntansi dan pelaporan keuangan instansi, sistem akuntansi dan pelaporan keuangan, sistem akuntansi dan pelaporan barang milik negara dan ketentuan penutup",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal 12 November 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Perdagangan Nomor 88 Tahun 2018 tentang Struktur Organisasi Unit Akuntansi, Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara dan Operator Sistem Akuntansi Instansi di Lingkungan Kementerian Perdagangan sebagaimana telah diubah dengan Peraturan Menteri Perdagangan Nomor 60 Tahun 2019 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 88 Tahun 2018 tentang Struktur Organisasi Unit Akuntansi, Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara dan\nOperator Sistem Akuntansi Instansi di Lingkungan\nKementerian Perdagangan.",
+ "citations": [
+  "PERMENDAG-2018-88",
+  "PERMENDAG-2019-60",
+  "UU-2008-39",
+  "PP-2006-8",
+  "PP-2010-71",
+  "PERPRES-2024-168",
+  "PERMENDAG-2025-6"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426583/29%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-03T00:01:42Z"
+}

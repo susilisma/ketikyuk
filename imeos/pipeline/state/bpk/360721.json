@@ -1,0 +1,48 @@
+{
+ "id": "PERMENAKER-2026-16",
+ "source": "bpk",
+ "bpk_id": 360721,
+ "url": "https://peraturan.bpk.go.id/Details/360721/permenaker-no-16-tahun-2026-perubahan-kedua-atas-peraturan-menteri-ketenagakerja",
+ "form": "PERMENAKER",
+ "form_long": "Peraturan Menteri Ketenagakerjaan",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2026,
+ "title": "Peraturan Menteri Ketenagakerjaan Nomor 16 Tahun 2026 tentang Perubahan Kedua atas Peraturan Menteri Ketenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan Pemerintah Berupa Subsidi Gaji/Upah bagi Pekerja/Buruh",
+ "about": "Perubahan Kedua atas Peraturan Menteri Ketenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan Pemerintah Berupa Subsidi Gaji/Upah bagi Pekerja/Buruh",
+ "issuer": "Kementerian Ketenagakerjaan",
+ "subject": "BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-28",
+ "date_promulgated": "2026-10-28",
+ "date_effective": "2026-10-28",
+ "gazette": "BN 2026 (732); 18 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENAKER-2022-10",
+   "target_bpk_id": 231403,
+   "label": "Permenaker No. 10 Tahun 2022",
+   "about": "Pedoman Pemberian Bantuan Pemerintah Berupa Subsidi Gaji/Upah bagi Pekerja/Buruh"
+  }
+ ],
+ "abstract": "bahwa ketentuan dalam Peraturan Menteri\nKetenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman\nPemberian Bantuan Pemerintah Berupa Subsidi\nGaji/Upah bagi Pekerja/Buruh sebagaimana telah diubah\ndengan Peraturan Menteri Ketenagakerjaan Nomor 5\nTahun 2025 tentang Perubahan atas Peraturan Menteri\nKetenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman\nPemberian Bantuan Pemerintah Berupa Subsidi\nGaji/Upah bagi Pekerja/Buruh sudah tidak sesuai dengan\nperkembangan hukum, sehingga perlu diubah\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU No. 13 Tahun 2003 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; Perpres No. 164 Tahun 2024; PMK No. 168/PMK.05/2015 sebagaimana telah beberapa kali diubah terakhir dengan PMK No. 132/PMK.05/2021; Permenaker No. 10 Tahun 2022 sebagaimana telah diubah dengan Permenaker No. 5 Tahun 2025; Permenaker No. 14 Tahun 2026.\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Ketenagakerjaan\nNomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan\nPemerintah Berupa Subsidi Gaji/Upah bagi Pekerja/Buruh\n(Berita Negara Republik Indonesia Tahun 2022 Nomor 842)\nsebagaimana telah diubah dengan Peraturan Menteri\nKetenagakerjaan Nomor 5 Tahun 2025 tentang Perubahan atas\nPeraturan Menteri Ketenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan Pemerintah Berupa\nSubsidi Gaji/Upah bagi Pekerja/Buruh",
+ "note": "Peraturan Menteri Ketenagakerjaan ini mulai berlaku pada tanggal 28 Oktober 2026.",
+ "citations": [
+  "PERMENAKER-2025-5",
+  "UU-2003-13",
+  "UU-2023-6",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-164",
+  "PMK-2015-168",
+  "PMK-2021-132",
+  "PERMENAKER-2022-10",
+  "PERMENAKER-2026-14"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426498/permenaker-no-16-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-03T00:02:26Z"
+}

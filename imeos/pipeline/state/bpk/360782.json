@@ -1,0 +1,45 @@
+{
+ "id": "PERMENAKER-2026-17",
+ "source": "bpk",
+ "bpk_id": 360782,
+ "url": "https://peraturan.bpk.go.id/Details/360782/permenaker-no-17-tahun-2026-pencabutan-peraturan-menteri-ketenagakerjaan-nomor-4",
+ "form": "PERMENAKER",
+ "form_long": "Peraturan Menteri Ketenagakerjaan",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2026,
+ "title": "Peraturan Menteri Ketenagakerjaan Nomor 17 Tahun 2026 tentang Pencabutan Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2023 tentang Jaminan Sosial Pekerja",
+ "about": "Pencabutan Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2023 tentang Jaminan Sosial Pekerja",
+ "issuer": "Kementerian Ketenagakerjaan",
+ "subject": "KETENAGAKERJAAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-12",
+ "date_promulgated": "2026-11-17",
+ "date_effective": "2026-11-17",
+ "gazette": "BN 2026 (803); 3 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERMENAKER-2023-4",
+   "target_bpk_id": 245531,
+   "label": "Permenaker No. 4 Tahun 2023",
+   "about": "Jaminan Sosial Pekerja Migran Indonesia"
+  }
+ ],
+ "abstract": "bahwa berdasarkan ketentuan Pasal 47 Peraturan\nPresiden Nomor 164 Tahun 2024 tentang\nKementerian Ketenagakerjaan, pelaksanaan tugas\ndan fungsi di bidang penempatan dan pelindungan\ntenaga kerja luar negeri yang dilaksanakan oleh\nKementerian Ketenagakerjaan berdasarkan Peraturan\nPresiden Nomor 95 Tahun 2020 tentang Kementerian\nKetenagakerjaan, dialihkan menjadi tugas dan fungsi\nKementerian Pelindungan Pekerja Migran Indonesia/\nBadan Pelindungan Pekerja Migran Indonesia\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; UU No. 18 Tahun 2017 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; Perpres No. 164 Tahun 2024; Permenaker No. 14 Tahun 2026.\nPeraturan ini mencabut Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2023\ntentang Jaminan Sosial Pekerja Migran Indonesia",
+ "note": "Peraturan Menteri Ketenagakerjaan ini mulai berlaku pada tanggal 17 November 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2017-18",
+  "UU-2023-6",
+  "PERPRES-2024-164",
+  "PERMENAKER-2026-14",
+  "PERMENAKER-2023-4"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426562/permenaker-no-17-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-03T00:02:27Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENDAG-2018-88",
+ "source": "bpk",
+ "bpk_id": 131849,
+ "url": "https://peraturan.bpk.go.id/Details/131849/permendag-no-88-tahun-2018",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "88",
+ "number_raw": "88",
+ "year": 2018,
+ "title": "Peraturan Menteri Perdagangan Nomor 88 Tahun 2018 tentang Struktur Organisasi Unit Akuntansi, Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara dan Operator Sistem Akuntansi Instansi di Lingkungan Kementerian Perdagangan",
+ "about": "Struktur Organisasi Unit Akuntansi, Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara dan Operator Sistem Akuntansi Instansi di Lingkungan Kementerian Perdagangan",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - KEBIJAKAN AKUNTANSI - STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2018-08-24",
+ "date_promulgated": "2018-10-23",
+ "date_effective": "2018-10-23",
+ "gazette": "BN.2018/ NO.1477; JDIH.KEMENDAG.GO.ID : 12 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENDAG-2026-29",
+   "target_bpk_id": 360801,
+   "label": "Permendag No. 29 Tahun 2026",
+   "about": "Struktur Organisasi Unit Akuntansi dan Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara pada Kementerian Perdagangan"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERMENDAG-2019-60",
+   "target_bpk_id": 131848,
+   "label": "Permendag No. 60 Tahun 2019",
+   "about": "Perubahan Atas Peraturan Menteri Perdagangan Nomor 88 Tahun 2018 Tentang Struktur Organisasi Unit Akuntansi, Penanggung Jawab Pelaporan Keuangan/Barang Milik Negara Dan Operator Sistem Akuntansi Instansi Di Lingkungan Kementerian Perdagangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perdagangan ini mulai berlaku pada tanggal 23 Oktober 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/122643/Permendag%20No.%2088%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-12-03T00:01:43Z"
+}

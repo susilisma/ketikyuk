@@ -1,0 +1,44 @@
+{
+ "id": "PERMENAKER-2023-4",
+ "source": "bpk",
+ "bpk_id": 245531,
+ "url": "https://peraturan.bpk.go.id/Details/245531/permenaker-no-4-tahun-2023",
+ "form": "PERMENAKER",
+ "form_long": "Peraturan Menteri Ketenagakerjaan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2023,
+ "title": "Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2023 tentang Jaminan Sosial Pekerja Migran Indonesia",
+ "about": "Jaminan Sosial Pekerja Migran Indonesia",
+ "issuer": "Kementerian Ketenagakerjaan",
+ "subject": "ASURANSI - KETENAGAKERJAAN",
+ "field": "Alias",
+ "date_enacted": "2023-02-21",
+ "date_promulgated": "2023-02-22",
+ "date_effective": "2023-02-22",
+ "gazette": "BN.2023/No.171, jdih.kemnaker.go.id: 43 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERMENAKER-2026-17",
+   "target_bpk_id": 360782,
+   "label": "Permenaker No. 17 Tahun 2026",
+   "about": "Pencabutan Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2023 tentang Jaminan Sosial Pekerja\r\nMigran Indonesia"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERMENAKER-2018-18",
+   "target_bpk_id": 146311,
+   "label": "Permenaker No. 18 Tahun 2018",
+   "about": "Jaminan Sosial Pekerja Migran Indonesia"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Ketenagakerjaan ini mulai berlaku pada tanggal 22 Februari 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/301551/Permenaker%204%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-03T00:02:28Z"
+}
