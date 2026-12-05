@@ -1,0 +1,52 @@
+{
+ "id": "PMK-2023-130",
+ "source": "bpk",
+ "bpk_id": 283307,
+ "url": "https://peraturan.bpk.go.id/Details/283307/pmk-no-130-tahun-2023",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "130",
+ "number_raw": "130",
+ "year": 2023,
+ "title": "Peraturan Menteri Keuangan Nomor 130 Tahun 2023 tentang Tata Cara Penundaan Dan/Atau Pemotongan Dana Alokasi Umum Dan/Atau Dana Bagi Hasil Terhadap Daerah Yang Tidak Memenuhi Alokasi Dana Desa",
+ "about": "Tata Cara Penundaan Dan/Atau Pemotongan Dana Alokasi Umum Dan/Atau Dana Bagi Hasil Terhadap Daerah Yang Tidak Memenuhi Alokasi Dana Desa",
+ "issuer": "Kementerian Keuangan",
+ "subject": "DANA DESA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-11-29",
+ "date_promulgated": "2023-11-30",
+ "date_effective": "2023-11-30",
+ "gazette": "BN.2023 (949)/15 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PMK-2026-82",
+   "target_bpk_id": 361054,
+   "label": "PMK No. 82 Tahun 2026",
+   "about": "Tata Cara Penundaan dan/atau Pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil dalam Rangka Pemenuhan Alokasi Dana Desa"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PMK-2021-41",
+   "target_bpk_id": 166913,
+   "label": "PMK No. 41/PMK.07/2021",
+   "about": "Tata Cara Penundaan dan/atau Pemotongan Dana Perimbangan terhadap Daerah yang Tidak Memenuhi Alokasi Dana Desa"
+  }
+ ],
+ "abstract": "a. bahwa berdasarkan ketentuan Pasal 96 ayat (8) Peraturan Pemerintah Nomor 43 Tahun 2014 tentang Peraturan Pelaksanaan Undang-Undang Nomor 6\nTahun 2014 ten tang Desa sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 11 Tahun 2019 ten tang Perubahan Kedua atas Peraturan Pemerintah Nomor 43 Tahun 2014 ten tang Peraturan Pelaksanaan Undang-Undang Nomor 6\nTahun 2014 tentang Desa, ketentuan lebih lanjut mengenai penundaan dan/ atau pemotongan dana perimbangan diatur dalam peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan;\nb. bahwa berdasarkan ketentuan Pasal 63 huruf c Peraturan Pemerintah Nomor 37 Tahun 2023 tentang Pengelolaan Transfer ke Daerah beserta penjelasannya, pemerintah pusat dapat menghentikan dan/ atau menunda penyaluran transfer ke daerah, salah satunya dalam hal daerah otonom tidak memenuhi anggaran yang diwajibkan dalam peraturan perundang-undangan termasuk kewajiban alokasi dana desa;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Keuangan tentang Tata Cara Penundaan dan/ a tau Pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil terhadap Daerah yang Tidak Memenuhi Alokasi Dana Desa;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 43 Tahun 2014, Peraturan Pemerintah Nomor 37 Tahun 2023, Peraturan Presiden Nomor 57 Tahun 2020 dan Peraturan Menteri Keuangan Nomor 118/PMK.01/2021\nPeraturan ini mengatur tentang ketentuan umum, penganggaran alokasi dana desa, penetapan dan penyampaian peraturan bupati/walikota mengenai pembagian alokasi dana desa, tata cara penundaan dan/atau pemotongan dana alokasi umum dan/atau dana bagi hasil, penatausahaan akuntansi dan pelaporan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 30 November 2023.\nPeraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 41/PMK.07 /2021 tentang Tata Cara Penundaan dan/atau Pemotongan Dana Perimbangan terhadap Daerah yang Tidak Memenuhi Alokasi Dana Desa dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PP-2014-43",
+  "UU-2014-6",
+  "PP-2019-11",
+  "PP-2023-37",
+  "UU-2008-39",
+  "PERPRES-2020-57",
+  "PMK-2021-118"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/342297/2023pmkeuangan130.pdf"
+ ],
+ "fetched_at": "2026-12-05T00:01:12Z"
+}

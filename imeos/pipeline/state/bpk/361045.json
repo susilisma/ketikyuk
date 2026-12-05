@@ -1,0 +1,43 @@
+{
+ "id": "PMK-2026-79",
+ "source": "bpk",
+ "bpk_id": 361045,
+ "url": "https://peraturan.bpk.go.id/Details/361045/pmk-no-79-tahun-2026-jenis-dan-tarif-atas-jenis-penerimaan-negara-bukan-pajak-ya",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "79",
+ "number_raw": "79",
+ "year": 2026,
+ "title": "Peraturan Menteri Keuangan Nomor 79 Tahun 2026 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil atas Layanan Angkutan Perkotaan dengan Skema Pembelian Layanan (Buy The Service) yang Berlaku pada Kementerian Perhubungan",
+ "about": "Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil atas Layanan Angkutan Perkotaan dengan Skema Pembelian Layanan (Buy The Service) yang Berlaku pada Kementerian Perhubungan",
+ "issuer": "Kementerian Keuangan",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-18",
+ "date_promulgated": "2026-11-26",
+ "date_effective": "2026-12-05",
+ "gazette": "BN.2026 (850)/6 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PMK-2023-55",
+   "target_bpk_id": 249067,
+   "label": "PMK No. 55 Tahun 2023",
+   "about": "Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil atas Layanan Angkutan Perkotaan dengan Skema Pembelian Layanan (Buy The Service) yang Berlaku pada Kementrian Perhubungan"
+  }
+ ],
+ "abstract": "a. bahwa untuk melakukan penyesuaian jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak atas layanan angkutan perkotaan dengan skema pembelian layanan (buy the service) yang berlaku pada Kementerian Perhubungan sebagaimana telah diatur dalam Peraturan Menteri Keuangan Nomor 55 Tahun 2023 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil atas Layanan Angkutan Perkotaan dengan Skema Pembelian Layanan (Buy The Service) yang Berlaku pada Kementerian Perhubungan, perlu mengatur kembali jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak atas layanan angkutan perkotaan dengan skema pembelian layanan (buy the service) dimaksud; b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 14 ayat (1) huruf a Peraturan Pemerintah Nomor 44 Tahun 2025 tentang Tata Cara Penetapan Tarif, Pengelolaan dan Penyelesaian Keberatan, Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak, perlu menetapkan Peraturan Menteri Keuangan tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil atas Layanan Angkutan Perkotaan dengan Skema Pembelian Layanan (Buy The Service) yang Berlaku pada Kementerian Perhubungan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 44 Tahun 2025, Peraturan Presiden Nomor 158 Tahun 2024 dan Peraturan Menteri Keuangan Nomor 124 Tahun 2024\nPeraturan ini mengatur tentang Jenis Penerimaan Negara Bukan Pajak yang bersifat volatil atas layanan angkutan perkotaan dengan skema pembelian layanan (buy the service) yang berlaku pada Kementerian Perhubungan, jenis dan tarif kerja sama integrasi intramoda dan/atau antarmoda angkutan dan kontrak kerja sama integrasi intramoda",
+ "note": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 05 Desember 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 55 Tahun 2023 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil atas Layanan Angkutan Perkotaan dengan Skema Pembelian Layanan (Buy The Service) yang Berlaku pada Kementerian Perhubungan",
+ "citations": [
+  "PMK-2023-55",
+  "PP-2025-44",
+  "UU-2008-39",
+  "PERPRES-2024-158",
+  "PMK-2024-124"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426863/2026pmkeuangan079.pdf"
+ ],
+ "fetched_at": "2026-12-05T00:01:07Z"
+}

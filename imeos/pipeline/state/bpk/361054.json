@@ -1,0 +1,43 @@
+{
+ "id": "PMK-2026-82",
+ "source": "bpk",
+ "bpk_id": 361054,
+ "url": "https://peraturan.bpk.go.id/Details/361054/pmk-no-82-tahun-2026-tata-cara-penundaan-danatau-pemotongan-dana-alokasi-umum-da",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "82",
+ "number_raw": "82",
+ "year": 2026,
+ "title": "Peraturan Menteri Keuangan Nomor 82 Tahun 2026 tentang Tata Cara Penundaan dan/atau Pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil dalam Rangka Pemenuhan Alokasi Dana Desa",
+ "about": "Tata Cara Penundaan dan/atau Pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil dalam Rangka Pemenuhan Alokasi Dana Desa",
+ "issuer": "Kementerian Keuangan",
+ "subject": "DESA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-26",
+ "date_promulgated": "2026-12-02",
+ "date_effective": "2026-12-02",
+ "gazette": "BN.2026 (886)/15 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PMK-2023-130",
+   "target_bpk_id": 283307,
+   "label": "PMK No. 130 Tahun 2023",
+   "about": "Tata Cara Penundaan Dan/Atau Pemotongan Dana Alokasi Umum Dan/Atau Dana Bagi Hasil Terhadap Daerah Yang Tidak Memenuhi Alokasi Dana Desa"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 115 ayat (10) dan Pasal 119 ayat (7) Peraturan Pemerintah Nomor 16 Tahun 2026 tentang Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 tentang Desa, perlu menetapkan Peraturan Menteri Keuangan tentang Tata Cara Penundaan dan/atau Pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil dalam Rangka Pemenuhan Alokasi Dana Desa;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 16 Tahun 2026, Peraturan Presiden Nomor 158 Tahun 2024, Peraturan Menteri Keuangan Nomor 124 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, penganggaran alokasi dana desa, penyaluran alokasi dana desa, tata cara pemotongan dan penyaluran dana alokasi umum diprioritaskan untuk pembayaran penghasilan tetap, tata cara penundaan dan/atau pemotongan dana alokasi umum dan/atau dana bagi hasil dalam rangka pemenuha alokasi dana desa, penatausahaan, akuntansi dan pelaporan alokasi dana desa, sumber data dan ketentuan penutup.",
+ "note": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 02 Desember 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Keuangan Nomor 130 Tahun 2023 tentang Tata Cara Penundaan dan/atau Pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil Terhadap Daerah yang Tidak Memenuhi Alokasi Dana Desa",
+ "citations": [
+  "PP-2026-16",
+  "UU-2014-6",
+  "UU-2008-39",
+  "PERPRES-2024-158",
+  "PMK-2024-124"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426871/2026pmkeuangan082.pdf"
+ ],
+ "fetched_at": "2026-12-05T00:01:11Z"
+}
