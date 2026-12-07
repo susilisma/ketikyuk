@@ -35,6 +35,12 @@
     const t = root.querySelector && root.querySelector("title[data-t]");
     if (t) document.title = window.T(t.dataset.t);
   };
-  window.setLang = (l) => { try { localStorage.setItem("imeos.lang", l); } catch (e) {} const u = new URL(location.href); u.searchParams.delete("lang"); location.href = u.toString(); };
+  // A ?lang= link wins over the stored choice, so drop it; otherwise reload. Assigning the same URL is
+  // not enough: when it carries a #hash (e.g. #report after generating a plan) the browser only scrolls.
+  window.setLang = (l) => {
+    try { localStorage.setItem("imeos.lang", l); } catch (e) {}
+    const u = new URL(location.href);
+    if (u.searchParams.has("lang")) { u.searchParams.delete("lang"); location.href = u.toString(); } else location.reload();
+  };
   window.locale = { zh: "zh-CN", en: "en-US", id: "id-ID" }[lang];
 })();

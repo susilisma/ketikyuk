@@ -9,6 +9,7 @@ addI18N({
   "e.kitas": ["外籍人员签证与 KITAS", "Expat visas & KITAS", "Visa & KITAS tenaga kerja asing"],
   "e.site": ["场地、土地与环境", "Site, land & environment", "Lokasi, tanah & lingkungan"],
   "e.foreignAccess": ["外资准入：{s}", "Foreign access: {s}", "Akses asing: {s}"],
+  "e.sectorNotes": ["行业要点：{s}", "Sector notes: {s}", "Catatan sektor: {s}"],
   "e.kbliSuggest": ["建议 KBLI：", "Suggested KBLI: ", "KBLI yang disarankan: "],
   "e.kbliRisk": ["OSS 已改用 KBLI 2025（Perka BPS 7/2025），旧码需转换；风险等级以 OSS 实时判定为准", "OSS now uses KBLI 2025 (BPS Reg 7/2025) — old codes need converting; risk levels are set live by OSS", "OSS kini memakai KBLI 2025 (Perka BPS 7/2025) — kode lama perlu dikonversi; tingkat risiko ditentukan OSS secara langsung"],
   "e.threshOk": ["投资额门槛：满足", "Investment threshold: met", "Ambang investasi: terpenuhi"],
@@ -130,6 +131,7 @@ window.ENGINE = (() => {
 
     const access = [];
     access.push({ title: T("e.foreignAccess", { s: L(S.zh) }), body: [L(S.foreign.note), T("e.kbliSuggest") + S.kbli.map(([c, n, r]) => `${c} ${L(n)} (${L(K().ossRisk[r]?.zh) || r})`).join("; ")], refs: ["PERPRES-2021-10", "PERPRES-2021-49"], v: T("e.kbliRisk") });
+    if (S.notes?.length) access.push({ title: T("e.sectorNotes", { s: L(S.zh) }), body: Ls(S.notes) });
     if (input.mode === "pma") {
       const ok = input.investment >= 10;
       access.push({ title: ok ? T("e.threshOk") : T("e.threshNo"), body: [T("e.threshBody", { n: num(input.investment), z: num(input.investment * 10) }), ...(ok ? [] : [T("e.threshFix")]), ...Ls(K().pma.notes.slice(1, 3))], refs: ["PERBKPM-2025-5"], tag: ok ? "ok" : "bad" });
