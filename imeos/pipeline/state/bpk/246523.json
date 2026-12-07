@@ -20,6 +20,13 @@
  "status_bpk": "Berlaku",
  "relations": [
   {
+   "type": "Dicabut sebagian dengan",
+   "target": "UU-2026-27",
+   "target_bpk_id": 359755,
+   "label": "UU No. 27 Tahun 2026",
+   "about": "Pelindungan Ketenagakerjaan"
+  },
+  {
    "type": "Diubah dengan",
    "target": "UU-2026-5",
    "target_bpk_id": 350096,
@@ -729,5 +736,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/302681/UU%20Nomor%206%20Tahun%202023.pdf"
  ],
- "fetched_at": "2026-11-05T03:08:15Z"
+ "fetched_at": "2026-12-07T04:58:22Z"
 }
