@@ -7,34 +7,38 @@ index never depends on it.
 import re
 
 # topic key -> (Chinese label, regex over title + subject + abstract)
+# Mind substrings: "ahu" sits inside every "Tahun", "pajak" inside "Penerimaan Negara Bukan Pajak"
+# (fees, not tax), "pekerja" inside "Pekerjaan Umum" (public works), and a bare "tarif" is
+# mostly public-service fee schedules.
 TOPICS = {
     "investment": ({"zh": "投资与营业许可", "en": "Investment & business licensing", "id": "Penanaman modal & perizinan berusaha"}, r"penanaman modal|investasi|perizinan berusaha|\boss\b|kbli|berbasis risiko|daftar bidang usaha|bidang usaha"),
-    "tax": ({"zh": "税务", "en": "Tax", "id": "Perpajakan"}, r"pajak|pph|ppn|perpajakan|coretax|faktur|bea meterai|tax"),
-    "customs": ({"zh": "海关与进出口", "en": "Customs & import/export", "id": "Kepabeanan & ekspor-impor"}, r"kepabeanan|bea masuk|impor|ekspor|pabean|tarif|harmonized|\bhs\b|kawasan berikat|tempat penimbunan"),
+    "tax": ({"zh": "税务", "en": "Tax", "id": "Perpajakan"}, r"(?<!bukan )pajak|pph|ppn|perpajakan|coretax|faktur|bea meterai|tax"),
+    "customs": ({"zh": "海关与进出口", "en": "Customs & import/export", "id": "Kepabeanan & ekspor-impor"}, r"kepabeanan|bea masuk|bea keluar|tarif bea|impor|ekspor|pabean|harmonized|\bhs\b|kawasan berikat|tempat penimbunan"),
     "excise_tobacco": ({"zh": "消费税·烟草/HPTL/电子烟", "en": "Excise · tobacco/HPTL/e-cigarettes", "id": "Cukai · tembakau/HPTL/rokok elektrik"}, r"cukai|hasil tembakau|tembakau|rokok|hptl|pengolahan tembakau lainnya|rokok elektrik|vape|nikotin"),
     "trade": ({"zh": "贸易与流通", "en": "Trade & distribution", "id": "Perdagangan & distribusi"}, r"perdagangan|distribusi|waralaba|perdagangan melalui sistem elektronik|pmse|e-commerce|barang beredar|label"),
     "industry_sni": ({"zh": "工业与SNI标准", "en": "Industry & SNI standards", "id": "Perindustrian & SNI"}, r"perindustrian|industri|\bsni\b|standar nasional|tkdn|tingkat komponen dalam negeri|sertifikasi produk"),
     "halal": ({"zh": "清真认证", "en": "Halal", "id": "Halal"}, r"halal|bpjph|jaminan produk"),
     "health_bpom": ({"zh": "卫生/BPOM/产品注册", "en": "Health / BPOM / product registration", "id": "Kesehatan / BPOM / izin edar"}, r"kesehatan|obat|makanan|kosmetik|bpom|pangan olahan|izin edar|alat kesehatan|suplemen"),
-    "labor": ({"zh": "劳动用工", "en": "Employment", "id": "Ketenagakerjaan"}, r"ketenagakerjaan|tenaga kerja|pekerja|upah|pesangon|perjanjian kerja|outsourcing|alih daya|pemutusan hubungan kerja"),
+    "labor": ({"zh": "劳动用工", "en": "Employment", "id": "Ketenagakerjaan"}, r"ketenagakerjaan|tenaga kerja|\bpekerja\b|upah|pesangon|perjanjian kerja|outsourcing|alih daya|pemutusan hubungan kerja|keselamatan dan kesehatan kerja"),
     "immigration_tka": ({"zh": "外籍劳工/签证/KITAS", "en": "Foreign workers / visas / KITAS", "id": "TKA / visa / KITAS"}, r"imigrasi|visa|izin tinggal|kitas|kitap|tenaga kerja asing|\btka\b|rptka"),
     "social_security": ({"zh": "社保BPJS", "en": "Social security (BPJS)", "id": "Jaminan sosial (BPJS)"}, r"jaminan sosial|bpjs|jaminan kesehatan|jaminan hari tua|jaminan pensiun|jaminan kecelakaan kerja|jaminan kehilangan pekerjaan"),
     "digital": ({"zh": "数字经济/数据/PSE", "en": "Digital economy / data / PSE", "id": "Ekonomi digital / data / PSE"}, r"sistem elektronik|data pribadi|telekomunikasi|informatika|digital|siber|pse\b|transaksi elektronik"),
     "finance": ({"zh": "金融/外汇/支付", "en": "Finance / FX / payments", "id": "Keuangan / valas / pembayaran"}, r"bank indonesia|otoritas jasa keuangan|valuta asing|devisa|pembayaran|perbankan|fintech|lembaga keuangan|devisa hasil ekspor"),
     "environment": ({"zh": "环境与AMDAL", "en": "Environment & AMDAL", "id": "Lingkungan & AMDAL"}, r"lingkungan hidup|amdal|limbah|emisi|persetujuan lingkungan|ukl-upl"),
     "land_zoning": ({"zh": "土地与空间规划", "en": "Land & spatial planning", "id": "Pertanahan & tata ruang"}, r"pertanahan|tata ruang|kkpr|hak guna|bangunan gedung|\bpbg\b"),
-    "company_law": ({"zh": "公司法与治理", "en": "Company law & governance", "id": "Hukum perusahaan & tata kelola"}, r"perseroan terbatas|badan hukum|pemilik manfaat|beneficial owner|notaris|ahu"),
+    "company_law": ({"zh": "公司法与治理", "en": "Company law & governance", "id": "Hukum perusahaan & tata kelola"}, r"perseroan terbatas|badan hukum|pemilik manfaat|beneficial owner|notaris|\bahu\b"),
 }
 _TOPIC_RE = {k: re.compile(v[1], re.I) for k, v in TOPICS.items()}
 
 # Weight per topic for the default "Chinese manufacturer / importer, tobacco-HPTL" profile.
+# Employer-wide topics (labour, foreign workers, BPJS, company law) apply to every such company.
 PROFILES = {
     "cn_hptl_importer": {
         "label": "中国电子烟/HPTL 企业（JOIWAY 类）",
         "weights": {"excise_tobacco": 5, "customs": 4, "investment": 3, "health_bpom": 3, "trade": 3,
-                    "industry_sni": 2, "tax": 3, "halal": 1, "labor": 2, "immigration_tka": 2,
-                    "social_security": 1, "digital": 2, "finance": 1, "environment": 1,
-                    "land_zoning": 1, "company_law": 2},
+                    "industry_sni": 2, "tax": 3, "halal": 2, "labor": 3, "immigration_tka": 3,
+                    "social_security": 3, "digital": 2, "finance": 1, "environment": 2,
+                    "land_zoning": 1, "company_law": 3},
     },
     "cn_general_pma": {
         "label": "一般中资 PMA 企业",
