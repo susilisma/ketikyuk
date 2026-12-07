@@ -53,12 +53,12 @@ addI18N({
   "e.tpBody": ["母公司收取的管理费/特许权使用费须有真实性证明，否则不得扣除且补征 PPh 26。", "Management fees/royalties charged by the parent need substance evidence or they are non-deductible with PPh 26 assessed.", "Biaya manajemen/royalti dari induk wajib dibuktikan substansinya, jika tidak, tidak dapat dibiayakan dan dikenai PPh 26."],
   "e.filing": ["申报节奏", "Filing calendar", "Kalender pelaporan"],
   "e.incent": ["可争取的税收优惠", "Available tax incentives", "Insentif pajak yang dapat diupayakan"],
-  "e.incentV": ["Tax Holiday 2026 年新方案 PMK 尚未发布", "The 2026 tax-holiday PMK is not yet issued", "PMK tax holiday 2026 belum terbit; konfirmasi setelah 2025"],
+  "e.incentV": ["Tax Holiday 是否延续说法不一，截至 2026-12 无新 PMK", "Officials disagree on whether the tax holiday continues; no new PMK as of December 2026", "Kelanjutan tax holiday masih simpang siur; belum ada PMK baru per Desember 2026"],
   "e.tobTax": ["烟草制品三层税负", "Three-layer tobacco tax burden", "Tiga lapis pungutan hasil tembakau"],
   "e.tobTaxBody": ["定价倒算：HJE ≥ 最低零售价；消费税 + 9.9%×HJE 增值税 + 10%×消费税烟草税。用“计算器 → HPTL 消费税”测算。", "Price backwards: HJE ≥ minimum; excise + VAT 9.9%×HJE + cigarette tax 10%×excise. Use Calculators → HPTL excise.", "Hitung mundur: HJE ≥ minimum; cukai + PPN 9,9%×HJE + Pajak Rokok 10%×cukai. Gunakan Kalkulator → Cukai HPTL."],
-  "e.minWage": ["最低工资：{r} {v}/月（2026）", "Minimum wage: {r} {v}/month (2026)", "Upah minimum: {r} {v}/bulan (2026)"],
+  "e.minWage": ["最低工资：{r} {v}/月（{y}）", "Minimum wage: {r} {v}/month ({y})", "Upah minimum: {r} {v}/bulan ({y})"],
   "e.laborCost": ["按 {n} 名员工、平均工资 1.5 倍最低工资估算，年人力成本（含雇主 BPJS、THR）约 {v}", "For {n} staff at 1.5× minimum wage, annual labour cost (incl. employer BPJS, THR) ≈ {v}", "Untuk {n} pekerja dengan 1,5× upah minimum, biaya tenaga kerja tahunan (termasuk BPJS pemberi kerja, THR) ≈ {v}"],
-  "e.umpV": ["2027 年最低工资尚未公布，目标 11 月底前", "2027 minimum wages are not yet out, targeted by end of November", "Upah minimum 2027 belum terbit, target akhir November"],
+  "e.umpV": ["2027 年最低工资已公布，部分地区数值待核实", "2027 minimum wages are out; some regions still to be verified", "Upah minimum 2027 sudah terbit; sebagian daerah belum terverifikasi"],
   "e.contracts": ["合同与工时", "Contracts & working hours", "Kontrak & waktu kerja"],
   "e.bpjs": ["社保 BPJS（雇主负担约工资的 10–12%）", "BPJS (employer share ≈ 10–12% of wages)", "BPJS (beban pemberi kerja ≈ 10–12% upah)"],
   "e.bpjsTk": ["劳动保障：JKK {j}（按风险等级）+ JKM 0.30% + JHT 3.7% + JP 2%（基数上限 {c}）", "Employment: JKK {j} (by risk class) + JKM 0.30% + JHT 3.7% + JP 2% (cap {c})", "Ketenagakerjaan: JKK {j} (per kelas risiko) + JKM 0,30% + JHT 3,7% + JP 2% (batas {c})"],
@@ -179,7 +179,7 @@ window.ENGINE = (() => {
     const Lb = K().labor, lab = [];
     if (input.staff > 0) {
       const ump = Lb.ump.find((u) => u[0] === input.province) || Lb.ump[0];
-      lab.push({ title: T("e.minWage", { r: ump[0], v: idr(ump[1]) }), body: [L(Lb.minWage), L(Lb.umpNote), T("e.laborCost", { n: input.staff, v: idr(input.staff * ump[1] * 1.5 * 13.6, { short: true }) })], refs: ["PP-2021-36", "PP-2025-49"], v: T("e.umpV") });
+      lab.push({ title: T("e.minWage", { r: ump[0], v: idr(ump[1]), y: ump[2] }), body: [L(Lb.minWage), L(Lb.umpNote), T("e.laborCost", { n: input.staff, v: idr(input.staff * ump[1] * 1.5 * 13.6, { short: true }) })], refs: ["PP-2021-36", "PP-2025-49"], v: T("e.umpV") });
       lab.push({ title: T("e.contracts"), body: Ls([Lb.pkwt, Lb.pkwtt, Lb.hours, Lb.thr]), refs: ["UU-2026-27", "PP-2021-35", "PERMENAKER-2016-6"] });
       lab.push({ title: T("e.bpjs"), body: [T("e.bpjsTk", { j: K().bpjs.tk.jkk.map((j) => (j[1] * 100).toFixed(2) + "%").join("/"), c: idr(K().bpjs.tk.jpCap) }), T("e.bpjsKes", { c: idr(K().bpjs.kes.cap) }), L(K().bpjs.tk.jkp)], refs: [], v: T("e.jpV") });
       lab.push({ title: T("e.sever"), body: Ls(Lb.severance), refs: ["UU-2026-27", "PP-2021-35"] });
