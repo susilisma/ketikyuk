@@ -126,7 +126,9 @@ def text_for(rec, budget):
     if not rec.get("pdf"):
         return None, False
     cache = STATE / "text" / f"{rec['id']}.json"
-    key = hashlib.sha1(rec["pdf"][0].encode()).hexdigest()
+    # BPK sometimes lists the annex as an archive first (PP 22/2021: "... - Lampiran.7z", then the PDF).
+    url = next((u for u in rec["pdf"] if not re.search(r"\.(7z|zip|rar)$", u.split("?")[0], re.I)), rec["pdf"][0])
+    key = hashlib.sha1(url.encode()).hexdigest()
     if cache.exists():
         c = json.loads(cache.read_text("utf8"))
         if c.get("pdf_key") == key:
@@ -138,7 +140,7 @@ def text_for(rec, budget):
     if budget <= 0:
         return None, False
     try:
-        ex = P.extract(P.download(rec["pdf"][0]))
+        ex = P.extract(P.download(url))
     except Exception as e:  # network / corrupt PDF: skip, retry next run
         print(f"  pdf fail {rec['id']}: {e}")
         return None, True
