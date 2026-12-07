@@ -39,8 +39,9 @@ def download(url):
     return path
 
 
-# Bumped when OCR output improves, so cached texts that still needed OCR are redone once.
-OCR_VERSION = "tesseract-ind-1"
+# Bumped when OCR output improves, so cached texts that needed OCR are redone once.
+# 2: rotated scans are turned upright first.
+OCR_VERSION = "tesseract-ind-2"
 # Articles sit in the body; the hundreds of scanned annex pages that follow (tables, forms) are not
 # worth hours of OCR every time a new document arrives.
 OCR_MAX_PAGES = 150
@@ -97,12 +98,29 @@ def _page_image(pdf_path, page, index):
     return img
 
 
+COMMON = re.compile(r"\b(?:dan|yang|di|dengan|untuk|pada|dalam|atau|tidak|ini|Pasal|ayat|Peraturan)\b", re.I)
+
+
+def _reads_as_text(s):
+    words = re.findall(r"[A-Za-z]{2,}", s or "")
+    return len(words) < 20 or len(COMMON.findall(s)) >= 0.04 * len(words)
+
+
 def _ocr_image(img):
     tess = _tesseract()
     if not tess or img is None:
         return None
     try:
-        return tess.image_to_string(img, lang="ind")
+        out = tess.image_to_string(img, lang="ind")
+        if _reads_as_text(out):
+            return out
+        # Sideways or upside-down scans come out as gibberish: let Tesseract find the orientation.
+        rot = int(re.search(r"Rotate:\s*(\d+)", tess.image_to_osd(img, config="--psm 0")).group(1))
+        for angle in dict.fromkeys([-rot, rot]) if rot else []:
+            again = tess.image_to_string(img.rotate(angle, expand=True), lang="ind")
+            if len(COMMON.findall(again)) > len(COMMON.findall(out)):
+                out = again
+        return out
     except Exception:
         return None
 

@@ -1,6 +1,7 @@
-"""Daily job: crawl current + previous year, refresh watchlist, rebuild site data.
+"""Daily job: crawl BPK for the current + previous year, refresh the watchlist, read the ministry
+portals for regulations BPK does not have yet, rebuild site data.
 
-Run by .github/workflows/regintel-daily.yml; safe to run locally.
+Run on the owner's PC by run_local.ps1 (BPK blocks cloud runners); safe to run by hand.
 """
 import datetime as dt
 import json
@@ -8,6 +9,7 @@ from pathlib import Path
 
 import build_site
 import crawl_bpk
+import crawl_portals
 import seeds
 
 HERE = Path(__file__).parent
@@ -26,6 +28,10 @@ def main(all_jenis=False):
         # Happens on GitHub-hosted runners; run this script from a residential connection instead.
         print(f"BPK blocked this machine ({e}); skipping crawl, rebuilding from committed state")
         changes = []
+    try:  # after BPK, so that whatever BPK published today is not kept as a portal copy
+        changes += crawl_portals.crawl()
+    except Exception as e:  # the portals are a bonus; never let them stop the daily build
+        print(f"portal watch failed: {type(e).__name__}: {e}")
     log = HERE / "state" / "changes_log.jsonl"
     with log.open("a", encoding="utf8") as f:
         for ch in changes:

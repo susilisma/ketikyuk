@@ -5,10 +5,11 @@ Two layers:
      regulations with structured metadata (status, amend/revoke relations,
      PDF). This is the primary crawl backbone.
   2. MINISTRY_SOURCES -- ministry JDIH portals. Used for documents BPK lags on
-     (Surat Edaran, Keputusan Dirjen, technical guides) and as the
-     authoritative copy for verification. Each entry carries `adapter`:
-     "bpk" means covered through layer 1; "todo" means an adapter still has to
-     be written for that portal.
+     (new regulations, Keputusan, Surat Edaran) and as the authoritative copy
+     for verification. Each entry carries `adapter`: "portal" means
+     crawl_portals.py reads its listing daily; "bpk" means covered only through
+     layer 1; "todo" means an adapter still has to be written; "na" means the
+     portal did not answer from the crawl machine when last tried.
 """
 
 # jenis id on peraturan.bpk.go.id -> (short form, issuing body key)
@@ -81,21 +82,21 @@ AGENCIES = {
 }
 
 MINISTRY_SOURCES = [
-    {"agency": "jdihn", "name": "JDIH Nasional", "url": "https://jdihn.go.id/", "adapter": "todo"},
-    {"agency": "setneg", "name": "peraturan.go.id (Kemenkum)", "url": "https://peraturan.go.id/", "adapter": "todo"},
-    {"agency": "kemenkeu", "name": "JDIH Kemenkeu", "url": "https://jdih.kemenkeu.go.id/", "adapter": "bpk"},
-    {"agency": "djp", "name": "Peraturan Pajak DJP", "url": "https://pajak.go.id/id/peraturan", "adapter": "todo"},
-    {"agency": "djbc", "name": "JDIH Bea Cukai", "url": "https://jdih.beacukai.go.id/", "adapter": "todo"},
-    {"agency": "kemendag", "name": "JDIH Kemendag", "url": "https://jdih.kemendag.go.id/", "adapter": "bpk"},
-    {"agency": "kemenperin", "name": "JDIH Kemenperin", "url": "https://jdih.kemenperin.go.id/", "adapter": "bpk"},
+    {"agency": "jdihn", "name": "JDIH Nasional", "url": "https://jdihn.go.id/", "adapter": "portal"},
+    {"agency": "setneg", "name": "peraturan.go.id (Kemenkum)", "url": "https://peraturan.go.id/", "adapter": "portal"},
+    {"agency": "kemenkeu", "name": "JDIH Kemenkeu", "url": "https://jdih.kemenkeu.go.id/", "adapter": "portal"},
+    {"agency": "djp", "name": "Peraturan Pajak DJP", "url": "https://pajak.go.id/id/peraturan", "adapter": "portal"},
+    {"agency": "djbc", "name": "JDIH Bea Cukai", "url": "https://jdih.beacukai.go.id/", "adapter": "na"},
+    {"agency": "kemendag", "name": "JDIH Kemendag", "url": "https://jdih.kemendag.go.id/", "adapter": "portal"},
+    {"agency": "kemenperin", "name": "JDIH Kemenperin", "url": "https://jdih.kemenperin.go.id/", "adapter": "portal"},
     {"agency": "bkpm", "name": "JDIH BKPM", "url": "https://jdih.bkpm.go.id/", "adapter": "bpk"},
-    {"agency": "kemenkes", "name": "JDIH Kemenkes", "url": "https://jdih.kemkes.go.id/", "adapter": "todo"},
-    {"agency": "bpom", "name": "JDIH BPOM", "url": "https://jdih.pom.go.id/", "adapter": "todo"},
-    {"agency": "kemnaker", "name": "JDIH Kemnaker", "url": "https://jdih.kemnaker.go.id/", "adapter": "bpk"},
-    {"agency": "imigrasi", "name": "JDIH Imigrasi", "url": "https://jdih.imigrasi.go.id/", "adapter": "todo"},
+    {"agency": "kemenkes", "name": "JDIH Kemenkes", "url": "https://jdih.kemkes.go.id/", "adapter": "portal"},
+    {"agency": "bpom", "name": "JDIH BPOM", "url": "https://jdih.pom.go.id/", "adapter": "portal"},
+    {"agency": "kemnaker", "name": "JDIH Kemnaker", "url": "https://jdih.kemnaker.go.id/", "adapter": "portal"},
+    {"agency": "imigrasi", "name": "JDIH Imigrasi", "url": "https://jdih.imigrasi.go.id/", "adapter": "na"},
     {"agency": "bpjs", "name": "BPJS Ketenagakerjaan Regulasi", "url": "https://www.bpjsketenagakerjaan.go.id/", "adapter": "todo"},
-    {"agency": "komdigi", "name": "JDIH Komdigi", "url": "https://jdih.komdigi.go.id/", "adapter": "bpk"},
+    {"agency": "komdigi", "name": "JDIH Komdigi", "url": "https://jdih.komdigi.go.id/", "adapter": "portal"},
     {"agency": "bi", "name": "Peraturan BI", "url": "https://www.bi.go.id/id/publikasi/peraturan/", "adapter": "bpk"},
     {"agency": "ojk", "name": "Regulasi OJK", "url": "https://www.ojk.go.id/id/regulasi/", "adapter": "bpk"},
-    {"agency": "bpjph", "name": "JDIH BPJPH", "url": "https://jdih.halal.go.id/", "adapter": "todo"},
+    {"agency": "bpjph", "name": "JDIH BPJPH", "url": "https://jdih.halal.go.id/", "adapter": "portal"},
 ]

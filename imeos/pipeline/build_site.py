@@ -33,6 +33,7 @@ TODAY = dt.date.today().isoformat()
 
 ISSUER_AGENCY = [
     (r"otoritas jasa keuangan", "ojk"), (r"bank indonesia", "bi"),
+    (r"direktorat jenderal pajak", "djp"), (r"bea dan cukai", "djbc"), (r"jaminan produk halal", "bpjph"),
     (r"keuangan", "kemenkeu"), (r"perdagangan", "kemendag"), (r"perindustrian", "kemenperin"),
     (r"investasi|penanaman modal", "bkpm"), (r"ketenagakerjaan|tenaga kerja", "kemnaker"),
     (r"kesehatan", "kemenkes"), (r"pengawas obat", "bpom"), (r"hukum", "kemenkumham"),
@@ -60,7 +61,26 @@ def load_records():
         prev = recs.get(r["id"])
         if prev is None or r["fetched_at"] > prev["fetched_at"]:
             recs[r["id"]] = r
+    # Regulations a ministry portal lists but BPK does not have yet (crawl_portals.py)
+    for f in (STATE / "portal").glob("*.json") if (STATE / "portal").exists() else []:
+        r = json.loads(f.read_text("utf8"))
+        if r["id"] not in recs:
+            recs[r["id"]] = r
     return recs
+
+
+def first_date(r):
+    """Publication date for alerts; portal records may only have the day we first saw them."""
+    return r.get("date_promulgated") or r.get("date_enacted") or r.get("date_listed") or r.get("first_seen") or ""
+
+
+def sort_date(r):
+    """Library order. An undated portal entry from an earlier year goes with its year, not with today."""
+    d = r.get("date_enacted") or r.get("date_promulgated") or r.get("date_listed")
+    if d:
+        return d
+    seen = r.get("first_seen") or ""
+    return seen if seen[:4] == str(r["year"]) else f"{r['year']}-01-01"
 
 
 def compute_status(recs):
@@ -99,8 +119,9 @@ def text_for(rec, budget):
     if cache.exists():
         c = json.loads(cache.read_text("utf8"))
         if c.get("pdf_key") == key:
-            # A scan cached before OCR was set up (or with an older OCR) is read once more.
-            redo_ocr = c.get("needs_ocr") and c.get("ocr") != P.OCR_VERSION and P.ocr_available()
+            # A scan cached before OCR was set up, or read by an older OCR, is read once more.
+            redo_ocr = ((c.get("needs_ocr") or c.get("ocr_pages")) and c.get("ocr") != P.OCR_VERSION
+                        and P.ocr_available())
             if not redo_ocr or budget <= 0:
                 return c, False
     if budget <= 0:
@@ -295,8 +316,8 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
 
     # ---- index
     index = []
-    for r in sorted(recs.values(), key=lambda r: (r.get("date_enacted") or "", r["id"]), reverse=True):
-        index.append({
+    for r in sorted(recs.values(), key=lambda r: (sort_date(r), r["id"]), reverse=True):
+        row = {
             "id": r["id"], "f": r["form"], "n": r["number_raw"], "y": r["year"], "t": r["about"],
             "ag": r["agency"], "de": r.get("date_enacted"), "dp": r.get("date_promulgated"),
             "dv": r.get("date_effective"), "st": r["status"], "tp": r["topics"], "rv": r["relevance"],
@@ -305,21 +326,30 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
             "u": r["url"], "pdf": (r.get("pdf") or [None])[0],
             "tx": r["id"] in has_text, "df": r["id"] in diffs, "sm": r["id"] in summaries,
             "ca": r.get("consolidated_as_of"),
-        })
+        }
+        if r.get("source") == "portal":  # not on BPK yet: name the portal, keep the day we first saw it
+            row.update(src=r["portal_name"], fs=r.get("first_seen"), dl=r.get("date_listed"))
+        index.append(row)
     write(OUT / "index.json", index)
 
     # ---- alerts: recent + relevant, newest first
     horizon = (dt.date.today() - dt.timedelta(days=120)).isoformat()
     alerts = []
     for r in recs.values():
-        d = r.get("date_promulgated") or r.get("date_enacted") or ""
+        d = first_date(r)
         # dates after today are data-entry errors on BPK; they would otherwise pin themselves to the top
         if d < horizon or d > TODAY or r["relevance"] < 50:
             continue
         a = {"id": r["id"], "date": d, "title": r["title"], "status": r["status"], "relevance": r["relevance"],
              "topics": r["topics"], "agency": r["agency"], "effective": r.get("date_effective"),
-             "kind": "amendment" if r.get("amends") else ("revocation" if any(
-                 x["type"] == "Mencabut" for x in r["relations"]) else "new")}
+             "kind": "amendment" if r.get("amends") or any(x["type"] == "Mengubah" for x in r["relations"])
+             else ("revocation" if any(x["type"] == "Mencabut" for x in r["relations"]) else "new")}
+        if r.get("source") == "portal":
+            a["src"] = r["portal_name"]
+            if d == r.get("first_seen") and not (r.get("date_enacted") or r.get("date_listed")):
+                if r["year"] < dt.date.today().year:
+                    continue  # undated and from an earlier year: old news the watcher only now came across
+                a["seen"] = True  # the portal shows no date; this is when the watcher first saw it
         if r["id"] in diffs:
             dd = diffs[r["id"]]
             a["diff_headline"] = {
@@ -341,12 +371,13 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
     write(OUT / "meta.json", {
         "generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "total": len(recs), "with_text": len(has_text), "diffs": len(diffs), "summaries": len(summaries),
+        "portal_only": sum(r.get("source") == "portal" for r in recs.values()),
         "status_counts": counts, "agencies": AGENCIES,
         "topics": {k: v[0] for k, v in C.TOPICS.items()},
         "forms": sorted({r["form"] for r in recs.values()}),
         "sources": [{"name": "Database Peraturan BPK", "url": "https://peraturan.bpk.go.id/", "adapter": "live"}]
                    + MINISTRY_SOURCES,
-        "bpk_jenis_crawled": [v[0] for v in BPK_JENIS.values()],
+        "bpk_jenis_crawled": list(dict.fromkeys(v[0] for v in BPK_JENIS.values())),
     })
     print(f"index {len(index)} | text {len(texts)} | diffs {len(diffs)} | summaries {len(summaries)} | alerts {len(alerts)}")
 

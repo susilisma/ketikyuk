@@ -3,12 +3,16 @@
 # from a dedicated clone (default D:\ketikyuk-regintel-bot) that nobody edits by hand.
 # Native tools write warnings to stderr (pypdf, git), which Windows PowerShell 5.1 turns into
 # terminating errors under "Stop" -- so we keep "Continue" and check exit codes instead.
+# -Force: run even if today's run already finished (e.g. by hand after a pipeline change).
+param([switch]$Force)
 $ErrorActionPreference = "Continue"
 # With Windows Terminal as the default console, the scheduled run still opens a window, and closing it
 # kills the job mid-crawl (^C, 0xC000013A). Re-launch once in a headless console that has no window.
 if (-not $env:REGINTEL_CHILD) {
     $env:REGINTEL_CHILD = "1"
-    Start-Process conhost.exe -WindowStyle Hidden -ArgumentList @("--headless", "powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$PSCommandPath`"")
+    $argv = @("--headless", "powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$PSCommandPath`"")
+    if ($Force) { $argv += "-Force" }
+    Start-Process conhost.exe -WindowStyle Hidden -ArgumentList $argv
     exit 0
 }
 $repo = (Resolve-Path "$PSScriptRoot\..\..").Path
@@ -29,7 +33,7 @@ function Run($exe, [string[]]$argv) {
 function Fail($msg) { Say "FAILED: $msg"; exit 1 }
 
 # Runs at 07:00 and again at logon, so skip if today's run already succeeded.
-if ((Test-Path $log) -and (Select-String -Path $log -Pattern "  (pushed|no changes)$" -Quiet)) { exit 0 }
+if (-not $Force -and (Test-Path $log) -and (Select-String -Path $log -Pattern "  (pushed|no changes)$" -Quiet)) { exit 0 }
 
 Say "start (pid $PID)"
 Set-Location $repo

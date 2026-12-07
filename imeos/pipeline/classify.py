@@ -18,7 +18,7 @@ TOPICS = {
     "trade": ({"zh": "贸易与流通", "en": "Trade & distribution", "id": "Perdagangan & distribusi"}, r"perdagangan|distribusi|waralaba|perdagangan melalui sistem elektronik|pmse|e-commerce|barang beredar|label"),
     "industry_sni": ({"zh": "工业与SNI标准", "en": "Industry & SNI standards", "id": "Perindustrian & SNI"}, r"perindustrian|industri|\bsni\b|standar nasional|tkdn|tingkat komponen dalam negeri|sertifikasi produk"),
     "halal": ({"zh": "清真认证", "en": "Halal", "id": "Halal"}, r"halal|bpjph|jaminan produk"),
-    "health_bpom": ({"zh": "卫生/BPOM/产品注册", "en": "Health / BPOM / product registration", "id": "Kesehatan / BPOM / izin edar"}, r"kesehatan|obat|makanan|kosmetik|bpom|pangan olahan|izin edar|alat kesehatan|suplemen"),
+    "health_bpom": ({"zh": "卫生/BPOM/产品注册", "en": "Health / BPOM / product registration", "id": "Kesehatan / BPOM / izin edar"}, r"kesehatan|obat|makanan|kosmetik|bpom|pangan olahan|kemasan pangan|keamanan pangan|label pangan|mutu pangan|izin edar|alat kesehatan|suplemen"),
     "labor": ({"zh": "劳动用工", "en": "Employment", "id": "Ketenagakerjaan"}, r"ketenagakerjaan|tenaga kerja|\bpekerja\b|upah|pesangon|perjanjian kerja|outsourcing|alih daya|pemutusan hubungan kerja|keselamatan dan kesehatan kerja"),
     "immigration_tka": ({"zh": "外籍劳工/签证/KITAS", "en": "Foreign workers / visas / KITAS", "id": "TKA / visa / KITAS"}, r"imigrasi|visa|izin tinggal|kitas|kitap|tenaga kerja asing|\btka\b|rptka"),
     "social_security": ({"zh": "社保BPJS", "en": "Social security (BPJS)", "id": "Jaminan sosial (BPJS)"}, r"jaminan sosial|bpjs|jaminan kesehatan|jaminan hari tua|jaminan pensiun|jaminan kecelakaan kerja|jaminan kehilangan pekerjaan"),
