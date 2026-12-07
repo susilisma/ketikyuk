@@ -99,7 +99,10 @@ def text_for(rec, budget):
     if cache.exists():
         c = json.loads(cache.read_text("utf8"))
         if c.get("pdf_key") == key:
-            return c, False
+            # A scan cached before OCR was set up (or with an older OCR) is read once more.
+            redo_ocr = c.get("needs_ocr") and c.get("ocr") != P.OCR_VERSION and P.ocr_available()
+            if not redo_ocr or budget <= 0:
+                return c, False
     if budget <= 0:
         return None, False
     try:
@@ -109,7 +112,8 @@ def text_for(rec, budget):
         return None, True
     split = A.split_articles(ex["text"])
     payload = {"id": rec["id"], "pdf_key": key, "sha1": ex["sha1"], "pages": ex["pages"],
-               "ocr_pages": ex["ocr_pages"], "needs_ocr": ex["needs_ocr"], "text": ex["text"],
+               "ocr_pages": ex["ocr_pages"], "ocr_skipped": ex["ocr_skipped"], "ocr": ex["ocr"],
+               "needs_ocr": ex["needs_ocr"], "text": ex["text"],
                "articles": split["articles"], "preamble": split["preamble"][:6000],
                "amendment": A.parse_amendment(ex["text"])}
     cache.parent.mkdir(parents=True, exist_ok=True)

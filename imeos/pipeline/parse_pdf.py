@@ -1,12 +1,15 @@
 """PDF -> clean text, with OCR fallback for scanned documents.
 
 Text layer via pypdf. Pages with almost no extractable text are treated as
-scans and sent to Tesseract (lang "ind") when PyMuPDF + pytesseract are
-installed; otherwise the document is flagged `needs_ocr` so it shows up in the
-work queue instead of silently producing an empty article list.
+scans and sent to Tesseract (lang "ind") when pytesseract and the Tesseract
+binary are installed; otherwise the document is flagged `needs_ocr` so it shows
+up in the work queue instead of silently producing an empty article list.
 """
 import hashlib
+import os
 import re
+import shutil
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
@@ -36,37 +39,102 @@ def download(url):
     return path
 
 
-def _ocr_page(pdf_path, index):
+# Bumped when OCR output improves, so cached texts that still needed OCR are redone once.
+OCR_VERSION = "tesseract-ind-1"
+# Articles sit in the body; the hundreds of scanned annex pages that follow (tables, forms) are not
+# worth hours of OCR every time a new document arrives.
+OCR_MAX_PAGES = 150
+TESSERACT_WIN = Path(r"C:\Program Files\Tesseract-OCR\tesseract.exe")
+# The Windows installer ships only eng, so ind.traineddata sits in a user-writable folder. Not under
+# AppData: the Microsoft Store Python (and every process it starts) gets a private view of AppData.
+USER_TESSDATA = Path(os.environ.get("TESSDATA_DIR") or Path.home() / "tessdata")
+
+
+def _tesseract():
+    """pytesseract ready to read Indonesian, or None when OCR cannot run here."""
     try:
-        import fitz  # PyMuPDF
         import pytesseract
-        from PIL import Image
     except ImportError:
         return None
-    doc = fitz.open(pdf_path)
-    pix = doc[index].get_pixmap(dpi=300)
-    img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-    return pytesseract.image_to_string(img, lang="ind")
+    if not shutil.which("tesseract"):
+        if not TESSERACT_WIN.exists():
+            return None
+        pytesseract.pytesseract.tesseract_cmd = str(TESSERACT_WIN)
+    if (USER_TESSDATA / "ind.traineddata").exists():
+        # Via the environment: pytesseract on Windows passes a quoted --tessdata-dir on verbatim.
+        os.environ["TESSDATA_PREFIX"] = str(USER_TESSDATA)
+        return pytesseract
+    try:
+        return pytesseract if "ind" in pytesseract.get_languages(config="") else None
+    except Exception:
+        return None
+
+
+def ocr_available():
+    return _tesseract() is not None
+
+
+def _page_image(pdf_path, page, index):
+    """The page rendered by PyMuPDF when it loads, else the scan image embedded in the page
+    (Windows Smart App Control on the owner's PC blocks PyMuPDF's unsigned DLL)."""
+    try:
+        import fitz  # PyMuPDF
+        from PIL import Image
+        pix = fitz.open(pdf_path)[index].get_pixmap(dpi=300)
+        return Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+    except Exception:
+        pass
+    try:
+        images = list(page.images)
+        if not images:
+            return None
+        img = max(images, key=lambda im: len(im.data)).image
+    except Exception:  # JBIG2 and other filters pypdf cannot decode
+        return None
+    img = img.convert("L")
+    if img.width < 1500:  # low-resolution scans: Tesseract reads small glyphs badly
+        img = img.resize((img.width * 2, img.height * 2))
+    return img
+
+
+def _ocr_image(img):
+    tess = _tesseract()
+    if not tess or img is None:
+        return None
+    try:
+        return tess.image_to_string(img, lang="ind")
+    except Exception:
+        return None
 
 
 def extract(pdf_path):
     reader = PdfReader(str(pdf_path))
-    pages, ocr_pages, missing = [], 0, 0
-    for i, page in enumerate(reader.pages):
-        t = page.extract_text() or ""
-        if len(t.strip()) < 80:
-            o = _ocr_page(pdf_path, i)
-            if o:
-                t, ocr_pages = o, ocr_pages + 1
-            else:
-                missing += 1
-        pages.append(t)
+    pages = [page.extract_text() or "" for page in reader.pages]
+    scanned = [i for i, t in enumerate(pages) if len(t.strip()) < 80]
+    todo, skipped = scanned[:OCR_MAX_PAGES], len(scanned[OCR_MAX_PAGES:])
+    ocr_pages = 0
+    if todo and ocr_available():
+        # Each OCR call runs tesseract.exe in its own process, so threads give real parallelism.
+        # Images are decoded here in small batches: pypdf shares one file stream, and a whole
+        # document's worth of 300-dpi pages would not fit in memory.
+        os.environ.setdefault("OMP_THREAD_LIMIT", "1")
+        workers = max(1, min(6, (os.cpu_count() or 2) - 1))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for k in range(0, len(todo), workers):
+                batch = todo[k:k + workers]
+                imgs = [_page_image(pdf_path, reader.pages[i], i) for i in batch]
+                for i, o in zip(batch, pool.map(_ocr_image, imgs)):
+                    if o and len(o.strip()) >= 80:
+                        pages[i], ocr_pages = o, ocr_pages + 1
+    failed = len(todo) - ocr_pages
     text = clean("\n".join(pages))
     return {
         "text": text,
         "pages": len(pages),
         "ocr_pages": ocr_pages,
-        "needs_ocr": missing > max(1, len(pages) // 4),
+        "ocr_skipped": skipped,
+        "ocr": OCR_VERSION if ocr_available() else None,
+        "needs_ocr": failed > max(1, (len(pages) - skipped) // 4),
         "sha1": hashlib.sha1(text.encode()).hexdigest(),
     }
 
