@@ -180,10 +180,10 @@ window.ENGINE = (() => {
     if (input.staff > 0) {
       const ump = Lb.ump.find((u) => u[0] === input.province) || Lb.ump[0];
       lab.push({ title: T("e.minWage", { r: ump[0], v: idr(ump[1]) }), body: [L(Lb.minWage), L(Lb.umpNote), T("e.laborCost", { n: input.staff, v: idr(input.staff * ump[1] * 1.5 * 13.6, { short: true }) })], refs: ["PP-2021-36", "PP-2025-49"], v: T("e.umpV") });
-      lab.push({ title: T("e.contracts"), body: Ls([Lb.pkwt, Lb.pkwtt, Lb.hours, Lb.thr]), refs: ["PP-2021-35", "PERMENAKER-2016-6"] });
+      lab.push({ title: T("e.contracts"), body: Ls([Lb.pkwt, Lb.pkwtt, Lb.hours, Lb.thr]), refs: ["UU-2026-27", "PP-2021-35", "PERMENAKER-2016-6"] });
       lab.push({ title: T("e.bpjs"), body: [T("e.bpjsTk", { j: K().bpjs.tk.jkk.map((j) => (j[1] * 100).toFixed(2) + "%").join("/"), c: idr(K().bpjs.tk.jpCap) }), T("e.bpjsKes", { c: idr(K().bpjs.kes.cap) }), L(K().bpjs.tk.jkp)], refs: [], v: T("e.jpV") });
-      lab.push({ title: T("e.sever"), body: Ls(Lb.severance), refs: ["PP-2021-35"] });
-      lab.push({ title: T("e.oblig"), body: Ls(Lb.obligations), refs: ["UU-2026-27", "UU-2003-13", "UU-2023-6"] });
+      lab.push({ title: T("e.sever"), body: Ls(Lb.severance), refs: ["UU-2026-27", "PP-2021-35"] });
+      lab.push({ title: T("e.oblig"), body: Ls(Lb.obligations), refs: ["UU-2026-27"] });
     } else lab.push({ title: T("e.noStaff"), body: [T("e.noStaffBody")], refs: [] });
     push("labor", lab);
 
