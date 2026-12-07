@@ -127,7 +127,10 @@ ADMIN = re.compile(
     r"peta jabatan|kelas jabatan|benturan kepentingan|manajemen risiko|satu data|layanan informasi publik|"
     r"pengaduan|kurikulum|proses bisnis|keamanan informasi|unit pelaksana teknis|standar pelayanan|"
     r"kompensasi layanan|daftar data|sarana dan prasarana kantor|kompetensi teknis jabatan|kamus kompetensi|"
-    r"nilai kurs sebagai dasar|tarif bunga sebagai dasar|harga patokan ekspor|harga referensi", re.I)
+    r"nilai kurs sebagai dasar|tarif bunga sebagai dasar|harga patokan ekspor|harga referensi|"
+    # the halal agency's own machinery (auditors, examiners, labs) and the free scheme for local micro firms
+    r"pelatihan pengawas|auditor halal|akreditasi lembaga pemeriksa|laboratorium pengujian kehalalan|"
+    r"sertifikasi halal gratis|halal bagi pelaku usaha mikro", re.I)
 # Words that only name the issuer ("... pada Badan Penyelenggara Jaminan Produk Halal") must not
 # make a housekeeping decision look like a halal or health rule.
 ISSUER_WORDS = re.compile(
@@ -457,7 +460,7 @@ def crawl(keys=None, dry=False, log=print):
     known = bpk_ids()
     STATE.mkdir(parents=True, exist_ok=True)
     existing = {f.stem: json.loads(f.read_text("utf8")) for f in STATE.glob("*.json")}
-    changes, seen = [], set()
+    changes, seen, dropped = [], set(), set()
     for key in keys or PORTALS:
         try:
             items = crawl_portal(key, log)
@@ -485,6 +488,7 @@ def crawl(keys=None, dry=False, log=print):
                     it.update(about=about, title=f"{it['title']} tentang {about}",
                               relations=relations(about, it["form"], PORTALS[key].get("minister")))
         fresh = [it for it in cands if wanted(it)]
+        dropped |= {it["id"] for it in cands if not wanted(it)}
         log(f"  portal {key}: {len(uniq)} entries, {len(cands)} recent and not on BPK, {len(fresh)} kept")
         for it in fresh:
             seen.add(it["id"])
@@ -500,9 +504,10 @@ def crawl(keys=None, dry=False, log=print):
             if not old:
                 changes.append({"id": it["id"], "kind": "portal_new", "portal": key, "title": it["title"]})
     if not dry:
-        # BPK caught up, or too old to be news: drop the provisional copy
+        # BPK caught up, too old to be news, or listed again but filtered out now: drop the copy.
+        # (A record that merely scrolled off its listing stays until BPK publishes it.)
         for rid, rec in existing.items():
-            if rid in known or rec.get("year", 0) < TODAY.year - 1:
+            if rid in known or rec.get("year", 0) < TODAY.year - 1 or (rid in dropped and rid not in seen):
                 (STATE / f"{rid}.json").unlink()
                 if rid in known:
                     changes.append({"id": rid, "kind": "portal_on_bpk", "portal": rec.get("portal")})

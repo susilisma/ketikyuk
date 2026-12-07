@@ -83,6 +83,17 @@ def sort_date(r):
     return seen if seen[:4] == str(r["year"]) else f"{r['year']}-01-01"
 
 
+def apply_curated_relations(recs):
+    """Relations a person read in the text that no source states as data, e.g. a PP revoking an agency
+    regulation (text_revocations only links documents of the same form). See curated/relations.json."""
+    path = CURATED / "relations.json"
+    for c in json.loads(path.read_text("utf8")) if path.exists() else []:
+        src, tgt = recs.get(c["source"]), recs.get(c["target"])
+        if src and tgt and not any(x.get("target") == c["target"] for x in src["relations"]):
+            src["relations"].append({"type": c["type"], "target": c["target"], "source": "curated",
+                                     "label": f"{tgt['form']} {tgt['number_raw']}/{tgt['year']}"})
+
+
 def compute_status(recs):
     """Merge forward relations (from each record) with reverse edges (from others)."""
     inbound = defaultdict(list)
@@ -193,6 +204,7 @@ def write(path, data):
 
 def build(max_text=40, min_relevance=55, summarize_docs=True):
     recs = load_records()
+    apply_curated_relations(recs)
     compute_status(recs)
     seeds = set(json.loads((CURATED / "watchlist.json").read_text("utf8"))["ids"])
 

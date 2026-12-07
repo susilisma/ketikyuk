@@ -29,6 +29,7 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 - `sources.py` — BPK 的 jenis id；部委改名后 id 会变（2024-10 后 BKPM=280、Komdigi=278、Kemenkum=272、Imigrasi=289）。
 - `curated/watchlist.json` — 必抓必解析的核心法规。
 - `curated/summaries/<ID>.json` — 人工审核过的中文摘要，字段同 `summarize.SCHEMA`，会覆盖 AI 版本。
+- `curated/relations.json` — 人工核对原文后补的修订/废止关系（BPK 与门户都没写成数据的，如 PP 废止机构条例）：`source` 对 `target` 是 `Mencabut` / `Mencabut sebagian` / `Mengubah`，`why` 写条款出处。
 - `classify.py` — 主题正则与行业权重；`PROFILES` 可加新的客户画像。
 - `state/` 进入 git（元数据小），`state/text/` 与 `cache/` 不进 git（只在跑流水线的电脑上）。
 - `crawl_portals.py` 的 `PORTALS` — 每个门户一条：列表网址、条目链接正则、PDF 链接正则；门户改版时改这里。`ADMIN` 过滤机关内部事务类 Keputusan。
