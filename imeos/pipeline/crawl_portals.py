@@ -46,6 +46,7 @@ MAX_DETAILS = 12  # detail pages fetched per portal and run, for entries whose l
 # national:  issuer comes from the regulation itself (national aggregators)
 # detail:    read each kept entry's own page for what the list lacks (subject, PDF, enactment date)
 # feed:      JSON Feed URL instead of pages; pgo: peraturan.go.id pemrakarsa id instead of pages
+# cards:     pages laid out as peraturan.go.id's home page (designation, then the subject link, per card)
 PORTALS = {
     "bpom": {"name": "JDIH BPOM", "issuer": "Badan Pengawas Obat dan Makanan",
              "pages": ["https://jdih.pom.go.id/"],
@@ -88,9 +89,11 @@ PORTALS = {
     "kemenhut": {"name": "peraturan.go.id", "issuer": "Kementerian Kehutanan", "pgo": 28, "detail": True},
     "umkm": {"name": "peraturan.go.id", "issuer": "Kementerian Usaha Mikro, Kecil, dan Menengah", "pgo": 194, "detail": True},
     "investasi": {"name": "peraturan.go.id", "issuer": "Kementerian Investasi dan Hilirisasi/BKPM", "pgo": 216, "detail": True},
-    "setneg": {"name": "peraturan.go.id", "national": True,
-               "pages": ["https://peraturan.go.id/"],
-               "link": r"https://peraturan\.go\.id/id/[a-z]+-no-\d+-tahun-\d{4}$", "pdf": r"/files/[^\"']+\.pdf"},
+    # The home page's tabs (UU, PP, Perpres, Permen, agency rules) read card by card: each card prints
+    # its number before the subject link, so reading from link to link paired each subject with the
+    # next card's number (PMK 84/2026's subject filed as PMK 83/2026, until Dec 2026).
+    "setneg": {"name": "peraturan.go.id", "national": True, "cards": True,
+               "pages": ["https://peraturan.go.id/"]},
     "jdihn": {"name": "JDIH Nasional", "national": True,
               "pages": ["https://jdihn.go.id/"],
               "link": r"https://jdihn\.go\.id/doc/\d+$"},
@@ -121,6 +124,7 @@ FORMS = [
     (r"surat edaran menteri komunikasi", "SEMENKOMDIGI"),
     (r"peraturan menteri investasi", "PERBKPM"),
     (r"peraturan menteri imigrasi", "PERMENIMIPAS"),
+    (r"peraturan menteri hukum(?! dan)", "PERMENKUM"),  # company registration (AHU), IP; not the old Kumham
     (r"peraturan menteri energi", "PERMENESDM"),
     (r"peraturan menteri kelautan", "PERMENKKP"),
     (r"peraturan menteri perhubungan", "PERMENHUB"),
@@ -147,7 +151,8 @@ FORM_LONG = {"UU": "Undang-Undang", "PERPPU": "Peraturan Pemerintah Pengganti Un
 # Regulations proper; Keputusan and Surat Edaran are kept only when they touch a business topic.
 REG_FORMS = {"UU", "PERPPU", "PP", "PERPRES", "PMK", "PERMENDAG", "PERMENPERIN", "PERMENAKER", "PERMENKES",
              "PERMENKOMINFO", "PERBKPM", "PERBPOM", "PERBPJPH", "PERDIRJENPAJAK", "PERDIRJENBC", "PERMENIMIPAS",
-             "PERMENESDM", "PERMENKKP", "PERMENHUB", "PERMENATRBPN", "PERMENLH", "PERMENHUT", "PERMENUMKM", "PERMENTAN"}
+             "PERMENESDM", "PERMENKKP", "PERMENHUB", "PERMENATRBPN", "PERMENLH", "PERMENHUT", "PERMENUMKM", "PERMENTAN",
+             "PERMENKUM"}
 # The agency's own housekeeping, and routine rate notices (weekly tax exchange rates, monthly
 # interest rates) that would bury the actual rule changes.
 ADMIN = re.compile(
@@ -524,6 +529,29 @@ def pgo_items(key, spec):
     return out
 
 
+def card_items(key, spec, page):
+    """peraturan.go.id's home page: a card per regulation, its first paragraph holding the designation,
+    a <br> and the subject as the link to the regulation's page, then the enactment and promulgation
+    dates and the PDF under /files/ (/files2/ holds English translations, not used)."""
+    out = []
+    for card in page.split('<div class="strip_booking">')[1:]:
+        head = re.search(r"<p[^>]*>(.*?)</p>", card, re.S)
+        if not head:
+            continue
+        label = re.split(r"<br\b", head.group(1), maxsplit=1, flags=re.I)[0]
+        link = re.search(r"""<a\b[^>]*href=["'](/id/[^"'#]+)["'][^>]*>(.*?)</a>""", head.group(1), re.S)
+        d = designation(text_of(label), spec.get("minister"))
+        if not d or not link:
+            continue
+        pdf = re.search(r"""href=["'](/files/[^"']+\.pdf)["']""", card, re.I)
+        pdf = urljoin("https://peraturan.go.id/", html.unescape(pdf.group(1))) if pdf else None
+        dates = {k: iso_date(v) for k, v in re.findall(r"Tanggal\s+(Penetapan|Pengundangan)\s*</strong>\s*([^<]+)", card)}
+        out.append(make_item(key, spec, d, clean_about(text_of(link.group(2))),
+                             urljoin("https://peraturan.go.id/", html.unescape(link.group(1))), pdf,
+                             dates.get("Penetapan"), dates.get("Pengundangan"), dates.get("Pengundangan")))
+    return out
+
+
 def crawl_portal(key, log=print):
     spec = PORTALS[key]
     items = []
@@ -531,6 +559,8 @@ def crawl_portal(key, log=print):
         return feed_items(key, spec)
     if spec.get("pgo"):
         return pgo_items(key, spec)
+    if spec.get("cards"):
+        return [it for url in spec["pages"] for it in card_items(key, spec, get(url))]
     if spec.get("rsc"):
         first = get(spec["pages"][0].format(n=1))
         total = int((re.search(r'\\"totalPages\\":(\d+)', first) or [0, 1])[1])

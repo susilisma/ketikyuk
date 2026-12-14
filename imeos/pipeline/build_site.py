@@ -223,7 +223,9 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
     # ---- text: seeds and relevant documents first, then amendment chains they touch
     budget = max_text
     texts = {}
-    order = sorted(recs.values(), key=lambda r: (r["id"] not in seeds, -r["relevance"], r.get("date_enacted") or ""))
+    # newest first within a score, so a backlog (OCR of scanned PDFs takes hours) clears from the top
+    order = sorted(recs.values(), key=lambda r: r.get("date_enacted") or "", reverse=True)
+    order.sort(key=lambda r: (r["id"] not in seeds, -r["relevance"]))
     for r in order:
         if r["id"] not in seeds and r["relevance"] < min_relevance:
             continue

@@ -55,7 +55,19 @@ PROFILES = {
 
 LOW_VALUE = re.compile(
     r"dana bagi hasil|dana alokasi|apbn|apbd|(?<!tahun )anggaran|organisasi dan tata kerja|struktur organisasi|"
-    r"kedudukan protokoler|hibah daerah|tunjangan kinerja|pakaian dinas|barang milik negara", re.I)
+    r"kedudukan protokoler|hibah daerah|tunjangan kinerja|pakaian dinas|barang milik negara|"
+    # The issuer's own administration: filing, posts and ranks, civil servants, strategic plan, aid
+    # schemes. Its name in such titles ("... di Lingkungan Kementerian Perdagangan") read as a trade,
+    # labour or health rule, so these took alert slots and the daily OCR budget. Kept narrow: "uang
+    # penghargaan masa kerja" is severance pay, "hibah" gifts can be customs or tax rules, and
+    # "manajemen risiko" and "panitia" (P2K3) can be rules for companies.
+    r"tata naskah|arsip|jabatan fungsional|kelas jabatan|peta jabatan|kompetensi teknis|kamus kompetensi|"
+    r"uji kompetensi jabatan|rencana strategis|pelaksana tugas|pelaksana harian|kode etik dan kode perilaku|"
+    r"disiplin pegawai|pegawai negeri|aparatur sipil|pegawai pemerintah dengan perjanjian kerja|tugas belajar|"
+    r"pembentukan peraturan|satu data|pengawasan intern|pengendalian intern pemerintah|perjalanan dinas|"
+    r"manajemen pengetahuan|konflik kepentingan|benturan kepentingan|zona integritas|reformasi birokrasi|"
+    r"gratifikasi|layanan informasi publik|pemberian penghargaan|penghargaan (?:nasional|bagi|kepada)|"
+    r"bantuan pemerintah|standar biaya|belanja pegawai|peta proses bisnis", re.I)
 
 
 def classify(title, subject="", abstract=""):
