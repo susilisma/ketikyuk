@@ -11,7 +11,8 @@ classify.py    主题分类（规则）+ 面向中资/HPTL 企业的相关度评
 summarize.py   Claude 生成中文摘要/影响/行动项（需 ANTHROPIC_API_KEY；curated/summaries/ 里的人工版本优先）
 build_site.py  汇总为静态 JSON → ../data/regintel/{index,meta,alerts}.json, docs/, diffs/, summaries/
 run_daily.py   每日任务：抓 BPK 当年+上年 → 刷新 watchlist → 部委门户 → 重建站点数据
-run_local.ps1  主人电脑上每天 07:00 由任务计划运行（BPK 屏蔽 GitHub 等云服务器）；手动重跑加 -Force
+run_local.ps1  主人电脑上由任务计划运行（BPK 屏蔽 GitHub 等云服务器）：07:00 起每 2 小时触发一次，当天已成功就直接退出，
+               没跑完或失败的下一档自动重试；互斥锁保证同一时间只有一个在跑。手动重跑加 -Force
 ```
 
 ## 本地运行

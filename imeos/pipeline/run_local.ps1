@@ -32,8 +32,15 @@ function Run($exe, [string[]]$argv) {
 }
 function Fail($msg) { Say "FAILED: $msg"; exit 1 }
 
-# Runs at 07:00 and again at logon, so skip if today's run already succeeded.
+# The task fires every 2 hours from 07:00: the PC is often asleep at 07:00, and Windows did not start
+# missed runs after waking (8-14 Dec 2026: none ran). So skip if today's run already succeeded; a run
+# that failed or was cut off (an update restart killed one) is simply tried again at the next slot.
 if (-not $Force -and (Test-Path $log) -and (Select-String -Path $log -Pattern "  (pushed|no changes)$" -Quiet)) { exit 0 }
+# The scheduled parent exits as soon as it has started this child, so Task Scheduler cannot see that a
+# run is still going: hold a named mutex for the child's lifetime (Windows frees it if the process dies).
+$mutex = New-Object System.Threading.Mutex($false, "Local\ketikyuk-regintel-daily")
+try { $owned = $mutex.WaitOne(0) } catch { $owned = $true }  # throws only when a killed run abandoned it
+if (-not $owned) { exit 0 }
 
 Say "start (pid $PID)"
 Set-Location $repo
