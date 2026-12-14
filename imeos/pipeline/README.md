@@ -7,10 +7,10 @@ crawl_portals.py 每日读 11 个部委/机构 JDIH 门户的列表 → BPK 还�
 parse_pdf.py   下载 PDF → pypdf 文本层；扫描页走 Tesseract(ind) OCR（倒置/横置页先用 OSD 转正；每份最多 150 页扫描页）；清洗页眉页脚与 OCR 伪影
 articles.py    BAB/Pasal 拆分；解析 "Perubahan atas ..." 的 Pasal I 修订指令（modify/insert/delete/annex）
 diff.py        把修订指令应用到旧版条文 → 合并版本；词级 Diff；附件（Lampiran）数值表对比；生效日期提取
-classify.py    主题分类（规则）+ 面向中资/HPTL 企业的相关度评分
+classify.py    主题分类（规则）+ 相关度评分：取“中资电子烟/HPTL 企业”与“一般中资 PMA”两种画像中较高的一个
 summarize.py   Claude 生成中文摘要/影响/行动项（需 ANTHROPIC_API_KEY；curated/summaries/ 里的人工版本优先）
 build_site.py  汇总为静态 JSON → ../data/regintel/{index,meta,alerts}.json, docs/, diffs/, summaries/
-run_daily.py   每日任务：抓 BPK 当年+上年 → 刷新 watchlist → 部委门户 → 重建站点数据
+run_daily.py   每日任务：抓 BPK 当年+上年（DAILY_JENIS；其余类型每 7 天随全量抓一次，记在 state/last_full_crawl.txt；每次最多取 400 个详情页，积压分几天补完）→ 刷新 watchlist → 部委门户 → 重建站点数据
 run_local.ps1  主人电脑上由任务计划运行（BPK 屏蔽 GitHub 等云服务器）：07:00 起每 2 小时触发一次，当天已成功就直接退出，
                没跑完或失败的下一档自动重试；互斥锁保证同一时间只有一个在跑。手动重跑加 -Force
 ```
@@ -27,7 +27,7 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 
 ## 维护点
 
-- `sources.py` — BPK 的 jenis id；部委改名后 id 会变（2024-10 后 BKPM=280、Komdigi=278、Kemenkum=272、Imigrasi=289）。
+- `sources.py` — BPK 的 jenis id；部委改名后 id 会变（2024-10 后 BKPM=280、Komdigi=278、Kemenkum=272、Imigrasi=289、LH=296、Kehutanan=292、UMKM=282）。ESDM=147、KKP=139、Perhubungan=48、ATR/BPN=111、Kemenko Perekonomian=208 于 2026-12 加入每日抓取。
 - `curated/watchlist.json` — 必抓必解析的核心法规。
 - `curated/summaries/<ID>.json` — 人工审核过的中文摘要，字段同 `summarize.SCHEMA`，会覆盖 AI 版本。
 - `curated/relations.json` — 人工核对原文后补的修订/废止关系（BPK 与门户都没写成数据的，如 PP 废止机构条例）：`source` 对 `target` 是 `Mencabut` / `Mencabut sebagian` / `Mengubah`，`why` 写条款出处。

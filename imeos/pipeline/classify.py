@@ -26,6 +26,9 @@ TOPICS = {
     "finance": ({"zh": "金融/外汇/支付", "en": "Finance / FX / payments", "id": "Keuangan / valas / pembayaran"}, r"bank indonesia|otoritas jasa keuangan|valuta asing|devisa|pembayaran|perbankan|fintech|lembaga keuangan|devisa hasil ekspor"),
     "environment": ({"zh": "环境与AMDAL", "en": "Environment & AMDAL", "id": "Lingkungan & AMDAL"}, r"lingkungan hidup|amdal|limbah|emisi|persetujuan lingkungan|ukl-upl"),
     "land_zoning": ({"zh": "土地与空间规划", "en": "Land & spatial planning", "id": "Pertanahan & tata ruang"}, r"pertanahan|tata ruang|kkpr|hak guna|bangunan gedung|\bpbg\b"),
+    "energy_mining": ({"zh": "能源与矿产", "en": "Energy & mining", "id": "Energi & pertambangan"}, r"\benergi|ketenagalistrikan|tenaga listrik|minyak dan gas|minyak bumi|gas bumi|\bmigas\b|pertambangan|(?<!air )\bmineral\b|batu ?bara|hilirisasi|smelter|panas bumi|bahan bakar|biodiesel|pembangkit"),
+    "agri_fishery": ({"zh": "农业、渔业与检疫", "en": "Agriculture, fisheries & quarantine", "id": "Pertanian, perikanan & karantina"}, r"pertanian|hortikultura|perkebunan|peternakan|kesehatan hewan|karantina|perikanan|kelautan|\bbenih|pupuk|pestisida|pangan segar"),
+    "transport_logistics": ({"zh": "交通与物流", "en": "Transport & logistics", "id": "Perhubungan & logistik"}, r"perhubungan|angkutan|pelayaran|kepelabuhanan|pelabuhan|penerbangan|bandar udara|kendaraan bermotor|perkeretaapian|logistik"),
     "company_law": ({"zh": "公司法与治理", "en": "Company law & governance", "id": "Hukum perusahaan & tata kelola"}, r"perseroan terbatas|badan hukum|pemilik manfaat|beneficial owner|notaris|\bahu\b"),
 }
 _TOPIC_RE = {k: re.compile(v[1], re.I) for k, v in TOPICS.items()}
@@ -38,14 +41,15 @@ PROFILES = {
         "weights": {"excise_tobacco": 5, "customs": 4, "investment": 3, "health_bpom": 3, "trade": 3,
                     "industry_sni": 2, "tax": 3, "halal": 2, "labor": 3, "immigration_tka": 3,
                     "social_security": 3, "digital": 2, "finance": 1, "environment": 2,
-                    "land_zoning": 1, "company_law": 3},
+                    "land_zoning": 1, "company_law": 3, "energy_mining": 1, "agri_fishery": 1,
+                    "transport_logistics": 2},
     },
     "cn_general_pma": {
         "label": "一般中资 PMA 企业",
         "weights": {"investment": 5, "tax": 4, "customs": 4, "labor": 4, "immigration_tka": 4,
                     "social_security": 3, "industry_sni": 3, "trade": 3, "halal": 2, "health_bpom": 2,
                     "company_law": 3, "environment": 2, "land_zoning": 2, "digital": 2, "finance": 2,
-                    "excise_tobacco": 1},
+                    "excise_tobacco": 1, "energy_mining": 3, "agri_fishery": 3, "transport_logistics": 3},
     },
 }
 
@@ -60,7 +64,11 @@ def classify(title, subject="", abstract=""):
     return topics
 
 
-def relevance(topics, form, title, profile="cn_hptl_importer"):
+def relevance(topics, form, title, profile=None):
+    """Score for one profile, or with no profile the best of all of them: the site serves both
+    e-cigarette importers and general foreign-owned companies."""
+    if profile is None:
+        return max(relevance(topics, form, title, p) for p in PROFILES)
     w = PROFILES[profile]["weights"]
     score = max([w.get(t, 0) for t in topics] or [0]) * 15 + min(len(topics), 4) * 5
     score += {"UU": 15, "PERPPU": 15, "PP": 12, "PERPRES": 10, "PMK": 10, "PERMENDAG": 10,

@@ -39,6 +39,9 @@ ISSUER_AGENCY = [
     (r"kesehatan", "kemenkes"), (r"pengawas obat", "bpom"), (r"hukum", "kemenkumham"),
     (r"komunikasi|digital|informatika", "komdigi"), (r"bank indonesia", "bi"),
     (r"otoritas jasa keuangan", "ojk"), (r"standardisasi", "bsn"), (r"pertanian", "kementan"),
+    (r"energi dan sumber daya mineral", "esdm"), (r"kelautan dan perikanan", "kkp"), (r"perhubungan", "kemenhub"),
+    (r"agraria|pertanahan nasional", "atrbpn"), (r"lingkungan hidup", "klh"), (r"kehutanan", "kemenhut"),
+    (r"usaha mikro|usaha kecil", "umkm"), (r"koordinator bidang perekonomian", "kemenko"),
     (r"pemerintah pusat|presiden|dewan perwakilan|sekretariat negara", "presiden"),
 ]
 

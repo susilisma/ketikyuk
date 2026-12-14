@@ -225,8 +225,10 @@ def save(rec):
     return old
 
 
-def crawl(jenis_list, years, refresh_days=30, log=print):
-    changes = []
+def crawl(jenis_list, years, refresh_days=30, log=print, max_details=None):
+    """max_details caps detail-page fetches (new and refreshed records) for this run; whatever is
+    left is fetched on the next run, so a long gap or a newly added type cannot stretch one run."""
+    changes, fetched, left = [], 0, 0
     for jenis in jenis_list:
         for year in years:
             ids = list_ids(jenis, year)
@@ -238,6 +240,10 @@ def crawl(jenis_list, years, refresh_days=30, log=print):
                     age = dt.datetime.utcnow() - dt.datetime.fromisoformat(last_checked(old).rstrip("Z"))
                     if age.days < refresh_days:
                         continue
+                if max_details is not None and fetched >= max_details:
+                    left += 1
+                    continue
+                fetched += 1
                 rec = fetch_detail(bpk_id, slug)
                 if not rec:
                     continue
@@ -247,6 +253,8 @@ def crawl(jenis_list, years, refresh_days=30, log=print):
                 elif old.get("status_bpk") != rec["status_bpk"] or old.get("relations") != rec["relations"]:
                     changes.append({"kind": "status_changed", "id": rec["id"], "bpk_id": rec["bpk_id"],
                                     "from": old.get("status_bpk"), "to": rec["status_bpk"]})
+    if left:
+        log(f"detail cap {max_details} reached: {left} records left for the next run")
     return changes
 
 

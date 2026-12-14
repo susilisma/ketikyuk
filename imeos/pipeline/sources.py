@@ -49,6 +49,14 @@ BPK_JENIS = {
     212: ("SEOJK", "ojk"),
     225: ("PERBSN", "bsn"),
     134: ("PERMENTAN", "kementan"),
+    147: ("PERMENESDM", "esdm"),
+    139: ("PERMENKP", "kkp"),
+    48: ("PERMENHUB", "kemenhub"),
+    111: ("PERMENATRBPN", "atrbpn"),
+    296: ("PERMENLH", "klh"),          # Lingkungan Hidup (from Oct 2024; KLHK before)
+    292: ("PERMENHUT", "kemenhut"),    # Kehutanan (from Oct 2024)
+    282: ("PERMENUMKM", "umkm"),
+    208: ("PERMENKOEKON", "kemenko"),  # Coordinating Ministry for Economic Affairs
     89: ("PERKPPU", "kppu"),
     178: ("PERBPBATAM", "various"),    # BP Batam free-trade zone
     214: ("SE", "various"),
@@ -78,6 +86,14 @@ AGENCIES = {
     "bpjph": {"zh": "清真产品认证机构 BPJPH", "en": "BPJPH (Halal Agency)", "id": "BPJPH"},
     "kementan": {"zh": "农业部", "en": "Ministry of Agriculture", "id": "Kementerian Pertanian"},
     "kppu": {"zh": "商业竞争监督委员会 KPPU", "en": "KPPU (Competition Commission)", "id": "KPPU"},
+    "esdm": {"zh": "能源与矿产资源部", "en": "Ministry of Energy & Mineral Resources", "id": "Kementerian ESDM"},
+    "kkp": {"zh": "海洋与渔业部", "en": "Ministry of Marine Affairs & Fisheries", "id": "Kementerian Kelautan dan Perikanan"},
+    "kemenhub": {"zh": "交通部", "en": "Ministry of Transportation", "id": "Kementerian Perhubungan"},
+    "atrbpn": {"zh": "土地与空间规划部 ATR/BPN", "en": "Ministry of Agrarian Affairs & Spatial Planning (ATR/BPN)", "id": "Kementerian ATR/BPN"},
+    "klh": {"zh": "环境部", "en": "Ministry of Environment", "id": "Kementerian Lingkungan Hidup"},
+    "kemenhut": {"zh": "林业部", "en": "Ministry of Forestry", "id": "Kementerian Kehutanan"},
+    "umkm": {"zh": "中小微企业部", "en": "Ministry of MSMEs", "id": "Kementerian UMKM"},
+    "kemenko": {"zh": "经济统筹部", "en": "Coordinating Ministry for Economic Affairs", "id": "Kemenko Perekonomian"},
     "various": {"zh": "其他部门", "en": "Other agencies", "id": "Instansi lain"},
 }
 
@@ -99,4 +115,11 @@ MINISTRY_SOURCES = [
     {"agency": "bi", "name": "Peraturan BI", "url": "https://www.bi.go.id/id/publikasi/peraturan/", "adapter": "bpk"},
     {"agency": "ojk", "name": "Regulasi OJK", "url": "https://www.ojk.go.id/id/regulasi/", "adapter": "bpk"},
     {"agency": "bpjph", "name": "JDIH BPJPH", "url": "https://jdih.halal.go.id/", "adapter": "portal"},
+    {"agency": "kementan", "name": "JDIH Kementan", "url": "https://jdih.pertanian.go.id/", "adapter": "bpk"},
+    {"agency": "esdm", "name": "JDIH ESDM", "url": "https://jdih.esdm.go.id/", "adapter": "bpk"},
+    {"agency": "kkp", "name": "JDIH KKP", "url": "https://jdih.kkp.go.id/", "adapter": "bpk"},
+    {"agency": "kemenhub", "name": "JDIH Kemenhub", "url": "https://jdih.dephub.go.id/", "adapter": "bpk"},
+    {"agency": "atrbpn", "name": "JDIH ATR/BPN", "url": "https://jdih.atrbpn.go.id/", "adapter": "bpk"},
+    {"agency": "bsn", "name": "JDIH BSN", "url": "https://jdih.bsn.go.id/", "adapter": "bpk"},
+    {"agency": "klh", "name": "JDIH KLH", "url": "https://jdih.menlhk.go.id/", "adapter": "bpk"},
 ]
