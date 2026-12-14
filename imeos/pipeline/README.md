@@ -33,7 +33,7 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 - `curated/relations.json` — 人工核对原文后补的修订/废止关系（BPK 与门户都没写成数据的，如 PP 废止机构条例）：`source` 对 `target` 是 `Mencabut` / `Mencabut sebagian` / `Mengubah`，`why` 写条款出处。
 - `classify.py` — 主题正则与行业权重；`PROFILES` 可加新的客户画像。
 - `state/` 进入 git（元数据小），`state/text/` 与 `cache/` 不进 git（只在跑流水线的电脑上）。
-- `crawl_portals.py` 的 `PORTALS` — 每个门户一条：列表网址、条目链接正则、PDF 链接正则；`feed` 为 JSON Feed 地址，`pgo` 为 peraturan.go.id 的发文部委编号（pemrakarsa，见该站 /permen 页的下拉框），`detail` 表示到条目自己的页面补主题、PDF、签发日期（每门户每次最多 12 页），`cards` 表示按 peraturan.go.id 首页的卡片读（编号在主题链接之前，按“链接到链接”读会把下一张卡片的编号配给这一条）。门户改版时改这里。同一编号只归 `PORTALS` 里排在前面的门户。`ADMIN` 过滤机关内部事务。核对门户读法：BPK 也有的条目，门户上的主题应与 BPK 标题一致。
+- `crawl_portals.py` 的 `PORTALS` — 每个门户一条：列表网址、条目链接正则、PDF 链接正则；`feed` 为 JSON Feed 地址，`pgo` 为 peraturan.go.id 的发文部委编号（pemrakarsa，见该站 /permen 页的下拉框），`detail` 表示到条目自己的页面补主题、PDF、签发日期（每门户每次最多 12 页；PDF 认链接和嵌入框，跳过摘要、佐证材料；`detail_pdf` 为不带 .pdf 的下载链接样式，如通信部的 /produk_hukum/unduh/），`cards` 表示按 peraturan.go.id 首页的卡片读（编号在主题链接之前，按“链接到链接”读会把下一张卡片的编号配给这一条）。门户改版时改这里。同一编号只归 `PORTALS` 里排在前面的门户。`ADMIN` 过滤机关内部事务。核对门户读法：BPK 也有的条目，门户上的主题应与 BPK 标题一致。
 - 详情页每 30 天复查一次。内容没变时不改写 `state/bpk/*.json`，复查时间记在 `cache/bpk_checked.json`；这个文件丢了也没关系，只是会按 `fetched_at` 多复查一轮。
 
 ## 已知限制

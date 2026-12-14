@@ -45,16 +45,17 @@ MAX_DETAILS = 12  # detail pages fetched per portal and run, for entries whose l
 # dated:     the date printed with an entry is its enactment date
 # national:  issuer comes from the regulation itself (national aggregators)
 # detail:    read each kept entry's own page for what the list lacks (subject, PDF, enactment date)
+# detail_pdf: regex for the rule's download link on its own page when the link has no ".pdf"
 # feed:      JSON Feed URL instead of pages; pgo: peraturan.go.id pemrakarsa id instead of pages
 # cards:     pages laid out as peraturan.go.id's home page (designation, then the subject link, per card)
 PORTALS = {
     "bpom": {"name": "JDIH BPOM", "issuer": "Badan Pengawas Obat dan Makanan",
              "pages": ["https://jdih.pom.go.id/"],
              "link": r"https://jdih\.pom\.go\.id/preview/slide/\d+/", "pdf": r"/download/rule/"},
-    "kemnaker": {"name": "JDIH Kemnaker", "issuer": "Kementerian Ketenagakerjaan",
+    "kemnaker": {"name": "JDIH Kemnaker", "issuer": "Kementerian Ketenagakerjaan", "detail": True,
                  "pages": ["https://jdih.kemnaker.go.id/"],
                  "link": r"https://jdih\.kemnaker\.go\.id/peraturan/detail/\d+/", "dated": True},
-    "kemendag": {"name": "JDIH Kemendag", "issuer": "Kementerian Perdagangan",
+    "kemendag": {"name": "JDIH Kemendag", "issuer": "Kementerian Perdagangan", "detail": True,
                  "pages": ["https://jdih.kemendag.go.id/"],
                  "link": r"https://jdih\.kemendag\.go\.id/peraturan/[a-z0-9-]+-tahun-\d{4}", "dated": True},
     "kemenkes": {"name": "JDIH Kemenkes", "issuer": "Kementerian Kesehatan", "minister": "Kesehatan", "detail": True,
@@ -65,7 +66,8 @@ PORTALS = {
     "kemenperin": {"name": "JDIH Kemenperin", "issuer": "Kementerian Perindustrian",
                    "pages": ["https://jdih.kemenperin.go.id/"],
                    "link": r"https://jdih\.kemenperin\.go\.id/dokumen/view\?id=\d+", "pdf": r"/dokumen/download\?id="},
-    "komdigi": {"name": "JDIH Komdigi", "issuer": "Kementerian Komunikasi dan Digital",
+    "komdigi": {"name": "JDIH Komdigi", "issuer": "Kementerian Komunikasi dan Digital", "detail": True,
+                "detail_pdf": r"/produk_hukum/unduh/id/\d+/",
                 "pages": ["https://jdih.komdigi.go.id/"],
                 "link": r"https://jdih\.komdigi\.go\.id/produk_hukum/view/id/\d+/"},
     # JSON Feed of the 100 newest documents (about five months), Customs (PER/KEP-x/BC, x/MK/BC) included;
@@ -411,9 +413,14 @@ def relations(about, form, minister=None):
              ("" if re.search(r"/(?:19|20)\d\d$", d["num"]) else f"/{d['year']}"), "source": "portal-title"}]
 
 
-def detail(href, minister=None):
+# PDFs beside a rule on its page that are not the rule
+NOT_THE_RULE = re.compile(r"abstra|data_?dukung|naskah_?akademi|infografi|ringkasan", re.I)
+
+
+def detail(href, minister=None, pdf_rx=None):
     """Subject, PDF and enactment date from an entry's own page, for lists that print only the number
-    (Kemenkes: "Judul ... T.E.U ... Tgl. Penetapan 14 Sep 2026", PDF under /storage/documents/pdfs/)."""
+    (Kemenkes: "Judul ... T.E.U ... Tgl. Penetapan 14 Sep 2026", PDF under /storage/documents/pdfs/)
+    or no PDF (Kemendag, Kemnaker, Komdigi). pdf_rx: the portal's download links that lack ".pdf"."""
     page = get(href)
     t = text_of(page)
     out = {"about": None, "pdf": None, "date": None}
@@ -422,9 +429,21 @@ def detail(href, minister=None):
     if m:
         d = designation(m.group(1), minister)
         out["about"] = clean_about(m.group(1)[d["end"]:]) if d else clean_about(m.group(1))
-    pdf = re.search(r"""href=["']([^"'#]+?\.pdf)["']""", page, re.I)
-    if pdf:
-        out["pdf"] = urljoin(href, html.unescape(pdf.group(1)))
+    # Linked or embedded (Kemendag shows the rule only in an iframe, Kemnaker in a lazy-loaded one:
+    # data-src="...pdf#toolbar=0"), in page order, skipping the abstract and supporting data that
+    # Kemnaker links before the rule itself.
+    for m in re.finditer(r"""(?:href|src|data-src)\s*=\s*["']([^"'#]+?\.pdf)(?:[#?][^"']*)?["']""", page, re.I):
+        url = html.unescape(m.group(1))
+        viewer = re.search(r"[?&]file=([^&]+)", url)
+        if viewer:  # PDF.js viewer: the document is its file parameter
+            url = unquote(viewer.group(1))
+        if not NOT_THE_RULE.search(url.rsplit("/", 1)[-1]):
+            out["pdf"] = urljoin(href, url)
+            break
+    if not out["pdf"] and pdf_rx:  # download links without ".pdf" (Komdigi's /produk_hukum/unduh/...)
+        m = re.search(r"""href\s*=\s*["']([^"']*(?:%s)[^"']*)["']""" % pdf_rx, page, re.I)
+        if m:
+            out["pdf"] = urljoin(href, html.unescape(m.group(1)))
     when = re.search(r"(?:(?:Tgl\.?|Tanggal)\s+Penetapan|Ditetapkan\s+Tanggal)\s*:?\s*(\d{1,2}\s+\w+\.?\s+(?:19|20)\d\d)", t)
     if when:
         out["date"] = iso_date(when.group(1))
@@ -639,7 +658,7 @@ def crawl(keys=None, dry=False, log=print):
                 continue
             details += 1
             try:
-                info = detail(it["url"], PORTALS[key].get("minister"))
+                info = detail(it["url"], PORTALS[key].get("minister"), PORTALS[key].get("detail_pdf"))
             except Exception:
                 info = {}
             if need_about and info.get("about"):
@@ -660,7 +679,7 @@ def crawl(keys=None, dry=False, log=print):
                     continue
                 details += 1
                 try:
-                    info = detail(old["url"], PORTALS[key].get("minister"))
+                    info = detail(old["url"], PORTALS[key].get("minister"), PORTALS[key].get("detail_pdf"))
                 except Exception:
                     continue
                 if info:
