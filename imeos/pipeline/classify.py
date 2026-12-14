@@ -46,15 +46,20 @@ PROFILES = {
     },
     "cn_general_pma": {
         "label": "一般中资 PMA 企业",
+        # halal 4: certification is mandatory in phases for food, cosmetics, drugs, chemicals and
+        # consumer goods, so it binds a large share of Chinese makers; BPJPH issues its rules as
+        # Peraturan/Keputusan Kepala, and at 2 even the list of products that must be certified scored 39
         "weights": {"investment": 5, "tax": 4, "customs": 4, "labor": 4, "immigration_tka": 4,
-                    "social_security": 3, "industry_sni": 3, "trade": 3, "halal": 2, "health_bpom": 2,
+                    "social_security": 3, "industry_sni": 3, "trade": 3, "halal": 4, "health_bpom": 2,
                     "company_law": 3, "environment": 2, "land_zoning": 2, "digital": 2, "finance": 2,
                     "excise_tobacco": 1, "energy_mining": 3, "agri_fishery": 3, "transport_logistics": 3},
     },
 }
 
 LOW_VALUE = re.compile(
-    r"dana bagi hasil|dana alokasi|apbn|apbd|(?<!tahun )anggaran|organisasi dan tata kerja|struktur organisasi|"
+    # "anggaran" as a word and not "anggaran dasar": it used to match "pelanggaran" (violation), which
+    # sank rules on excise and halal sanctions, and articles of association
+    r"dana bagi hasil|dana alokasi|apbn|apbd|(?<!tahun )\banggaran\b(?! dasar)|organisasi dan tata kerja|struktur organisasi|"
     r"kedudukan protokoler|hibah daerah|tunjangan kinerja|pakaian dinas|barang milik negara|"
     # The issuer's own administration: filing, posts and ranks, civil servants, strategic plan, aid
     # schemes. Its name in such titles ("... di Lingkungan Kementerian Perdagangan") read as a trade,
@@ -66,8 +71,8 @@ LOW_VALUE = re.compile(
     r"disiplin pegawai|pegawai negeri|aparatur sipil|pegawai pemerintah dengan perjanjian kerja|tugas belajar|"
     r"pembentukan peraturan|satu data|pengawasan intern|pengendalian intern pemerintah|perjalanan dinas|"
     r"manajemen pengetahuan|konflik kepentingan|benturan kepentingan|zona integritas|reformasi birokrasi|"
-    r"gratifikasi|layanan informasi publik|pemberian penghargaan|penghargaan (?:nasional|bagi|kepada)|"
-    r"bantuan pemerintah|standar biaya|belanja pegawai|peta proses bisnis", re.I)
+    r"gratifikasi|layanan informasi publik|pemberian penghargaan|penghargaan (?:nasional|bagi|kepada|industri)|"
+    r"bantuan pemerintah|standar biaya|belanja pegawai|peta proses bisnis|jaringan dokumentasi dan informasi hukum", re.I)
 
 
 def classify(title, subject="", abstract=""):
