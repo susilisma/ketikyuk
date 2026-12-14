@@ -138,7 +138,10 @@ def parse_detail(bpk_id, slug, page):
     if m:
         note = m.group(1).strip()
 
-    downloads = [BASE + u for u in dict.fromkeys(re.findall(r'href="(/Download/\d+/[^"]+)"', page))]
+    # BPK serves the file by its number and ignores the name, except that an encoded plus in the
+    # name ("permenperin-no-%2B7-...") gets a 404, even from BPK's own link
+    downloads = [BASE + u.replace("%2B", "%20")
+                 for u in dict.fromkeys(re.findall(r'href="(/Download/\d+/[^"]+)"', page))]
     short = meta.get("Bentuk Singkat") or meta.get("Bentuk", "")
     form = form_from_text(short) if short else form_from_text(meta.get("Bentuk", ""))
     if form in ("PERMEN", "OTHER") or len(form) > 14:
