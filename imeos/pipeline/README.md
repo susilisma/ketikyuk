@@ -40,7 +40,7 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 
 - 计划任务“ketikyuk RegIntel daily”只在 07:00 触发一次，电脑那时常在睡眠，错过就不补跑。改成每 2 小时重试一次（成功后当天其余时段自动跳过）的命令，在管理员 PowerShell 里执行：
   `$t = New-ScheduledTaskTrigger -Daily -At 07:00; $t.Repetition = (New-ScheduledTaskTrigger -Once -At 07:00 -RepetitionInterval (New-TimeSpan -Hours 2) -RepetitionDuration (New-TimeSpan -Hours 17)).Repetition; Set-ScheduledTask -TaskName "ketikyuk RegIntel daily" -Trigger $t`
-- 一次完整运行约 3 小时：BPK 抓取 45 分钟，其余是扫描版 PDF 的 OCR（每次最多 40 份、每份最多 150 页；同分先做新的）。2026-12-14 已在本机清完积压（273 份）。`classify.LOW_VALUE` 把机关内部行政（公文格式、档案、职位、公务员、战略规划、政府补助发放、各机关的法规文献网 JDIH、评奖）压到 20 分，这些不进提醒，也不占 OCR 名额；加词时用词边界，防止误伤（"anggaran" 曾匹配到 "pelanggaran"，把消费税和清真的处罚规定压到 20）。一般 PMA 画像里清真权重为 4：BPJPH 的规定多为机构令，权重 2 时连“必须取得清真认证的产品清单”也只有 39 分。
+- 一次完整运行约 3 小时：BPK 抓取 45 分钟，其余是扫描版 PDF 的 OCR（每次最多 40 份、每份最多 150 页；同分先做新的）。2026-12-14 已在本机清完积压（273 份）。`classify.LOW_VALUE` 把机关内部行政（公文格式、档案、职位、公务员、战略规划、政府补助发放、各机关的法规文献网 JDIH、评奖，以及财政部为各机关定的实验室检测、培训、数据查询等“浮动”收费表）压到 20 分，这些不进提醒，也不占 OCR 名额；加词时用词边界，防止误伤（"anggaran" 曾匹配到 "pelanggaran"，把消费税和清真的处罚规定压到 20）。主题正则同理："faktur" 在 "manufaktur" 里、"visa" 在 "devisa" 里、"angkutan" 在 "bersangkutan" 里，银行、保险、基金规定里的 "industri jasa keuangan"、"tingkat kesehatan"（稳健性）也不是工业或卫生；改正则后用整库模拟对比分数和提醒的变化再提交。一般 PMA 画像里清真权重为 4：BPJPH 的规定多为机构令，权重 2 时连“必须取得清真认证的产品清单”也只有 39 分。
 - BPK 汇聚有滞后，部委门户只补“新出的”；门户条目的日期、状态以原页为准。海关的 jdih.beacukai.go.id 已停用，海关法规改从财政部 JDIH 的 feed.json 读；移民部 JDIH 有工作量证明拦截、环境部新 JDIH（jdih.kemenlh.go.id）靠脚本加载，两者改读 peraturan.go.id。jdih.setneg.go.id 只有内部接口，不接入：PP、Perpres 以 BPK 为准（2026-12 实测 BPK 比 peraturan.go.id 和 JDIHN 都新）。移民总局司长级规定（签证、KITAS 通函）没有公开的现行来源。
 - 扫描件 OCR 质量影响条文拆分与 Diff；`needs_ocr` 会标记。
 - 修订链若缺中间版本，`diff.confidence` 降为 low 并在页面提示。
