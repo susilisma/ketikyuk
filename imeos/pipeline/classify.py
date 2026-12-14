@@ -13,8 +13,8 @@ import re
 TOPICS = {
     "investment": ({"zh": "投资与营业许可", "en": "Investment & business licensing", "id": "Penanaman modal & perizinan berusaha"}, r"penanaman modal|investasi|perizinan berusaha|\boss\b|kbli|berbasis risiko|daftar bidang usaha|bidang usaha"),
     "tax": ({"zh": "税务", "en": "Tax", "id": "Perpajakan"}, r"(?<!bukan )pajak|pph|ppn|perpajakan|coretax|faktur|bea meterai|tax"),
-    "customs": ({"zh": "海关与进出口", "en": "Customs & import/export", "id": "Kepabeanan & ekspor-impor"}, r"kepabeanan|bea masuk|bea keluar|tarif bea|impor|ekspor|pabean|harmonized|\bhs\b|kawasan berikat|tempat penimbunan"),
-    "excise_tobacco": ({"zh": "消费税·烟草/HPTL/电子烟", "en": "Excise · tobacco/HPTL/e-cigarettes", "id": "Cukai · tembakau/HPTL/rokok elektrik"}, r"cukai|hasil tembakau|tembakau|rokok|hptl|pengolahan tembakau lainnya|rokok elektrik|vape|nikotin"),
+    "customs": ({"zh": "海关与进出口", "en": "Customs & import/export", "id": "Kepabeanan & ekspor-impor"}, r"kepabeanan|bea masuk|bea keluar|tarif bea|impor|ekspor|pabean|harmonized|\bhs\b|kawasan berikat|tempat penimbunan|pelabuhan bebas|pengeluaran barang"),
+    "excise_tobacco": ({"zh": "消费税·烟草/HPTL/电子烟", "en": "Excise · tobacco/HPTL/e-cigarettes", "id": "Cukai · tembakau/HPTL/rokok elektrik"}, r"(?<!bea dan )cukai|hasil tembakau|tembakau|rokok|hptl|pengolahan tembakau lainnya|rokok elektrik|vape|nikotin"),
     "trade": ({"zh": "贸易与流通", "en": "Trade & distribution", "id": "Perdagangan & distribusi"}, r"perdagangan|distribusi|waralaba|perdagangan melalui sistem elektronik|pmse|e-commerce|barang beredar|label"),
     "industry_sni": ({"zh": "工业与SNI标准", "en": "Industry & SNI standards", "id": "Perindustrian & SNI"}, r"perindustrian|industri|\bsni\b|standar nasional|tkdn|tingkat komponen dalam negeri|sertifikasi produk"),
     "halal": ({"zh": "清真认证", "en": "Halal", "id": "Halal"}, r"halal|bpjph|jaminan produk"),
@@ -54,7 +54,7 @@ PROFILES = {
 }
 
 LOW_VALUE = re.compile(
-    r"dana bagi hasil|dana alokasi|apbn|apbd|anggaran|organisasi dan tata kerja|struktur organisasi|"
+    r"dana bagi hasil|dana alokasi|apbn|apbd|(?<!tahun )anggaran|organisasi dan tata kerja|struktur organisasi|"
     r"kedudukan protokoler|hibah daerah|tunjangan kinerja|pakaian dinas|barang milik negara", re.I)
 
 

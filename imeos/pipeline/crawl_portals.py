@@ -10,6 +10,11 @@ BPK publishes the same id.
     python crawl_portals.py              # crawl every portal, update state/portal
     python crawl_portals.py --dry        # print what each portal yields, write nothing
     python crawl_portals.py bpom djp     # only these portals
+
+Three kinds of source: HTML listing pages read link by link (most JDIHs), JSON (Kemenkeu's JSON Feed,
+which also carries the Customs and Tax directorates' rules; BPJPH's Next.js data), and peraturan.go.id,
+the Ministry of Law's database of promulgated regulations, read per issuing ministry ("pgo") for the
+ministries whose own JDIH cannot be read (Imigrasi, KLH) or lags behind it (KKP, Kemenhub, ...).
 """
 import datetime as dt
 import html
@@ -39,6 +44,8 @@ MAX_DETAILS = 12  # detail pages fetched per portal and run, for entries whose l
 # minister:  ministry to assume when an entry says only "Keputusan Menteri No. ..."
 # dated:     the date printed with an entry is its enactment date
 # national:  issuer comes from the regulation itself (national aggregators)
+# detail:    read each kept entry's own page for what the list lacks (subject, PDF, enactment date)
+# feed:      JSON Feed URL instead of pages; pgo: peraturan.go.id pemrakarsa id instead of pages
 PORTALS = {
     "bpom": {"name": "JDIH BPOM", "issuer": "Badan Pengawas Obat dan Makanan",
              "pages": ["https://jdih.pom.go.id/"],
@@ -60,14 +67,27 @@ PORTALS = {
     "komdigi": {"name": "JDIH Komdigi", "issuer": "Kementerian Komunikasi dan Digital",
                 "pages": ["https://jdih.komdigi.go.id/"],
                 "link": r"https://jdih\.komdigi\.go\.id/produk_hukum/view/id/\d+/"},
-    "kemenkeu": {"name": "JDIH Kemenkeu", "issuer": "Kementerian Keuangan",
-                 "pages": ["https://jdih.kemenkeu.go.id/"],
-                 "link": r"https://jdih\.kemenkeu\.go\.id/dok/[a-z0-9-]+$", "dated": True},
+    # JSON Feed of the 100 newest documents (about five months), Customs (PER/KEP-x/BC, x/MK/BC) included;
+    # the feed has no PDF links, so the entry pages are read for them.
+    "kemenkeu": {"name": "JDIH Kemenkeu", "issuer": "Kementerian Keuangan", "detail": True,
+                 "feed": "https://jdih.kemenkeu.go.id/feed.json", "dated": True},
     "djp": {"name": "Peraturan Pajak DJP", "issuer": "Direktorat Jenderal Pajak",
             "pages": ["https://pajak.go.id/id/peraturan"],
             "link": r"https://pajak\.go\.id/id/peraturan/[A-Za-z0-9]+-[a-z0-9-]+$"},
     "bpjph": {"name": "JDIH BPJPH", "issuer": "Badan Penyelenggara Jaminan Produk Halal",
               "pages": ["https://jdih.halal.go.id/jdih/klasifikasi/perundangan?page={n}"], "rsc": True},
+    # peraturan.go.id per issuing ministry (pemrakarsa id): ahead of BPK by up to ten regulations in
+    # Dec 2026. Imigrasi's own JDIH sits behind a proof-of-work check and KLH's loads by script.
+    "imipas": {"name": "peraturan.go.id", "issuer": "Kementerian Imigrasi dan Pemasyarakatan", "pgo": 179, "detail": True},
+    "klh": {"name": "peraturan.go.id", "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup", "pgo": 192, "detail": True},
+    "esdm": {"name": "peraturan.go.id", "issuer": "Kementerian Energi dan Sumber Daya Mineral", "pgo": 26, "detail": True},
+    "kkp": {"name": "peraturan.go.id", "issuer": "Kementerian Kelautan dan Perikanan", "pgo": 29, "detail": True},
+    "kemenhub": {"name": "peraturan.go.id", "issuer": "Kementerian Perhubungan", "pgo": 69, "detail": True},
+    "atrbpn": {"name": "peraturan.go.id", "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional", "pgo": 91, "detail": True},
+    "kementan": {"name": "peraturan.go.id", "issuer": "Kementerian Pertanian", "pgo": 47, "detail": True},
+    "kemenhut": {"name": "peraturan.go.id", "issuer": "Kementerian Kehutanan", "pgo": 28, "detail": True},
+    "umkm": {"name": "peraturan.go.id", "issuer": "Kementerian Usaha Mikro, Kecil, dan Menengah", "pgo": 194, "detail": True},
+    "investasi": {"name": "peraturan.go.id", "issuer": "Kementerian Investasi dan Hilirisasi/BKPM", "pgo": 216, "detail": True},
     "setneg": {"name": "peraturan.go.id", "national": True,
                "pages": ["https://peraturan.go.id/"],
                "link": r"https://peraturan\.go\.id/id/[a-z]+-no-\d+-tahun-\d{4}$", "pdf": r"/files/[^\"']+\.pdf"},
@@ -100,6 +120,15 @@ FORMS = [
     (r"keputusan menteri komunikasi", "KEPMENKOMDIGI"),
     (r"surat edaran menteri komunikasi", "SEMENKOMDIGI"),
     (r"peraturan menteri investasi", "PERBKPM"),
+    (r"peraturan menteri imigrasi", "PERMENIMIPAS"),
+    (r"peraturan menteri energi", "PERMENESDM"),
+    (r"peraturan menteri kelautan", "PERMENKKP"),
+    (r"peraturan menteri perhubungan", "PERMENHUB"),
+    (r"peraturan menteri agraria", "PERMENATRBPN"),
+    (r"peraturan menteri lingkungan hidup(?! dan kehutanan)", "PERMENLH"),
+    (r"peraturan menteri kehutanan", "PERMENHUT"),
+    (r"peraturan menteri usaha mikro", "PERMENUMKM"),
+    (r"peraturan menteri pertanian", "PERMENTAN"),
     (r"peraturan (?:kepala )?badan pengawas obat", "PERBPOM"),
     (r"keputusan kepala badan pengawas obat", "KEPBPOM"),
     (r"peraturan badan penyelenggara jaminan produk halal", "PERBPJPH"),
@@ -117,7 +146,8 @@ FORM_LONG = {"UU": "Undang-Undang", "PERPPU": "Peraturan Pemerintah Pengganti Un
              "KEPDIRJENBC": "Keputusan Direktur Jenderal Bea dan Cukai", "SEDIRJENBC": "Surat Edaran Direktur Jenderal Bea dan Cukai"}
 # Regulations proper; Keputusan and Surat Edaran are kept only when they touch a business topic.
 REG_FORMS = {"UU", "PERPPU", "PP", "PERPRES", "PMK", "PERMENDAG", "PERMENPERIN", "PERMENAKER", "PERMENKES",
-             "PERMENKOMINFO", "PERBKPM", "PERBPOM", "PERBPJPH", "PERDIRJENPAJAK", "PERDIRJENBC"}
+             "PERMENKOMINFO", "PERBKPM", "PERBPOM", "PERBPJPH", "PERDIRJENPAJAK", "PERDIRJENBC", "PERMENIMIPAS",
+             "PERMENESDM", "PERMENKKP", "PERMENHUB", "PERMENATRBPN", "PERMENLH", "PERMENHUT", "PERMENUMKM", "PERMENTAN"}
 # The agency's own housekeeping, and routine rate notices (weekly tax exchange rates, monthly
 # interest rates) that would bury the actual rule changes.
 ADMIN = re.compile(
@@ -129,7 +159,9 @@ ADMIN = re.compile(
     r"peta jabatan|kelas jabatan|benturan kepentingan|manajemen risiko|satu data|layanan informasi publik|"
     r"pengaduan|kurikulum|proses bisnis|keamanan informasi|unit pelaksana teknis|standar pelayanan|"
     r"kompensasi layanan|daftar data|sarana dan prasarana kantor|kompetensi teknis jabatan|kamus kompetensi|"
-    r"nilai kurs sebagai dasar|tarif bunga sebagai dasar|harga patokan ekspor|harga referensi|"
+    r"nilai kurs sebagai dasar|tarif bunga sebagai dasar|harga patokan ekspor|harga referensi|harga ekspor untuk penghitungan|"
+    r"retensi arsip|arsip dinamis|pembentukan peraturan|konflik kepentingan|bantuan pemerintah|pelaksana harian|"
+    r"pelaksana tugas|peserta didik|satuan pendidikan|"
     # the halal agency's own machinery (auditors, examiners, labs) and the free scheme for local micro firms
     r"pelatihan pengawas|auditor halal|akreditasi lembaga pemeriksa|laboratorium pengujian kehalalan|"
     r"sertifikasi halal gratis|halal bagi pelaku usaha mikro", re.I)
@@ -388,7 +420,7 @@ def detail(href, minister=None):
     pdf = re.search(r"""href=["']([^"'#]+?\.pdf)["']""", page, re.I)
     if pdf:
         out["pdf"] = urljoin(href, html.unescape(pdf.group(1)))
-    when = re.search(r"(?:Tgl\.?|Tanggal)\s+Penetapan\s*:?\s*(\d{1,2}\s+\w+\.?\s+(?:19|20)\d\d)", t)
+    when = re.search(r"(?:(?:Tgl\.?|Tanggal)\s+Penetapan|Ditetapkan\s+Tanggal)\s*:?\s*(\d{1,2}\s+\w+\.?\s+(?:19|20)\d\d)", t)
     if when:
         out["date"] = iso_date(when.group(1))
     return out
@@ -421,9 +453,84 @@ def rsc_items(key, spec, page):
     return out
 
 
+def feed_items(key, spec):
+    """Kemenkeu's JSON Feed: title is the designation ("PMK 88 TAHUN 2026", "KEP-267/BC/2026",
+    "KMK 59/MK/EF.2/2026", or bare "81/MK/BC/2026" / "15/BC/2026"), content_html the subject and
+    date_modified the enactment date (not the upload date, so the feed is not in upload order)."""
+    out, lookups = [], 0
+    for e in json.loads(get(spec["feed"])).get("items", []):
+        title = re.sub(r"\s+", " ", e.get("title") or "").strip()
+        href = e.get("url") or e.get("id") or ""
+        if re.match(r"\d+/MK/", title):  # a KMK numbered by its issuing unit
+            title = "KMK " + title
+        bare = re.fullmatch(r"(\d+)/(BC|PJ)/((?:19|20)\d\d)", title)
+        if bare:  # regulation or decision? The entry's page names its PDF "PER-15_BC_2026.pdf"
+            if lookups >= 5:
+                continue
+            lookups += 1
+            try:
+                page = get(href)
+            except Exception:
+                continue
+            kind = re.search(r"/(PER|KEP|SE)-\d+_(?:BC|PJ)_\d{4}\.pdf", page) or \
+                re.search(r"Singkatan Jenis\s*(?:<[^>]*>\s*)*(PER|KEP|SE)", page)
+            if not kind:
+                continue
+            title = f"{kind.group(1)}-{bare.group(1)}/{bare.group(2)}/{bare.group(3)}"
+        d = designation(title)
+        if not d:
+            continue
+        date = (e.get("date_modified") or "")[:10] or None
+        out.append(make_item(key, spec, d, clean_about(text_of(e.get("content_html") or "")), href, None,
+                             date, None, date))
+        if d["form"].endswith("DIRJENBC") or "/MK/BC/" in title:
+            out[-1]["issuer"] = "Direktorat Jenderal Bea dan Cukai"
+        elif d["form"].endswith("DIRJENPAJAK"):
+            out[-1]["issuer"] = "Direktorat Jenderal Pajak"
+    return out
+
+
+PGO = "https://peraturan.go.id/permen?pemrakarsa={pid}&tahun={year}&page={n}"
+
+
+def pgo_items(key, spec):
+    """peraturan.go.id, one ministry: a card per regulation with the designation in its first
+    paragraph, the subject as the link to the regulation's page and the PDF under /files/. The list
+    is not sorted, so every page of the current year is read (and of last year in January–February)."""
+    out = []
+    for year in [TODAY.year] + ([TODAY.year - 1] if TODAY.month <= 2 else []):
+        seen = set()
+        for n in range(1, 11):
+            page = get(PGO.format(pid=spec["pgo"], year=year, n=n))
+            new = 0
+            for card in page.split('<div class="strip grid">')[1:]:
+                head = re.search(r"<p[^>]*>(.*?)</p>", card, re.S)
+                link = re.search(r"""<a\b[^>]*href=["'](/id/[^"'#]+)["'][^>]*>(.*?)</a>""", card, re.S)  # not the year tag "/id/#"
+                if not head or not link:
+                    continue
+                d = designation(text_of(head.group(1)), spec.get("minister"))
+                if not d or (d["form"], d["seq"]) in seen:
+                    continue
+                seen.add((d["form"], d["seq"]))
+                new += 1
+                pdf = re.search(r"""href=["'](/files/[^"']+\.pdf)["']""", card, re.I)
+                pdf = urljoin("https://peraturan.go.id/", html.unescape(pdf.group(1))) if pdf else None
+                href = urljoin("https://peraturan.go.id/", html.unescape(link.group(1)))
+                if re.match(r"https://peraturan\.go\.id/id/-", href):  # page slug missing its form
+                    href = pdf or PGO.format(pid=spec["pgo"], year=year, n=n)
+                out.append(make_item(key, spec, d, clean_about(text_of(link.group(2))), href, pdf, None, None, None))
+            if not new or f"page={n + 1}" not in page:
+                break
+    return out
+
+
 def crawl_portal(key, log=print):
     spec = PORTALS[key]
     items = []
+    if spec.get("feed"):
+        return feed_items(key, spec)
+    if spec.get("pgo"):
+        return pgo_items(key, spec)
     if spec.get("rsc"):
         first = get(spec["pages"][0].format(n=1))
         total = int((re.search(r'\\"totalPages\\":(\d+)', first) or [0, 1])[1])
@@ -481,44 +588,54 @@ def crawl(keys=None, dry=False, log=print):
         uniq = {}
         for it in items:
             uniq.setdefault(it["id"], it)
-        cands = [it for it in uniq.values() if it["id"] not in known and it["year"] >= TODAY.year - 1]
+        # An id already listed by an earlier portal in PORTALS stays with that portal (no flip-flopping).
+        cands = [it for it in uniq.values()
+                 if it["id"] not in known and it["id"] not in seen and it["year"] >= TODAY.year - 1]
         details = 0
         for it in cands:
-            if it["about"] != it["title"]:
+            need_about = it["about"] == it["title"]
+            need_more = bool(PORTALS[key].get("detail")) and not (it["pdf"] and it["date_enacted"])
+            if not (need_about or need_more):
                 continue
             old = existing.get(it["id"])
-            if old and old.get("about") != old.get("title") and old.get("pdf"):  # looked up on an earlier run
-                it.update(about=old["about"], title=old["title"], relations=old.get("relations", []),
-                          pdf=old["pdf"], date_enacted=old.get("date_enacted"))
-            elif details < MAX_DETAILS:
-                details += 1
-                try:
-                    info = detail(it["url"], PORTALS[key].get("minister"))
-                except Exception:
-                    info = {}
-                if info.get("about"):
-                    it.update(about=info["about"], title=f"{it['title']} tentang {info['about']}",
-                              relations=relations(info["about"], it["form"], PORTALS[key].get("minister")))
-                if info.get("pdf") and not it["pdf"]:
-                    it["pdf"] = [info["pdf"]]
-                if info.get("date") and not it["date_enacted"]:
-                    it["date_enacted"] = info["date"]
+            if old and (old.get("detail_read") or old.get("pdf")) and (not need_about or old.get("about") != old.get("title")):
+                # looked up on an earlier run
+                if need_about:
+                    it.update(about=old["about"], title=old["title"], relations=old.get("relations", []))
+                it.update(pdf=it["pdf"] or old.get("pdf") or [], date_enacted=it["date_enacted"] or old.get("date_enacted"),
+                          detail_read=bool(old.get("detail_read")))
+                continue
+            if details >= MAX_DETAILS or (not need_about and not wanted(it)):
+                continue
+            details += 1
+            try:
+                info = detail(it["url"], PORTALS[key].get("minister"))
+            except Exception:
+                info = {}
+            if need_about and info.get("about"):
+                it.update(about=info["about"], title=f"{it['title']} tentang {info['about']}",
+                          relations=relations(info["about"], it["form"], PORTALS[key].get("minister")))
+            if info.get("pdf") and not it["pdf"]:
+                it["pdf"] = [info["pdf"]]
+            if info.get("date") and not it["date_enacted"]:
+                it["date_enacted"] = info["date"]
+            it["detail_read"] = bool(info)
         if PORTALS[key].get("detail") and not dry:
             # Kept entries saved before detail pages were read for the PDF and date, or that have since
             # scrolled off the listing: fill them in from their own page (within the same budget).
             for rid, old in existing.items():
                 if details >= MAX_DETAILS:
                     break
-                if old.get("portal") != key or old.get("pdf") or rid in uniq:
+                if old.get("portal") != key or old.get("pdf") or old.get("detail_read") or rid in uniq:
                     continue
                 details += 1
                 try:
                     info = detail(old["url"], PORTALS[key].get("minister"))
                 except Exception:
                     continue
-                if info.get("pdf") or (info.get("date") and not old.get("date_enacted")):
+                if info:
                     old.update(pdf=[info["pdf"]] if info.get("pdf") else old.get("pdf", []),
-                               date_enacted=old.get("date_enacted") or info.get("date"),
+                               date_enacted=old.get("date_enacted") or info.get("date"), detail_read=True,
                                fetched_at=dt.datetime.now().isoformat(timespec="seconds"))
                     (STATE / f"{rid}.json").write_text(json.dumps(old, ensure_ascii=False, indent=1), "utf8")
         fresh = [it for it in cands if wanted(it)]

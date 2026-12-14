@@ -28,6 +28,9 @@ FORM_NAMES = [
     (r"peraturan (?:kepala )?badan pengawas obat dan makanan|peraturan bpom|perbpom", "PERBPOM"),
     (r"peraturan menteri hukum(?! dan)", "PERMENKUM"),
     (r"peraturan menteri imigrasi", "PERMENIMIPAS"),
+    (r"peraturan menteri agraria", "PERMENATRBPN"),
+    (r"peraturan menteri koordinator bidang perekonomian", "PERMENKOEKON"),
+    (r"peraturan menteri lingkungan hidup(?! dan kehutanan)", "PERMENLH"),
     (r"peraturan badan penyelenggara jaminan produk halal|peraturan bpjph", "PERBPJPH"),
     (r"peraturan badan penyelenggara jaminan sosial kesehatan|peraturan bpjs kesehatan", "PERBPJSKES"),
     (r"peraturan (?:badan penyelenggara jaminan sosial|bpjs) ketenagakerjaan", "PERBPJSTK"),
@@ -46,6 +49,7 @@ BPK_SHORT = {  # "Bentuk Singkat" values seen on BPK -> our form
     "KEPPRES": "KEPPRES", "INPRES": "INPRES", "PMK": "PMK", "KMK": "KMK",
     "PERMENDAG": "PERMENDAG", "PERMENPERIN": "PERMENPERIN", "PERMENAKER": "PERMENAKER",
     "PERMENKES": "PERMENKES", "POJK": "POJK", "PBI": "PBI",
+    "PERMENATR/KEPALABPN": "PERMENATRBPN", "PERMENKOPEREKONOMIAN": "PERMENKOEKON", "PERMENLH/BPLH": "PERMENLH",
 }
 
 

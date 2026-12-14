@@ -142,7 +142,11 @@ def parse_detail(bpk_id, slug, page):
     short = meta.get("Bentuk Singkat") or meta.get("Bentuk", "")
     form = form_from_text(short) if short else form_from_text(meta.get("Bentuk", ""))
     if form in ("PERMEN", "OTHER") or len(form) > 14:
-        form = form_from_text(meta.get("Bentuk", "")) or form
+        long_form = form_from_text(meta.get("Bentuk", ""))
+        # The long name helps only when it maps to a known form: its bare letters start
+        # "PERATURANMENTERI..." for every ministry, so ids of different ministries would collide.
+        if long_form and (form in ("PERMEN", "OTHER") or not long_form.startswith(("PERATURAN", "KEPUTUSAN"))):
+            form = long_form
     year = meta.get("Tahun") or ""
     number_raw = meta.get("Nomor", "")
     title = meta.get("Judul", "")

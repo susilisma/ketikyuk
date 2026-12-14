@@ -3,7 +3,7 @@
 ```
 crawl_bpk.py   peraturan.bpk.go.id 列表 → 详情元数据（编号/日期/状态/修订与废止关系/PDF 链接）→ state/bpk/<bpk_id>.json
 seeds.py       curated/watchlist.json 里的核心法规（FORM-YEAR-NUMBER）按编号解析并抓取，顺带抓一跳修订/废止关系
-crawl_portals.py 每日读 11 个部委/机构 JDIH 门户的列表 → BPK 还没有的法规存为 state/portal/<ID>.json（站上标“BPK 未收录”），BPK 收录后自动删除
+crawl_portals.py 每日读 21 个来源：10 个部委/机构 JDIH 列表、财政部 JDIH 的 JSON Feed（含海关、税务司长令）、peraturan.go.id 按发文部委的 10 个列表、两个全国汇总 → BPK 还没有的法规存为 state/portal/<ID>.json（站上标“BPK 未收录”），BPK 收录后自动删除
 parse_pdf.py   下载 PDF → pypdf 文本层；扫描页走 Tesseract(ind) OCR（倒置/横置页先用 OSD 转正；每份最多 150 页扫描页）；清洗页眉页脚与 OCR 伪影
 articles.py    BAB/Pasal 拆分；解析 "Perubahan atas ..." 的 Pasal I 修订指令（modify/insert/delete/annex）
 diff.py        把修订指令应用到旧版条文 → 合并版本；词级 Diff；附件（Lampiran）数值表对比；生效日期提取
@@ -33,11 +33,11 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 - `curated/relations.json` — 人工核对原文后补的修订/废止关系（BPK 与门户都没写成数据的，如 PP 废止机构条例）：`source` 对 `target` 是 `Mencabut` / `Mencabut sebagian` / `Mengubah`，`why` 写条款出处。
 - `classify.py` — 主题正则与行业权重；`PROFILES` 可加新的客户画像。
 - `state/` 进入 git（元数据小），`state/text/` 与 `cache/` 不进 git（只在跑流水线的电脑上）。
-- `crawl_portals.py` 的 `PORTALS` — 每个门户一条：列表网址、条目链接正则、PDF 链接正则；门户改版时改这里。`ADMIN` 过滤机关内部事务类 Keputusan。
+- `crawl_portals.py` 的 `PORTALS` — 每个门户一条：列表网址、条目链接正则、PDF 链接正则；`feed` 为 JSON Feed 地址，`pgo` 为 peraturan.go.id 的发文部委编号（pemrakarsa，见该站 /permen 页的下拉框），`detail` 表示到条目自己的页面补主题、PDF、签发日期（每门户每次最多 12 页）。门户改版时改这里。同一编号只归 `PORTALS` 里排在前面的门户。`ADMIN` 过滤机关内部事务。
 - 详情页每 30 天复查一次。内容没变时不改写 `state/bpk/*.json`，复查时间记在 `cache/bpk_checked.json`；这个文件丢了也没关系，只是会按 `fetched_at` 多复查一轮。
 
 ## 已知限制
 
-- BPK 汇聚有滞后，部委门户只补“新出的”；门户条目的日期、状态以原页为准。海关、移民局 JDIH 从本机访问不到，jdih.setneg.go.id 只有内部接口，暂未接入。
+- BPK 汇聚有滞后，部委门户只补“新出的”；门户条目的日期、状态以原页为准。海关的 jdih.beacukai.go.id 已停用，海关法规改从财政部 JDIH 的 feed.json 读；移民部 JDIH 有工作量证明拦截、环境部新 JDIH（jdih.kemenlh.go.id）靠脚本加载，两者改读 peraturan.go.id。jdih.setneg.go.id 只有内部接口，不接入：PP、Perpres 以 BPK 为准（2026-12 实测 BPK 比 peraturan.go.id 和 JDIHN 都新）。移民总局司长级规定（签证、KITAS 通函）没有公开的现行来源。
 - 扫描件 OCR 质量影响条文拆分与 Diff；`needs_ocr` 会标记。
 - 修订链若缺中间版本，`diff.confidence` 降为 low 并在页面提示。
