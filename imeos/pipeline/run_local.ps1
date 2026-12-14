@@ -23,7 +23,9 @@ $env:PYTHONIOENCODING = "utf8"
 # Redirected stdout is block-buffered, so the log stayed empty for the whole crawl; flush each line.
 $env:PYTHONUNBUFFERED = "1"
 
-function Say($msg) { Add-Content -Path $log -Encoding UTF8 -Value "$(Get-Date -Format 'HH:mm:ss')  $msg" }
+# Appended through cmd like every other line: Add-Content fails ("used by another process") while
+# any program holds the log open, e.g. a tail -F watching the run (the 2026-12-14 run lost its marker).
+function Say($msg) { cmd /c "echo $(Get-Date -Format 'HH:mm:ss')  $msg>> `"$log`"" }
 function Run($exe, [string[]]$argv) {
     # cmd /c keeps stderr as plain text in the log instead of PowerShell error records
     $line = "`"$exe`" " + (($argv | ForEach-Object { "`"$_`"" }) -join " ")
@@ -32,10 +34,14 @@ function Run($exe, [string[]]$argv) {
 }
 function Fail($msg) { Say "FAILED: $msg"; exit 1 }
 
-# The task fires every 2 hours from 07:00: the PC is often asleep at 07:00, and Windows did not start
-# missed runs after waking (8-14 Dec 2026: none ran). So skip if today's run already succeeded; a run
-# that failed or was cut off (an update restart killed one) is simply tried again at the next slot.
-if (-not $Force -and (Test-Path $log) -and (Select-String -Path $log -Pattern "  (pushed|no changes)$" -Quiet)) { exit 0 }
+# The task is meant to fire every 2 hours from 07:00 (see README): the PC is often asleep at 07:00, and
+# Windows did not start missed runs after waking (8-14 Dec 2026: none ran). So skip if today's run already
+# succeeded; a run that failed or was cut off (an update restart killed one) is tried again at the next slot.
+$today = Get-Date -Format "yyyy-MM-dd"
+$done = (Test-Path $log) -and (Select-String -Path $log -Pattern "  (pushed|no changes)$" -Quiet)
+# The day's data commit in this clone counts too, in case the marker line was lost.
+if (-not $done) { $done = [bool](git -C $repo log -1 --since="$today 00:00" --format=%h --grep="RegIntel data update $today") }
+if (-not $Force -and $done) { exit 0 }
 # The scheduled parent exits as soon as it has started this child, so Task Scheduler cannot see that a
 # run is still going: hold a named mutex for the child's lifetime (Windows frees it if the process dies).
 $mutex = New-Object System.Threading.Mutex($false, "Local\ketikyuk-regintel-daily")

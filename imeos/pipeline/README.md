@@ -38,6 +38,9 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 
 ## 已知限制
 
+- 计划任务“ketikyuk RegIntel daily”只在 07:00 触发一次，电脑那时常在睡眠，错过就不补跑。改成每 2 小时重试一次（成功后当天其余时段自动跳过）的命令，在管理员 PowerShell 里执行：
+  `$t = New-ScheduledTaskTrigger -Daily -At 07:00; $t.Repetition = (New-ScheduledTaskTrigger -Once -At 07:00 -RepetitionInterval (New-TimeSpan -Hours 2) -RepetitionDuration (New-TimeSpan -Hours 17)).Repetition; Set-ScheduledTask -TaskName "ketikyuk RegIntel daily" -Trigger $t`
+- 一次完整运行约 3 小时：BPK 抓取 45 分钟，其余是扫描版 PDF 的 OCR（每次最多 40 份、每份最多 150 页）。积压的 300 多份约一周跑完。
 - BPK 汇聚有滞后，部委门户只补“新出的”；门户条目的日期、状态以原页为准。海关的 jdih.beacukai.go.id 已停用，海关法规改从财政部 JDIH 的 feed.json 读；移民部 JDIH 有工作量证明拦截、环境部新 JDIH（jdih.kemenlh.go.id）靠脚本加载，两者改读 peraturan.go.id。jdih.setneg.go.id 只有内部接口，不接入：PP、Perpres 以 BPK 为准（2026-12 实测 BPK 比 peraturan.go.id 和 JDIHN 都新）。移民总局司长级规定（签证、KITAS 通函）没有公开的现行来源。
 - 扫描件 OCR 质量影响条文拆分与 Diff；`needs_ocr` 会标记。
 - 修订链若缺中间版本，`diff.confidence` 降为 low 并在页面提示。
