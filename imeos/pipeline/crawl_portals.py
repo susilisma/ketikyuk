@@ -49,8 +49,10 @@ PORTALS = {
     "kemendag": {"name": "JDIH Kemendag", "issuer": "Kementerian Perdagangan",
                  "pages": ["https://jdih.kemendag.go.id/"],
                  "link": r"https://jdih\.kemendag\.go\.id/peraturan/[a-z0-9-]+-tahun-\d{4}", "dated": True},
-    "kemenkes": {"name": "JDIH Kemenkes", "issuer": "Kementerian Kesehatan", "minister": "Kesehatan",
-                 "pages": ["https://jdih.kemkes.go.id/"],
+    "kemenkes": {"name": "JDIH Kemenkes", "issuer": "Kementerian Kesehatan", "minister": "Kesehatan", "detail": True,
+                 # The home page switched to a fixed "popular" block (Dec 2026); /documents lists the newest,
+                 # mostly Director-General decrees that the parser skips, so read a few pages.
+                 "pages": [f"https://jdih.kemkes.go.id/documents?page={n}" for n in range(1, 5)],
                  "link": r"https://jdih\.kemkes\.go\.id/documents/[a-z0-9-]+$"},
     "kemenperin": {"name": "JDIH Kemenperin", "issuer": "Kementerian Perindustrian",
                    "pages": ["https://jdih.kemenperin.go.id/"],
@@ -372,15 +374,24 @@ def relations(about, form, minister=None):
              ("" if re.search(r"/(?:19|20)\d\d$", d["num"]) else f"/{d['year']}"), "source": "portal-title"}]
 
 
-def detail_about(href, minister=None):
-    """Subject from an entry's own page, for lists that print only the number (Kemenkes)."""
-    t = text_of(get(href))
+def detail(href, minister=None):
+    """Subject, PDF and enactment date from an entry's own page, for lists that print only the number
+    (Kemenkes: "Judul ... T.E.U ... Tgl. Penetapan 14 Sep 2026", PDF under /storage/documents/pdfs/)."""
+    page = get(href)
+    t = text_of(page)
+    out = {"about": None, "pdf": None, "date": None}
     m = re.search(r"\bJudul\s*:?\s*(.{10,600}?)\s+(?:T\.E\.U|Badan/Pengarang|No\. Peraturan|Nomor Peraturan|"
                   r"Jenis/Bentuk|Tipe Dokumen|Singkatan|Tahun Terbit|Tempat Penetapan)", t)
-    if not m:
-        return None
-    d = designation(m.group(1), minister)
-    return clean_about(m.group(1)[d["end"]:]) if d else clean_about(m.group(1))
+    if m:
+        d = designation(m.group(1), minister)
+        out["about"] = clean_about(m.group(1)[d["end"]:]) if d else clean_about(m.group(1))
+    pdf = re.search(r"""href=["']([^"'#]+?\.pdf)["']""", page, re.I)
+    if pdf:
+        out["pdf"] = urljoin(href, html.unescape(pdf.group(1)))
+    when = re.search(r"(?:Tgl\.?|Tanggal)\s+Penetapan\s*:?\s*(\d{1,2}\s+\w+\.?\s+(?:19|20)\d\d)", t)
+    if when:
+        out["date"] = iso_date(when.group(1))
+    return out
 
 
 RSC_FIELDS = ["judul", "nomor_dokumen", "tanggal_penetapan", "tanggal_pengundangan", "subjek", "status", "lampiran_file_id"]
@@ -476,17 +487,40 @@ def crawl(keys=None, dry=False, log=print):
             if it["about"] != it["title"]:
                 continue
             old = existing.get(it["id"])
-            if old and old.get("about") != old.get("title"):  # subject already looked up on an earlier run
-                it.update(about=old["about"], title=old["title"], relations=old.get("relations", []))
+            if old and old.get("about") != old.get("title") and old.get("pdf"):  # looked up on an earlier run
+                it.update(about=old["about"], title=old["title"], relations=old.get("relations", []),
+                          pdf=old["pdf"], date_enacted=old.get("date_enacted"))
             elif details < MAX_DETAILS:
                 details += 1
                 try:
-                    about = detail_about(it["url"], PORTALS[key].get("minister"))
+                    info = detail(it["url"], PORTALS[key].get("minister"))
                 except Exception:
-                    about = None
-                if about:
-                    it.update(about=about, title=f"{it['title']} tentang {about}",
-                              relations=relations(about, it["form"], PORTALS[key].get("minister")))
+                    info = {}
+                if info.get("about"):
+                    it.update(about=info["about"], title=f"{it['title']} tentang {info['about']}",
+                              relations=relations(info["about"], it["form"], PORTALS[key].get("minister")))
+                if info.get("pdf") and not it["pdf"]:
+                    it["pdf"] = [info["pdf"]]
+                if info.get("date") and not it["date_enacted"]:
+                    it["date_enacted"] = info["date"]
+        if PORTALS[key].get("detail") and not dry:
+            # Kept entries saved before detail pages were read for the PDF and date, or that have since
+            # scrolled off the listing: fill them in from their own page (within the same budget).
+            for rid, old in existing.items():
+                if details >= MAX_DETAILS:
+                    break
+                if old.get("portal") != key or old.get("pdf") or rid in uniq:
+                    continue
+                details += 1
+                try:
+                    info = detail(old["url"], PORTALS[key].get("minister"))
+                except Exception:
+                    continue
+                if info.get("pdf") or (info.get("date") and not old.get("date_enacted")):
+                    old.update(pdf=[info["pdf"]] if info.get("pdf") else old.get("pdf", []),
+                               date_enacted=old.get("date_enacted") or info.get("date"),
+                               fetched_at=dt.datetime.now().isoformat(timespec="seconds"))
+                    (STATE / f"{rid}.json").write_text(json.dumps(old, ensure_ascii=False, indent=1), "utf8")
         fresh = [it for it in cands if wanted(it)]
         dropped |= {it["id"] for it in cands if not wanted(it)}
         log(f"  portal {key}: {len(uniq)} entries, {len(cands)} recent and not on BPK, {len(fresh)} kept")
