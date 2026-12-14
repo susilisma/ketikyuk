@@ -1,0 +1,37 @@
+{
+ "id": "PERMENAKER-2026-18",
+ "source": "portal",
+ "portal": "kemnaker",
+ "portal_name": "JDIH Kemnaker",
+ "url": "https://jdih.kemnaker.go.id/peraturan/detail/3130/peraturan-menteri-ketenagakerjaan-nomor-18-tahun-2026",
+ "form": "PERMENAKER",
+ "form_long": "Peraturan Menteri Ketenagakerjaan",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2026,
+ "title": "Peraturan Menteri Ketenagakerjaan Nomor 18 Tahun 2026 tentang Perubahan Ketiga atas Peraturan Menteri Ketenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan Pemerintah Berupa Subsidi Gaji/Upah Bagi Pekerja/Buruh",
+ "about": "Perubahan Ketiga atas Peraturan Menteri Ketenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan Pemerintah Berupa Subsidi Gaji/Upah Bagi Pekerja/Buruh",
+ "issuer": "Kementerian Ketenagakerjaan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-04",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-12-04",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENAKER-2022-10",
+   "label": "PERMENAKER 10/2022",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:33:41"
+}

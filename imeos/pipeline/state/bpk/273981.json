@@ -1,0 +1,37 @@
+{
+ "id": "PERPRES-2023-82",
+ "source": "bpk",
+ "bpk_id": 273981,
+ "url": "https://peraturan.bpk.go.id/Details/273981/perpres-no-82-tahun-2023",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "82",
+ "number_raw": "82",
+ "year": 2023,
+ "title": "Peraturan Presiden (Perpres) Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional",
+ "about": "Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PERIZINAN, PELAYANAN PUBLIK - SISTEM PEMERINTAHAN BERBASIS ELEKTRONIK (SPBE) - SATU DATA INDONESIA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-12-18",
+ "date_promulgated": "2023-12-18",
+ "date_effective": "2023-12-18",
+ "gazette": "LN 2023 (159) : 13 hlm., jdih.setneg.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "UU-2026-28",
+   "target_bpk_id": 361191,
+   "label": "UU No. 28 Tahun 2026",
+   "about": "Satu Data Indonesia"
+  }
+ ],
+ "abstract": "Untuk mewujudkan pelayanan publik yang berkualitas dan tepercaya, sistem pemerintahan berbasis elektronik dan satu data Indonesia yang terpadu dan menyeluruh, birokrasi dan pelayanan publik yang berkinerja tinggi, penguatan pencegahan korupsi, dan penguatan aspek keamanan siber dan keamanan informasi, perlu melakukan percepatan transformasi digital.\nDasar hukum Perpres ini adalah Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\nPerpres ini mengatur tentang percepatan transfromasi digital dan keterpaduan layanan digital nasional dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Dalam rangka mencapai keterpaduan layanan digital nasional, Pemerintah melakukan percepatan transformasi digital melalui penyelenggaraan Aplikasi SPBE Prioritas dengan mengutamakan integrasi dan interoperabilitas. Aplikasi SPBE Prioritas dapat berupa: a. Aplikasi SPBE yang baru akan beroperasi atau akan dibangun; dan b. Aplikasi SPBE yang telah beroperasi atau akan dikembangkan, yang memiliki minimal 200.000 (dua ratus ribu) Pengguna SPBE atau target Pengguna SPBE.",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 18 Desember 2023.\nMenteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara selaku ketua Tim Koordinasi SPBE Nasional, melaporkan kemajuan penerapan percepatan transformasi digital dan pencapaian inisiatif strategis arsitektur SPBE nasional, termasuk pelaksanaan penugasan sebagaimana diatur dalam Peraturan Presiden ini, kepada Presiden secara berkala setiap 4 (empat) bulan dan/atau sewaktu-waktu apabila diperlukan, melalui menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang politik, hukum, dan keamanan.\nLampiran file: 13 hlm.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/332325/Perpres%20Nomor%2082%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-14T03:47:58Z"
+}

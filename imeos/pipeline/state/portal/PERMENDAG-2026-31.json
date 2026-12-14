@@ -1,0 +1,37 @@
+{
+ "id": "PERMENDAG-2026-31",
+ "source": "portal",
+ "portal": "kemendag",
+ "portal_name": "JDIH Kemendag",
+ "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-31-tahun-2026-tentang-perubahan-keenam-atas-peraturan-menteri-perdagangan-nomor-23-tahun-2023-tentang-kebijakan-dan-pengaturan-ekspor",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "31",
+ "number_raw": "31",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 31 Tahun 2026 tentang Perubahan Keenam atas Peraturan Menteri Perdagangan Nomor 23 Tahun 2023 tentang Kebijakan dan Pengaturan Ekspor",
+ "about": "Perubahan Keenam atas Peraturan Menteri Perdagangan Nomor 23 Tahun 2023 tentang Kebijakan dan Pengaturan Ekspor",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-11-24",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-11-24",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2023-23",
+   "label": "PERMENDAG 23/2023",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:33:43"
+}

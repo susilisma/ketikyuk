@@ -1,0 +1,39 @@
+{
+ "id": "KEPMENPERIN-2026-3348",
+ "source": "portal",
+ "portal": "kemenperin",
+ "portal_name": "JDIH Kemenperin",
+ "url": "https://jdih.kemenperin.go.id/dokumen/view?id=1904",
+ "form": "KEPMENPERIN",
+ "form_long": "Keputusan Menteri Perindustrian",
+ "number": "3348",
+ "number_raw": "3348",
+ "year": 2026,
+ "title": "Keputusan Menteri Perindustrian Nomor 3348 Tahun 2026 tentang Perubahan Atas Keputusan Menteri Perindustrian Nomor 880 Tahun 2025 tentang Penunjukan Lembaga Penilaian Kesesuaian Dalam Rangka Pemberlakuan Standar Nasional Indonesia untuk Tepung Terigu Sebagai Bahan Makanan Secara Wajib",
+ "about": "Perubahan Atas Keputusan Menteri Perindustrian Nomor 880 Tahun 2025 tentang Penunjukan Lembaga Penilaian Kesesuaian Dalam Rangka Pemberlakuan Standar Nasional Indonesia untuk Tepung Terigu Sebagai Bahan Makanan Secara Wajib",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "",
+ "field": "",
+ "date_enacted": null,
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-08-10",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "KEPMENPERIN-2025-880",
+   "label": "KEPMENPERIN 880/2025",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenperin.go.id/dokumen/download?id=2026kmperin3348.pdf"
+ ],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:33:58"
+}

@@ -21,6 +21,13 @@
  "relations": [
   {
    "type": "Diubah dengan",
+   "target": "PERMENAKER-2026-16",
+   "target_bpk_id": 360721,
+   "label": "Permenaker No. 16 Tahun 2026",
+   "about": "Perubahan Kedua atas Peraturan Menteri Ketenagakerjaan Nomor 10 Tahun 2022 tentang Pedoman Pemberian Bantuan Pemerintah Berupa Subsidi Gaji/Upah bagi Pekerja/Buruh"
+  },
+  {
+   "type": "Diubah dengan",
    "target": "PERMENAKER-2025-5",
    "target_bpk_id": 319732,
    "label": "Permenaker No. 5 Tahun 2025",
@@ -54,5 +61,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/264896/Permenaker%20Nomor%2010%20Tahun%202022.pdf"
  ],
- "fetched_at": "2026-11-09T04:32:28Z"
+ "fetched_at": "2026-12-14T04:06:53Z"
 }

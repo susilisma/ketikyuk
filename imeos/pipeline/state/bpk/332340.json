@@ -17,8 +17,15 @@
  "date_promulgated": "2025-10-13",
  "date_effective": "2025-10-13",
  "gazette": "BN Tahun 2025 No. 812",
- "status_bpk": "Berlaku",
+ "status_bpk": "Tidak Berlaku",
  "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 360022,
+   "label": "Permenkum No. 24 Tahun 2026",
+   "about": "Layanan di Bidang Badan Usaha"
+  },
   {
    "type": "Mencabut",
    "target": null,
@@ -38,5 +45,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/394395/permenkum-no-25-tahun-2025.pdf"
  ],
- "fetched_at": "2026-11-09T04:40:37Z"
+ "fetched_at": "2026-12-14T04:09:08Z"
 }

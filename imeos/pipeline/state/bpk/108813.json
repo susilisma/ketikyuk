@@ -1,0 +1,37 @@
+{
+ "id": "PERPRES-2019-39",
+ "source": "bpk",
+ "bpk_id": 108813,
+ "url": "https://peraturan.bpk.go.id/Details/108813/perpres-no-39-tahun-2019",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "39",
+ "number_raw": "39",
+ "year": 2019,
+ "title": "Peraturan Presiden (Perpres) Nomor 39 Tahun 2019 tentang Satu Data Indonesia",
+ "about": "Satu Data Indonesia",
+ "issuer": "Pemerintah Pusat",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEBIJAKAN PEMERINTAH",
+ "field": "Alias",
+ "date_enacted": "2019-06-12",
+ "date_promulgated": "2019-06-17",
+ "date_effective": "2019-06-17",
+ "gazette": "LN.2019/NO.112, LL SETNEG : 35 HLM.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "UU-2026-28",
+   "target_bpk_id": 361191,
+   "label": "UU No. 28 Tahun 2026",
+   "about": "Satu Data Indonesia"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 17 Juni 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/99827/Perpres%20Nomor%2039%20Tahun%202019.pdf"
+ ],
+ "fetched_at": "2026-12-14T03:47:59Z"
+}

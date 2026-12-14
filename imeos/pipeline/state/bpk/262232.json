@@ -1,0 +1,45 @@
+{
+ "id": "PERATURANBSN-2023-4",
+ "source": "bpk",
+ "bpk_id": 262232,
+ "url": "https://peraturan.bpk.go.id/Details/262232/peraturan-bsn-no-4-tahun-2023",
+ "form": "PERATURANBSN",
+ "form_long": "Peraturan Badan Standardisasi Nasional",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2023,
+ "title": "Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2023 tentang Perubahan Kedua Atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia, Sektor Pertania, Perkebunan, Peternakan dan Perikanan",
+ "about": "Perubahan Kedua Atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia, Sektor Pertania, Perkebunan, Peternakan dan Perikanan",
+ "issuer": "Badan Standardisasi Nasional",
+ "subject": "STANDAR / PEDOMAN",
+ "field": "HUKUM DAGANG",
+ "date_enacted": "2023-02-17",
+ "date_promulgated": "2023-02-20",
+ "date_effective": "2023-02-20",
+ "gazette": "BN.2023 (166)/583 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 361147,
+   "label": "Peraturan BSN No. 3 Tahun 2025",
+   "about": "Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia Sektor Pertanian dan Perkebunan"
+  }
+ ],
+ "abstract": "a. bahwa untuk memenuhi kebutuhan penerapan Standar Nasional Indonesia untuk produk Indonesian Good Agriculture Practices (IndoGAP) -- tanaman pangan, diperlukan penetapan skema penilaian kesesuaian terhadap Standar Nasional Indonesia sektor pertanian, perkebunan, peternakan, dan perikanan;\nb. bahwa Peraturan Badan Standardisasi Nasional Nomor 4\nTahun 2021 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian, Perkebunan, Peternakan, dan Perikanan sebagaimana telah diubah dengan Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2022 tentang Perubahan atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun\n2021 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian, Perkebunan, Peternakan, dan Perikanan belum mengatur mengenai skema penilaian kesesuaian untuk Standar Nasional Indonesia tanaman pangan sehingga perlu dilakukan perubahan;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Badan Standardisasi Nasional tentang Perubahan Kedua atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian, Perkebunan, Peternakan, dan Perikanan;\nUndang-Undang Nomor 20 Tahun 2014, Peraturan Pemerintah Nomor 34 Tahun 2018 , Peraturan Presiden Nomor 4 Tahun 2018, Peraturan Kepala Badan Standardisasi Nasional Nomor 2\nTahun 201 7 , Peraturan Badan Standardisasi Nasional Nomor 10 Tahun 2020 dan Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021\nPeraturan Badan ini mengubah beberapa ketentuan dalam Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia yaitu tentang Skema Penilaian Kesesuaian terhadap SNI dan jenis dari Skema Penilaian Kesesuaian terhadap SNI",
+ "note": "Peraturan Badan Standardisasi Nasional ini mulai berlaku pada tanggal 20 Februari 2023.\nPeraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia diubah",
+ "citations": [
+  "PERATURANBADANST-2021-4",
+  "PERATURANBADANST-2022-4",
+  "UU-2014-20",
+  "PP-2018-34",
+  "PERPRES-2018-4",
+  "PERATURANBADANST-2020-10",
+  "PERATURANBADANIN-2021-4"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/319258/2023perbsn004.pdf"
+ ],
+ "fetched_at": "2026-12-14T04:20:15Z"
+}

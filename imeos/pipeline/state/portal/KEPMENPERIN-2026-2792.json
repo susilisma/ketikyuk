@@ -1,0 +1,39 @@
+{
+ "id": "KEPMENPERIN-2026-2792",
+ "source": "portal",
+ "portal": "kemenperin",
+ "portal_name": "JDIH Kemenperin",
+ "url": "https://jdih.kemenperin.go.id/dokumen/view?id=1885",
+ "form": "KEPMENPERIN",
+ "form_long": "Keputusan Menteri Perindustrian",
+ "number": "2792",
+ "number_raw": "2792",
+ "year": 2026,
+ "title": "Keputusan Menteri Perindustrian Nomor 2792 Tahun 2026 tentang Perubahan atas Keputusan Menteri Perindustrian Nomor 2583 Tahun 2025 tentang Penunjukan Lembaga Penilaian Kesesuaian dalam Rangka Pemberlakuan Standar Nasional Indonesia untuk Elektronika Rumah Tangga Secara Wajib",
+ "about": "Perubahan atas Keputusan Menteri Perindustrian Nomor 2583 Tahun 2025 tentang Penunjukan Lembaga Penilaian Kesesuaian dalam Rangka Pemberlakuan Standar Nasional Indonesia untuk Elektronika Rumah Tangga Secara Wajib",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "",
+ "field": "",
+ "date_enacted": null,
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-06-08",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "KEPMENPERIN-2025-2583",
+   "label": "KEPMENPERIN 2583/2025",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenperin.go.id/dokumen/download?id=2026kmperin2792.pdf"
+ ],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:33:58"
+}

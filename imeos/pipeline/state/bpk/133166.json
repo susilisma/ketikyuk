@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2018-29",
+ "source": "bpk",
+ "bpk_id": 133166,
+ "url": "https://peraturan.bpk.go.id/Details/133166/permenkumham-no-29-tahun-2018",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "29",
+ "number_raw": "29",
+ "year": 2018,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 29 Tahun 2018 tentang Pengharmonisasian Rancangan Peraturan Perundang-Undangan oleh Perancang Peraturan Perundang-Undangan",
+ "about": "Pengharmonisasian Rancangan Peraturan Perundang-Undangan oleh Perancang Peraturan Perundang-Undangan",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2018-09-21",
+ "date_promulgated": "2018-09-21",
+ "date_effective": "2018-09-21",
+ "gazette": "BN.2018/NO.1310, peraturan.go.id : 7 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361384,
+   "label": "Permenkum No. 17 Tahun 2026",
+   "about": "Tata Kelola Pembentukan Peraturan Perundang-undangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 21 September 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/123954/Permenkumham%20Nomor%2029%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-12-14T04:10:21Z"
+}

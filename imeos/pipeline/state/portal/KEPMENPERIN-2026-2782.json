@@ -1,0 +1,39 @@
+{
+ "id": "KEPMENPERIN-2026-2782",
+ "source": "portal",
+ "portal": "kemenperin",
+ "portal_name": "JDIH Kemenperin",
+ "url": "https://jdih.kemenperin.go.id/dokumen/view?id=1921",
+ "form": "KEPMENPERIN",
+ "form_long": "Keputusan Menteri Perindustrian",
+ "number": "2782",
+ "number_raw": "2782",
+ "year": 2026,
+ "title": "Keputusan Menteri Perindustrian Nomor 2782 Tahun 2026 tentang Perubahan Atas Keputusan Menteri Perindustrian Nomor 3561 Tahun 2024 Tentang Penunjukan Lembaga Penilaian Kesesuaian Dalam Rangka Pemberlakuan Standar Nasional Indonesia Untuk Semen Secara Wajib",
+ "about": "Perubahan Atas Keputusan Menteri Perindustrian Nomor 3561 Tahun 2024 Tentang Penunjukan Lembaga Penilaian Kesesuaian Dalam Rangka Pemberlakuan Standar Nasional Indonesia Untuk Semen Secara Wajib",
+ "issuer": "Kementerian Perindustrian",
+ "subject": "",
+ "field": "",
+ "date_enacted": null,
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-06-08",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "KEPMENPERIN-2024-3561",
+   "label": "KEPMENPERIN 3561/2024",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenperin.go.id/dokumen/download?id=2026kmperin2782.pdf"
+ ],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:33:58"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "PP-2026-40",
+ "source": "portal",
+ "portal": "bpjph",
+ "portal_name": "JDIH BPJPH",
+ "url": "https://jdih.halal.go.id/jdih/dokumen/ccbd84f4-14f5-47a6-8b91-7d6ae1333c75",
+ "form": "PP",
+ "form_long": "Peraturan Pemerintah",
+ "number": "40",
+ "number_raw": "40",
+ "year": 2026,
+ "title": "Peraturan Pemerintah Nomor 40 Tahun 2026 tentang Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal",
+ "about": "Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal",
+ "issuer": "Badan Penyelenggara Jaminan Produk Halal",
+ "subject": "Jaminan Produk Halal",
+ "field": "",
+ "date_enacted": "2026-10-14",
+ "date_promulgated": "2026-10-14",
+ "date_effective": null,
+ "date_listed": "2026-10-14",
+ "gazette": null,
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PP-2024-42",
+   "label": "PP 42/2024",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.halal.go.id/api/jdih/pdf?path=jdih%2Fdokumen%2F1792485975522_pp_40_tahun_2026_tentang_perubahan_atas_pp_42_tahun_2024_tentang_penyelenggaraan_bidang_jaminan_produk_halal.pdf"
+ ],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:34:16"
+}

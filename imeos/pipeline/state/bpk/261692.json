@@ -1,0 +1,44 @@
+{
+ "id": "PERATURANBSN-2023-1",
+ "source": "bpk",
+ "bpk_id": 261692,
+ "url": "https://peraturan.bpk.go.id/Details/261692/peraturan-bsn-no-1-tahun-2023",
+ "form": "PERATURANBSN",
+ "form_long": "Peraturan Badan Standardisasi Nasional",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2023,
+ "title": "Peraturan Badan Standardisasi Nasional Nomor 1 Tahun 2023 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia Sektor Tekstil dan Produk Tekstil",
+ "about": "Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia Sektor Tekstil dan Produk Tekstil",
+ "issuer": "Badan Standardisasi Nasional",
+ "subject": "PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - STANDAR / PEDOMAN",
+ "field": "HUKUM DAGANG",
+ "date_enacted": "2023-02-17",
+ "date_promulgated": "2023-02-20",
+ "date_effective": "2023-02-20",
+ "gazette": "BN.2023 (163)/209 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361117,
+   "label": "Peraturan BSN No. 2 Tahun 2025",
+   "about": "Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia Sektor Tekstil Dan Produk Tekstil"
+  }
+ ],
+ "abstract": "a. bahwa untuk memenuhi kebutuhan pemutakhiran dan\npenambahan Standar Nasional Indonesia acuan sektor\ntekstil dan produk tekstil, diperlukan penyesuaian\nterhadap skema penilaian kesesuaian sektor tekstil dan\nproduk tekstil;\nbahwa Peraturan Badan Standardisasi Nasional Nomor\n10 Tahun 2019 tentang Skema Penilaian Kesesuaian\nterhadap Standar Nasional Indonesia Sektor Tekstil dan\nProduk Pakaian sebagaimana telah diubah dengan\nPeraturan Badan Standardisasi Nasional Nomor 14\nTahun 2020 tentang Perubahan atas Peraturan Badan\nStandardisasi Nasional Nomor 10 Tahun 2019 tentang\nSkema Penilaian Kesesuaian terhadap Standar Nasional\nIndonesia Sektor Tekstil dan Produk Pakaian sudah tidak\nsesuai dengan kebutuhan kegiatan penilaian kesesuaian\nsektor tekstil dan produk tekstil sehingga perlu diganti;\nbahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b serta untuk\nmelaksanakan ketentuan Pasal 42 ayat (2) Peraturan\nPemerintah Nomor 34 Tahun 2018 tentang Sistem\nStandardisasi dan Penilaian Kesesuaian Nasional, perlu\nmenetapkan Peraturan Badan Standardisasi Nasional\ntentang Skema Penilaian Kesesuaian terhadap Standar\nNasional Indonesia Sektor Tekstil dan Produk Tekstil;\nUndang-Undang Nomor 20 Tahun 2014, Peraturan Pemerintah Nomor 34 Tahun 2018, Peraturan Presiden Nomor 4 Tahun 2018, Peraturan Kepala Badan Standardisasi Nasional Nomor 2 Tahun 2017 dan Peraturan Badan Standardisasi Nasional Nomor 10 Tahun 2020\nPeraturan ini mengatur tentang ketentuan umum dan skema penilaian kesesuaian,",
+ "note": "Peraturan Badan Standardisasi Nasional ini mulai berlaku pada tanggal 20 Februari 2023.\nPeraturan Badan Standardisasi Nasional Nomor 10 Tahun 2019 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Tekstil dan Produk Pakaian dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PERATURANBADANST-2019-10",
+  "PERATURANBADANST-2020-14",
+  "UU-2014-20",
+  "PP-2018-34",
+  "PERPRES-2018-4",
+  "PERATURANBADANST-2020-10"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/318705/1%20th%202023.pdf"
+ ],
+ "fetched_at": "2026-12-14T04:20:17Z"
+}

@@ -18,7 +18,15 @@
  "date_effective": "2025-07-24",
  "gazette": "BN.2025 (56)/73 hlm",
  "status_bpk": "Berlaku",
- "relations": [],
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": "PERMENPERIN-2026-14",
+   "target_bpk_id": 360156,
+   "label": "Permenperin No. 14 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perindustrian Nomor 3 Tahun 2025 tentang Pemberlakuan Standar Nasional Indonesia untuk Minyak Goreng Sawit Secara Wajib"
+  }
+ ],
  "abstract": "a. bahwa untuk menjamin keamanan, kesehatan, dan\nkeselamatan manusia, menciptakan persaingan usaha\nyang sehat, serta meningkatkan daya saing industri\npenggunaan minyak goreng sawit, telah ditetapkan\npemberlakuan standar nasional Indonesia untuk\nminyak goreng sawit secara wajib;\nb. bahwa Peraturan Menteri Perindustrian Nomor 46\nTahun 2019 tentang Pemberlakuan Standar Nasional\nIndonesia Minyak Goreng Sawit Secara Wajib sudah\ntidak sesuai dengan kebijakan di bidang standardisasi\nindustri, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, serta untuk\nmelaksanakan ketentuan Pasal 52 ayat (1) UndangUndang Nomor 3 Tahun 2014 tentang Perindustrian\nsebagaimana telah diubah dengan Undang-Undang\nNomor 6 Tahun 2023 tentang Penetapan Peraturan\nPemerintah Pengganti Undang-Undang Nomor 2 Tahun\n2022 tentang Cipta Kerja Menjadi Undang-Undang,\nperlu menetapkan Peraturan Menteri Perindustrian\ntentang Pemberlakuan Standar Nasional Indonesia\nuntuk Minyak Goreng Sawit Secara Wajib;\nPasal 17 ayat (3) UUD 1945, UU No. 39 Tahun 2008, UU No. 3 Tahun 2014, UU No. 20 Tahun 2014, UU No. 6 Tahun 2023, UU No. 61 Tahun 2024, PP No. 2 Tahun 2017,\nPP No. 34 Tahun 2018, PP No. 28 Tahun 2021, PP No. 46 Tahun 2023,\nPerpres No. 167 Tahun 2024, Permenperin No. 45 Tahun 2022, dan Permenperin No. 8 Tahun 2023.\nPeraturan ini mengatur tentang ketentuan umum, lingkup pemberlakuan standar nasional Indonesia secara wajib, penilaian kesesuaian, tanggung jawab, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup.",
  "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 24 Juli 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Perindustrian Nomor 46 Tahun 2019 tentang Pemberlakuan Standar Nasional Indonesia Minyak Goreng Sawit Secara Wajib",
  "citations": [
@@ -40,5 +48,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/382764/Permenperin%20No.%203%20Tahun%202025.pdf"
  ],
- "fetched_at": "2026-11-09T04:30:46Z"
+ "fetched_at": "2026-12-14T04:04:42Z"
 }

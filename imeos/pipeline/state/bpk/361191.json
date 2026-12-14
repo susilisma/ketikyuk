@@ -1,0 +1,51 @@
+{
+ "id": "UU-2026-28",
+ "source": "bpk",
+ "bpk_id": 361191,
+ "url": "https://peraturan.bpk.go.id/Details/361191/uu-no-28-tahun-2026-satu-data-indonesia",
+ "form": "UU",
+ "form_long": "Undang-undang (UU)",
+ "number": "28",
+ "number_raw": "28",
+ "year": 2026,
+ "title": "Undang-undang (UU) Nomor 28 Tahun 2026 tentang Satu Data Indonesia",
+ "about": "Satu Data Indonesia",
+ "issuer": "Pemerintah Pusat",
+ "subject": "SATU DATA INDONESIA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-03",
+ "date_promulgated": "2026-11-03",
+ "date_effective": "2026-11-03",
+ "gazette": "LN 2026 (183), TLN (7223) : 63 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2025-83",
+   "target_bpk_id": 329002,
+   "label": "Perpres No. 83 Tahun 2025",
+   "about": "Komite Percepatan Transformasi Digital Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2023-82",
+   "target_bpk_id": 273981,
+   "label": "PERPRES No. 82 Tahun 2023",
+   "about": "Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2019-39",
+   "target_bpk_id": 108813,
+   "label": "PERPRES No. 39 Tahun 2019",
+   "about": "Satu Data Indonesia"
+  }
+ ],
+ "abstract": "Data merupakan sumber daya strategis nasional yang memiliki nilai ekonomi, sosial, dan politik serta berkaitan dengan kedaulatan negara, sehingga pengelolaannya harus menjamin kepentingan nasional, pelindungan hak konstitusional warga negara, keamanan nasional, dan pengambilan kebijakan publik yang berbasis bukti. Mengenai tata kelola data nasional belum terselenggara secara terpadu karena belum ada peraturan setingkat undang-undang dan pengaturannya pun masih tersebar dalam berbagai peraturan perundang-undangan, sehingga perlu diatur dengan undang-undang.\nDasar hukum UU ini adalah Pasal 1 ayat (3), Pasal 18, Pasal 20, Pasal 21, Pasal 28G ayat (1), dan Pasal 33 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\nUU ini mengatur mengenai Satu Data Indonesia (SDI) yang merupakan adalah sistem tata kelola Data nasional yang dilaksanakan secara terpadu, terencana, dan terintegrasi melalui penetapan standar Data, metadata, dan kode referensi dan/atau Data induk, untuk menjamin ketersediaan Data yang akurat, mutakhir, terpadu, dan dapat dipertanggungiawabkan, serta dapat diakses dan dibagipakaikan dengan tetap menjamin keamanan dan kerahasiaan Data, serta menghormati kewenangan produsen Data. Dalam penyelenggaraan SDI, setiap Instansi Pusat, Instansi Daerah, Pemerintah Desa/Kelurahan, Korporasi, dan Pihak Lain harus mengikuti Tata Kelola SDI, yang terdiri atas: a) Rencana Induk SDI; b) Arsitektur SDI; c) Manajemen SDI; dan d) Siklus SDI.",
+ "note": "Undang-undang (UU) ini mulai berlaku pada tanggal 03 November 2026.\nBerdasarkan Pasal 139, pada saat Undang-Undang ini mulai berlaku, semua ketentuan peraturan perundang-undangan yang mengatur mengenai penyelenggaraan SDI dicabut dan dinyatakan tidak berlaku, antara lain: a) Peraturan Presiden Nomor 39 Tahun 2019 tentang Satu Data Indonesia; b) Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional; dan c) Peraturan Presiden Nomor 83 Tahun 2025 tentang Komite Percepatan Transformasi Digital Pemerintah.\nLampiran file: 86 hlm (batang tubuh hlm 1 sd 63; penjelasan hlm 64 sd 86)",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427030/UU%20Nomor%2028%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-14T03:47:56Z"
+}

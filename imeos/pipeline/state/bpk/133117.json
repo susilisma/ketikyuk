@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2019-2",
+ "source": "bpk",
+ "bpk_id": 133117,
+ "url": "https://peraturan.bpk.go.id/Details/133117/permenkumham-no-2-tahun-2019",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2019,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 2 Tahun 2019 tentang Penyelesaian Disharmoni Peraturan Perundang-Undangan Melalui Mediasi",
+ "about": "Penyelesaian Disharmoni Peraturan Perundang-Undangan Melalui Mediasi",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA",
+ "field": "Alias",
+ "date_enacted": "2019-02-12",
+ "date_promulgated": "2019-02-14",
+ "date_effective": "2019-02-14",
+ "gazette": "BN.2019/NO.127, peraturan.go.id : 12 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361384,
+   "label": "Permenkum No. 17 Tahun 2026",
+   "about": "Tata Kelola Pembentukan Peraturan Perundang-undangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 14 Februari 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/123904/Permenkumham%20Nomor%202%20Tahun%202019.pdf"
+ ],
+ "fetched_at": "2026-12-14T04:10:20Z"
+}

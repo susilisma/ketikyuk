@@ -1,0 +1,37 @@
+{
+ "id": "PERMENDAG-2026-30",
+ "source": "portal",
+ "portal": "kemendag",
+ "portal_name": "JDIH Kemendag",
+ "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-30-tahun-2026-tentang-perubahan-kelima-atas-peraturan-menteri-perdagangan-nomor-22-tahun-2023-tentang-barang-yang-dilarang-untuk-diekspor",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "30",
+ "number_raw": "30",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 30 Tahun 2026 tentang Perubahan Kelima atas Peraturan Menteri Perdagangan Nomor 22 Tahun 2023 tentang Barang yang Dilarang untuk Diekspor",
+ "about": "Perubahan Kelima atas Peraturan Menteri Perdagangan Nomor 22 Tahun 2023 tentang Barang yang Dilarang untuk Diekspor",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-11-24",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-11-24",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2023-22",
+   "label": "PERMENDAG 22/2023",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:33:43"
+}

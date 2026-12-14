@@ -18,7 +18,15 @@
  "date_effective": "2025-10-02",
  "gazette": "BN.2025 (738/698 hlm)",
  "status_bpk": "Berlaku",
- "relations": [],
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 361024,
+   "label": "Permeninves/BKPM No. 7 Tahun 2026",
+   "about": "Perubahan Atas Peraturan Menteri Investasi Dan Hilirisasi/ Kepala Badan Koordinasi Penanaman Modal Nomor 5 Tahun 2025 Tentang Pedoman Dan Tata Cara Penyelenggaraan Perizinan Berusaha Berbasis Risiko Dan Fasilitas Penanaman Modal Melalui Sistem Perizinan Berusaha Terintegrasi Secara Elektronik (Online Single Submission)"
+  }
+ ],
  "abstract": "a. bahwa untuk memberikan kepastian hukum dalam proses\npenyelenggaraan perizinan berusaha berbasis risiko dan\nmelaksanakan ketentuan Pasal 219 ayat (5), Pasal 256\nayat (8), Pasal 257 ayat (3), Pasal 262,\nPasal 342, dan Pasal 528 Peraturan Pemerintah\nNomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan\nBerusaha Berbasis Risiko, perlu menyusun Pedoman dan\nTata Cara Penyelenggaraan Perizinan Berusaha Berbasis\nRisiko dan Fasilitas Penanaman Modal melalui Sistem\nOnline Single Submission (OSS);\nb. berdasarkan pertimbangan sebagaimana dimaksud dalam\nhuruf a, perlu menetapkan Peraturan Menteri Investasi\ndan Hilirisasi/Kepala Badan Koordinasi Penanaman\nModal tentang Pedoman dan Tata Cara Penyelenggaraan\nPerizinan Berusaha Berbasis Risiko dan Fasilitas\nPenanaman Modal melalui Sistem Perizinan Berusaha\nTerintegrasi Secara Elektronik (Online Single Submission);\nPasal 17 ayat , (3) Undang-Undang Dasar Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 25 Tahun 2007, Undang-Undang Nomor 20 Tahun 2008, Undang-Undang Nomor 30 Tahun 2014, Peraturan Pemerintah Nomor 29 Tahun 2018, Peraturan Pemerintah Nomor 78 Tahun 2019, Peraturan Pemerintah Nomor 41 Tahun 2021, Peraturan Pemerintah Nomor 6 Tahun 2021, Peraturan Pemerintah Nomor 7 Tahun 2021, Peraturan Pemerintah Nomor 28 Tahun 2025, Peraturan Presiden Nomor 10 Tahun 2021, Peraturan Presiden Nomor 184 Tahun 2024, Peraturan Presiden Nomor 185 Tahun 2024, Peraturan Menteri Keuangan Nomor 176/PMK.011/2009, Peraturan Menteri Keuangan Nomor 66/PMK.010/2015, Peraturan Menteri Keuangan Nomor 116/PMK.04/2019, Peraturan Menteri Keuangan Nomor 128/PMK.010/2019, Peraturan Menteri Keuangan Nomor 130/PMK.010/2020, Peraturan Menteri Keuangan Nomor 237/PMK.010/2020, Peraturan Menteri Keuangan Nomor 28 Tahun 2024, Peraturan Menteri Keuangan Nomor 81 Tahun 2024, Peraturan Menteri Investasi/Kepala Badan Koordinasi\nPenanaman Modal Nomor 1 Tahun 2022 dan Peraturan Menteri Investasi dan Hilirisasi/Kepala Badan\nKoordinasi Penanaman Modal Nomor 2\nTahun 2024\nPeraturan ini mengatur tentang ketentuan umum, ruang lingkup, ketentuan perizinan berusaha berbasis resiko, persyaratan dasar, perizinan berusaha, perizinan berusaha untuk menunjang kegiatan usaha, ketentuan perizinan berusaha berbasis risiko lainnya, layanan fasilitas penanaman modal, perizinan lainnya, pengawasan perizinan berusaha berbasis risiko, sistem perizinan berusaha terintegrasi secara elektronik (online single submission), pembatalan dan pencabutan, sanksi, layanan perizinan berusaha berbasis risiko dalam keadaan tertentu,kode etik, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup.",
  "note": "Peraturan Menteri Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal ini mulai berlaku pada tanggal 02 Oktober 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Peraturan Badan Koordinasi Penanaman Modal Nomor 3 Tahun 2021 tentang Sistem Perizinan Berusaha Berbasis Risiko Terintegrasi Secara Elektronik.\nb. Peraturan Badan Koordinasi Penanaman Modal Nomor 4 Tahun 2021 tentang Pedoman dan Tata Cara Pelayanan Perizinan Berusaha Berbasis Risiko dan Fasilitas Penanaman Modal.\nc. Peraturan Badan Koordinasi Penanaman Modal Nomor 5 Tahun 2021 tentang Pedoman dan Tata Cara Pengawasan Perizinan Berusaha Berbasis Risiko.",
  "citations": [
@@ -46,5 +54,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/394633/005%20th%202025.pdf"
  ],
- "fetched_at": "2026-11-09T04:31:01Z"
+ "fetched_at": "2026-12-14T04:05:40Z"
 }

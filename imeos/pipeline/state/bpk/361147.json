@@ -1,0 +1,43 @@
+{
+ "id": "PERATURANBSN-2025-3",
+ "source": "bpk",
+ "bpk_id": 361147,
+ "url": "https://peraturan.bpk.go.id/Details/361147/peraturan-bsn-no-3-tahun-2025-skema-penilaian-kesesuaian-terhadap-standar-nasion",
+ "form": "PERATURANBSN",
+ "form_long": "Peraturan Badan Standardisasi Nasional",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2025,
+ "title": "Peraturan Badan Standardisasi Nasional Nomor 3 Tahun 2025 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia Sektor Pertanian dan Perkebunan",
+ "about": "Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia Sektor Pertanian dan Perkebunan",
+ "issuer": "Badan Standardisasi Nasional",
+ "subject": "STANDAR / PEDOMAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-08-13",
+ "date_promulgated": "2025-08-26",
+ "date_effective": "2025-08-26",
+ "gazette": "BN.2025 (633/20 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 262232,
+   "label": "Peraturan BSN No. 4 Tahun 2023",
+   "about": "Perubahan Kedua Atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian Terhadap Standar Nasional Indonesia, Sektor Pertania, Perkebunan, Peternakan dan Perikanan"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 42 ayat (2) Peraturan Pemerintah Nomor 34 Tahun 2018 tentang Sistem Standardisasi dan Penilaian Kesesuaian Nasional, perlu menetapkan Peraturan Badan Standardisasi Nasional tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian dan Perkebunan;\nUndang-Undang Nomor 20 Tahun 2014, Peraturan Pemerintah Nomor 34 Tahun 2018, Peraturan Presiden Nomor 4 Tahun 2018, Peraturan Kepala Badan Standardisasi Nasional Nomor 2 Tahun 2017, Peraturan Badan Standardisasi Nasional Nomor 10 Tahun 2020 dan Peraturan Badan Standardisasi Nasional Nomor 9 Tahun 2023\nPeraturan ini mengatur tentang ketentuan umum, persyaratan acuan, prosedur administratif, jenis kegiatan penilaian kesesuaian, bukti kesesuaian, pengawasan oleh lembaga penilaian kesesuaian, sertifikasi ulang, evaluasi khusus, penambahan dan pengurangan lingkup sertifikasi, pembekuan dan pencabutan sertifikat kesesuaian, keluhan dan banding, informasi publik, transfer sertifikasi, penggunaan tanda SNI, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Badan Standardisasi Nasional ini mulai berlaku pada tanggal 26 Agustus 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Ketentuan Lampiran XIII, Lampiran XIV, Lampiran XV, Lampiran XVI Lampiran XVII, Lampiran XVIII, Lampiran XIX, Lampiran XXXIII, Lampiran XXXIV, dan Lampiran XXXV Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian, Perkebunan, Peternakan, dan Perikanan sebagaimana telah diubah dengan Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2022 tentang Perubahan atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian, Perkebunan, Peternakan, dan Perikanan sebagaimana telah diubah dengan Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2023 tentang Perubahan Kedua atas Peraturan Badan Standardisasi Nasional Nomor 4 Tahun 2021 tentang Skema Penilaian Kesesuaian terhadap Standar Nasional Indonesia Sektor Pertanian, Perkebunan, Peternakan, dan Perikanan.",
+ "citations": [
+  "PP-2018-34",
+  "UU-2014-20",
+  "PERPRES-2018-4",
+  "PERATURANBADANST-2020-10",
+  "PERATURANBADANST-2023-9"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/426986/peraturan-bsn-no-3-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-14T04:20:14Z"
+}

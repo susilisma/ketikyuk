@@ -1,0 +1,39 @@
+{
+ "id": "KEPBPJPH-2026-378",
+ "source": "portal",
+ "portal": "bpjph",
+ "portal_name": "JDIH BPJPH",
+ "url": "https://jdih.halal.go.id/jdih/dokumen/c5f25dda-840c-4a09-be55-098651c3647a",
+ "form": "KEPBPJPH",
+ "form_long": "Keputusan Kepala Badan Penyelenggara Jaminan Produk Halal",
+ "number": "378",
+ "number_raw": "378",
+ "year": 2026,
+ "title": "Keputusan Kepala Badan Penyelenggara Jaminan Produk Halal Nomor 378 Tahun 2026 tentang Perubahan Atas Keputusan Kepala Badan Penyelenggara Jaminan Produk Halal Nomor 301 Tahun 2026 tentang Produk dan Bahan yang Dikecualikan dari Kewajiban Bersertifikat Halal",
+ "about": "Perubahan Atas Keputusan Kepala Badan Penyelenggara Jaminan Produk Halal Nomor 301 Tahun 2026 tentang Produk dan Bahan yang Dikecualikan dari Kewajiban Bersertifikat Halal",
+ "issuer": "Badan Penyelenggara Jaminan Produk Halal",
+ "subject": "Produk Dan Bahan Yang Dikecualikan Dari Kewajiban Bersertifikat Halal",
+ "field": "",
+ "date_enacted": "2026-10-12",
+ "date_promulgated": "2026-10-12",
+ "date_effective": null,
+ "date_listed": "2026-10-12",
+ "gazette": null,
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "KEPBPJPH-2026-301",
+   "label": "KEPBPJPH 301/2026",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.halal.go.id/api/jdih/pdf?path=jdih%2Fdokumen%2F1792641342658_salinan_-_378.2026._perubahan_atas_keputusan_kepala_bpjph_nomor_301_tahun_2026_tentang_produk_dan_bahan_yang_dikecualikan_dari_kewajiban_bersh.pdf"
+ ],
+ "first_seen": "2026-12-07",
+ "fetched_at": "2026-12-07T12:34:16"
+}

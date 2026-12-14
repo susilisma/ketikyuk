@@ -17,8 +17,16 @@
  "date_promulgated": "2025-07-29",
  "date_effective": "2025-07-29",
  "gazette": "LN 2025 (119) : 9 hlm.; jdih.setneg.go.id",
- "status_bpk": "Berlaku",
- "relations": [],
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "UU-2026-28",
+   "target_bpk_id": 361191,
+   "label": "UU No. 28 Tahun 2026",
+   "about": "Satu Data Indonesia"
+  }
+ ],
  "abstract": "Dalam rangka meningkatkan koordinasi dan sinkronisasi serta mewujudkan tata kelola pemerintahan yang baik, pelayanan publik yang prima, dan pencapaian tujuan pembangunan nasional melalui transformasi digital pemerintah yang terintegrasi dan berdampak, perlu menetapkan Peraturan Presiden tentang Komite Percepatan Transformasi Digital Pemerintah.\nDasar hukum Perpres ini adalah Pasal 4 ayat (1) UUD 1945; Perpres Nomor 95 Tahun 2018; dan Perpres Nomor 82 Tahun 2023.\nPerpres ini mengatur mengenai pembentukan Komite Percepatan Transformasi Digital Pemerintah. Komite Digital Pemerintah merupakan lembaga nonstruktural yang berada di bawah dan bertanggung jawab kepada Presiden. Komite Digital Pemerintah mempunyai tugas menyelenggarakan koordinasi, sinkronisasi, dan pemberian rekomendasi percepatan dan penyelarasan keterpaduan penerapan agenda prioritas transformasi layanan digital pemerintah.",
  "note": "Peraturan Presiden (Perpres) ini mulai berlaku pada tanggal 29 Juli 2025.\nPendanaan yang diperlukan bagi pelaksanaan tugas Komite Digital Pemerintah bersumber dari: 1) Anggaran Pendapatan dan Belanja Negara; dan 2) sumber lain yang sah dan tidak mengikat sesuai dengan ketentuan peraturan perundang-undangan.\nLampiran file: 9 hlm.",
  "citations": [
@@ -28,5 +36,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/390905/Perpres%20Nomor%2083%20Tahun%202025.pdf"
  ],
- "fetched_at": "2026-11-09T04:19:25Z"
+ "fetched_at": "2026-12-14T03:47:57Z"
 }

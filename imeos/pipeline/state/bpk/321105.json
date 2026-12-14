@@ -18,7 +18,15 @@
  "date_effective": "2025-07-24",
  "gazette": "BN.2025 (62)/79 hlm",
  "status_bpk": "Berlaku",
- "relations": [],
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": "PERMENPERIN-2026-24",
+   "target_bpk_id": 360388,
+   "label": "Permenperin No. 24 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perindustrian Nomor 9 Tahun 225 tentang Pemberlakuan Standar Nasional untuk Ban Secara Wajib"
+  }
+ ],
  "abstract": "a.\nb.\nс.\nbahwa untuk menjamin keamanan, kesehatan, dan\nkeselamatan manusia, serta pelestarian fungsi\nlingkungan hidup dari penggunaan ban,\nmeningkatkan daya saing, efisiensi, dan kinerja\nindustri ban, serta menciptakan persaingan usaha\nyang sehat telah ditetapkan pemberlakuan standar\nnasional Indonesia untuk ban secara wajib;\nbahwa Peraturan Menteri Perindustrian Nomor 76/MIND/PER/9/2015 tentang Pemberlakuan Standar\nNasional Indonesia Ban Secara Wajib sudah tidak\nsesuai dengan perkembangan standar nasional\nIndonesia dan kebijakan di bidang standardisasi\nindustri, sehingga perlu diganti;\nbahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b serta untuk\nmelaksanakan ketentuan Pasal 52 ayat (1) Undang- Undang Nomor 3 Tahun 2014 tentang Perindustrian\nsebagaimana telah diubah dengan Undang-Undang\nNomor 6 Tahun 2023 tentang Penetapan Peraturan\nPemerintah Pengganti Undang-Undang Nomor 2 Tahun\n2022 tentang Cipta Kerja Menjadi Undang-Undang,\nperlu menetapkan Peraturan Menteri Perindustrian\ntentang Pemberlakuan Standar Nasional Indonesia\nuntuk Ban Secara Wajib;\nPasal 17 ayat (3) UUD 1945, UU No. 39 Tahun 2008, UU No. 3 Tahun 2014, UU No. 20 Tahun 2014, UU No. 6 Tahun 2023, UU No. 61 Tahun 2024, PP No. 2 Tahun 2017, PP No. 34 Tahun 2018, PP No. 28 Tahun 2021, PP No. 46 Tahun 2023, Perpres No. 167 Tahun 2024, Peraturan Menteri Perindustrian No. 45 Tahun 2022, dan Peraturan Menteri Perindustrian No. 8 Tahun 2023.\nPeraturan ini mengatur tentang ketentuan umum, lingkup pemberlakuan SNI secara wajib, penilaian kesesuaian, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup",
  "note": "Peraturan Menteri Perindustrian ini mulai berlaku pada tanggal 24 Juli 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Peraturan Menteri Perindustrian Nomor 76/MIND/PER/9/2015 tentang Pemberlakuan Standar Nasional Indonesia Ban Secara Wajib\nb. ketentuan pelaksanaan dari Peraturan Menteri\nPerindustrian Nomor 76/M-IND/PER/9/2015 tentang\nPemberlakuan Standar Nasional Indonesia Ban Secara\nWajib",
  "citations": [
@@ -40,5 +48,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/382846/Permenperin%20No.%209%20Tahun%202025.pdf"
  ],
- "fetched_at": "2026-11-09T04:30:36Z"
+ "fetched_at": "2026-12-14T04:04:39Z"
 }

@@ -20,6 +20,13 @@
  "status_bpk": "Berlaku",
  "relations": [
   {
+   "type": "Diubah dengan",
+   "target": "PERMENDAG-2026-26",
+   "target_bpk_id": 360037,
+   "label": "Permendag No. 26 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 1 Tahun 2026 tentang Ketentuan Karet Alam Spesifikasi Teknis yang Akan Diekspor"
+  },
+  {
    "type": "Mencabut",
    "target": "PERMENDAG-2021-26",
    "target_bpk_id": 166550,
@@ -41,5 +48,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/406286/1%20Tahun%202026.pdf"
  ],
- "fetched_at": "2026-11-09T04:27:45Z"
+ "fetched_at": "2026-12-14T04:02:27Z"
 }

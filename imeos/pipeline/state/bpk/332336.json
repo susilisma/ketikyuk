@@ -17,8 +17,15 @@
  "date_promulgated": "2025-10-23",
  "date_effective": "2025-10-23",
  "gazette": "BN Tahun 2025 No. 862",
- "status_bpk": "Berlaku",
+ "status_bpk": "Tidak Berlaku",
  "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361384,
+   "label": "Permenkum No. 17 Tahun 2026",
+   "about": "Tata Kelola Pembentukan Peraturan Perundang-undangan"
+  },
   {
    "type": "Mencabut",
    "target": null,
@@ -43,5 +50,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/394391/permenkum-no-33-tahun-2025.pdf"
  ],
- "fetched_at": "2026-11-09T04:40:13Z"
+ "fetched_at": "2026-12-14T04:10:16Z"
 }
