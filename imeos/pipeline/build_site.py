@@ -180,7 +180,9 @@ def text_revocations(t):
 
     BPK metadata often lags, e.g. BKPM 5/2025 revoking BKPM 4/2021. Only the first citation of each
     list item is the target (later ones are its amendments), and an item that opens with "Pasal 30",
-    "ketentuan mengenai ..." or similar revokes just that part, so the regulation stays in force.
+    "ketentuan mengenai ..." or similar revokes just that part, so the regulation stays in force; so
+    does a list of subjects followed by "sebagaimana diatur dalam <the regulation>" (PP 30/2026 revokes
+    only the Ministry of Law's fee lines of PP 45/2024).
     """
     body = "\n".join(a["text"] for a in t.get("articles", []))
     whole, partial = set(), set()
@@ -198,8 +200,20 @@ def text_revocations(t):
                 continue
             start = re.search(r"(?:Undang|Peraturan|Keputusan)\S*\s+\S+\s+\S*\s*(?:Nomor|No\.)", item)
             prefix = item[:start.start()] if start else item
-            (partial if re.search(r"Pasal|ketentuan|kebijakan|sebagian|mengenai|Lampiran|Bab\b", prefix, re.I) else whole).add(cites[0])
+            (partial if re.search(r"Pasal|ketentuan|kebijakan|sebagian|mengenai|Lampiran|Bab\b|"
+                                 r"(?:sebagaimana|yang)\s+(?:diatur|dimaksud)\s+dalam", prefix, re.I) else whole).add(cites[0])
     return whole, partial
+
+
+def rel_rows(relations):
+    """Index rows, once per type and target: BPK repeats some links, and a revocation read from the
+    text repeats BPK's own under another label ("PP 30/2026" next to "PP No. 30 Tahun 2026")."""
+    seen, rows = set(), []
+    for x in relations:
+        if x.get("target") and (x["type"], x["target"]) not in seen:
+            seen.add((x["type"], x["target"]))
+            rows.append([x["type"], x["target"], x["label"]])
+    return rows
 
 
 def write(path, data):
@@ -227,9 +241,10 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
     order = sorted(recs.values(), key=lambda r: r.get("date_enacted") or "", reverse=True)
     order.sort(key=lambda r: (r["id"] not in seeds, -r["relevance"]))
     for r in order:
-        if r["id"] not in seeds and r["relevance"] < min_relevance:
-            continue
-        t, downloaded = text_for(r, budget)
+        # below the bar nothing is downloaded, but a text read on an earlier run (when the record scored
+        # higher, or as an amended base) still counts: its diffs and the revocations it states stay current
+        low = r["id"] not in seeds and r["relevance"] < min_relevance
+        t, downloaded = text_for(r, 0 if low else budget)
         budget -= downloaded
         if t:
             texts[r["id"]] = t
@@ -341,7 +356,7 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
             "ag": r["agency"], "de": r.get("date_enacted"), "dp": r.get("date_promulgated"),
             "dv": r.get("date_effective"), "st": r["status"], "tp": r["topics"], "rv": r["relevance"],
             "ab": r["amended_by"], "rb": r["revoked_by"], "am": r.get("amends"),
-            "rel": [[x["type"], x["target"], x["label"]] for x in r["relations"] if x.get("target")],
+            "rel": rel_rows(r["relations"]),
             "u": r["url"], "pdf": (r.get("pdf") or [None])[0],
             "tx": r["id"] in has_text, "df": r["id"] in diffs, "sm": r["id"] in summaries,
             "ca": r.get("consolidated_as_of"),
