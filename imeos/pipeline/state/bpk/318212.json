@@ -1,0 +1,59 @@
+{
+ "id": "PERMENATRBPN-2025-5",
+ "source": "bpk",
+ "bpk_id": 318212,
+ "url": "https://peraturan.bpk.go.id/Details/318212/permen-atrkepala-bpn-no-5-tahun-2025",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2025,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah",
+ "about": "Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-04-28",
+ "date_promulgated": "2025-04-28",
+ "date_effective": "2025-04-28",
+ "gazette": "BN 2025 (291); 27 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 329772,
+   "label": "Permen ATR/Kepala BPN No. 9 Tahun 2025",
+   "about": "Perubahan Atas Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 314656,
+   "label": "Permen ATR/Kepala BPN No. 2 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 16 Tahun 2022 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 255209,
+   "label": "Permen Agraria/Kepala BPN No. 16 Tahun 2022",
+   "about": "Pelimpahan Kewenangan Penetapan Hak atas Tanah dan Kegiatan Pendaftaran Tanah"
+  }
+ ],
+ "abstract": "bahwa Peraturan Menteri Agraria dan Tata Ruang/Kepala\nBadan Pertanahan Nasional Nomor 16 Tahun 2022\ntentang Pelimpahan Kewenangan Penetapan Hak Atas\nTanah dan Kegiatan Pendaftaran Tanah sebagaimana\ntelah diubah dengan Peraturan Menteri Agraria dan Tata\nRuang/Kepala Badan Pertanahan Nasional Nomor 2\nTahun 2025 tentang Perubahan atas Peraturan Menteri\nAgraria dan Tata Ruang/Kepala Badan Pertanahan\nNasional Nomor 16 Tahun 2022 tentang Pelimpahan\nKewenangan Penetapan Hak Atas Tanah dan Kegiatan\nPendaftaran Tanah sudah tidak sesuai dengan kebutuhan\nhukum, sehingga perlu diganti\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD 1945; UU Noor 5 Tahun 1960; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Noor 61 Tahun 2024; UU Nomor 30 Tahun 2014; PP Nomor 24 Tahun 1997; PP Nomor 18 Tahun 2021; Perpres Nomor 18 Tahun 2021; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permen ATR/Kepala BPN Nomor 1 Tahun 2020; Permen ATR/Kepala BPN Nomor 17 Tahun 2020\nPeraturan ini mengatur mengenai pelimpahan kewenangan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional megenai Penetapan Hak Atas Tanah, termasuk pemberian rekomendasi Penetapan Hak Atas Tanah kembali dan kegiatan pendaftaran tanah; Pelimpahan kewenangan melalu Delegasi atau Subdelegasi berdasarkan indikator:\na. kondisi geografis dan kepadatan penduduk;\nb. kondisi sosial masyarakat;\nc. luas bidang tanah dan banyaknya jumlah layanan;\nd. nilai tanah; dan\ne. potensi risiko sengketa atau konflik.",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 28 April 2025.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2014-30",
+  "PP-1997-24",
+  "PP-2021-18",
+  "PERPRES-2021-18",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/379648/permen-atrbpn-no-5-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:27Z"
+}

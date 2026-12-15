@@ -1,0 +1,51 @@
+{
+ "id": "PERMENTAN-2025-19",
+ "source": "bpk",
+ "bpk_id": 323268,
+ "url": "https://peraturan.bpk.go.id/Details/323268/permentan-no-19-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam Suatu Negara Asal Pemasukan",
+ "about": "Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam Suatu Negara Asal Pemasukan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-07-08",
+ "date_promulgated": "2025-07-09",
+ "date_effective": "2025-07-09",
+ "gazette": "BN.2025 (480)/39 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 341408,
+   "label": "Permentan No. 23 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 286363,
+   "label": "Permentan No. 17 Tahun 2022",
+   "about": "Pemasukan Daging Tanpa Tulang dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam Suatu Negara Asal Pemasukan"
+  }
+ ],
+ "abstract": "a. bahwa kebijakan pemasukan produk hewan dalam hal\ntertentu yang berasal dari negara atau zona ke dalam\nwilayah Negara Kesatuan Republik Indonesia\ndilakukan untuk mencapai kecukupan pasokan\nkebutuhan produk hewan secara nasional dan dengan\nmempertimbangkan kondisi perekonomian nasional;\nb. bahwa Peraturan Menteri Pertanian Nomor 17 Tahun\n2022 tentang Pemasukan Daging tanpa Tulang dalam\nHal Tertentu yang Berasal dari Negara atau Zona\ndalam suatu Negara Asal Pemasukan masih belum\nmenampung perkembangan hukum serta ilmu\npengetahuan dan teknologi, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, serta untuk\nmelaksanakan ketentuan Pasal 6 ayat (4) Peraturan\nPemerintah Nomor 4 Tahun 2016 tentang Pemasukan\nTernak dan/atau Produk Hewan dalam Hal Tertentu\nyang Berasal dari Negara atau Zona dalam suatu\nNegara Asal Pemasukan sebagaimana telah diubah\nbeberapa kali terakhir dengan Peraturan Pemerintah\nNomor 5 Tahun 2025 tentang Perubahan Kedua atas\nPeraturan Pemerintah Nomor 4 Tahun 2016 tentang\nPemasukan Ternak dan/atau Produk Hewan dalam\nHal Tertentu yang Berasal dari Negara atau Zona\ndalam suatu Negara Asal Pemasukan, perlu\nmenetapkan Peraturan Menteri Pertanian tentang\nPersyaratan Pemasukan Produk Hewan dalam Hal\nTertentu yang Berasal dari Negara atau Zona dalam\nsuatu Negara Asal Pemasukan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 4 Tahun 2016, Peraturan Presiden Nomor 192 Tahun 2024, Peraturan Menteri Pertanian Nomor 02 Tahun 2025\nPeraturan ini memuat ketentuan umum, persyaratan teknis pemasukan produk hewan, tata cara pemasukan produk hewan, pengawasan, ketentuan peralihan, ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 09 Juli 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Pertanian Nomor 17 Tahun 2022 tentang Pemasukan Daging tanpa Tulang dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan",
+ "citations": [
+  "PERATURANMENTERI-2022-17",
+  "PP-2025-5",
+  "PP-2016-4",
+  "UU-2008-39",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/385093/Permentan_No__19_Tahun_2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:05Z"
+}

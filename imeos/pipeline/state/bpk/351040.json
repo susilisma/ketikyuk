@@ -1,0 +1,43 @@
+{
+ "id": "PERMENHUB-2025-12",
+ "source": "bpk",
+ "bpk_id": 351040,
+ "url": "https://peraturan.bpk.go.id/Details/351040/permenhub-no-12-tahun-2025",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2025,
+ "title": "Peraturan Menteri Perhubungan Nomor 12 Tahun 2025 tentang Rencana Strategis Kementerian Perhubungan Tahun 2025-2029",
+ "about": "Rencana Strategis Kementerian Perhubungan Tahun 2025-2029",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-11-07",
+ "date_promulgated": "2025-12-12",
+ "date_effective": "2025-12-12",
+ "gazette": "BN 2025 (1049): 3 hlm.; jdih.kemenhub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 169114,
+   "label": "Permenhub No. 80 Tahun 2020",
+   "about": "Rencana Strategis Kementerian Perhubungan Tahun 2020-2024"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 19 ayat (2) Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional, Pasal 17 ayat (3) Peraturan Pemerintah Nomor 40 Tahun 2006 tentang Tata Cara Penyusunan Rencana Pembangunan Nasional, dan Pasal 19 ayat (1) Peraturan Presiden Nomor 80 Tahun 2025 tentang Penyusunan Rencana Strategis dan Rencana Kerja Kementerian/Lembaga, perlu menetapkan Peraturan Menteri Perhubungan ten tang Rencana Strategis Kementerian Perhubungan Tahun 2025-2029.\nDasar Hukum Peraturan Menteri Perhubungan ini adalah Pasal 17 ayat (3) UUD Tahun 1945; UU No. 25 Tahun 2004; UU No. 39 Tahun 2008; PP No. 40 Tahun 2006; Perpres No. 173 Tahun 2024; Perpres No. 80 Tahun 2025; dan Permenhub No. 4 Tahun 2025.\nPermenhub ini mengatur mengenai Rencana Strategis Kementerian Perhubungan Tahun 2025-2029. Rencana Strategis Kementerian Perhubungan Tahun 2025-2029 tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 12 Desember 2025.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Perhubungan Nomor PM 80 Tahun 2020 tentang Rencana Strategis Kementerian Perhubungan Tahun 2020 –2024 (Berita Negara Republik Indonesia Tahun 2020 Nomor 1390), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 1036 hlm.",
+ "citations": [
+  "UU-2004-25",
+  "PP-2006-40",
+  "PERPRES-2025-80",
+  "UU-2008-39",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414797/2025pmkemenhub012.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:23Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PERMENATRBPN-2022-18",
+ "source": "bpk",
+ "bpk_id": 255214,
+ "url": "https://peraturan.bpk.go.id/Details/255214/permen-agrariakepala-bpn-no-18-tahun-2022",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2022,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 18 Tahun 2022 tentang Jabatan dan Kelas Jabatan Fungsional Bidang Agraria/Pertanahan dan Tata Ruang",
+ "about": "Jabatan dan Kelas Jabatan Fungsional Bidang Agraria/Pertanahan dan Tata Ruang",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "Alias",
+ "date_enacted": "2022-11-15",
+ "date_promulgated": "2022-11-23",
+ "date_effective": "2022-11-23",
+ "gazette": "BN 2022 (1177): 6 hlm, peraturan.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350229,
+   "label": "Permen ATR/Kepala BPN No. 7 Tahun 2026",
+   "about": "Jabatan dan Kelas Jabatan di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "Untuk membangun profesionalisme jabatan fungsional bidang agraria/pertanahan dan tata ruang, perlu ditetapkan kelas Jabatan Fungsional Penata Ruang, Jabatan Fungsional Penata Pertanahan, Jabatan Fungsional Penata Kadastral dan Jabatan Fungsional Asisten Penata Kadastral.\nDasar hukum Peraturan Menteri ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 39 Tahun 2008; UU Nomor 5 Tahun 2014; Perpres Nomor 47 Tahun 2020; Perpres Nomor 48 Tahun 2020; Keppres Nomor 87 Tahun 1999; Permen PANRB Nomor 39 Tahun 2013; Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 16 Tahun 2020; Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 17 Tahun 2020; Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 22 Tahun 2020; Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 23 Tahun 2020; Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 77 Tahun 2020; dan Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 78 Tahun 2020.\nPeraturan Menteri ini mengatur tentang jabatan dan kelas jabatan fungsional bidang agraria/pertanahan dan tata ruang. Jabatan Fungsional bidang agraria/pertanahan dan tata ruang, meliputi: 1) Jabatan Fungsional Penata Ruang; 2) Jabatan Fungsional Penata Pertanahan; 3) Jabatan Fungsional Penata Kadastral; dan 4) Jabatan Fungsional Asisten Penata Kadastral.",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 23 November 2022.\nLampiran file: 6 hlm.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2014-5",
+  "PERPRES-2020-47",
+  "PERPRES-2020-48",
+  "PERMENATRBPN-2020-16",
+  "PERMENATRBPN-2020-17",
+  "PERATURANMENTERI-2020-22",
+  "PERATURANMENTERI-2020-23",
+  "PERATURANMENTERI-2020-77",
+  "PERATURANMENTERI-2020-78"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/311888/Permen%20ATR%20KBPN%20Nomor%2018%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:59Z"
+}

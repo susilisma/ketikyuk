@@ -1,0 +1,48 @@
+{
+ "id": "PERMENLHK-2019-41",
+ "source": "bpk",
+ "bpk_id": 289102,
+ "url": "https://peraturan.bpk.go.id/Details/289102/permen-lhk-no-41-tahun-2019",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "41",
+ "number_raw": "41",
+ "year": 2019,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 41 Tahun 2019 tentang Rencana Kehutanan Tingkat Nasional Tahun 2011-2030",
+ "about": "Rencana Kehutanan Tingkat Nasional Tahun 2011-2030",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2019-07-31",
+ "date_promulgated": "2019-08-19",
+ "date_effective": "2019-08-19",
+ "gazette": "BN.2019/ 928 (70 hlm)",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350950,
+   "label": "Permenhut No. 8  Tahun 2026",
+   "about": "Rencana Kehutanan Tingkat Nasional \r\nTahun 2011-2030"
+  }
+ ],
+ "abstract": "Berdasarkan hasil evaluasi dan perkembangan paradigma dan tantangan strategis nasional, regional, dan global, perlu dilakukan penyempurnaan Rencana Kehutanan Tingkat Nasional Tahun 2011-2030\nUU No. 5 Tahun 1990; UU No. 41 Tahun 1999; UU No. 26 Tahun 2007; UU No. 32 Tahun 2009; UU No. 18 Tahun 2013; UU No. 23 Tahun 2014; PP No. 44 Tahun 2004; PP No. 6 Tahun 2007; PP No. 71 Tahun 2014; Perpres No. 16 Tahun 2015; Permenhut No. P.42/MENHUTII/2010; Permen LHK No. P.18/MENLHK-II/2015\nRencana Kehutanan Tingkat Nasional Tahun 2011-2030 menjadi acuan dalam:\na. penyusunan Rencana Makro Penyelenggaraan Kehutanan;\nb. penyusunan Rencana Kehutanan Tingkat Provinsi;\nc. penyusunan Rencana Pengelolaan Hutan di Tingkat Kesatuan Pengelolaan Hutan;\nd. penyusunan Rencana Pembangunan Kehutanan;\ne. penyusunan Rencana Kerja Usaha Pemanfaatan Hutan;\nf. koordinasi perencanaan jangka panjang dan menengah antarsektor; dan/atau\ng. pengendalian kegiatan pembangunan kehutanan.",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 19 Agustus 2019.\nPeraturan Menteri Kehutanan Nomor P.49/MENHUT-II/2011 tentang Rencana Kehutanan Tingkat Nasional (RKTN) Tahun 20112030 (Berita Negara Republik Indonesia Tahun 2011 Nomor 381), dicabut dan dinyatakan tidak berlaku\n70",
+ "citations": [
+  "UU-1990-5",
+  "UU-1999-41",
+  "UU-2007-26",
+  "UU-2009-32",
+  "UU-2013-18",
+  "UU-2014-23",
+  "PP-2004-44",
+  "PP-2007-6",
+  "PP-2014-71",
+  "PERPRES-2015-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/348358/P.41-2019%20RKTN%202011-2030.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:02Z"
+}

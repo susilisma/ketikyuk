@@ -1,0 +1,47 @@
+{
+ "id": "PERMENTAN-2023-13",
+ "source": "bpk",
+ "bpk_id": 257841,
+ "url": "https://peraturan.bpk.go.id/Details/257841/permentan-no-13-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 13 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Hidup Badan Standardisasi Instrumen Pertanian",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Hidup Badan Standardisasi Instrumen Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-01-17",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (119): 38 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 320998,
+   "label": "Permentan No. 10 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175746,
+   "label": "Permentan No. 44 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Penelitian Dan Pengembangan Pertanian"
+  }
+ ],
+ "abstract": "Untuk mendukung peningkatan efektivitas pelaksanaan tugas dan fungsi unit pelaksana teknis serta penyesuaian tugas dan fungsi dari Kementerian Pertanian, perlu dilakukan penyesuaian tugas dan fungsi serta organisasi dan tata kerja unit pelaksana teknis di Kementerian Pertanian.\nDasar Hukum Peraturan Kementan ini adalah; Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; Perpres No. 117 Tahun 2022; Dan Peraturan Kementan No. 19 Tahun 2022.\nPermentan ini mengatur tentang organisasi dan tata kerja unit pelaksana teknis lingkup Badan Standardisasi Instrumen Pertanian dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. UPT lingkup BSIP terdiri atas: a. BBPSI Padi; b. BBPSI Veteriner; c. BBPSI SDLP; d. BBPSI Mektan; e. BBPSI Pascapanen Pertanian; f. BBPSI Biogen; g. BBPSIP; h. BPSI Tanaman Aneka Kacang; i. BPSI Tanaman Serealia; j. BPSI Tanaman Sayuran; k. BPSI Tanaman Buah Tropika; l. BPSI Tanaman Hias; m. BPSI Tanaman Jeruk dan Buah Subtropika; n. BPSI Tanaman Rempah, Obat, dan Aromatik; o. BPSI Tanaman Industri dan Penyegar; p. BPSI Tanaman Pemanis dan Serat; q. BPSI Tanaman Palma; r. BPSI Unggas dan Aneka Ternak; s. BPSIP; t. BPSI Tanah dan Pupuk; u. BPSI Lingkungan Pertanian; v. BPSI Pertanian Lahan Rawa; w. BPSI Agroklimat dan Hidrologi Pertanian; x. BISIP; y. LPSI Tanaman Aneka Umbi; z. LPSI Ruminansia Besar; dan aa. LPSI Ruminansia Kecil. Perubahan organisasi dan tata kerja UPT lingkup BSIP ditetapkan oleh Menteri setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 30 Januari 2023.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pertanian Nomor 44 Tahun 2020 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Penelitian dan Pengembangan Pertanian (Berita Negara Republik Indonesia Tahun 2020 Nomor 1758), dicabut dan dinyatakan tidak berlaku.\nLampiran File; 56 Halaman",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314681/Permentan_Nomor_13_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:27Z"
+}

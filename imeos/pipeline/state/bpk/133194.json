@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2017-13",
+ "source": "bpk",
+ "bpk_id": 133194,
+ "url": "https://peraturan.bpk.go.id/Details/133194/permenkumham-no-13-tahun-2017",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2017,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 13 Tahun 2017 tentang Data Kekayaan Intelektual Komunal",
+ "about": "Data Kekayaan Intelektual Komunal",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PARIWISATA DAN KEBUDAYAAN",
+ "field": "Alias",
+ "date_enacted": "2017-07-11",
+ "date_promulgated": "2017-07-14",
+ "date_effective": "2017-07-14",
+ "gazette": "BN.2017/NO.964, peraturan.go.id : 10 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361428,
+   "label": "Permenkum No. 19 Tahun 2026",
+   "about": "Layanan di Bidang Hak Cipta dan Kekayaan Intelektual Komunal"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 14 Juli 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/123982/Permenkumham%20Nomor%2013%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:09Z"
+}

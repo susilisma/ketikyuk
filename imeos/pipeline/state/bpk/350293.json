@@ -1,0 +1,46 @@
+{
+ "id": "PERMENESDM-2025-20",
+ "source": "bpk",
+ "bpk_id": 350293,
+ "url": "https://peraturan.bpk.go.id/Details/350293/permen-esdm-no-20-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "20",
+ "number_raw": "20",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 20 Tahun 2025 tentang Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2025-2029",
+ "about": "Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2025-2029",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-12-30",
+ "date_promulgated": "2025-12-31",
+ "date_effective": "2025-12-31",
+ "gazette": "BN.2025(1174)474 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163125,
+   "label": "Permen ESDM No. 16 Tahun 2020",
+   "about": "Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2020 - 2024"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 19 ayat (2) Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional, Pasal 17 ayat (3) Peraturan Pemerintah Nomor 40 Tahun 2006 tentang Tata Cara Penyusunan Rencana Pembangunan Nasional, dan Pasal 19 ayat (1) Peraturan Presiden Nomor 80 Tahun 2025 tentang Penyusunan Rencana Strategis dan Rencana Kerja Kementerian/Lembaga, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2025- 2029.\nDasar Hukum Permen ini adalah:\nPasal 17 ayat (3) UUD Tahun 1945; UU No. 25 Tahun 2004; UU No. 39 Tahun 2008 jo UU No. 61 Tahun 2024; UU No. 59 Tahun 2024; PP No. 40 Tahun 2006; PERPRES No. 169 Tahun 2024; PERPRES No. 12 Tahun 2025; PERPRES No. 80 Tahun 2025; PERMEN ESDM No. 12 Tahun 2025.\nPermen ini mengatur mengenai:\nRenstra KESDM 2025–2029 menempatkan sektor energi dan mineral sebagai instrumen\nstrategis pembangunan ekonomi nasional yang tidak hanya berfungsi sebagai penyedia input produksi, tetapi juga sebagai katalis transformasi struktural menuju ekonomi bernilai tambah tinggi dan rendah karbon. Dokumen ini menegaskan pentingnya keseimbangan antara tiga kepentingan utama, yaitu pertumbuhan ekonomi, kesejahteraan sosial, dan keberlanjutan lingkungan, di tengah tantangan global berupa fluktuasi harga komoditas, ketidakpastian geopolitik, serta tuntutan percepatan transisi energi. Dalam konteks tersebut, KESDM diarahkan berperan sebagai orkestrator transformasi energi nasional melalui penguatan tata kelola, inovasi kebijakan, serta kolaborasi lintas sektor.\nDalam kerangka kebijakan, Renstra KESDM 2025–2029 menekankan beberapa agenda\nprioritas, antara lain: (1) percepatan transisi energi melalui peningkatan bauran EBT,\npengembangan teknologi rendah karbon, serta penerapan efisiensi energi; (2) penguatan ketahanan pasokan energi dengan optimalisasi peran gas bumi sebagai energi transisi, pengendalian impor minyak, dan peningkatan cadangan operasional BBM; (3) penguatan hilirisasi mineral strategis guna mendorong industrialisasi dan memperkuat posisi Indonesia dalam rantai nilai global; serta (4) pengembangan industri energi nasional melalui peningkatan Tingkat Komponen Dalam Negeri (TKDN) dan Program Peningkatan Penggunaan Produk Dalam Negeri (P3DN).",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 31 Desember 2025.\nPermen ESDM Nomor 16 Tahun 2020\n474",
+ "citations": [
+  "UU-2004-25",
+  "PP-2006-40",
+  "PERPRES-2025-80",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2024-59",
+  "PERPRES-2024-169",
+  "PERPRES-2025-12"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414006/Permen%2020%20Tahun%202025_Renstra.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:20Z"
+}

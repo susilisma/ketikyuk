@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2020-38",
+ "source": "bpk",
+ "bpk_id": 201269,
+ "url": "https://peraturan.bpk.go.id/Details/201269/permentan-no-38-tahun-2020",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "38",
+ "number_raw": "38",
+ "year": 2020,
+ "title": "Peraturan Menteri Pertanian Nomor 38 Tahun 2020 tentang Penyelenggaraan Sertifikasi Perkebunan Kelapa Sawit Berkelanjutan Indonesia",
+ "about": "Penyelenggaraan Sertifikasi Perkebunan Kelapa Sawit Berkelanjutan Indonesia",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "Alias",
+ "date_enacted": "2020-11-16",
+ "date_promulgated": "2020-11-24",
+ "date_effective": "2020-11-24",
+ "gazette": "BN.2020/No.1377, peraturan.go.id : 38 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 342590,
+   "label": "Permentan No. 33 Tahun 2025",
+   "about": "Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Terhadap Usaha Perkebunan Kelapa Sawit"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160531,
+   "label": "Permentan No. 11/Permentan/OT.140/3/2015  Tahun 2015",
+   "about": "Sistem Sertifikasi Kelapa Sawit Berkelanjutan Indonesia (Indonesian Sustainable Palm Oil Certification System /ISPO)"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 24 November 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/195223/38%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:49Z"
+}

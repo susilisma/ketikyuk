@@ -1,0 +1,50 @@
+{
+ "id": "PERMENLH-2025-18",
+ "source": "bpk",
+ "bpk_id": 345660,
+ "url": "https://peraturan.bpk.go.id/Details/345660/permen-lhbplh-no-18-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 18 Tahun 2025 tentang Penyelenggaraan",
+ "about": "Penyelenggaraan",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "GEOSPASIAL, RUANG KEBUMIAN",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-09-29",
+ "date_promulgated": "2025-10-06",
+ "date_effective": "2025-10-06",
+ "gazette": "BN 2025 (754) : 15 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 235352,
+   "label": "Permen LHK No. 24 Tahun 2021",
+   "about": "Tata Cara Penyelenggaraan Informasi Geospasial Tematik \r\nLingkup Kementerian Lingkungan Hidup Dan Kehutanan"
+  },
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 235352,
+   "label": "Permen LHK No. 24 Tahun 2021",
+   "about": "Tata Cara Penyelenggaraan Informasi Geospasial Tematik \r\nLingkup Kementerian Lingkungan Hidup Dan Kehutanan"
+  }
+ ],
+ "abstract": "bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, huruf b, dan huruf c, perlu\nmenetapkan\nPeraturan\nMenteri\nLingkungan\nHidup/Badan Pengendalian Lingkungan Hidup tentang\nPenyelenggaraan\nInformasi\nLingkungan Hidup\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 45 Tahun 2021; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024 sebagaimana diubah dengan Permen LH / BPLH Nomor 9 Tahun 2025\nPeraturan ini mengatur mengenai Informasi Geospasial Tematik LH; Penyelenggara informasi Geospasial; Infrastruktur Informasi; Kegiatan Penyelenggaraan informasi",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 06 Oktober 2025.\nPeraturan yang dicabut adalah Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 24 Tahun 2021",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2021-45",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409006/permenklhbph-no-18-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:24Z"
+}

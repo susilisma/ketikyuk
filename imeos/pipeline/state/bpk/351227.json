@@ -1,0 +1,46 @@
+{
+ "id": "PERMENHUB-2026-4",
+ "source": "bpk",
+ "bpk_id": 351227,
+ "url": "https://peraturan.bpk.go.id/Details/351227/permenhub-no-4-tahun-2026",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 4 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perhubungan Nomor PM 8 Tahun 2012 tentang Penyelenggaraan dan Pengusahaan Angkutan Multimoda",
+ "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 8 Tahun 2012 tentang Penyelenggaraan dan Pengusahaan Angkutan Multimoda",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-06-10",
+ "date_promulgated": "2026-06-30",
+ "date_effective": "2026-06-30",
+ "gazette": "BN 2026 (431): 22 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 147004,
+   "label": "Permenhub No. 8 Tahun 2012",
+   "about": "Penyelenggaraan dan Pengusahaan Angkutan Multimoda"
+  }
+ ],
+ "abstract": "Peraturan Menteri Perhubungan Nomor PM 8 Tahun 2012 tentang Penyelenggaraan dan Pengusahaan Angkutan Multimoda memerlukan penyesuaian untuk dapat menampung perkembangan hukum, sehingga perlu diubah.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) UUD 1945; UU No. 23 Tahun 2007; UU No. 17 Tahun 2008; UU No. 39 Tahun 2008; UU No. 1 Tahun 2009; UU No. 22 Tahun 2009; PP No. 8 Tahun 2011; PP No. 28 Tahun 2025; Perpres No. 173 Tahun 2024; Permenhub No. 8 Tahun 2012; dan Permenhub No. 4 Tahun 2025.\nPermenhub ini mengubah beberapa ketentuan dalam Permenhub No. 8 Tahun 2012.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 30 Juni 2026.\nPermenhub ini mengubah Permenhub No. 8 Tahun 2012.\nLampiran file: 22 hlm.",
+ "citations": [
+  "UU-2007-23",
+  "UU-2008-17",
+  "UU-2008-39",
+  "UU-2009-1",
+  "UU-2009-22",
+  "PP-2011-8",
+  "PP-2025-28",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/415003/2026pmkemenhub004.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:57Z"
+}

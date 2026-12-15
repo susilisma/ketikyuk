@@ -1,0 +1,41 @@
+{
+ "id": "PERMENHUT-2024-1",
+ "source": "bpk",
+ "bpk_id": 320587,
+ "url": "https://peraturan.bpk.go.id/Details/320587/permenhut-no-1-tahun-2024",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2024,
+ "title": "Peraturan Menteri Kehutanan Nomor 1 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kehutanan",
+ "about": "Organisasi dan Tata Kerja Kementerian Kehutanan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-12-18",
+ "date_promulgated": "2024-12-24",
+ "date_effective": "2024-12-24",
+ "gazette": "BN Tahun 2024 Nomor 1002",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 354115,
+   "label": "Permenhut No. 9 Tahun 2026",
+   "about": "Perubahan Atas Peraturan Menteri Kehutanan Nomor 1 \r\nTahun 2024 Tentang Organisasi Dan Tata Kerja \r\nKementerian Kehutanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Kementerian Kehutanan, perlu melakukan penataan organisasi dan tata kerja Kementerian Kehutanan;\nb. bahwa penataan organisasi dan tata kerja Kementerian Kehutanan telah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di\nbidang aparatur negara;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 51 ayat (1) huruf b Peraturan Presiden Nomor 175 Tahun 2024 tentang Kementerian Kehutanan, perlu menetapkan Peraturan\nMenteri Kehutanan tentang Organisasi dan Tata Kerja Kementerian Kehutanan;\nPasal 17 ayat (3) UUD 1945; UU no 39 Tahun 2008; Perpres No 140 Tahun 2024; dan Perpres No 175 Tahun 2024.\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas dan fungsi, susunan organisasi, sekretariat jenderal, Direktorat Jenderal Planologi Kehutanan, Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem, Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan, Direktorat Jenderal Pengelolaan Hutan Lestari, Direktorat Jenderal Perhutanan Sosial, Direktorat Jenderal Penegakan Hukum Kehutanan, Inspektorat Jenderal, Badan Penyuluhan dan Pengembangan Sumber Daya Manusia, staf ahli, pusat data dan informasi, pusat kebijakan strategis, pusat pengembangan hutan berkelanjutan, pusat pengembangan mitigasi dan adaptasi bemcana hidrometeorologi kehutanan, pusat pengembangan sosial ekonomi masyarakat hutan, jabatan fungsional dan jabatan pelaksana, unit pelaksana teknis, tata kerja, pengelolaan sumber daya dan pendanaan, penataan organisasi, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 24 Desember 2024.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Lingkungan\nHidup dan Kehutanan Nomor 15 Tahun 2021 tentang\nOrganisasi dan Tata Kerja Kementerian Lingkungan Hidup\ndan Kehutanan sebagaimana telah diubah dengan\nPeraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor 5 Tahun 2024 tentang Perubahan atas Peraturan\nMenteri Lingkungan Hidup dan Kehutanan Nomor 15\nTahun 2021 tentang Organisasi dan Tata Kerja Kementerian\nLingkungan Hidup dan Kehutanan",
+ "citations": [
+  "PERPRES-2024-175",
+  "UU-2008-39",
+  "PERPRES-2024-140"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/382255/PERMENHUT_1_2024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:19Z"
+}

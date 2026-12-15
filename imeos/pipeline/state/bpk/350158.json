@@ -1,0 +1,43 @@
+{
+ "id": "PERMENESDM-2009-9",
+ "source": "bpk",
+ "bpk_id": 350158,
+ "url": "https://peraturan.bpk.go.id/Details/350158/permen-esdm-no-9-tahun-2009",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2009,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2009 tentang Pedoman Pelaksanaan izin Belajar, Ujian Kenaikan Pangkat Penyesuaian Ijazah dan Pencantuman Gelar Bagi Pegawai Negeri Sipil di Lingkungan Departemen Energi dan Sumber Daya Mineral",
+ "about": "Pedoman Pelaksanaan izin Belajar, Ujian Kenaikan Pangkat Penyesuaian Ijazah dan Pencantuman Gelar Bagi Pegawai Negeri Sipil di Lingkungan Departemen Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2009-05-18",
+ "date_promulgated": "2009-05-18",
+ "date_effective": "2009-05-18",
+ "gazette": "BN.2009 (112)/22 hlm; jdih.esdm.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350157,
+   "label": "Permen ESDM No. 2 Tahun 2026",
+   "about": "Pencabutan Peraturan Menteri Energi Dan Sumber Daya  \r\nMineral Nomor 09 Tahun 2009 tentang Pedoman Pelaksanaan \r\nIzin Belajar, Ujian Kenaikan Pangkat Penyesuaian Ijazah  \r\nDan Pencantuman Gelar Bagi Pegawai Negeri Sipil di Lingkungan\r\nDepartemen Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "bahwa dalam rangka peningkatan kualitas sumber daya manusia, perlu mendorong dan memberi kesempatan kepada para Pegawai Negeri Sipil di Lingkungan Departemen Energi dan Sumber Daya Mineral untuk meningkatkan pengetahuan dan kemampuannya dengan memberikan izin belajar untuk melakukan studi dengan biaya sendiri\ndasar hukum Peraturan ini adalah Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok\nKepegawaian; Peraturan Pemerintah Nomor 97 Tahun 2000 tentang Formasi\nPegawai Negeri Sipil; Peraturan Pemerintah Nomor 99 Tahun 2000 tentang Kenaikan\nPangkat Pegawai Negeri Sipil; Peraturan Pemerintah Nomor 9 Tahun 2003 tentang Wewenang\nPengangkatan, Pemindahan dan Pemberhentian Pegawai Negeri\nSipil; Keputusan Presiden Nornor 187lM Tahun 2004 tanggal 20 Oktober\n2004 sebagaimana telah beberapa kali diubah terakhir dengan\nKeputusan Presiden Nomor 77lP Tahun 2007 tanggal 28 Agustus\n2007; Keputusan Menteri Energi dan Sumber Daya Mineral Nomor 1161\nW70lMEMl2005 tanggal 4 April 2005 tentang Petunjuk\nPelaksanaan Pengelolaan Kepegawaian Terpadu Departemen\nEnergi dan Sumber Daya Mineral; Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 0030 Tahun 2005 tanggal 20 Juli 2005 tentang Organisasi dan Tata\nKerja Departemen Energi dan Sumber Daya Mineral.\nPeraturan ini mengatur tentang tata cara dan syarat izin belajar di Lingkungan Departemen Energi dan Sumber Daya\nMineral",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 18 Mei 2009.",
+ "citations": [
+  "UU-1974-8",
+  "PP-2000-97",
+  "PP-2000-99",
+  "PP-2003-9",
+  "PERATURANMENTERI-2005-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413865/Permen%20ESDM%2009%202009.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:12Z"
+}

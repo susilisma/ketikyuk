@@ -1,0 +1,45 @@
+{
+ "id": "PERMENATRBPN-2026-6",
+ "source": "bpk",
+ "bpk_id": 349128,
+ "url": "https://peraturan.bpk.go.id/Details/349128/permen-atrkepala-bpn-no-6-tahun-2026",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2026,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 6 Tahun 2026 tentang Perubahan atas",
+ "about": "Perubahan atas",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-05-12",
+ "date_promulgated": "2026-05-13",
+ "date_effective": "2026-05-13",
+ "gazette": "BN 2026 (307); 16 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 209795,
+   "label": "Permen Agraria/Kepala BPN No. 11 Tahun 2021",
+   "about": "Tata Cara Penyusunan, Peninjauan Kembali, Revisi, dan Penerbitan Persetujuan Substansi Rencana Tata Ruang Wilayah Provinsi, Kabupaten, Kota, dan Rencana Detail Tata Ruang"
+  }
+ ],
+ "abstract": "bahwa untuk percepatan ketersediaan rencana tata\nruang dan optimalisasi kontribusi perencana wilayah\ndan kota dalam penyusunan rencana tata ruang, perlu\ndilakukan perubahan terhadap Peraturan Menteri\nAgraria dan Tata Ruang/Kepala Badan Pertanahan\nNasional Nomor 11 Tahun 2021 tentang Tata Cara\nPenyusunan, Peninjauan Kembali, Revisi, dan\nPenerbitan Persetujuan Substansi Rencana Tata Ruang\nWilayah Provinsi, Kabupaten, Kota, dan Rencana Detail\nTata Ruang\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU Nomor 26 Tahun 2007 sebagaimana telah diubah terakhir dengan UU Nomor 6 Tahun 2023; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 21 Tahun 2021; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permen ATR/BPN Nomor 11 Tahun 2021; Permen ATR/BPN Nomor 6 Tahun 2025.\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Agraria dan\nTata Ruang/Kepala Badan Pertanahan Nasional Nomor 11\nTahun 2021 tentang Tata Cara Penyusunan, Peninjauan\nKembali, Revisi, dan Penerbitan Persetujuan Substansi\nRencana Tata Ruang Wilayah Provinsi, Kabupaten, Kota, dan Rencana Detail Tata Ruang",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 13 Mei 2026.",
+ "citations": [
+  "UU-2007-26",
+  "UU-2023-6",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2021-21",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/412807/permen-atrbpn-no-6-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:02Z"
+}

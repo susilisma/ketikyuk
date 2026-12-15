@@ -1,0 +1,43 @@
+{
+ "id": "PERMENKKP-2025-24",
+ "source": "bpk",
+ "bpk_id": 345963,
+ "url": "https://peraturan.bpk.go.id/Details/345963/permen-kkp-no-24-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "24",
+ "number_raw": "24",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 24 Tahun 2025 tentang Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke Dalam Wilayah Negara Republik Indonesia",
+ "about": "Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke Dalam Wilayah Negara Republik Indonesia",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-12-08",
+ "date_promulgated": "2025-12-08",
+ "date_effective": "2025-12-08",
+ "gazette": "BN.2025 (1022)/12 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 265220,
+   "label": "Permen KKP No. 5 Tahun 2023",
+   "about": "Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon Induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke dalam Wilayah Negara Republik Indonesia"
+  }
+ ],
+ "abstract": "a. bahwa untuk melaksanakan ketentuan Pasal 22 ayat (4) Peraturan Pemerintah Nomor 28 Tahun 2017 tentang Pembudidayaan Ikan, perlu mengatur persyaratan dan tata cara penerbitan rekomendasi teknis pemasukan calon induk, induk, dan/atau benih ikan ke dalam wilayah Negara Republik Indonesia;\nb. bahwa untuk mendukung kegiatan pembudidayaan mutiara di Indonesia yang menggunakan inti mutiara sebagai salah satu komponen utama, perlu dilakukan pengaturan mengenai pemasukan inti mutiara ke dalam wilayah Negara Republik Indonesia melalui penetapan persyaratan dan tata cara penerbitan rekomendasi teknis pemasukan;\nc. bahwa Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2023 tentang Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon Induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke dalam wilayah Negara Republik Indonesia sudah tidak sesuai dengan perkembangan dan kebutuhan hukum serta organisasi, sehingga perlu diganti;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon Induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke dalam Wilayah Negara Republik Indonesia;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 28 Tahun 2017, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, persyaratan penerbitan rekomendasi teknis pemasukan calon induk, induk benih ikan, dan/atau inti mutiara ke dalam wilayah negara republik indonesia, pelaporan, pembinaan dan pemantauan, pengawasan, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 08 Desember 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri ini mulai berlaku, Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2023 tentang Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon Induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke dalam Wilayah Negara Republik Indonesia",
+ "citations": [
+  "PP-2017-28",
+  "PERATURANMENTERI-2023-5",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409317/2025permenkp024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:53Z"
+}

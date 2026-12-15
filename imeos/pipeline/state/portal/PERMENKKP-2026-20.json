@@ -1,0 +1,40 @@
+{
+ "id": "PERMENKKP-2026-20",
+ "source": "portal",
+ "portal": "kkp",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permenkkp-no-20-tahun-2026",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "20",
+ "number_raw": "20",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 20 Tahun 2026 tentang Perubahan Ketiga Atas Peraturan Menteri Kelautan dan Perikanan Nomor 33 Tahun 2023 Tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 Tentang Pengelolaan Hasil Sedimentasi di Laut",
+ "about": "Perubahan Ketiga Atas Peraturan Menteri Kelautan dan Perikanan Nomor 33 Tahun 2023 Tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 Tentang Pengelolaan Hasil Sedimentasi di Laut",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-11-23",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENKKP-2023-33",
+   "label": "PERMENKKP 33/2023",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permenkkp-no-20-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:20:23"
+}

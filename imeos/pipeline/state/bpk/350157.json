@@ -1,0 +1,42 @@
+{
+ "id": "PERMENESDM-2026-2",
+ "source": "bpk",
+ "bpk_id": 350157,
+ "url": "https://peraturan.bpk.go.id/Details/350157/permen-esdm-no-2-tahun-2026",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2026,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2026 tentang Pencabutan Peraturan Menteri Energi Dan Sumber Daya",
+ "about": "Pencabutan Peraturan Menteri Energi Dan Sumber Daya",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-01-13",
+ "date_promulgated": "2026-01-22",
+ "date_effective": "2026-01-22",
+ "gazette": "BN.2026 (3)/45 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 350158,
+   "label": "Permen ESDM No. 9 Tahun 2009",
+   "about": "Pedoman Pelaksanaan izin Belajar, Ujian Kenaikan Pangkat Penyesuaian Ijazah dan Pencantuman Gelar Bagi Pegawai Negeri Sipil di Lingkungan Departemen Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "bahwa Peraturan Menteri Energi dan Sumber Daya\nMineral Nomor 09 Tahun 2009 tentang Pedoman\nPelaksanaan Izin Belajar, Ujian Kenaikan Pangkat\nPenyesuaian Ijazah dan Pencantuman Gelar bagi Pegawai\nNegeri Sipil di Lingkungan Departemen Energi dan\nSumber Daya Mineral sudah tidak sesuai lagi dengan\nperkembangan hukum dan kebutuhan organisasi,\nsehingga perlu dicabut\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara; Peraturan Presiden Nomor 169 Tahun 2024 tentang\nKementerian Energi dan Sumber Daya Mineral; Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2025 tentang Organisasi dan Tata Kerja\nKementerian Energi dan Sumber Daya Mineral\nPeraturan ini mencabut Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 09\nTahun 2009 tentang Pedoman Pelaksanaan Izin Belajar, Ujian\nKenaikan Pangkat Penyesuaian Ijazah dan Pencantuman Gelar\nbagi Pegawai Negeri Sipil di Lingkungan Departemen Energi dan\nSumber Daya Mineral",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 22 Januari 2026.\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor 09\nTahun 2009 tentang Pedoman Pelaksanaan Izin Belajar, Ujian\nKenaikan Pangkat Penyesuaian Ijazah dan Pencantuman Gelar\nbagi Pegawai Negeri Sipil di Lingkungan Departemen Energi dan\nSumber Daya Mineral\n3",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2025-12",
+  "PERATURANMENTERI-2009-9"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413864/Permen-esdm-no-2-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:10Z"
+}

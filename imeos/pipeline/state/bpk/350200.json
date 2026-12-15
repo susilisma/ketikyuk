@@ -1,0 +1,45 @@
+{
+ "id": "PERMENTAN-2025-35",
+ "source": "bpk",
+ "bpk_id": 350200,
+ "url": "https://peraturan.bpk.go.id/Details/350200/permentan-no-35-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "35",
+ "number_raw": "35",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 35 Tahun 2025 tentang Penyelenggaraan Pelatihan dan Sertifikasi Kompetensi Sumber Daya Manusia Pertanian",
+ "about": "Penyelenggaraan Pelatihan dan Sertifikasi Kompetensi Sumber Daya Manusia Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PENDIDIKAN DAN PELATIHAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-12-01",
+ "date_promulgated": "2025-12-04",
+ "date_effective": "2025-12-04",
+ "gazette": "BN.2025 (1017)/16 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160853,
+   "label": "Permentan No. 42/Permentan/SM.200/8/2016 Tahun 2016",
+   "about": "Pedoman Penyelenggaraan Sertifikasi Kompetensi Sumber Daya Manusia Sektor Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan kapabilitas penyelenggara pelatihan aparatur dan nonaparatur pertanian agar lebih produktif, efektif, dan efisien dalam menghasilkan sumber daya manusia pertanian yang berkualitas dan berkompeten, perlu melakukan penyempurnaan terhadap pengelolaan pelatihan, akreditasi pelatihan, dan sertifikasi kompetensi sumber daya manusia pertanian; b. bahwa ketentuan dalam Peraturan Menteri Pertanian Nomor 37/Permentan/SM.120/8/2018 tentang Pedoman Pelatihan Pertanian dan Peraturan Menteri Pertanian Nomor 42/Permentan/SM.200/8/2016 tentang Pedoman Penyelenggaraan Sertifikasi Kompetensi Sumber Daya Manusia Sektor Pertanian perlu menyesuaikan dengan perubahan lingkungan strategis dalam upaya meningkatkan kapasitas dan kompetensi aparatur dan nonaparatur pertanian serta menyelaraskan dengan ketentuan peraturan perundang-undangan, sehingga perlu diganti; c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Penyelenggaraan Pelatihan dan Sertifikasi Kompetensi Sumber Daya Manusia Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025.\nPeraturan ini mengatur mengenai ketentuan umum; tujuan, jenis, dan jenjang pelatihan; mekanisme penyelenggaraan pelatihan; akreditasi pelatihan; pengembangan dan pembinaan; sertifikasi kompetensi; pembiayaan; ketentuan peralihan; dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 04 Desember 2025.\nPada saat Peraturan Menteri ini mulai berlaku:\na. Peraturan Menteri Pertanian Nomor 42/Permentan/SM.200/8/2016 tentang Pedoman Penyelenggaraan Sertifikasi Kompetensi Sumber Daya Manusia Sektor Pertanian; dan\nb. Peraturan Menteri Pertanian Nomor 37/Permentan/SM.120/8/2018 tentang Pedoman Pelatihan Pertanian,\ndicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERATURANMENTERI-2018-37",
+  "PERATURANMENTERI-2016-42",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413911/Permentan%20Nomor%2035%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:45Z"
+}

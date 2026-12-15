@@ -1,0 +1,57 @@
+{
+ "id": "PERMENKKP-2022-13",
+ "source": "bpk",
+ "bpk_id": 220751,
+ "url": "https://peraturan.bpk.go.id/Details/220751/permen-kkp-no-13-tahun-2022",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2022,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 13 Tahun 2022 tentang Pelaksanaan Pemberian Tunjangan Kinerja di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Pelaksanaan Pemberian Tunjangan Kinerja di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2022-06-24",
+ "date_promulgated": "2022-07-04",
+ "date_effective": "2022-07-04",
+ "gazette": "BN. 2022 No. 644 / www.peraturan.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344695,
+   "label": "Permen KKP No. 10 Tahun 2025",
+   "about": "Pelaksanaan Pemberian Tunjangan Kinerja di Lingkungan Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159372,
+   "label": "Permen KKP No. 14/PERMEN-KP/2020 Tahun 2020",
+   "about": "Tata Cara Pembayaran Tunjangan Kinerja Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159369,
+   "label": "Permen KKP No. 10/PERMEN-KP/2020 Tahun 2020",
+   "about": "Pemberian Tunjangan Kinerja Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk penyesuaian perkembangan dan\nkebutuhan organisasi di lingkungan Kementerian\nKelautan dan Perikanan serta ketentuan sistem kinerja\npegawai, perlu mengganti Peraturan Menteri Kelautan\ndan Perikanan Nomor 10/PERMEN-KP/2020 tentang\nPemberian Tunjangan Kinerja di Lingkungan\nKementerian Kelautan dan Perikanan dan Peraturan\nMenteri Kelautan dan Perikanan Nomor 14/PERMENKP/2020 tentang Tata Cara Pembayaran Tunjangan\nKinerja di Lingkungan Kementerian Kelautan dan\nPerikanan;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Pelaksanaan\nPemberian Tunjangan Kinerja di Lingkungan\nKementerian Kelautan dan Perikanan;\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945;\n2. Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara (Lembaran Negara Republik\nIndonesia Tahun 2008 Nomor 166, Tambahan Lembaran\nNegara Republik Indonesia Nomor 4916);\n3. Peraturan Presiden Nomor 63 Tahun 2015 tentang\nKementerian Kelautan dan Perikanan (Lembaran Negara\nRepublik Indonesia Tahun 2015 Nomor 111)\nsebagaimana telah diubah dengan Peraturan Presiden\nNomor 2 Tahun 2017 tentang Perubahan atas Peraturan\nPresiden Nomor 63 Tahun 2015 tentang Kementerian\nKelautan dan Perikanan (Lembaran Negara Republik\nIndonesia Tahun 2017 Nomor 5);\n4. Peraturan Presiden Nomor 131 Tahun 2017 tentang\nTunjangan Kinerja Pegawai di Lingkungan Kementerian\nKelautan dan Perikanan (Lembaran Negara Republik\nIndonesia Tahun 2017 Nomor 275);\n5. Peraturan Menteri Kelautan dan Perikanan Nomor\n48/PERMEN-KP/2020 tentang Organisasi dan Tata Kerja\nKementerian Kelautan dan Perikanan (Berita Negara\nRepublik Indonesia Tahun 2020 Nomor 1114);\nmengatur tentang:\na. ketentuan umum\nb. Tunjangan Kinerja\nc. Penambahan tunjangan kinerja\nd. Pengurangan tunjangan kinerja\ne. Tata cara pembayaran tunjangan kinerja\nf.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 04 Juli 2022.\nMencabut:\n1. Peraturan Menteri Kelautan dan Perikanan Nomor\n10/PERMEN-KP/2020 tentang Pemberian Tunjangan\nKinerja di Lingkungan Kementerian Kelautan dan\nPerikanan (Berita Negara Republik Indonesia Tahun 2020\nNomor 452); dan\n2. Peraturan Menteri Kelautan dan Perikanan Nomor\n14/PERMEN-KP/2020 tentang Tata Cara Pembayaran\nTunjangan Kinerja di Lingkungan Kementerian Kelautan\ndan Perikanan (Berita Negara Republik Indonesia Tahun\n2020 Nomor 588),\n37 halaman dengan lampiran",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2015-63",
+  "PERPRES-2017-2",
+  "PERPRES-2017-131",
+  "PERATURANMENTERI-2020-48"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/215206/Permen%20KKP%20No.%2013%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:28Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2021-4",
+ "source": "bpk",
+ "bpk_id": 165801,
+ "url": "https://peraturan.bpk.go.id/Details/165801/permen-kkp-no-4-tahun-2021",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2021,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 4 Tahun 2021 tentang Tata Kelola Kapal Pengawas Perikanan",
+ "about": "Tata Kelola Kapal Pengawas Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2021-01-25",
+ "date_promulgated": "2021-01-28",
+ "date_effective": "2021-01-28",
+ "gazette": "BN 2021/ NO 58; http://jdih.kkp.go.id/ : 34 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 316154,
+   "label": "Permen KKP No. 8 Tahun 2025",
+   "about": "Tata Kelola Kapal Pengawas"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendukung pelaksanaan tugas operasional\nkapal pengawas perikanan yang efektif dan efisien sesuai\nketentuan peraturan perundang-undangan, perlu\nmengatur mengenai tata kelola kapal pengawas\nperikanan;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Tata Kelola\nKapal Pengawas Perikanan;\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945;\n2. Undang-Undang Nomor 31 Tahun 2004 tentang\nPerikanan (Lembaran Negara Republik Indonesia Tahun\n2004 Nomor 118, Tambahan Lembaran Negara Republik\nIndonesia Nomor 4433) sebagaimana telah diubah\ndengan Undang-Undang Nomor 45 Tahun 2009 tentang\nPerubahan atas Undang-Undang Nomor 31 Tahun 2004 - 2 -\ntentang Perikanan (Lembaran Negara Republik Indonesia\nTahun 2009 Nomor 154, Tambahan Lembaran Negara\nRepublik Indonesia Nomor 5073);\n3. Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara (Lembaran Negara Republik\nIndonesia Tahun 2008 Nomor 166, Tambahan Lembaran\nNegara Republik Indonesia Nomor 4916);\n4. Peraturan Presiden Nomor 63 Tahun 2015 tentang\nKementerian Kelautan dan Perikanan (Lembaran Negara\nRepublik Indonesia Tahun 2015 Nomor 111)\nsebagaimana telah diubah dengan Peraturan Presiden\nNomor 2 Tahun 2017 tentang Perubahan atas Peraturan\nPresiden Nomor 63 Tahun 2015 tentang Kementerian\nKelautan dan Perikanan (Lembaran Negara Republik\nIndonesia Tahun 2017 Nomor 5);\n5. Peraturan Menteri Kelautan dan Perikanan Nomor\n48/PERMEN-KP/2020 tentang Organisasi dan Tata Kerja\nKementerian Kelautan dan Perikanan (Berita Negara\nRepublik Indonesia Tahun 2020 Nomor 1114);\nMengatur mengenai Ketentuan Umum, Fungsi Kapal Pengawas, Pengadaan Kapal Pengawas, Penandaan dan Klasifikasi Kapal Pengawas, Penempatan dan Pengendalian Operasi Kapal Pengawas, Pengawakan Kapal Pengawas, Logistik Kapal Pengawas, dan Pemeliharaan dan Perawatan Kapal Pengwas",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 28 Januari 2021.\n34 halaman",
+ "citations": [
+  "UU-2004-31",
+  "UU-2009-45",
+  "UU-2008-39",
+  "PERPRES-2015-63",
+  "PERPRES-2017-2",
+  "PERATURANMENTERI-2020-48"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/158704/Permen%20KP%204%20Tahun-2021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:34Z"
+}

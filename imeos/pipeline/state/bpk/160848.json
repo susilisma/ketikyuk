@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2016-36",
+ "source": "bpk",
+ "bpk_id": 160848,
+ "url": "https://peraturan.bpk.go.id/Details/160848/permentan-no-36permentanlb07082016-tahun-2016",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "36",
+ "number_raw": "36/Permentan/LB.070/8/2016",
+ "year": 2016,
+ "title": "Peraturan Menteri Pertanian Nomor 36/Permentan/LB.070/8/2016 Tahun 2016 tentang Pengkajian Keamanan Pakan Produk Rekayasa Genetik",
+ "about": "Pengkajian Keamanan Pakan Produk Rekayasa Genetik",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2016-08-04",
+ "date_promulgated": "2016-08-10",
+ "date_effective": "2016-08-10",
+ "gazette": "BN. 2016 Nomor 1188, jdih.pertanian.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 350796,
+   "label": "Permentan No. 13 Tahun 2026",
+   "about": "Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 36/Permentan/LB.070/8/2016 tentang Pengkajian Keamanan Pakan Produk Rekayasa Genetik"
+  },
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 267166,
+   "label": "Permentan No. 34 Tahun 2023",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 36/Permentan/LB.070/8/2016 tentang Pengkajian Keamanan Pakan Produk Rekayasa Genetik"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 10 Agustus 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/153465/Permentan%20Nomor%2036%20Tahun%202016.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:04:59Z"
+}

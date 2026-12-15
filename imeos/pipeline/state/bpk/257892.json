@@ -1,0 +1,53 @@
+{
+ "id": "PERMENTAN-2023-19",
+ "source": "bpk",
+ "bpk_id": 257892,
+ "url": "https://peraturan.bpk.go.id/Details/257892/permentan-no-19-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 19 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 3 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, Serta Sarana dan Prasarana Perkebunan Kelapa Sawit",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 3 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, Serta Sarana dan Prasarana Perkebunan Kelapa Sawit",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-02-06",
+ "date_promulgated": "2023-02-15",
+ "date_effective": "2023-02-15",
+ "gazette": "BN 2023 (142): 6 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 313807,
+   "label": "Permentan No. 5 Tahun 2025",
+   "about": "Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan Serta Sarana dan Prasaranan Perkebunan Kelapa Sawit"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 224716,
+   "label": "Permentan No. 3 Tahun 2022",
+   "about": "Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, serta Sarana dan Prasarana Perkebunan Kelapa Sawit"
+  }
+ ],
+ "abstract": "Untuk meningkatkan efektivitas pengusulan peremajaan kelapa sawit, Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, serta Sarana dan Prasarana Perkebunan Kelapa Sawit perlu diubah.\nDasar Hukum Permentan ini adalah Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 19 Tahun 2013; UU No. 23 Tahun 2014; UU No. 39 Tahun 2014; PP No. 24 Tahun 2015; Perpres No. 61 Tahun 2015. Perpres No. 117 Tahun 2022; peraturan Kementan No. 03 Tahun 2022; dan Peraturan Kementan No. 19 Tahun 2022.\nBeberapa ketentuan dalam Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, Serta Sarana dan Prasarana Perkebunan Kelapa Sawit (Berita Negara Republik Indonesia Tahun 2022 Nomor 185) diubah. Hasil verifikasi yang dilakukan oleh surveyor sebelum Peraturan Menteri ini berlaku, dinyatakan tetap berlaku dan diproses berdasarkan peraturan menteri ini.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 15 Februari 2023.\nPermentan ini mengubah Peraturan Menteri Pertanian Nomor 03 Tahun 2022\nLampiran File; 6 Halaman",
+ "citations": [
+  "PERATURANMENTERI-2022-3",
+  "UU-2008-39",
+  "UU-2013-19",
+  "UU-2014-23",
+  "UU-2014-39",
+  "PP-2015-24",
+  "PERPRES-2015-61",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314733/Permentan_Nomor_19_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:40Z"
+}

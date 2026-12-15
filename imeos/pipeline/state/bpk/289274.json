@@ -1,0 +1,50 @@
+{
+ "id": "PERMENKKP-2024-11",
+ "source": "bpk",
+ "bpk_id": 289274,
+ "url": "https://peraturan.bpk.go.id/Details/289274/permen-kkp-no-11-tahun-2024",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "11",
+ "number_raw": "11",
+ "year": 2024,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 11 Tahun 2024 tentang Perubahan Atas Peraturan Menteri Kelautan Dan Perikanan Nomor 27 Tahun 2023 Tentang Jabatan Dan Kelas Jabatan Pegawai Di Lingkungan Kementerian Kelautan Dan Perikanan",
+ "about": "Perubahan Atas Peraturan Menteri Kelautan Dan Perikanan Nomor 27 Tahun 2023 Tentang Jabatan Dan Kelas Jabatan Pegawai Di Lingkungan Kementerian Kelautan Dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-05-16",
+ "date_promulgated": "2024-05-20",
+ "date_effective": "2024-05-20",
+ "gazette": "BN.2024 (270)/22 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344515,
+   "label": "Permen KKP No. 3 Tahun 2026",
+   "about": "Jabatan dan Kelas Jabatan Pegawai di Lingkungan Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 265242,
+   "label": "Permen KKP No. 27 Tahun 2023",
+   "about": "Jabatan dan Kelas Jabatan Pegawai di Lingkungan Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk penyesuaian perubahan kelas jabatan\npada beberapa jabatan fungsional bidang kelautan dan\nperikanan, perlu mengubah Peraturan Menteri\nKelautan dan Perikanan Nomor 27 Tahun 2023 tentang\nJabatan dan Kelas Jabatan Pegawai di Lingkungan\nKementerian Kelautan dan Perikanan;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Perubahan\natas Peraturan Menteri Kelautan dan Perikanan Nomor\n27 Tahun 2023 tentang Jabatan dan Kelas Jabatan\nPegawai di Lingkungan Kementerian Kelautan dan\nPerikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 20 Tahun 2023, Peraturan Presiden Nomor 38 Tahun 2023, Peraturan Menteri Kelautan dan Perikanan Nomor 27 Tahun 2023 dan Peraturan Menteri Kelautan dan Perikanan Nomor 5\nTahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Kelautan dan Perikanan Nomor 27 Tahun 2023 tentang Jabatan dan Kelas Jabatan Pengawai di Lingkungan Kementerian Kelautan dan Perikanan yaitu tentang Tunjangan Kinerja untuk jabatan dan kelas jabatan",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 20 Mei 2024.\nPeraturan Menteri Kelautan dan Perikanan Nomor 27 Tahun 2023 tentang Jabatan dan Kelas Jabatan Pengawai di Lingkungan Kementerian Kelautan dan Perikanan diubah sebagian",
+ "citations": [
+  "PERATURANMENTERI-2023-27",
+  "UU-2008-39",
+  "UU-2023-20",
+  "PERPRES-2023-38",
+  "PERATURANMENTERI-2024-5"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/348538/-2024permenkp011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:18Z"
+}

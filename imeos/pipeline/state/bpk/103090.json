@@ -1,0 +1,37 @@
+{
+ "id": "PERMENHUB-2017-75",
+ "source": "bpk",
+ "bpk_id": 103090,
+ "url": "https://peraturan.bpk.go.id/Details/103090/permenhub-no-75-tahun-2017",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "75",
+ "number_raw": "75",
+ "year": 2017,
+ "title": "Peraturan Menteri Perhubungan Nomor 75 Tahun 2017 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 65 ( Civil Aviation Safety Regulations Part 65) Sertifikasi Ahli Perawatan Pesawat Udara (Licensing Of Aircraft Maintenance Engineer) Edisi 1 Amandemen 0 (Edition 1 Amendment 0)",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 65 ( Civil Aviation Safety Regulations Part 65) Sertifikasi Ahli Perawatan Pesawat Udara (Licensing Of Aircraft Maintenance Engineer) Edisi 1 Amandemen 0 (Edition 1 Amendment 0)",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2017-08-21",
+ "date_promulgated": "2017-09-04",
+ "date_effective": "2017-09-04",
+ "gazette": "BN.2017/No.1211, jdih.dephub.go.id : 5 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361232,
+   "label": "Permenhub No. 9 Tahun 2026",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 65 tentang Lisensi Ahli Perawatan Pesawat Udara dan Sertifikat Personel Pengesahan Perawatan Pesawat Udara"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 04 September 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/93762/PM_75_TAHUN_2017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:13Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "PERMENHUT-2026-5",
+ "source": "bpk",
+ "bpk_id": 350456,
+ "url": "https://peraturan.bpk.go.id/Details/350456/permenhut-no-5-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 5 Tahun 2026 tentang Tata Cara Pemberian Tunjangan Kinerja Bagi Pegawai di Lingkungan Kementerian Kehutanan",
+ "about": "Tata Cara Pemberian Tunjangan Kinerja Bagi Pegawai di Lingkungan Kementerian Kehutanan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK LAINNYA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-03-31",
+ "date_promulgated": "2026-04-09",
+ "date_effective": "2026-04-09",
+ "gazette": "BN.2026 (234)/20 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 286574,
+   "label": "Permen LHK No. 6 Tahun 2024",
+   "about": "Tata Cara Pemberian Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 12 Peraturan\nPresiden Nomor 34 Tahun 2025 tentang Tunjangan Kinerja\nPegawai di Lingkungan Kementerian Kehutanan, perlu\nmenetapkan Peraturan Menteri Kehutanan tentang Tata Cara\nPemberian Tunjangan Kinerja bagi Pegawai di Lingkungan\nKementerian Kehutanan\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara; Peraturan Presiden Nomor 175 Tahun 2024 tentang\nKementerian Kehutanan; Peraturan Presiden Nomor 34 Tahun 2025 tentang\nTunjangan Kinerja Pegawai di Lingkungan Kementerian\nKehutanan; Peraturan Menteri Kehutanan Nomor 1 Tahun 2024\ntentang Organisasi dan Tata Kerja Kementerian\nKehutanan,\nPeraturan Ini Mengatur Tentang Ketentuan Umum, Pelaksanaan Pemberian Tunjangan Kinerja, Pencatatan, Pembayaran, dan Penyesuaian Tunjangan Kinerja, dan Ketentuan Penutup",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 09 April 2026.\nMencabut: 1. Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor P.58/Menlhk-Setjen/2015 tentang Pedoman\nKehadiran Pegawai Negeri Sipil di Lingkungan\nKementerian Lingkungan Hidup dan Kehutanan; 2. Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor 6 Tahun 2024 tentang Tata Cara Pemberian\nTunjangan Kinerja bagi Pegawai di Lingkungan\nKementerian Lingkungan Hidup dan Kehutanan\n20 Hlm",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-175",
+  "PERPRES-2025-34",
+  "PERATURANMENTERI-2024-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414195/Permenhut%20No%205%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:09Z"
+}

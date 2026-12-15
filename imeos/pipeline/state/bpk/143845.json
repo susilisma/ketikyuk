@@ -1,0 +1,37 @@
+{
+ "id": "PERMENESDM-2011-13",
+ "source": "bpk",
+ "bpk_id": 143845,
+ "url": "https://peraturan.bpk.go.id/Details/143845/permen-esdm-no-13-tahun-2011",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2011,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 13 Tahun 2011 tentang Kode Etik Pegawai Negeri Sipil Kementerian Energi Dan Sumber Daya Mineral",
+ "about": "Kode Etik Pegawai Negeri Sipil Kementerian Energi Dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - KODE ETIK",
+ "field": "Alias",
+ "date_enacted": "2011-08-11",
+ "date_promulgated": "2011-08-11",
+ "date_effective": "2011-08-11",
+ "gazette": "BN 2011/ NO 488; PERATURAN.GO.ID : 8 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350286,
+   "label": "Permen ESDM No. 9 Tahun 2026",
+   "about": "Kode Etik dan Kode Perilaku Pegawai Kementerian Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 11 Agustus 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/135381/Permen%20ESDM%20Nomor%2013%20Tahun%202011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:57Z"
+}

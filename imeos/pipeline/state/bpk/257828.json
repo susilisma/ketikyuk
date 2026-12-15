@@ -1,0 +1,46 @@
+{
+ "id": "PERMENTAN-2023-10",
+ "source": "bpk",
+ "bpk_id": 257828,
+ "url": "https://peraturan.bpk.go.id/Details/257828/permentan-no-10-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 10 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Tanaman Pangan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Tanaman Pangan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-01-17",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (116): 10 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317532,
+   "label": "Permentan No. 7 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Tanaman Pangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175739,
+   "label": "Permentan No. 41 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Besar Peramalan Organisme Pengganggu Tumbuhan, Balai Besar Pengembangan Pengujian Mutu Benih Tanaman Pangan Dan Hortikultura, Dan Balai Pengujian Mutu Produk Tanaman"
+  }
+ ],
+ "abstract": "Untuk mendukung peningkatan efektivitas pelaksanaan tugas dan fungsi unit pelaksana teknis serta penyesuaian tugas dan fungsi dari Kementerian Pertanian, perlu dilakukan penyesuaian tugas dan fungsi serta organisasi dan tata kerja unit pelaksana teknis di Kementerian Pertanian.\nDasar Hukum Peraturan Kementan ini adalah; Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; Perpes No. 117 Tahun 2022; Dan Peraturan Kementan No. 19 Tahun 2022.\nPermentan ini mengatur tentang organisasi dan tata kerja unit pelaksana teknis lingkup Dirjen Tanaman Pangan dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. UPT lingkup Direktorat Jenderal Tanaman Pangan terdiri atas: a. Balai Besar Peramalan OPT; b. Balai Besar PPMBTPH; dan c. Balai Pengujian Mutu Produk Tanaman. Balai Besar Peramalan OPT mempunyai tugas melaksanakan pengamatan, peramalan, dan pengendalian organisme pengganggu tumbuhan, serta rujukan perlindungan tanaman pangan dan hortikultura. Balai Besar PPMBTPH mempunyai tugas melaksanakan pengujian mutu benih, penyusunan dan penguatan metode pengujian mutu benih, serta penerapan sistem manajemen mutu benih tanaman pangan dan hortikultura. Balai PMPT mempunyai tugas melaksanakan pengujian mutu produk tanaman pangan, hortikultura, dan perkebunan, serta pupuk dan pestisida.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 30 Januari 2023.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pertanian Nomor 41 Tahun 2020 tentang Organisasi dan Tata Kerja Balai Besar Peramalan Organisme Pengganggu Tumbuhan, Balai Besar Pengembangan Pengujian Mutu Benih Tanaman Pangan dan Hortikultura, dan Balai Pengujian Mutu Produk Tanaman (Berita Negara Republik Indonesia Tahun 2020 Nomor 1755), dicabut dan dinyatakan tidak berlaku.\nLampiran File; 13 Halaman",
+ "citations": [
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314667/Permentan_Nomor_10_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:35Z"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "PERMENESDM-2017-10",
+ "source": "bpk",
+ "bpk_id": 142572,
+ "url": "https://peraturan.bpk.go.id/Details/142572/permen-esdm-no-10-tahun-2017",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2017,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10 Tahun 2017 tentang Pokok-Pokok Dalam Perjanjian Jual Beli Tenaga Listrik",
+ "about": "Pokok-Pokok Dalam Perjanjian Jual Beli Tenaga Listrik",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2017-01-19",
+ "date_promulgated": "2017-01-23",
+ "date_effective": "2017-01-23",
+ "gazette": "BN 2017/ NO 151; PERATURAN.GO.ID : 24 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317619,
+   "label": "Permen ESDM No. 5 Tahun 2025",
+   "about": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan"
+  },
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 143141,
+   "label": "Permen ESDM No. 48 Tahun 2017",
+   "about": "Pengawasan Pengusahaan Di Sektor Energi Dan Sumber Daya Mineral"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 142571,
+   "label": "Permen ESDM No. 10 Tahun 2018",
+   "about": "Perubahan Kedua Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 10 Tahun 2017 Tentang Pokok-Pokok Dalam Perjanjian Jual Beli Tenaga Listrik"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 143142,
+   "label": "Permen ESDM No. 49 Tahun 2017",
+   "about": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 10 Tahun 2017 Tentang Pokok-Pokok Dalam Perjanjian Jual Beli Tenaga Listrik"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 23 Januari 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/133995/Permen%20ESDM%20Nomor%2010%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:51Z"
+}

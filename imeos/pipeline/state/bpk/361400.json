@@ -1,0 +1,82 @@
+{
+ "id": "PERMENKUM-2026-18",
+ "source": "bpk",
+ "bpk_id": 361400,
+ "url": "https://peraturan.bpk.go.id/Details/361400/permenkum-no-18-tahun-2026-layanan-di-bidang-jaminan-fidusia-wasiat-dan-legalisa",
+ "form": "PERMENKUM",
+ "form_long": "Peraturan Menteri Hukum",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2026,
+ "title": "Peraturan Menteri Hukum Nomor 18 Tahun 2026 tentang Layanan di Bidang Jaminan Fidusia, Wasiat, dan Legalisasi Dokumen Publik",
+ "about": "Layanan di Bidang Jaminan Fidusia, Wasiat, dan Legalisasi Dokumen Publik",
+ "issuer": "Kementerian Hukum",
+ "subject": "PERIZINAN, PELAYANAN PUBLIK",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-15",
+ "date_promulgated": "2026-10-15",
+ "date_effective": "2026-10-15",
+ "gazette": "BN 2026 (693): 39 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 317305,
+   "label": "Permenkum No. 8 Tahun 2025",
+   "about": "Layanan Legalisasi Dokumen Publik pada Kementerian Hukum"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 326183,
+   "label": "Permenkum No. 16 Tahun 2025",
+   "about": "Pelaporan Wasiat dan Permohonan Penerbitan Surat Keterangan Wasiat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 174164,
+   "label": "Permenkumham No. 25 Tahun 2021",
+   "about": "Tata Cara Pendaftaran, Perubahan, dan Penghapusan Jaminan Fidusia"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 174102,
+   "label": "Permenkumham No. 17 Tahun 2020",
+   "about": "Tata Cara Permohonan Data Jaminan Fidusia"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133364,
+   "label": "Permenkumham No. 9 Tahun 2013",
+   "about": "Pemberlakuan Pendaftaran Jaminan Fidusia Secara Elektronik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133363,
+   "label": "Permenkumham No. 8 Tahun 2013",
+   "about": "Pendelegasian Penandatanganan Sertifikat Jaminan Fidusia Secara Elektronik"
+  }
+ ],
+ "abstract": "Penyelenggaraan layanan di bidang jaminan fidusia, wasiat, dan legalisasi dokumen publik masih diatur dalam beberapa Peraturan Menteri Hukum, oleh karena itu diperlukan penataan melalui pengintegrasian dan penyelarasan ketentuan agar tercipta pengaturan yang terpadu, sistematis, dan tidak tumpang tindih, sehingga perlu diganti karena sudah tidak sesuai dengan perkembangan hukum dan kebutuhan masyarakat.\nDasar hukum Permenkum ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Staatsblad (Stbl.) Tahun 1909 Nomor 291; UU No. 42 Tahun 1999; UU No. 30 Tahun 2004 sebagaimana telah diubah dengan UU No. 2 Tahun 2014; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; PP No. 21 Tahun 2015; Perpres No. 2 Tahun 2021; dan Perpres No. 155 Tahun 2024.\nPermenkum ini mengatur mengenai Layanan di Bidang Jaminan Fidusia, Wasiat, dan Legalisasi Dokumen Publik. Jaminan Fidusia adalah hak jaminan atas benda bergerak baik yang berwujud maupun yang tidak berwujud dan benda tidak bergerak khususnya bangunan yang tidak dapat dibebani hak tanggungan sebagaimana dimaksud dalam Undang-Undang Nomor 4 Tahun 1996 tentang Hak Tanggungan atas Tanah Beserta Benda-Benda yang Berkaitan dengan Tanah, yang tetap berada dalam penguasaan pemberi fidusia, sebagai agunan bagi pelunasan utang tertentu, yang memberikan kedudukan yang diutamakan kepada penerima fidusia terhadap kreditor lainnya. Wasiat adalah akta berisi pernyataan seseorang tentang apa yang dikehendakinya terjadi setelah meninggal, yang dapat dicabut kembali olehnya. Legalisasi Dokumen Publik adalah tindakan untuk mengesahkan kesesuaian tanda tangan Pejabat dan cap atau segel resmi dalam dokumen publik yang dimohonkan berdasarkan verifikasi. Menteri yang menyelenggarakan urusan pemerintahan di bidang hukum melalui Direktur Jenderal Administrasi Hukum Umum menyelenggarakan layanan Jaminan Fidusia.",
+ "note": "Peraturan Menteri Hukum ini mulai berlaku pada tanggal 15 Oktober 2026.\nPermenkum ini mencabut Permenkumham No. 8 Tahun 2013; Permenkumham No. 9 Tahun 2013; Permenkumham No. 17 Tahun 2020; Permenkumham No. 25 Tahun 2021; Permenkum No. 8 Tahun 2025; dan Permenkum No. 16 Tahun 2025.\nLampiran file: 58 hlm (batang tubuh hlm 1 sd 39; lampiran hlm 40 sd 58)",
+ "citations": [
+  "UU-1999-42",
+  "UU-2004-30",
+  "UU-2014-2",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2015-21",
+  "PERPRES-2021-2",
+  "PERPRES-2024-155",
+  "UU-1996-4"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427288/Permenkum%20Nomor%2018%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:01Z"
+}

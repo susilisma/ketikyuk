@@ -1,0 +1,43 @@
+{
+ "id": "PERMENTAN-2026-12",
+ "source": "bpk",
+ "bpk_id": 350193,
+ "url": "https://peraturan.bpk.go.id/Details/350193/permentan-no-12-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 12 Tahun 2026 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-05-18",
+ "date_promulgated": "2026-05-20",
+ "date_effective": "2026-05-20",
+ "gazette": "BN.2026 (323)/60 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 320998,
+   "label": "Permentan No. 10 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi unit pelaksana teknis lingkup Badan Perakitan dan Modernisasi Pertanian, perlu melakukan penataan organisasi dan tata kerja unit pelaksana teknis lingkup Badan Perakitan dan Modernisasi Pertanian; b. bahwa berdasarkan ketentuan Pasal 41 dan Pasal 42 Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, untuk melaksanakan tugas teknis operasional dan/atau tugas teknis penunjang di lingkungan Kementerian Pertanian, Menteri Pertanian berwenang membentuk dan menetapkan unit pelaksana teknis; c. bahwa penataan organisasi dan tata kerja unit pelaksana teknis lingkup Badan Perakitan dan Modernisasi Pertanian telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi; d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Pertanian tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025.\nPeraturan ini mengatur mengenai ketentuan umum; unit pelaksana teknis; kedudukan, tugas, fungsi, dan susunan organisasi; jabatan fungsional dan jabatan pelaksana; tata kerja; jabatan; jumlah, nama, lokasi, dan wilayah kerja; penataan organisasi; ketentuan peralihan; dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 20 Mei 2026.\nPada saat Peraturan Menteri ini mulai berlaku:\na. Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian;\nb. Peraturan Menteri Pertanian Nomor 37 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian; dan\nc. Peraturan Menteri Pertanian Nomor 39 Tahun 2025 tentang Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian,\ndicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERPRES-2024-192",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413903/Permentan%20Nomor%2012%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:00Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2020-28",
+ "source": "bpk",
+ "bpk_id": 201267,
+ "url": "https://peraturan.bpk.go.id/Details/201267/permentan-no-28-tahun-2020",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "28",
+ "number_raw": "28",
+ "year": 2020,
+ "title": "Peraturan Menteri Pertanian Nomor 28 Tahun 2020 tentang Komponen Harga Pokok Penjualan Pupuk Bersubsidi untuk Sektor Pertanian",
+ "about": "Komponen Harga Pokok Penjualan Pupuk Bersubsidi untuk Sektor Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN - SUBSIDI, PSO",
+ "field": "Alias",
+ "date_enacted": "2020-09-29",
+ "date_promulgated": "2020-10-06",
+ "date_effective": "2020-10-06",
+ "gazette": "BN.2020/No.1154, peraturan.go.id : 6 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350178,
+   "label": "Permentan No. 6 Tahun 2026",
+   "about": "Tata Cara Perhitungan Nilai Komersial Dan Komponen Bahan\r\nBaku Pupuk Bersubsidi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160140,
+   "label": "Permentan No. 01/Permentan/SR.130/1/2012 Tahun 2012",
+   "about": "Komponen Harga Pokok Penjualan Pupuk Bersubsidi Untuk Sektor Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 06 Oktober 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/195221/28%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:09Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "PERMENHUB-2025-10",
+ "source": "bpk",
+ "bpk_id": 351037,
+ "url": "https://peraturan.bpk.go.id/Details/351037/permenhub-no-10-tahun-2025",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2025,
+ "title": "Peraturan Menteri Perhubungan Nomor 10 Tahun 2025 tentang Pencabutan Peraturan Menteri Perhubungan Nomor PM 74 Tahun 2019 tentang Petunjuk Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia",
+ "about": "Pencabutan Peraturan Menteri Perhubungan Nomor PM 74 Tahun 2019 tentang Petunjuk Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PENGADAAN BARANG / JASA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-10-07",
+ "date_promulgated": "2025-10-17",
+ "date_effective": "2025-10-17",
+ "gazette": "BN 2025 (840): 3 hlm.; jdih.kemenhub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 149270,
+   "label": "Permenhub No. 74 Tahun 2019",
+   "about": "Petunjuk Pelaksanaan Pengadaan Barang/Jasa Melalui Penyedia"
+  }
+ ],
+ "abstract": "Dengan telah dihapusnya Pasal 86 Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, perlu mencabut Peraturan Menteri Perhubungan Nomor PM 74 Tahun 2019 tentang Petunjuk Pelaksanaan Pengadaan Barang/Jasa Melalui Penyedia.\nDasar Hukum Peraturan Menteri Perhubungan ini adalah Pasal 17 ayat (3) UUD Tahun 1945; UU No. 39 Tahun 2008; Perpres No. 16 Tahun 2018; Perpres No. 173 Tahun 2024; dan Permenhub No. 4 Tahun 2025.\nPermenhub ini mengatur mengenai Pencabutan Peraturan Menteri Perhubungan Nomor PM 74 Tahun 2019 tentang Petunjuk Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 17 Oktober 2025.\nPermenhub ini mencabut Permenhub Nomor 74 Tahun 2019.\nLampiran file: 3 hlm.",
+ "citations": [
+  "PERPRES-2018-16",
+  "PERPRES-2025-46",
+  "UU-2008-39",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414794/2025pmkemenhub010.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:28Z"
+}

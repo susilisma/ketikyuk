@@ -1,0 +1,45 @@
+{
+ "id": "PERMENTAN-2025-23",
+ "source": "bpk",
+ "bpk_id": 341408,
+ "url": "https://peraturan.bpk.go.id/Details/341408/permentan-no-23-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "23",
+ "number_raw": "23",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 23 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-10-08",
+ "date_promulgated": "2025-10-15",
+ "date_effective": "2025-10-15",
+ "gazette": "BN.2025 (822)/11 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 323268,
+   "label": "Permentan No. 19 Tahun 2025",
+   "about": "Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam Suatu Negara Asal Pemasukan"
+  }
+ ],
+ "abstract": "a. bahwa kebijakan pemasukan produk hewan dalam hal tertentu yang berasal dari negara atau zona, telah diatur dalam Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan; b. bahwa berdasarkan pertimbangan teknis kesehatan hewan dan kesehatan masyarakat veteriner untuk fasilitasi perdagangan internasional yang aman (safe\ninternational trade) sesuai dengan standar WOAH, perlu meninjau jenis produk hewan yang berasal dari zona bebas penyakit mulut dan kuku tanpa vaksinasi; c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 4 Tahun 2016 tentang Pemasukan Ternak dan/atau Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan sebagaimana telah beberapa kali diubah terakhir dengan PP Nomor 5 Tahun 2025; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan.\nPeraturan ini mengatur tentang Perubahan atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 15 Oktober 2025.\nPeraturan Menteri Pertanian Nomor 19 Tahun 2025 tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona dalam suatu Negara Asal Pemasukan diubah sebagian.",
+ "citations": [
+  "PERATURANMENTERI-2025-19",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2016-4",
+  "PP-2025-5",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/404523/Permentan%20Nomor%2023%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:04Z"
+}

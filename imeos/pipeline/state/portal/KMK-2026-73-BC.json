@@ -1,0 +1,33 @@
+{
+ "id": "KMK-2026-73-BC",
+ "source": "portal",
+ "portal": "kemenkeu",
+ "portal_name": "JDIH Kemenkeu",
+ "url": "https://jdih.kemenkeu.go.id/dok/73mkbc2026",
+ "form": "KMK",
+ "form_long": "Keputusan Menteri Keuangan",
+ "number": "73-BC",
+ "number_raw": "73/MK/BC/2026",
+ "year": 2026,
+ "title": "Keputusan Menteri Keuangan Nomor 73/MK/BC/2026 tentang Penetapan Jenis Satuan Barang yang Digunakan dalam Pemberitahuan Pabean Impor",
+ "about": "Penetapan Jenis Satuan Barang yang Digunakan dalam Pemberitahuan Pabean Impor",
+ "issuer": "Direktorat Jenderal Bea dan Cukai",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-10-08",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-10-08",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/390f0a10-b696-4c1d-9665-9ef8f7d42a34/73_MK_BC_2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:18:06"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2013-27",
+ "source": "bpk",
+ "bpk_id": 158270,
+ "url": "https://peraturan.bpk.go.id/Details/158270/permen-kkp-no-27permen-kp2013-tahun-2013",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "27",
+ "number_raw": "27/PERMEN-KP/2013",
+ "year": 2013,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 27/PERMEN-KP/2013 Tahun 2013 tentang Pemanfaatan Sarana dan Prasarana Penyuluhan Perikanan",
+ "about": "Pemanfaatan Sarana dan Prasarana Penyuluhan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2013-10-24",
+ "date_promulgated": "2013-10-25",
+ "date_effective": "2013-10-25",
+ "gazette": "BN.2013 No. 1254, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345156,
+   "label": "Permen KKP No. 20 Tahun 2025",
+   "about": "Penyelenggaraan Penyuluhan Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 25 Oktober 2013.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/150748/Permen%20KKP%20Nomor%2027%20Tahun%202013.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:03Z"
+}

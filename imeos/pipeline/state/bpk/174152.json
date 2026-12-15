@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2020-34",
+ "source": "bpk",
+ "bpk_id": 174152,
+ "url": "https://peraturan.bpk.go.id/Details/174152/permenkumham-no-34-tahun-2020",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "34",
+ "number_raw": "34",
+ "year": 2020,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 34 Tahun 2020 tentang Tata Cara Penerbitan Berita Negara Republik Indonesia terhadap Putusan Mahkamah Konstitusi",
+ "about": "Tata Cara Penerbitan Berita Negara Republik Indonesia terhadap Putusan Mahkamah Konstitusi",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA",
+ "field": "Alias",
+ "date_enacted": "2020-12-23",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN.2020/No.1764, peraturan.go.id : 8 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361438,
+   "label": "Permenkum No. 25 Tahun 2026",
+   "about": "Penyelenggaraan Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia selain Peraturan Perundang-undangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/167348/34%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:12Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2013-38",
+ "source": "bpk",
+ "bpk_id": 158293,
+ "url": "https://peraturan.bpk.go.id/Details/158293/permen-kkp-no-38permen-kp2013-tahun-2013",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "38",
+ "number_raw": "38/PERMEN-KP/2013",
+ "year": 2013,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 38/PERMEN-KP/2013 Tahun 2013 tentang Kebijakan dan Strategi Penyuluhan Perikanan",
+ "about": "Kebijakan dan Strategi Penyuluhan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2013-12-27",
+ "date_promulgated": "2013-12-30",
+ "date_effective": "2013-12-30",
+ "gazette": "BN.2013 No. 1558, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345156,
+   "label": "Permen KKP No. 20 Tahun 2025",
+   "about": "Penyelenggaraan Penyuluhan Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Desember 2013.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/150771/Permen%20KKP%20Nomor%2038%20Tahun%202013.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:02Z"
+}

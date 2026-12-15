@@ -1,0 +1,47 @@
+{
+ "id": "PERMENATRBPN-2025-3",
+ "source": "bpk",
+ "bpk_id": 317287,
+ "url": "https://peraturan.bpk.go.id/Details/317287/permen-atrkepala-bpn-no-3-tahun-2025",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2025,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 3 Tahun 2025 tentang Standar",
+ "about": "Standar",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "STANDAR / PEDOMAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-14",
+ "date_promulgated": "2025-03-24",
+ "date_effective": "2025-03-24",
+ "gazette": "BN 2025 (223); 114 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 103749,
+   "label": "Permen Agraria/Kepala BPN No. 4 Tahun 2017",
+   "about": "Standar Pelayanan  Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "bahwa untuk memberikan kepastian dan keseragaman\npelayanan masyarakat telah ditetapkan Peraturan\nMenteri Agraria dan Tata Ruang/Kepala Badan\nPertanahan Nasional Nomor 4 Tahun 2017 tentang\nStandar Pelayanan Kementerian Agraria dan Tata\nRuang/Badan Pertanahan Nasional\nDasar hukum peraturan ini adalah PAsal 17 ayat (3) UUD 1945; UU Nomor 26 Tahun 2007 sebagaimana telah\ndiubah dengan UU Nomor 6 TAhun 2023; UU Nomor 14 Tahun 2008; UU Nomor 39 Tahun 2008 sebagaimana telah\ndiubah dengan UU Nomor 61 TAhun 2024; UU Nomor 25 Tahun 2009; PP Nomor 96 Tahun 2012; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permenpan Nomor 15 Tahun 2014; Permen ATR BPK Nomor 4 Tahun 2017; Permen ATR BPN Nomor 16 Tahun 2020\nPeraturan ini mengatur mengenai standar pelayanan yang memuat a. komponen;\nb. pelaksanaan;\nc. pelaporan; dan\nd. pemantauan, evaluasi dan peninjauan ulang.",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 24 Maret 2025.",
+ "citations": [
+  "UU-2007-26",
+  "UU-2023-6",
+  "UU-2008-14",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2009-25",
+  "PP-2012-96",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/378627/permen-atrbpn-no-3-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:37Z"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "PERMENESDM-2025-5",
+ "source": "bpk",
+ "bpk_id": 317619,
+ "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2025 tentang Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+ "about": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - STANDAR / PEDOMAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-27",
+ "date_promulgated": "2025-03-04",
+ "date_effective": "2025-03-04",
+ "gazette": "BN.2025 (145)/22 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 142571,
+   "label": "Permen ESDM No. 10 Tahun 2018",
+   "about": "Perubahan Kedua Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 10 Tahun 2017 Tentang Pokok-Pokok Dalam Perjanjian Jual Beli Tenaga Listrik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 142572,
+   "label": "Permen ESDM No. 10 Tahun 2017",
+   "about": "Pokok-Pokok Dalam Perjanjian Jual Beli Tenaga Listrik"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan ketahanan energi melalui pemanfaatan energi terbarukan, perlu mendorong percepatan pengembangan energi terbarukan untuk penyediaan tenaga listrik termasuk energi terbarukan yang berasal dari pembangkit tenaga listrik berbasis sampah;\nb. bahwa untuk memberikan kepastian hukum dalam\npelaksanaan jual beli tenaga listrik dari pembangkit tenaga listrik yang memanfaatkan sumber energi terbarukan, perlu memberikan pedoman perjanjian jual beli tenaga listrik dari pembangkit tenaga listrik yang memanfaatkan sumber energi terbarukan;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan untuk melaksanakan ketentuan Pasal 21 ayat (4) Peraturan Presiden Nomor 112\nTahun 2022 tentang Percepatan Pengembangan Energi\nTerbarukan untuk Penyediaan Tenaga Listrik, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 35 Tahun 2018, Peraturan Presiden Nomor 112 Tahun 2022, Peraturan Presiden Nomor 169 Tahun 2024 dan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, pokok-pokok PJBL, pembinaan dan pengawasan, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 04 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10\nTahun 2017 tentang Pokok-Pokok dalam Perjanjian Jual Beli\nTenaga Listrik sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10 Tahun 2018 tentang Perubahan Kedua atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10\nTahun 2017 tentang Pokok-Pokok dalam Perjanjian Jual Beli\nTenaga Listrik",
+ "citations": [
+  "PERPRES-2022-112",
+  "UU-2008-39",
+  "PERPRES-2018-35",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2024-9"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/378980/permen-esdm-no-5-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:48Z"
+}

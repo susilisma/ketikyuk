@@ -1,0 +1,43 @@
+{
+ "id": "PERMENKKP-2025-7",
+ "source": "bpk",
+ "bpk_id": 316153,
+ "url": "https://peraturan.bpk.go.id/Details/316153/permen-kkp-no-7-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 7 Tahun 2025 tentang Pemanfaatan Kawasan Konservasi",
+ "about": "Pemanfaatan Kawasan Konservasi",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-28",
+ "date_promulgated": "2025-03-10",
+ "date_effective": "2025-03-10",
+ "gazette": "BN.2025 (179/19 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158633,
+   "label": "Permen KKP No. 47/PERMEN-KP/2016 Tahun 2016",
+   "about": "Pemanfaatan Kawasan Konservasi Perairan"
+  }
+ ],
+ "abstract": "a. bahwa kegiatan pemanfaatan di kawasan konservasi untuk berusaha dan nonberusaha perlu dilakukan secara berkelanjutan;\nb. bahwa pengaturan kegiatan pemanfaatan di kawasan konservasi untuk berusaha dan nonberusaha secara berkelanjutan perlu memperhatikan perkembangan penetapan kawasan konservasi di perairan darat;\nc. bahwa Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2016 tentang Pemanfaatan Kawasan Konservasi sudah tidak sesuai dengan perkembangan kebutuhan hukum dan masyarakat,\nsehingga perlu diganti;\nd. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Pemanfaatan Kawasan Konservasi;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 60 Tahun 2007, Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja\nKementerian Kelautan dan Perikanan\nPeraturan ini mengatur tentang ketentuan umum, kegiatan pemanfaatan kawasan konservasi, tata cara pelaksanaan pelaporan dan pemantauan perizinan pemanfaatan kawasan konservasi dan ketentuan penutup",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 10 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan\nMenteri Kelautan dan Perikanan Nomor 47/PERMEN-\nKP/2016 tentang Pemanfaatan Kawasan Konservasi\nPerairan",
+ "citations": [
+  "PERATURANMENTERI-2016-47",
+  "UU-2008-39",
+  "PP-2007-60",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/377377/7%20th%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:35Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2021-26",
+ "source": "bpk",
+ "bpk_id": 284278,
+ "url": "https://peraturan.bpk.go.id/Details/284278/permenhub-no-26-tahun-2021",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "26",
+ "number_raw": "26",
+ "year": 2021,
+ "title": "Peraturan Menteri Perhubungan Nomor 26 Tahun 2021 tentang Perubahan atas Peraturan Menteri Perhubungan Nomor PM 52 Tahun 2018 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 47 (Civil Aviation Safety Regulation Part 47) tentang Pendaftaran Pesawat Udara (Aircraft Registration)",
+ "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 52 Tahun 2018 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 47 (Civil Aviation Safety Regulation Part 47) tentang Pendaftaran Pesawat Udara (Aircraft Registration)",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2021-05-24",
+ "date_promulgated": "2021-05-27",
+ "date_effective": "2021-05-27",
+ "gazette": "BN 2021 (562): 4 hlm; jdih.dephub.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 353194,
+   "label": "Permenhub No. 6 Tahun 2026",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 47 tentang Pendaftaran Pesawat Udara"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 102595,
+   "label": "Permenhub No. 52 Tahun 2018",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 47 (Civil Aviation Safety Regulations Part 47) Tentang Pendaftaran Pesawat Udara (Aircraft Registration)"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 27 Mei 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/343328/2021pmkemenhub026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:53Z"
+}

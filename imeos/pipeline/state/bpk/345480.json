@@ -1,0 +1,43 @@
+{
+ "id": "PERMENLH-2025-7",
+ "source": "bpk",
+ "bpk_id": 345480,
+ "url": "https://peraturan.bpk.go.id/Details/345480/permen-lhbplh-no-7-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 7 Tahun 2025 tentang Program Penilaian Peringkat Kinerja Pengelolaan Lingkungan Hidup",
+ "about": "Program Penilaian Peringkat Kinerja Pengelolaan Lingkungan Hidup",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-08-19",
+ "date_promulgated": "2025-08-28",
+ "date_effective": "2025-08-28",
+ "gazette": "BN 2025 (643) : 278 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163436,
+   "label": "Permen LHK No. 1 Tahun 2021",
+   "about": "Program Penilaian Peringkat Kinerja Perusahaan Dalam Pengelolaan Lingkungan Hidup"
+  }
+ ],
+ "abstract": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c koma perlu menetapkan Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup tentang Program Penilaian\nPeringkat Kinerja Pengelolaan Lingkungan Hidup\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 32 Tahun 2009 sebagaimana diubah dengan UU Nomor 6 Tahun 2023; Perpres Nomor 182 Tahun 2024; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024\nPeraturan ini mengatur mengenai Perencanaa; Pelaksanaan; Tindak lanjut atas hasil pemeringkatan akhir;",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 28 Agustus 2025.\nPeraturan yang dicabut adalah Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 1 Tahun 2021",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2009-32",
+  "UU-2023-6",
+  "PERPRES-2024-182"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408811/permenklhbph-no-07-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:43Z"
+}

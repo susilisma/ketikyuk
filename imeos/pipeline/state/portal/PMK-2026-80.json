@@ -1,0 +1,40 @@
+{
+ "id": "PMK-2026-80",
+ "source": "portal",
+ "portal": "kemenkeu",
+ "portal_name": "JDIH Kemenkeu",
+ "url": "https://jdih.kemenkeu.go.id/dok/pmk-80-tahun-2026",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "80",
+ "number_raw": "80",
+ "year": 2026,
+ "title": "Peraturan Menteri Keuangan Nomor 80 Tahun 2026 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 165 Tahun 2023 tentang Tata Cara Permohonan, Permintaan, dan Pembayaran Sanksi Administratif Berupa Denda dalam Rangka Penghentian Penyidikan Tindak Pidana di Bidang Cukai untuk Kepentingan Penerimaan Negara",
+ "about": "Perubahan atas Peraturan Menteri Keuangan Nomor 165 Tahun 2023 tentang Tata Cara Permohonan, Permintaan, dan Pembayaran Sanksi Administratif Berupa Denda dalam Rangka Penghentian Penyidikan Tindak Pidana di Bidang Cukai untuk Kepentingan Penerimaan Negara",
+ "issuer": "Kementerian Keuangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-11-24",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-11-24",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PMK-2023-165",
+   "label": "PMK 165/2023",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/001dc0f3-f5b4-474b-b863-0da8b805836e/2026pmkeuangan080.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:18:06"
+}

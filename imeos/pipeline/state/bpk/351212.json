@@ -1,0 +1,49 @@
+{
+ "id": "PERMENHUB-2026-1",
+ "source": "bpk",
+ "bpk_id": 351212,
+ "url": "https://peraturan.bpk.go.id/Details/351212/permenhub-no-1-tahun-2026",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 1 Tahun 2026 tentang Standar Kegiatan Usaha dan/atau Standar Produk/Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi",
+ "about": "Standar Kegiatan Usaha dan/atau Standar Produk/Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK - STANDAR / PEDOMAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-01-22",
+ "date_promulgated": "2026-02-02",
+ "date_effective": "2026-02-02",
+ "gazette": "BN 2026 (71): 512 hlm.; jdih.kemenhub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 254438,
+   "label": "Permenhub No. 13 Tahun 2023",
+   "about": "Perubahan Atas Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 Tentang Standar Kegiatan Usaha Dan Produk Pada Peyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 169235,
+   "label": "Permenhub No. 12 Tahun 2021",
+   "about": "Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Resiko Sektor Transportasi"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 5 ayat (7) Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko, perlu menetapkan Peraturan Menteri Perhubungan tentang Standar Kegiatan Usaha dan/atau Standar Produk/Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 6 Tahun 2023; PP No. 28 Tahun 2025; Perpres No. 173 Tahun 2024; dan Permenhub No. 4 Tahun 2025.\nPermenhub ini mengatur mengenai penetapan standar kegiatan usaha dan/ atau standar produk/jasa pada penyelenggaraan perizman berusaha berbasis risiko sektor transportasi sebagaimana tercantum dalam Lampiran I dan Lampiran II yang merupakan bagian tidak terpisahkan dari peraturan menteri ini. Perizinan berusaha berbasis risiko sektor transportasi dimaksud dilaksanakan melalui sistem perizinan berusaha terintegrasi secara elektronik (online single submission).",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 02 Februari 2026.\nPermenhub ini mengubah Permenhub No 12 Tahun 2021 sebagaimana telah diubah dengan Permenhub No 13 Tahun 2023.\nLampiran file 512 hlm.",
+ "citations": [
+  "PP-2025-28",
+  "UU-2008-39",
+  "UU-2023-6",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414986/2026pmkemenhub001_.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:05Z"
+}

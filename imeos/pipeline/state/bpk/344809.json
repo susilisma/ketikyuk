@@ -1,0 +1,42 @@
+{
+ "id": "PERMENKKP-2025-14",
+ "source": "bpk",
+ "bpk_id": 344809,
+ "url": "https://peraturan.bpk.go.id/Details/344809/permen-kkp-no-14-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "14",
+ "number_raw": "14",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 14 Tahun 2025 tentang Pelaksana Harian dan Pelaksana Tugas di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Pelaksana Harian dan Pelaksana Tugas di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-08-15",
+ "date_promulgated": "2025-08-19",
+ "date_effective": "2025-08-19",
+ "gazette": "BN.2025 (607/13 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158901,
+   "label": "Permen KKP No. 45/PERMEN-KP/2017 Tahun 2017",
+   "about": "Pelaksana Tugas Dan Pelaksana Harian  Jabatan Pimpinan Tinggi Dan Jabatan Administrasi  Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk menunjang kelancaran pelaksanaan tugas penyelenggaraan pemerintah di lingkungan Kementerian Kelautan dan Perikanan serta menyesuaikan ketentuan peraturan perundang-undangan di bidang kepegawaian, perlu mengganti Peraturan Menteri Kelautan dan Perikanan Nomor 45/PERMEN-KP/2017 tentang Pelaksana Tugas dan Pelaksana Harian Jabatan Pimpinan Tinggi dan Jabatan Administrasi di Lingkungan Kementerian Kelautan dan Perikanan;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Pelaksana Harian dan Pelaksana Tugas di Lingkungan Kementerian Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, tata cara penunjukan pelaksanaan harian dan pelaksana tugas, wewenang pelaksana harian dan pelaksana tugas, tunjungan jabatan dan tunjangan kinerja pelaksana harian dan pelaksana tugas, kinerja dan masa jabatan pelaksana harian dan pelaksana tugas, ketentuan peralihan, dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 19 Agustus 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Kelautan dan Perikanan Nomor 45/PERMEN-KP/2017 tentang Pelaksana Tugas dan Pelaksana Harian Jabatan Pimpinan Tinggi dan Jabatan Administrasi di Lingkungan Kementerian Kelautan dan Perikanan",
+ "citations": [
+  "PERATURANMENTERI-2017-45",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408086/2025permenkp014.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:18Z"
+}

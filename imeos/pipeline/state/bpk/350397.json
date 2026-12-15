@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2025-38",
+ "source": "bpk",
+ "bpk_id": 350397,
+ "url": "https://peraturan.bpk.go.id/Details/350397/permentan-no-38-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "38",
+ "number_raw": "38",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 38 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian.",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian.",
+ "issuer": "Kementerian Pertanian",
+ "subject": "HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK LAINNYA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-12-30",
+ "date_promulgated": "2025-12-31",
+ "date_effective": "2025-12-31",
+ "gazette": "BN.2025 (1201)/4 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 341340,
+   "label": "Permentan No. 20 Tahun 2025",
+   "about": "Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk menyesuaikan dengan perkembangan dan kebutuhan organisasi, serta perubahan lingkungan strategis di Kementerian Pertanian, perlu mengubah beberapa ketentuan dalam Peraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian; b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025; Peraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian.\nPeraturan ini mengatur tentang Perubahan atas Peraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 31 Desember 2025.\nPeraturan Menteri Pertanian Nomor 20 Tahun 2025 tentang Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian diubah sebagian.",
+ "citations": [
+  "PERATURANMENTERI-2025-20",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414118/Permentan%20Nomor%2038%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:38Z"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "PERMENESDM-2024-15",
+ "source": "bpk",
+ "bpk_id": 328751,
+ "url": "https://peraturan.bpk.go.id/Details/328751/permen-esdm-no-15-tahun-2024",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2024,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 15 Tahun 2024 tentang Perubahan atas Peraturan Menteri Energi dan Sumber",
+ "about": "Perubahan atas Peraturan Menteri Energi dan Sumber",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-12-13",
+ "date_promulgated": "2024-12-18",
+ "date_effective": "2024-12-18",
+ "gazette": "BN 2025 (968); 8 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350283,
+   "label": "Permen ESDM No. 17 Tahun 2025",
+   "about": "Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 265995,
+   "label": "Permen ESDM No. 10 Tahun 2023",
+   "about": "Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara"
+  }
+ ],
+ "abstract": "bahwa untuk memberikan kepastian hukum dalam\npermohonan rencana kerja dan anggaran biaya yang telah\nmendapatkan penolakan dan untuk memberikan\nkepastian lingkup kegiatan yang tidak dapat dilakukan\napabila tidak diperolehnya rencana kerja dan anggaran\nbiaya pada tahun berjalan diperlukan penyesuaian\nketentuan pengajuan kembali rencana kerja dan anggaran\nbiaya\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 4 Tahun 2009 sebagaimana telah diubah dengan UU Nomor 6 Tahun 2023; PP No 96 Tahun 2021 sebagaimana telah diubah dengan PP Nomor 25 Tahun 2024; Perpres Nomor 55 Tahun 2022; Perpres Nomor 169 Tahun 2024; Permen ESDM Nomor 10 Tahun 2023\nPEraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10 Tahun 2023 tentang Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan\nKegiatan Usaha Pertambangan Mineral dan Batubara",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 18 Desember 2024.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2009-4",
+  "UU-2023-6",
+  "PP-2021-96",
+  "PP-2024-25",
+  "PERPRES-2022-55",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2023-10"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/390632/Permen%20ESDM%20No%2015%20Thn%202024-Rev-Permen-10-Th-2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:24Z"
+}

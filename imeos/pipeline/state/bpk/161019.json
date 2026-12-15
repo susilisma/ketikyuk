@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2018-32",
+ "source": "bpk",
+ "bpk_id": 161019,
+ "url": "https://peraturan.bpk.go.id/Details/161019/permentan-no-32permentanhm13072018-tahun-2018",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "32",
+ "number_raw": "32/PERMENTAN/HM.130/7/2018",
+ "year": 2018,
+ "title": "Peraturan Menteri Pertanian Nomor 32/PERMENTAN/HM.130/7/2018 Tahun 2018 tentang Pedoman Pengujian Konsekuensi Informasi Di Lingkungan Kementerian Pertanian",
+ "about": "Pedoman Pengujian Konsekuensi Informasi Di Lingkungan Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2018-07-20",
+ "date_promulgated": "2018-07-24",
+ "date_effective": "2018-07-24",
+ "gazette": "BN.2018 No. 955, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 313769,
+   "label": "Permentan No. 1 Tahun 2025",
+   "about": "Layanan Informasi Publik Lingkup Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160179,
+   "label": "Permentan No. 41/Permentan/OT.140/6/2012 Tahun 2012",
+   "about": "Pedoman Uji Konsekuensi Informasi Publik di Lingkungan Kementerian Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 24 Juli 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/153644/Permentan%20Nomor%2032%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:45Z"
+}

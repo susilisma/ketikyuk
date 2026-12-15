@@ -1,0 +1,43 @@
+{
+ "id": "PERMENLH-2026-2",
+ "source": "bpk",
+ "bpk_id": 347119,
+ "url": "https://peraturan.bpk.go.id/Details/347119/permen-lhbplh-no-2-tahun-2026",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2026,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 2 Tahun 2026 tentang Baku Mutu Air Limbah dan Standar Teknologi Pengolahan Air Limbah bagi Usaha dan/atau Kegiatan Pakan Ternak dan Pakan Akuakultur",
+ "about": "Baku Mutu Air Limbah dan Standar Teknologi Pengolahan Air Limbah bagi Usaha dan/atau Kegiatan Pakan Ternak dan Pakan Akuakultur",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-02-23",
+ "date_promulgated": "2026-02-26",
+ "date_effective": "2026-02-26",
+ "gazette": "BN 2026 (129); 30 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 210999,
+   "label": "Permen LHK No. 5 Tahun 2021",
+   "about": "Tata Cara Penerbitan Persetujuan Teknis Dan Surat Kelayakan Operasional Bidang Pengendalian Pencemaran Lingkungan"
+  }
+ ],
+ "abstract": "bahwa kegiatan pengolahan air limbah dari usaha\ndan/atau kegiatan pakan ternak dan pakan akuakultur,\nperlu dilakukan sesuai dengan baku mutu air limbah dan\nstandar teknologi pengolahan air limbah untuk\nmenurunkan beban pencemar air dan tidak menyebabkan\nterjadinya pencemaran air\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 22 Tahun 2021; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permen LHK Nomor 1 Tahun 2024 sebagaimana telah diubah dengan Permen LHK Nomor 9 Tahun 2025\nPeraturan ini mengatur mengenai kewajiban penanggung jawab Usaha dan/atau Kegiatan pakan ternak dan pakan akuakultur yang menghasilkan Air Limbah; Kewajiban Pengolahan Air Limbah sebelum dilepas ke lingkungan\nuntuk memenuhi ketentuan:\na. Baku Mutu Air Limbah; dan\nb. Standar Teknologi Pengolahan Air Limbah.",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 26 Februari 2026.\nPada saat Peraturan Menteri/Badan ini mulai berlaku,\nketentuan mengenai:\na. larangan pembuangan Air Limbah ke drainase dan/atau\nsaluran irigasi, bagi Usaha dan/atau Kegiatan pakan\nternak dan pakan akuakultur; dan/atau\nb. baku mutu pemanfaatan Air Limbah ke formasi tertentu,\nbagi Usaha dan/atau Kegiatan pakan ternak dan pakan\nakuakultur,\nsebagaimana diatur dalam Peraturan Menteri Nomor 5 Tahun\n2021 tentang Tata Cara Penerbitan Persetujuan Teknis dan\nSurat Kelayakan Operasional Bidang Pengendalian\nPencemaran Lingkungan (Berita Negara Republik Indonesia\nTahun 2021 Nomor 268), dinyatakan tidak berlaku.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2021-22",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/410549/permenklhbph-no-2-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:54Z"
+}

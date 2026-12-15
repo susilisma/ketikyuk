@@ -1,0 +1,48 @@
+{
+ "id": "PERMENTAN-2022-19",
+ "source": "bpk",
+ "bpk_id": 257930,
+ "url": "https://peraturan.bpk.go.id/Details/257930/permentan-no-19-tahun-2022",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2022,
+ "title": "Peraturan Menteri Pertanian Nomor 19 Tahun 2022 tentang Organisasi dan Tata Kerja Kementerian Pertanian",
+ "about": "Organisasi dan Tata Kerja Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2022-12-02",
+ "date_promulgated": "2022-12-13",
+ "date_effective": "2022-12-13",
+ "gazette": "BN 2022 (1250): 63 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 313783,
+   "label": "Permentan No. 2 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175714,
+   "label": "Permentan No. 40 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Kementerian Pertanian"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 51 Peraturan Presiden Nomor 117 Tahun 2022 tentang Kementerian Pertanian, perlu menetapkan organisasi dan tata kerja Kementerian Pertanian.\nDasar Hukum Peraturan Kementan Adalah; Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; Perpres No. 68 Tahun 2019; Dan Perpres No. 117 Tahun 2022\nPermentan ini mengatur tentang organisasi dan tata kerja Kementerian Pertanian. Kementerian Pertanian berada di bawah dan bertanggung jawab kepada Presiden yang dipimpin oleh Menteri. Kementerian Pertanian mempunyai tugas menyelenggarakan urusan pemerintahan di bidang pertanian untuk membantu Presiden dalam menyelenggarakan pemerintahan negara. Kementerian Pertanian terdiri atas: a. Sekretariat Jenderal; b. Direktorat Jenderal Prasarana dan Sarana Pertanian; c. Direktorat Jenderal Tanaman Pangan; d. Direktorat Jenderal Hortikultura; e. Direktorat Jenderal Perkebunan; f. Direktorat Jenderal Peternakan dan Kesehatan Hewan; g. Inspektorat Jenderal; h. Badan Standardisasi Instrumen Pertanian; i. Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian; j. Badan Karantina Pertanian; k. Staf Ahli Bidang Pengembangan Bio Industri; l. Staf Ahli Bidang Perdagangan dan Hubungan Internasional; m. Staf Ahli Bidang Investasi Pertanian; n. Staf Ahli Bidang Lingkungan Pertanian; o. Staf Ahli Bidang Infrastruktur Pertanian; p. Pusat Data dan Sistem Informasi Pertanian; q. Pusat Perlindungan Varietas Tanaman dan Perizinan Pertanian; r. Pusat Perpustakaan dan Literasi Pertanian; dan s. Pusat Sosial Ekonomi dan Kebijakan Pertanian.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 13 Desember 2022.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pertanian Nomor 40 Tahun 2020 tentang Organisasi dan Tata Kerja Kementerian Pertanian (Berita Negara Republik Indonesia Tahun 2020 Nomor 1647) dicabut dan dinyatakan tidak berlaku.\nLampiran File; 75 Halaman",
+ "citations": [
+  "PERPRES-2022-117",
+  "UU-2008-39",
+  "PERPRES-2019-68"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314776/Permentan_19_2022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:43Z"
+}

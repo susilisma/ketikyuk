@@ -1,0 +1,50 @@
+{
+ "id": "PERMENATRBPN-2022-15",
+ "source": "bpk",
+ "bpk_id": 255208,
+ "url": "https://peraturan.bpk.go.id/Details/255208/permen-agrariakepala-bpn-no-15-tahun-2022",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2022,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 15 Tahun 2022 tentang Prosedur dan Tata Cara Pemberian Lisensi Tenaga Profesional Perencana Tata Ruang",
+ "about": "Prosedur dan Tata Cara Pemberian Lisensi Tenaga Profesional Perencana Tata Ruang",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "Alias",
+ "date_enacted": "2022-08-15",
+ "date_promulgated": "2022-08-16",
+ "date_effective": "2022-08-16",
+ "gazette": "BN 2022 (792): 20 hlm, peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 339435,
+   "label": "Permen ATR/Kepala BPN No. 13 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 15 Tahun 2022 tentang Prosedur dan Tata Cara Pemberian Lisensi Tenaga Profesional Perencana Tata Ruang"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 209834,
+   "label": "Permen Agraria/Kepala BPN No. 22 Tahun 2021",
+   "about": "Pendidikan dan Pelatihan Bidang Penataan Ruang dan Pembinaan Profesi Perencana Tata Ruang"
+  }
+ ],
+ "abstract": "Untuk melaksanakan Pasal 236 ayat (7) Peraturan Pemerintah Nomor 21 Tahun 2021 tentang Penyelenggaraan Penataan Ruang, perlu menetapkan Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional tentang Prosedur dan Tata Cara Pemberian Lisensi Tenaga Profesional Perencana Tata Ruang.\nDasar hukum Peraturan Menteri ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 26 Tahun 2007; UU Nomor 39 Tahun 2008; PP Nomor 21 Tahun 2021; Perpres Nomor 47 Tahun 2020; Perpres Nomor 48 Tahun 2020; dan Permen ATR/Kepala BPN Nomor 16 Tahun 2020.\nPeraturan Menteri ini mengatur tentang Prosedur dan Tata Cara Pemberian Lisensi Tenaga Profesional Perencana Tata Ruang. Perencana Tata Ruang Berlisensi terdiri dari WNI selain PNS atau WNA. Perencana Tata Ruang Berlisensi dapat melaksanakan praktik keprofesian di seluruh wilayah Negara Kesatuan Republik Indonesia. Lingkup layanan praktik keprofesian Perencana Tata Ruang Berlisensi meliputi pemberian jasa konsultasi untuk: 1) kegiatan perencanaan tata ruang yang diselenggarakan oleh pemerintah pusat dan/atau pemerintah daerah; 2) kegiatan perancangan kawasan yang diselenggarakan oleh pemerintah pusat, pemerintah daerah, dan/atau pihak di luar pemerintah; dan/atau 3) kegiatan pemanfaatan ruang yang dilaksanakan dan dibiayai oleh pemerintah pusat, pemerintah daerah dan/atau pihak di luar pemerintah yang memerlukan kesesuaian kegiatan pemanfaatan ruang.",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 16 Agustus 2022.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 22 Tahun 2021 tentang Pendidikan dan Pelatihan Bidang Penataan Ruang dan Pembinaan Profesi Perencana Tata Ruang (Berita Negara Republik Indonesia Tahun 2021 Nomor 1614), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 27 hlm (batang tubuh hlm 1 sd 20, lampiran hlm 21 sd 27)",
+ "citations": [
+  "PP-2021-21",
+  "UU-2007-26",
+  "UU-2008-39",
+  "PERPRES-2020-47",
+  "PERPRES-2020-48"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/311880/Permen%20ATR%20KBPN%20Nomor%2015%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:19Z"
+}

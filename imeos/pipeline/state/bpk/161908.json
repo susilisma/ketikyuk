@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2017-31",
+ "source": "bpk",
+ "bpk_id": 161908,
+ "url": "https://peraturan.bpk.go.id/Details/161908/permentan-no-31permentanpp13082017-tahun-2017",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "31",
+ "number_raw": "31/PERMENTAN/PP.130/8/2017",
+ "year": 2017,
+ "title": "Peraturan Menteri Pertanian Nomor 31/PERMENTAN/PP.130/8/2017 Tahun 2017 tentang Kelas Mutu Beras",
+ "about": "Kelas Mutu Beras",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2017-08-31",
+ "date_promulgated": "2017-09-04",
+ "date_effective": "2017-09-04",
+ "gazette": "BN. 2017 Nomor 1210, peraturan.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 160980,
+   "label": "Permentan No. 48/PERMENTAN/PP.130/12/2017  Tahun 2017",
+   "about": "Beras Khusus"
+  },
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 341378,
+   "label": "Permentan No. 22 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 31/Permentan/PP.130/8/2017 tentang Kelas Mutu Beras"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 04 September 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/154586/Permentan%20Nomor%2031%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:08Z"
+}

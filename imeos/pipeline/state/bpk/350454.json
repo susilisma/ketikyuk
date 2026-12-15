@@ -1,0 +1,50 @@
+{
+ "id": "PERMENHUT-2026-4",
+ "source": "bpk",
+ "bpk_id": 350454,
+ "url": "https://peraturan.bpk.go.id/Details/350454/permenhut-no-4-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 4 Tahun 2026 tentang Penyelenggaraan Kearsipan Kementerian Kehutanan dengan Rahmat Tuhan Yang Maha Esa",
+ "about": "Penyelenggaraan Kearsipan Kementerian Kehutanan dengan Rahmat Tuhan Yang Maha Esa",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ARSIP",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-03-30",
+ "date_promulgated": "2026-04-09",
+ "date_effective": "2026-04-09",
+ "gazette": "BN.2026 (233)/464 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 350499,
+   "label": "Permen LHK No. 21 Tahun 2017",
+   "about": "Tentang  Jadwal Retensi Arsip Kementerian Lingkungan Hidup dan Kehutanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 350504,
+   "label": "Permen LHK No. 44 Tahun 2016",
+   "about": "Pedoman Tata Kearsipan Kementerian Lingkungan Hidup dan Kehutanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk menjamin terciptanya dan ketersediaan\narsip yang autentik dan terpercaya, serta mendinamiskan\npenyelenggaraan kearsipan yang komprehensif dan\nterpadu lingkup Kementerian Kehutanan, perlu diatur\npenyelenggaraan kearsipan Kementerian Kehutanan;\nb. bahwa berdasarkan ketentuan Pasal 9 ayat (3) UndangUndang\nNomor 43 Tahun 2009 tentang Kearsipan dan\nPasal 30 huruf a Peraturan Pemerintah Nomor 28\nTahun 2012 tentang Pelaksanaan Undang-Undang\nNomor 43 Tahun 2009 tentang Kearsipan, Kementerian\nKehutanan selaku pencipta arsip wajib melakukan\npengelolaan arsip dinamis;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan\nPeraturan Menteri Kehutanan tentang Penyelenggaraan\nKearsipan Kementerian Kehutanan;\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara; Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan; Peraturan Pemerintah Nomor 28 Tahun 2012 tentang\nPelaksanaan Undang-Undang Nomor 43 Tahun 2009\ntentang Kearsipan; Peraturan Presiden Nomor 175 Tahun 2024 tentang\nKementerian Kehutanan; Peraturan Menteri Kehutanan Nomor 1 Tahun 2024\ntentang Organisasi dan Tata Kerja Kementerian\nKehutanan\nPeraturan Ini Mengatur Tentang Ketentuan Umum, Organisasi Kearsipan, Pengelolaan Arsip Dinamis, Sumber Daya Kearsipan, Pembinaan dan Pengawasan Kearsipan, Simpul Jaringan Informasi Kearsipan Nasional, dan Ketentuan Penutup",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 09 April 2026.",
+ "citations": [
+  "PP-2012-28",
+  "UU-2009-43",
+  "UU-2008-39",
+  "PERPRES-2024-175",
+  "PERATURANMENTERI-2024-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414193/Permenhut%20No%204%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:11Z"
+}

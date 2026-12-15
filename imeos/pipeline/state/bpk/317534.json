@@ -1,0 +1,49 @@
+{
+ "id": "PERMENTAN-2025-9",
+ "source": "bpk",
+ "bpk_id": 317534,
+ "url": "https://peraturan.bpk.go.id/Details/317534/permentan-no-9-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 9 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA",
+ "field": "HUKUM TATA NEGARA",
+ "date_enacted": "2025-03-27",
+ "date_promulgated": "2025-04-08",
+ "date_effective": "2025-04-08",
+ "gazette": "BN.2025 (249)/33 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 306820,
+   "label": "Permentan No. 7 Tahun 2024",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 12 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 257838,
+   "label": "Permentan No. 12 Tahun 2023",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi unit pelaksana teknis lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan, perlu melakukan penataan organisasi dan tata kerja unit pelaksana teknis lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan;\nb. bahwa berdasarkan ketentuan Pasal 41 dan Pasal 42 Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, untuk melaksanakan tugas teknis operasional dan/atau tugas teknis penunjang di lingkungan Kementerian Pertanian, Menteri Pertanian berwenang membentuk dan menetapkan unit pelaksana teknis;\nc. bahwa penataan organisasi dan tata kerja unit pelaksana teknis lingkup Direktorat Jenderal\nPeternakan dan Kesehatan Hewan telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu menetapkan peraturan Menteri Pertanian tentang\nOrganisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian\nPeraturan ini mengatur tentang ketentuan umum, unit pelaksana teknis, kedudukan, tugas, fungsi dan susunan organisasi, jabatan fungsional dan jabatan pelaksana, tata kerja, jabatan, jumlah, nama, lokasi, dan wilayah kerja, penataan organisasi, ketentuan peralihan, serta ketentuan penutup",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 08 April 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Pertanian Nomor 12 Tahun 2023 tentang Organisasi\ndan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 7 Tahun 2024 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 12 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan",
+ "citations": [
+  "PERPRES-2024-192",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/378892/Permentan_09-2025_TTE.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:28Z"
+}

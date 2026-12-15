@@ -1,0 +1,43 @@
+{
+ "id": "PERMENHUT-2026-6",
+ "source": "bpk",
+ "bpk_id": 350948,
+ "url": "https://peraturan.bpk.go.id/Details/350948/permenhut-no-6-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 6 Tahun 2026 tentang Tata Cara Perdagangan Karbon Melalui",
+ "about": "Tata Cara Perdagangan Karbon Melalui",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-04-06",
+ "date_promulgated": "2026-04-13",
+ "date_effective": "2026-04-13",
+ "gazette": "BN.2026 (238)/26 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 254282,
+   "label": "Permen LHK No. 7 Tahun 2023",
+   "about": "Tata Cara Perdagangan Karbon Sektor Kehutanan"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 64, Pasal 68\nayat (4), Pasal 76 ayat (4), Pasal 86, dan Pasal 94 ayat (6)\nPeraturan Presiden Nomor 110 Tahun 2025 tentang\nPenyelenggaraan Instrumen Nilai Ekonomi Karbon dan\nPengendalian Emisi Gas Rumah Kaca Nasional, perlu\nmenetapkan Peraturan Menteri Kehutanan tentang Tata Cara\nPerdagangan Karbon Melalui Offset Emisi Gas Rumah Kaca\nSektor Kehutanan\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara; Peraturan Presiden Nomor 175 Tahun 2024 tentang Kementerian Kehutanan; Peraturan Presiden Nomor 110 Tahun 2025 tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional; dan Peraturan Menteri Kehutanan Nomor 1 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kehutanan.\nPeraturan ini mengatur tentang Perdagangan Karbon melalui sektor kehutanan",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 13 April 2026.\nPeraturan\nMenteri Lingkungan Hidup dan Kehutanan Nomor 7\nTahun 2023 tentang Tata Cara Perdagangan Karbon Sektor\nKehutanan",
+ "citations": [
+  "PERPRES-2025-110",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-175",
+  "PERATURANMENTERI-2024-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414703/Permenhut%20No%206%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:06Z"
+}

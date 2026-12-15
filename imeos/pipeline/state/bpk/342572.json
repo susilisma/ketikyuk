@@ -1,0 +1,42 @@
+{
+ "id": "PERMENTAN-2025-30",
+ "source": "bpk",
+ "bpk_id": 342572,
+ "url": "https://peraturan.bpk.go.id/Details/342572/permentan-no-30-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "30",
+ "number_raw": "30",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 30 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-10-28",
+ "date_promulgated": "2025-10-29",
+ "date_effective": "2025-10-29",
+ "gazette": "BN.2025 (884)/14 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 313783,
+   "label": "Permentan No. 2 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Kementerian Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk menyesuaikan tugas dan fungsi unit kerja di lingkungan Kementerian Pertanian dalam mewujudkan swasembada pangan berkelanjutan, perlu melakukan penataan organisasi dan tata kerja Kementerian Pertanian; b. bahwa beberapa ketentuan dalam Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi, sehingga perlu diubah; c. bahwa penataan organisasi dan tata kerja Kementerian Pertanian sebagaimana dimaksud dalam huruf a telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi; d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur tentang Perubahan atas Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 29 Oktober 2025.\nPeraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian diubah sebagian.",
+ "citations": [
+  "PERATURANMENTERI-2025-2",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/405725/Permentan%20Nomor%2030%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:53Z"
+}

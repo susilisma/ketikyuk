@@ -1,0 +1,44 @@
+{
+ "id": "PERMENATRBPN-2015-24",
+ "source": "bpk",
+ "bpk_id": 104171,
+ "url": "https://peraturan.bpk.go.id/Details/104171/permen-agrariakepala-bpn-no-24-tahun-2015",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "24",
+ "number_raw": "24",
+ "year": 2015,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 24 Tahun 2015 tentang Perubahan atas Kepala Badan Pertanahan Nasional Nomor 13 Tahun 2014 Tentang Kelas Jabatan Di Lingkungan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Perubahan atas Kepala Badan Pertanahan Nasional Nomor 13 Tahun 2014 Tentang Kelas Jabatan Di Lingkungan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - KEPEGAWAIAN, APARATUR NEGARA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2015-12-15",
+ "date_promulgated": "2016-03-02",
+ "date_effective": "2016-03-02",
+ "gazette": "jdih.atrbpn.go.id : 5 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350229,
+   "label": "Permen ATR/Kepala BPN No. 7 Tahun 2026",
+   "about": "Jabatan dan Kelas Jabatan di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 104222,
+   "label": "Permen Agraria/Kepala BPN No. 13 Tahun 2014",
+   "about": "Kelas jabatan Di Lingkungan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 02 Maret 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/94886/Permen%20No%2024%20Tahun%202015%20Kelas%20Jabatan.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:00Z"
+}

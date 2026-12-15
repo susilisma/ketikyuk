@@ -1,0 +1,66 @@
+{
+ "id": "PERMENKUM-2026-19",
+ "source": "bpk",
+ "bpk_id": 361428,
+ "url": "https://peraturan.bpk.go.id/Details/361428/permenkum-no-19-tahun-2026-layanan-di-bidang-hak-cipta-dan-kekayaan-intelektual",
+ "form": "PERMENKUM",
+ "form_long": "Peraturan Menteri Hukum",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2026,
+ "title": "Peraturan Menteri Hukum Nomor 19 Tahun 2026 tentang Layanan di Bidang Hak Cipta dan Kekayaan Intelektual Komunal",
+ "about": "Layanan di Bidang Hak Cipta dan Kekayaan Intelektual Komunal",
+ "issuer": "Kementerian Hukum",
+ "subject": "HAK ATAS KEKAYAAN INTELEKTUAL - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-15",
+ "date_promulgated": "2026-10-15",
+ "date_effective": "2026-10-15",
+ "gazette": "BN 2026 (694): 47 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 326273,
+   "label": "Permenkum No. 27 Tahun 2025",
+   "about": "Peraturan Pelaksanaan Peraturan Pemerintah Nomor 56 Tahun 2021 tentang Pengelolaan Royalti Hak Cipta Lagu dan/atau Musik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 298113,
+   "label": "Permenkumham No. 15 Tahun 2024",
+   "about": "Pengelolaan Royalti atas Lisensi Penggunaan Sekunder untuk Hak Cipta Buku dan/atau Karya Tulis Lainnya"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133176,
+   "label": "Permenkumham No. 36 Tahun 2018",
+   "about": "Tata Cara Permohonan dan Penerbitan Izin Operasional Serta Evaluasi Lembaga Manajemen Kolektif"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133194,
+   "label": "Permenkumham No. 13 Tahun 2017",
+   "about": "Data Kekayaan Intelektual Komunal"
+  }
+ ],
+ "abstract": "Penyelenggaraan layanan di bidang hak cipta dan kekayaan intelektual komunal masih diatur dalam beberapa Peraturan Menteri Hukum yang tersebar, oleh karena itu, diperlukan penataan melalui pengintegrasian dan penyelarasan ketentuan agar tercipta pengaturan yang terpadu, sistematis, dan tidak tumpang tindih, sehingga perlu diganti karena sudah tidak sesuai dengan perkembangan hukum dan kebutuhan masyarakat.\nDasar hukum Permenkum ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; UU No. 28 Tahun 2014; UU No. 3 Tahun 2017; PP No. 36 Tahun 2018; PP No. 56 Tahun 2021; dan Perpres No. 155 Tahun 2024.\nPermenkum ini mengatur mengenai Layanan di Bidang Hak Cipta dan Kekayaan Intelektual Komunal. Hak Cipta adalah hak eksklusif Pencipta yang timbul secara otomatis berdasarkan prinsip deklaratif setelah suatu Ciptaan diwujudkan dalam bentuk nyata tanpa mengurangi pembatasan sesuai dengan ketentuan peraturan perundang-undangan. Sedangkan Kekayaan Intelektual Komunal (KIK) adalah kekayaan intelektual yang kepemilikannya bersifat komunal dan memiliki nilai ekonomis dengan tetap menjunjung tinggi nilai moral, sosial, dan budaya bangsa.",
+ "note": "Peraturan Menteri Hukum ini mulai berlaku pada tanggal 15 Oktober 2026.\nPermenkum ini mencabut 1) Permenkumham No. 13 Tahun 2017; 2) Permenkumham No. 36 Tahun 2018; 3) Permenkumham No. 15 Tahun 2024; dan 4) Permenkum No. 27 Tahun 2025.\nLampiran file: 47 hlm",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2014-28",
+  "UU-2017-3",
+  "PP-2018-36",
+  "PP-2021-56",
+  "PERPRES-2024-155"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427317/Permenkum%20Nomor%2019%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:07Z"
+}

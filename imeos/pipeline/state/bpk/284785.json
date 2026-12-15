@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2021-87",
+ "source": "bpk",
+ "bpk_id": 284785,
+ "url": "https://peraturan.bpk.go.id/Details/284785/permenhub-no-87-tahun-2021",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "87",
+ "number_raw": "87",
+ "year": 2021,
+ "title": "Peraturan Menteri Perhubungan Nomor 87 Tahun 2021 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2021-11-22",
+ "date_promulgated": "2021-12-02",
+ "date_effective": "2021-12-02",
+ "gazette": "BN 2021 (1319): 7 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 327389,
+   "label": "Permenhub No. 7 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 87 Tahun 2021 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 129465,
+   "label": "Permenhub No. 14 Tahun 2019",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 69 (Civil Aviation Safety Regulations Part 69) Tentang Lisensi, Rating, Pelatihan, Dan Kecakapan Personel Navigasi Penerbangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 02 Desember 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/343854/Permenhub%20Nomor%2087%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:34Z"
+}

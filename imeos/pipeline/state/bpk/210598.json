@@ -1,0 +1,58 @@
+{
+ "id": "PERMENATRBPN-2020-16",
+ "source": "bpk",
+ "bpk_id": 210598,
+ "url": "https://peraturan.bpk.go.id/Details/210598/permen-agrariakepala-bpn-no-16-tahun-2020",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2020,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 16 Tahun 2020 tentang Organisasi dan Tata Kerja Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Organisasi dan Tata Kerja Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2020-09-01",
+ "date_promulgated": "2020-09-02",
+ "date_effective": "2020-09-02",
+ "gazette": "BN.2020/No.985, https://jdih.atrbpn.go.id : 198 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 318215,
+   "label": "Permen ATR/Kepala BPN No. 6 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 128751,
+   "label": "Permen Agraria/Kepala BPN No. 23 Tahun 2019",
+   "about": "Perubahan Kedua Atas Peraturan Menteri Agraria Dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 8 Tahun 2015 Tentang Organisasi Dan Tata Kerja Kementerian Agraria Dan Tata Ruang/ Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 128702,
+   "label": "Permen Agraria/Kepala BPN No. 1 Tahun 2019",
+   "about": "Perubahan Atas Peraturan Menteri Agraria Dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 8 Tahun 2015 Tentang Organisasi Dan Tata Kerja Kementerian Agraria Dan Tata Ruang/ Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 104063,
+   "label": "Permen Agraria/Kepala BPN No. 8 Tahun 2015",
+   "about": "Organisasi Dan Tata Kerja Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 02 September 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/204719/16%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:32Z"
+}

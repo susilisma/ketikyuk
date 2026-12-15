@@ -1,0 +1,65 @@
+{
+ "id": "PERMENHUB-2019-74",
+ "source": "bpk",
+ "bpk_id": 149270,
+ "url": "https://peraturan.bpk.go.id/Details/149270/permenhub-no-74-tahun-2019",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "74",
+ "number_raw": "74",
+ "year": 2019,
+ "title": "Peraturan Menteri Perhubungan Nomor 74 Tahun 2019 tentang Petunjuk Pelaksanaan Pengadaan Barang/Jasa Melalui Penyedia",
+ "about": "Petunjuk Pelaksanaan Pengadaan Barang/Jasa Melalui Penyedia",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PENGADAAN BARANG / JASA - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2019-12-18",
+ "date_promulgated": "2019-12-23",
+ "date_effective": "2019-12-23",
+ "gazette": "BN.2019/No.1657, jdih.dephub.go.id : 5 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351037,
+   "label": "Permenhub No. 10 Tahun 2025",
+   "about": "Pencabutan Peraturan Menteri Perhubungan Nomor PM 74 Tahun 2019 tentang Petunjuk Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 102883,
+   "label": "Permenhub No. 116 Tahun 2018",
+   "about": "Perubahan Atas Peraturan Menteri Perhubungan Nomor Pm 55 Tahun 2013 Tentang Pedoman Dan Standar Dokumen Pengadaan Pekerjaan Konstruksi Di Lingkungan Kementerian Perhubungan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 102974,
+   "label": "Permenhub No. 43 Tahun 2017",
+   "about": "Pedoman Pembentukan Unit Layanan Pengadaan di Lingkungan Kementerian Perhubungan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103997,
+   "label": "Permenhub No. 55 Tahun 2013",
+   "about": "Pedoman Dan Standar Dokumen Pengadaan Pekerjaan Konstruksi Di Lingkungan Kementerian Perhubungan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 106862,
+   "label": "Permenhub No. 27 Tahun 2011",
+   "about": "Tata  Cara Pelaksanaan Pengadaan Barang/Jasa yang Dibiayai Dari Anggaran Pendapatan Dan Belanja Negara (APBN) Rupiah Murni Di Lingkungan Kementerian Perhubungan yang Proses Penetapannya Dilakukan oleh Menteri dan Prosedur Menjawab Sanggahan Banding"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 23 Desember 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/141310/PM_74_TAHUN_2019.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:29Z"
+}

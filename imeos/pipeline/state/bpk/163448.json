@@ -1,0 +1,37 @@
+{
+ "id": "PERMENLHK-2020-27",
+ "source": "bpk",
+ "bpk_id": 163448,
+ "url": "https://peraturan.bpk.go.id/Details/163448/permen-lhk-no-27-tahun-2020",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2020,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 27 Tahun 2020 tentang Pengelolaan Limbah Alat Kesehatan Mengandung Merkur",
+ "about": "Pengelolaan Limbah Alat Kesehatan Mengandung Merkur",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KESEHATAN - LINGKUNGAN HIDUP",
+ "field": "Alias",
+ "date_enacted": "2020-12-29",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN 2020/ NO 1670; http://jdih.menlhk.co.id/: 13 HLM",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 345628,
+   "label": "Permen LH/BPLH No. 13 Tahun 2025",
+   "about": "Perubahan atas Peraturan \r\nMenteri Lingkungan Hidup dan Kehutanan Nomor \r\nP.27/MENLHK/SETJEN/ \r\nKUM.1/12/2020 \r\ntentang \r\nPengelolaan Limbah Alat Kesehatan Mengandung Merkuri"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/156197/Permen%20LHK%20Nomor%2027%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:36Z"
+}

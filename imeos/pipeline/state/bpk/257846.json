@@ -1,0 +1,54 @@
+{
+ "id": "PERMENTAN-2023-14",
+ "source": "bpk",
+ "bpk_id": 257846,
+ "url": "https://peraturan.bpk.go.id/Details/257846/permentan-no-14-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "14",
+ "number_raw": "14",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 14 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-01-17",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (120): 25 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317535,
+   "label": "Permentan No. 11 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175748,
+   "label": "Permentan No. 46 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Unit Pelaksana Teknis Pendidikan Lingkup Badan Penyuluhan Dan Pengembangan Sumber Daya Manusia Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 201271,
+   "label": "Permentan No. 45 Tahun 2020",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Pelatihan Lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian"
+  }
+ ],
+ "abstract": "Untuk mendukung peningkatan efektivitas pelaksanaan tugas dan fungsi unit pelaksana teknis serta penyesuaian tugas dan fungsi dari Kementerian Pertanian, perlu dilakukan penyesuaian tugas dan fungsi serta organisasi dan tata kerja unit pelaksana teknis di Kementerian Pertanian.\nDasar Hukum Peraturan Kementan Adalah; Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; Perpres No. 117 Tahun 2022; Dan Peraturan Kementan No. 19 Tahun 2022.\nPermentan ini mengatur tentang organisasi dan tata kerja unit pelaksana teknis lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian (Badan PPSDMP) adalah unit kerja eselon I yang mempunyai tugas menyelenggarakan penyuluhan dan pengembangan sumber daya manusia pertanian. UPT Lingkup Badan PPSDMP terdiri atas: a. Polbangtan; b. PEPI; c. SMK-PPN; d. BBPMKP; e. Balai Besar Pelatihan; dan f. Bapeltan.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 30 Januari 2023.\nPada saat Peraturan Menteri ini mulai berlaku: a. Peraturan Menteri Pertanian Nomor 45 Tahun 2020 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Pelatihan lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian (Berita Negara Republik Indonesia Tahun 2020 Nomor 1759); dan b. Peraturan Menteri Pertanian Nomor 46 Tahun 2020 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Pendidikan lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian (Berita Negara Republik Indonesia Tahun 2020 Nomor 1760), dicabut dan dinyatakan tidak berlaku.\nLampiran File; 29 Halaman",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314686/Permentan_Nomor_14_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:26Z"
+}

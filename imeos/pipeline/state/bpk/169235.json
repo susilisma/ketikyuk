@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2021-12",
+ "source": "bpk",
+ "bpk_id": 169235,
+ "url": "https://peraturan.bpk.go.id/Details/169235/permenhub-no-12-tahun-2021",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2021,
+ "title": "Peraturan Menteri Perhubungan Nomor 12 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Resiko Sektor Transportasi",
+ "about": "Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Resiko Sektor Transportasi",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PENANAMAN MODAL DAN INVESTASI - TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2021-04-01",
+ "date_promulgated": "2021-05-01",
+ "date_effective": "2021-05-01",
+ "gazette": "BN.2021/No.257, jdih.dephub.go.id : 4 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351212,
+   "label": "Permenhub No. 1 Tahun 2026",
+   "about": "Standar Kegiatan Usaha dan/atau Standar Produk/Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 254438,
+   "label": "Permenhub No. 13 Tahun 2023",
+   "about": "Perubahan Atas Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 Tentang Standar Kegiatan Usaha Dan Produk Pada Peyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 01 Mei 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/162332/Permenhub%20Nomor%2012%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:08Z"
+}

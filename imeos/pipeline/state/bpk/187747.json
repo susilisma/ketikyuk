@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2020-93",
+ "source": "bpk",
+ "bpk_id": 187747,
+ "url": "https://peraturan.bpk.go.id/Details/187747/permen-kkp-no-93permen-kp2020-tahun-2020",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "93",
+ "number_raw": "93/PERMEN-KP/2020",
+ "year": 2020,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 93/PERMEN-KP/2020 Tahun 2020 tentang Desa Wisata Bahari",
+ "about": "Desa Wisata Bahari",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PARIWISATA DAN KEBUDAYAAN",
+ "field": "Alias",
+ "date_enacted": "2020-12-28",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN. 2020/No. 1780, jdih.kkp.go.id; 22 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344510,
+   "label": "Permen KKP No. 1 Tahun 2026",
+   "about": "Desa Wisata Bahari"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/181340/93%20%20%20%20%20%20PERMEN-KP%202020%20ttg%20Desa%20Wisata%20Bahari.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:23Z"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PERMENTAN-2025-5",
+ "source": "bpk",
+ "bpk_id": 313807,
+ "url": "https://peraturan.bpk.go.id/Details/313807/permentan-no-5-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 5 Tahun 2025 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan Serta Sarana dan Prasaranan Perkebunan Kelapa Sawit",
+ "about": "Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan Serta Sarana dan Prasaranan Perkebunan Kelapa Sawit",
+ "issuer": "Kementerian Pertanian",
+ "subject": "KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-06",
+ "date_promulgated": "2025-02-10",
+ "date_effective": "2025-02-10",
+ "gazette": "BN.2025 (86)/28 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 257892,
+   "label": "Permentan No. 19 Tahun 2023",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 3 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, Serta Sarana dan Prasarana Perkebunan Kelapa Sawit"
+  }
+ ],
+ "abstract": "a. bahwa untuk menjamin pengembangan perkebunan kelapa sawit berkelanjutan, telah ditetapkan Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan\nPengembangan, Peremajaan, Serta Sarana dan\nPrasarana Perkebunan Kelapa Sawit sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 19 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, serta Sarana dan Prasarana Perkebunan Kelapa Sawit;\nb. bahwa untuk menyesuaikan dengan perkembangan\nkebijakan nasional pengelolaan dana perkebunan, perlu mengganti Peraturan Menteri Pertanian Nomor\n03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, Serta Sarana dan Prasarana Perkebunan Kelapa Sawit sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 19 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, serta Sarana dan Prasarana Perkebunan Kelapa Sawit;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 17 Peraturan Presiden Nomor 132 Tahun 2024 tentang Pengelolaan Dana Perkebunan, perlu menetapkan Peraturan Menteri Pertanian tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, serta Sarana dan Prasarana Perkebunan Kelapa Sawit;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 23 Tahun 2014, Undang-Undang Nomor 39 Tahun 2014, Peraturan Pemerintah Nomor 24 Tahun 2015, Peraturan Presiden Nomor 132 Tahun 2024, Peraturan Presiden Nomor 192 Tahun 2024 dan Peraturan Menteri Pertanian Nomor 02 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, pengembangan sumber daya manusia perkebunan kelapa sawit, penelitian dan pengembangan perkebunan kelapa sawit, peremajaan perkebunan kelapa sawit, sarana dan prasarana perkebunan kelapa sawit dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 10 Februari 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan, Serta Sarana dan Prasarana Perkebunan Kelapa Sawit sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 19 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 03 Tahun 2022 tentang Pengembangan Sumber Daya Manusia, Penelitian dan Pengembangan, Peremajaan.",
+ "citations": [
+  "PERATURANMENTERI-2022-3",
+  "PERATURANMENTERI-2023-19",
+  "PERPRES-2024-132",
+  "UU-2008-39",
+  "UU-2014-23",
+  "UU-2014-39",
+  "PP-2015-24",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/374704/Permentan_05-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:39Z"
+}

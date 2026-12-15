@@ -1,0 +1,48 @@
+{
+ "id": "PERMENKKP-2025-15",
+ "source": "bpk",
+ "bpk_id": 344826,
+ "url": "https://peraturan.bpk.go.id/Details/344826/permen-kkp-no-15-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 15 Tahun 2025 tentang Organisasi dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan",
+ "about": "Organisasi dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-08-26",
+ "date_promulgated": "2025-08-27",
+ "date_effective": "2025-08-27",
+ "gazette": "BN.2025 (642/10 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 220414,
+   "label": "Permen KKP No. 2 Tahun 2022",
+   "about": "Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 3/Permen-KP/2017 Tentang Organisasi dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158678,
+   "label": "Permen KKP No. 3/PERMEN-KP/2017 Tahun 2017",
+   "about": "Organisasi Dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Lembaga Pengelola Modal Usaha Kelautan dan Perikanan, perlu melakukan penataan organisasi dan tata kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan;\nb. bahwa penataan organisasi dan tata kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan sebagaimana dimaksud dalam huruf a telah mendapatkan persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Organisasi dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas dan fungsi, susunan organisasi, tata kerja, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 27 Agustus 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Peraturan Menteri Kelautan dan Perikanan Nomor 3/PERMEN-KP/2017 tentang Organisasi dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan\nb. Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2022 tentang Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor 3/PERMEN-KP/2017 tentang Organisasi dan Tata Kerja Lembaga Pengelola Modal Usaha Kelautan dan Perikanan",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408103/2025permenkp015.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:14Z"
+}

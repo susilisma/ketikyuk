@@ -1,0 +1,43 @@
+{
+ "id": "PERMENLHK-2023-5",
+ "source": "bpk",
+ "bpk_id": 253768,
+ "url": "https://peraturan.bpk.go.id/Details/253768/permen-lhk-no-5-tahun-2023",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2023,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 5 Tahun 2023 tentang Manajemen Risiko",
+ "about": "Manajemen Risiko",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "SISTEM PENGENDALIAN INTERN",
+ "field": "Alias",
+ "date_enacted": "2023-04-13",
+ "date_promulgated": "2023-04-27",
+ "date_effective": "2023-04-27",
+ "gazette": "BN.2023 (320)/28 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 343641,
+   "label": "Permenhut No. 1 Tahun 2026",
+   "about": "Manajemen Risiko Di Lingkungan Kementerian Kehutanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendukung pencapaian kinerja tugas dan fungsi organisasi, perlu dilakukan pengendalian atas penyelenggaraan kegiatan pemerintahan dengan menyelenggarakan manajemen risiko di lingkungan Kementerian Lingkungan Hidup dan Kehutanan;\nb. bahwa sesuai dengan ketentuan Pasal 13 ayat (1)\nPeraturan Pemerintah Nomor 60 Tahun 2008 tentang Sistem Pengendalian Intern Pemerintah, Menteri Lingkungan Hidup dan Kehutanan melakukan penilaian risiko secara komprehensif di lingkungan Kementerian Lingkungan Hidup dan Kehutanan;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Lingkungan Hidup dan Kehutanan tentang Manajemen Risiko;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 60 Tahun 2008, Peraturan Presiden Nomor 92 Tahun 2020, Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 15 Tahun 2021 dan Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 1 Tahun 2023\nPeraturan Menteri ini mengatur tentang ketentuan umum, penerapan manajemen risiko, tata kelola manajemen resiko, pemantauan, evaluasi dan pelaporan, efektivitas penerapan manajemen risiko dan penjaminan kualitas dan ketentuan penutup",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 27 April 2023.",
+ "citations": [
+  "PP-2008-60",
+  "UU-2008-39",
+  "PERPRES-2020-92",
+  "PERATURANMENTERI-2021-15",
+  "PERATURANMENTERI-2023-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/310408/permen%20LHK_5_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:17Z"
+}

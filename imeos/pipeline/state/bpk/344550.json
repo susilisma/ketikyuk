@@ -1,0 +1,43 @@
+{
+ "id": "PERMENATRBPN-2026-1",
+ "source": "bpk",
+ "bpk_id": 344550,
+ "url": "https://peraturan.bpk.go.id/Details/344550/permen-atrkepala-bpn-no-1-tahun-2026",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2026,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 1 Tahun 2026 tentang Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "KETATANEGARAAN, KENEGARAAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-01-15",
+ "date_promulgated": "2026-01-20",
+ "date_effective": "2026-01-20",
+ "gazette": "BN 2026 (11); 57 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 209763,
+   "label": "Permen Agraria/Kepala BPN No. 3 Tahun 2022",
+   "about": "Penerapan Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "bahwa untuk menyesuaikan kebijakan manajemen risiko Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional dengan kebijakan manajemen risiko pembangunan nasional sebagaimana diatur dalam Pasal 10 ayat (1) dan Pasal 29 huruf b Peraturan Presiden Nomor 39 Tahun 2023 tentang Manajemen Risiko Pembangunan Nasional serta untuk memenuhi kebutuhan organisasi, Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional sebagaimana dimaksud dalam huruf perlu diganti\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 39 Tahun 2023; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permen ATR/BPN Nomor 6 Tahun 2025.\nPeraturan ini mengatur mengenai penerapan manajemen risiko melalui:\na. Kebijakan MRPN Lintas Sektor; dan\nb. Kebijakan Manajemen Risiko Kementerian ATR/BPN; sistem informasi manajemen risiko",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 20 Januari 2026.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 2022 tentang Penerapan Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (Berita Negara Republik Indonesia Tahun 2022 Nomor 238), dicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERPRES-2023-39",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/407814/permen-atrbpn-no-1-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:08Z"
+}

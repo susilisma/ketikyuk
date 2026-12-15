@@ -1,0 +1,42 @@
+{
+ "id": "PERMENLHK-2022-23",
+ "source": "bpk",
+ "bpk_id": 235422,
+ "url": "https://peraturan.bpk.go.id/Details/235422/permen-lhk-no-23-tahun-2022",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "23",
+ "number_raw": "23",
+ "year": 2022,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 23 Tahun 2022 tentang Perubahan Atas Peraturan Menteri Lingkungan Hidup Dan",
+ "about": "Perubahan Atas Peraturan Menteri Lingkungan Hidup Dan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "LINGKUNGAN HIDUP - PENDIDIKAN",
+ "field": "Alias",
+ "date_enacted": "2022-12-13",
+ "date_promulgated": "2022-12-20",
+ "date_effective": "2022-12-20",
+ "gazette": "BN 2022/NO 1299; PERATURAN.GO.ID: 10 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345468,
+   "label": "Permen LH/BPLH No. 5 Tahun 2025",
+   "about": "Penyelenggaraan Program Adiwiyata"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan efektivitas penyelenggaraan gerakan peduli dan berbudaya lingkungan hidup di sekolah, perlu dilakukan penyempurnaan terhadap Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.52/MENLHK/SETJEN/KUM.1/9/2019 tentang Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Lingkungan Hidup dan Kehutanan tentang Perubahan atas Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.52/MENLHK/ SETJEN/KUM.1/9/2019 tentang Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008,Undang-Undang Nomor 32 Tahun 2009, Peraturan Presiden Nomor 92 Tahun 2020, Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.52/MENLHK/SETJEN/KUM.1/9/2019 dan Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor 15 Tahun 2021\nPeraturan Menteri ini mengubah ketentuan dalam Peraturan Menteri Lingkungan\nHidup dan Kehutanan Nomor P.52/MENLHK/ SETJEN/KUM.1/9/2019 tentang Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah yaitu tentang pemberian penghargaan, gerakan PBLHS, piagam penghargaan, pemantauan dan evaluasi dan dewan pertimbangan gerakan PBLHS",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 20 Desember 2022.\nPeraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.52/MENLHK/ SETJEN/KUM.1/9/2019 tentang Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah diubah",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-32",
+  "PERPRES-2020-92",
+  "PERATURANMENTERI-2021-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288903/Permen%20LHK%20Nomor%2023%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:48Z"
+}

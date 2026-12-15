@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2020-81",
+ "source": "bpk",
+ "bpk_id": 187703,
+ "url": "https://peraturan.bpk.go.id/Details/187703/permen-kkp-no-81permen-kp2020-tahun-2020",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "81",
+ "number_raw": "81/PERMEN-KP/2020",
+ "year": 2020,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 81/PERMEN-KP/2020 Tahun 2020 tentang Organisasi Dan Tata Kerja Loka Riset Mekanisasi Pengolahan Hasil Perikanan",
+ "about": "Organisasi Dan Tata Kerja Loka Riset Mekanisasi Pengolahan Hasil Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2020-12-28",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN. 2020/No. 1702, jdih.kkp.go.id; 10 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361441,
+   "label": "Permen KKP No. 10 Tahun 2026",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Penyuluhan Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158697,
+   "label": "Permen KKP No. 10/PERMEN-KP/2017 Tahun 2017",
+   "about": "Organisasi Dan Tata Kerja  Loka Riset Mekanisasi Pengolahan Hasil Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/181296/81%20PERMEN-KP%202020.%20%20%20%20%20%20Organisasi%20dan%20Tata%20Kerja%20Loka%20Riset%20Mekanisasi%20Pengolahan%20Hasil%20Perikanan.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:32Z"
+}

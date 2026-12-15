@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2016-13",
+ "source": "bpk",
+ "bpk_id": 158536,
+ "url": "https://peraturan.bpk.go.id/Details/158536/permen-kkp-no-13permen-kp2016-tahun-2016",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "13",
+ "number_raw": "13/PERMEN-KP/2016",
+ "year": 2016,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 13/PERMEN-KP/2016 Tahun 2016 tentang Pedoman Penanganan Benturan Kepentingan Di Lingkungan Kementerian Kelautan Dan Perikanan",
+ "about": "Pedoman Penanganan Benturan Kepentingan Di Lingkungan Kementerian Kelautan Dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2016-04-01",
+ "date_promulgated": "2016-04-07",
+ "date_effective": "2016-04-07",
+ "gazette": "BN.2016 No. 526, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 353771,
+   "label": "Permen KKP No. 8 Tahun 2026",
+   "about": "Pengelolaan Konflik Kepentingan Di Lingkungan Kementerian \r\nKelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 07 April 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/151015/Permen%20KKP%20Nomor%2013%20Tahun%202016.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:07Z"
+}

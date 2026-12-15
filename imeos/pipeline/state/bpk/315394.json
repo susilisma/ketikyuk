@@ -1,0 +1,45 @@
+{
+ "id": "PERMENKKP-2025-5",
+ "source": "bpk",
+ "bpk_id": 315394,
+ "url": "https://peraturan.bpk.go.id/Details/315394/permen-kkp-no-5-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2025 tentang Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut",
+ "about": "Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-24",
+ "date_promulgated": "2025-03-03",
+ "date_effective": "2025-03-03",
+ "gazette": "BN.2025 (144)/13 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 190277,
+   "label": "Permen KKP No. 30 Tahun 2021",
+   "about": "Pengawasan Ruang Laut"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan efektivitas dan efisiensi dalam rangka implementasi pengawasan ruang laut termasuk kepemilikan dan pemenuhan pelaksanaan dokumen persetujuan/konfirmasi kesesuaian kegiatan pemanfaatan ruang laut, perlu melakukan perubahan terhadap Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 5 Tahun 2021, Peraturan Pemerintah Nomor 21 Tahun 2021, Peraturan Pemerintah Nomor 27 Tahun 2021, Peraturan Presiden Nomor 193 Tahun 2024, Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut yaitu tentang Pengawasan Ruang Laut, tata cara pengawasan dan laporan hasil pengawasan",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 03 Maret 2025.\nPeraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut diubah sebagian",
+ "citations": [
+  "PERATURANMENTERI-2021-30",
+  "UU-2008-39",
+  "PP-2021-5",
+  "PP-2021-21",
+  "PP-2021-27",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/376473/2025permenkp005.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:38Z"
+}

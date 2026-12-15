@@ -1,0 +1,43 @@
+{
+ "id": "PERMENHUB-2020-80",
+ "source": "bpk",
+ "bpk_id": 169114,
+ "url": "https://peraturan.bpk.go.id/Details/169114/permenhub-no-80-tahun-2020",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "80",
+ "number_raw": "80",
+ "year": 2020,
+ "title": "Peraturan Menteri Perhubungan Nomor 80 Tahun 2020 tentang Rencana Strategis Kementerian Perhubungan Tahun 2020-2024",
+ "about": "Rencana Strategis Kementerian Perhubungan Tahun 2020-2024",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2020-11-19",
+ "date_promulgated": "2020-11-26",
+ "date_effective": "2020-11-26",
+ "gazette": "BN 2020 (1390) : 8 hlm.; jdih.dephub.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351040,
+   "label": "Permenhub No. 12 Tahun 2025",
+   "about": "Rencana Strategis Kementerian Perhubungan Tahun 2025-2029"
+  }
+ ],
+ "abstract": "Berdasarkan ketentuan Pasal 19 ayat (2) UU Nomor 25 Tahun 2004, Pimpinan Kementerian/Lembaga menetapkan Peraturan mengenai Rencana Strategis Kementerian/Lembaga yang telah disesuaikan dengan rencana pembangunan jangka menengah nasional.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 25 Tahun 2004; UU Nomor 39 Tahun 2008; Perpres Nomor 40 Tahun 2015; Perpres Nomor 18 Tahun 2020; Perpres Nomor 103 Tahun 2015; Permenhub Nomor 122 Tahun 2018; Permenhub Nomor 110 Tahun 2018; dan Permenhub Nomor 5 Tahun 2019.\nPermenhub ini mengatur tentang Rencana Strategis Kementerian Perhubungan tahun 2020-2024 dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Renstra disusun untuk periode 5 (lima) tahun dengan mengacu pada RPJMN 2020-2024. Renstra Kementerian memuat target dan indikator kinerja yang menggambarkan dampak dan hasil yang dihasilkan dan indikator kinerja lain yang relevan.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 26 November 2020.\nLampiran file: 293 hlm.",
+ "citations": [
+  "UU-2004-25",
+  "UU-2008-39",
+  "PERPRES-2015-40",
+  "PERPRES-2020-18",
+  "PERPRES-2015-103"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/329987/Permenhub%20Nomor%2080%20Tahun%202020-c.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:25Z"
+}

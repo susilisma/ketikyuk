@@ -1,0 +1,50 @@
+{
+ "id": "PERMENLH-2026-1",
+ "source": "bpk",
+ "bpk_id": 345150,
+ "url": "https://peraturan.bpk.go.id/Details/345150/permen-lhbplh-no-1-tahun-2026",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2026,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 1 Tahun 2026 tentang Satu Data Bidang Lingkungan Hidup",
+ "about": "Satu Data Bidang Lingkungan Hidup",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "LINGKUNGAN HIDUP",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2026-02-09",
+ "date_promulgated": "2026-01-18",
+ "date_effective": "2026-02-07",
+ "gazette": "BN 2026 (103) : 13 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 235353,
+   "label": "Permen LHK No. 25 Tahun 2021",
+   "about": "Tata Kelola Satu Data Indonesia Lingkup Kementerian Lingkungan Hidup Dan Kehutanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 331185,
+   "label": "Permen LHK No. P.19/MENLHK/SETJEN/KUM.1/6/2018 Tahun 2018",
+   "about": "Pedoman Penyelenggaraan Statistik Lingkungan Hidup dan Kehutanan"
+  }
+ ],
+ "abstract": "bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a serta untuk melaksanakan\nketentuan Pasal 14 ayat (3) dan Pasal 15 ayat (2)\nPeraturan Presiden Nomor 39 Tahun 2019 tentang Satu\nData Indonesia\nDasar hukum peraturan ini adalah Pasal 17 ayat 3 UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 39 Tahun 2019; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permen LH Nomor 1 Tahun 2024 sebagaimana diubah dengan Permen LH / Kepala BPLH\nPeraturan ini mengatur mengenai satu data pada Kemen LH; Standar data; Klasifikasi; Metadata; Penyelenggara; Produsen data; Penyelenggaraan; Perencanaan; Rencana aksi; Pengumpulan data; Pemeriksaan data; Penyebarluasan data; Partisipasi; Kerja sama; Pemantauan; Evaluasi; Pendanaan; Nota kesepahaman mengenai penyelenggara satu data pada LH",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 07 Februari 2026.\nPeraturan yang dicabut adalah Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.19/MENLHK/SETJEN/KUM.1/6/2018; Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 25 Tahun 2021",
+ "citations": [
+  "PERPRES-2019-39",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408431/permenklhbph-no-1-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:57Z"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "PERMENTAN-2026-3",
+ "source": "bpk",
+ "bpk_id": 350110,
+ "url": "https://peraturan.bpk.go.id/Details/350110/permentan-no-3-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 3 Tahun 2026 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-02-20",
+ "date_promulgated": "2026-02-26",
+ "date_effective": "2026-02-26",
+ "gazette": "BN.2026 (130)/13 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 319663,
+   "label": "Permentan No. 15 Tahun 2025",
+   "about": "Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan tata kelola yang baik dalam pengadaan dan penyaluran pupuk bersubsidi telah diatur Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi; b. bahwa untuk meningkatkan kepastian dalam pengadaan dan penyaluran pupuk bersubsidi, memastikan ketersediaan bahan baku, dan keberlanjutan produksi pupuk nasional dalam rangka mewujudkan ketahanan pangan, perlu mengubah Peraturan Menteri Pertanian Nomor 15 Tahun 2025; c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk melaksanakan Peraturan Presiden Nomor 113 tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi sebagaimana telah diubah dengan Peraturan Presiden Nomor 113 Tahun 2025; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025; Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi.\nPeraturan ini mengatur tentang Perubahan atas Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 26 Februari 2026.\nPeraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi diubah sebagian.",
+ "citations": [
+  "PERATURANMENTERI-2025-15",
+  "PERPRES-2025-6",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERPRES-2025-113",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413813/Permentan%20Nomor%203%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:15Z"
+}

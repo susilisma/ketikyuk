@@ -1,0 +1,42 @@
+{
+ "id": "PERMENHUT-2026-9",
+ "source": "bpk",
+ "bpk_id": 354115,
+ "url": "https://peraturan.bpk.go.id/Details/354115/permenhut-no-9-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 9 Tahun 2026 tentang Perubahan Atas Peraturan Menteri Kehutanan Nomor 1",
+ "about": "Perubahan Atas Peraturan Menteri Kehutanan Nomor 1",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-07-13",
+ "date_promulgated": "2026-07-13",
+ "date_effective": "2026-07-13",
+ "gazette": "BN.2026 (468)/66 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 320587,
+   "label": "Permenhut No. 1 Tahun 2024",
+   "about": "Organisasi dan Tata Kerja Kementerian Kehutanan"
+  }
+ ],
+ "abstract": "untuk pengelolaan ekosistem hutan secara\nkomprehensif, terintegrasi, dan efektif dalam\npeningkatan kualitas tata kelola kehutanan, perlu\ndibentuk Pusat Pengelolaan Ekosistem Hutan di\nLingkungan Kementerian Kehutanan;\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 175 Tahun 2024 tentang Kementerian Kehutanan, Peraturan Menteri Kehutanan Nomor 1 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kehutanan.\nPeraturan ini mengatur perubahan organisasi dan tata kerja Kementerian Kehutanan, meliputi penyesuaian susunan organisasi, kedudukan, tugas, fungsi, serta unit kerja di lingkungan Kementerian Kehutanan dalam rangka meningkatkan efektivitas dan optimalisasi pelaksanaan urusan pemerintahan di bidang kehutanan.",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 13 Juli 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-175",
+  "PERATURANMENTERI-2024-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/418040/permenhut-no-9-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:18Z"
+}

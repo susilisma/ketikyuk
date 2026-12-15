@@ -1,0 +1,40 @@
+{
+ "id": "PERMENESDM-2026-12",
+ "source": "portal",
+ "portal": "esdm",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permen-esdm-no-12-tahun-2026",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi Dan Sumber Daya Mineral",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2026,
+ "title": "Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 12 Tahun 2026 tentang Perubahan Atas Peraturan Menteri Energi Sumber Daya Mineral Nomor 18 Tahun 2025 Tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 39 Tahun 2025 Tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 96 Tahun 2021 Tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+ "about": "Perubahan Atas Peraturan Menteri Energi Sumber Daya Mineral Nomor 18 Tahun 2025 Tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 39 Tahun 2025 Tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 96 Tahun 2021 Tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-10-08",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENESDM-2025-18",
+   "label": "PERMENESDM 18/2025",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/Peraturanperancangsatu3365_signed+%281%29.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:20:16"
+}

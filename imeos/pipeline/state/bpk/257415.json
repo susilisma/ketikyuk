@@ -1,0 +1,58 @@
+{
+ "id": "PERMENESDM-2021-13",
+ "source": "bpk",
+ "bpk_id": 257415,
+ "url": "https://peraturan.bpk.go.id/Details/257415/permen-esdm-no-13-tahun-2021",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2021,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 13 Tahun 2021 tentang Ruang Bebas dan Jarak Bebas Minimum Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah, Bangunan, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik",
+ "about": "Ruang Bebas dan Jarak Bebas Minimum Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah, Bangunan, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2021-06-17",
+ "date_promulgated": "2021-06-17",
+ "date_effective": "2021-06-17",
+ "gazette": "BN.2021 (710) : 26 hlm.; peraturan.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 328930,
+   "label": "Permen ESDM No. 13 Tahun 2025",
+   "about": "Ruang Bebas Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah, Bangunan, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 142210,
+   "label": "Permen ESDM No. 2 Tahun 2019",
+   "about": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 18 Tahun 2015 Tentang Ruang Bebas Dan Jarak Bebas Minimum Pada Saluran Udara Tegangan Tinggi, Saluran Udara Tegangan Ekstra Tinggi, Dan Saluran Udara Tegangan Tinggi Arus Searah Untuk Penyaluran Tenaga Listrik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 142470,
+   "label": "Permen ESDM No. 27 Tahun 2018",
+   "about": "Kompensasi Atas Tanah, Bangunan, Dan/Atau Tanaman Yang Berada Di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 142211,
+   "label": "Permen ESDM No. 18 Tahun 2015",
+   "about": "Ruang Bebas Dan Jarak Bebas Minimum Pada Saluran Udara Tegangan Tinggi, Saluran Udara Tegangan Ekstra Tinggi, Dan Saluran Udara Tegangan Tinggi Arus Searah Untuk Penyaluran Tenaga Listrik"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 17 Juni 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314246/Permen%20ESDM%20No.%2013%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:34Z"
+}

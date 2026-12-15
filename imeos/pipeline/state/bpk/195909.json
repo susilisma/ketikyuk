@@ -1,0 +1,58 @@
+{
+ "id": "PERMENTAN-2021-23",
+ "source": "bpk",
+ "bpk_id": 195909,
+ "url": "https://peraturan.bpk.go.id/Details/195909/permentan-no-23-tahun-2021",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "23",
+ "number_raw": "23",
+ "year": 2021,
+ "title": "Peraturan Menteri Pertanian Nomor 23 Tahun 2021 tentang Pembenihan Hortikultura",
+ "about": "Pembenihan Hortikultura",
+ "issuer": "Kementerian Pertanian",
+ "subject": "KEHUTANAN DAN PERKEBUNAN",
+ "field": "Alias",
+ "date_enacted": "2021-05-31",
+ "date_promulgated": "2021-06-17",
+ "date_effective": "2021-06-17",
+ "gazette": "BN 2021/ NO 700 ; PERATURAN.GO.ID; 469 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350120,
+   "label": "Permentan No. 4 Tahun 2026",
+   "about": "Produksi, Sertifikasi, dan Pengawasan Peredaran Benih Hortikultura"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160967,
+   "label": "Permentan No.  34/PERMENTAN/HR.060/9/2017  Tahun 2017",
+   "about": "Perubahan Kedua Atas Peraturan Menteri Pertanian  Nomor 48/PERMENTAN/SR.120/8/2012 Tentang  Produksi, Sertifikasi Dan Pengawasan  Peredaran Benih Hortikultura"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160395,
+   "label": "Permentan No. 116/Permentan/SR.120/11/2013 Tahun 2013",
+   "about": "Perubahan Atas Peraturan Menteri Pertanian Nomor 48/Permentan/SR.120/8/2012 Tentang Produksi, Sertifikasi Dan Pengawasan Peredaran Benih Hortikultura"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160184,
+   "label": "Permentan No. 48/Permentan/SR.120/8/2012 Tahun 2012",
+   "about": "Produksi, Sertifikasi dan Pengawasan Peredaran Benih Hortikultura"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 17 Juni 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/189747/Nomor%2023%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:14Z"
+}

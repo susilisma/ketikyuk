@@ -1,0 +1,49 @@
+{
+ "id": "PERMENKKP-2025-19",
+ "source": "bpk",
+ "bpk_id": 345151,
+ "url": "https://peraturan.bpk.go.id/Details/345151/permen-kkp-no-19-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 19 Tahun 2025 tentang Kartu Tanda Pengenal Pegawai di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Kartu Tanda Pengenal Pegawai di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-11-06",
+ "date_promulgated": "2025-11-07",
+ "date_effective": "2025-11-07",
+ "gazette": "BN.2025 (15)/12 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159355,
+   "label": "Permen KKP No. 46/PERMEN-KP/2019 Tahun 2019",
+   "about": "Perubahan Atas Peraturan Menteri Kelautan Dan Perikanannomor 34/PERMEN-KP/2016 Tentang Tanda Pengenal Pegawai Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158619,
+   "label": "Permen KKP No. 34/PERMEN-KP/2016 Tahun 2016",
+   "about": "Tanda Pengenal Pegawai Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa kartu tanda pengenal merupakan atribut khusus sebagai identitas pegawai di lingkungan Kementerian Kelautan dan Perikanan, yang dalam penggunaannya perlu diatur secara komperehensif untuk memenuhi aspek keseragaman, ketertiban, dan keamanan;\nb. bahwa pengaturan mengenai tanda pengenal pegawai dalam Peraturan Menteri Kelautan dan Perikanan Nomor 34/PERMEN-KP/2016 tentang Tanda Pengenal Pegawai di Lingkungan Kementerian Kelautan dan Perikanan sebagaimana telah diubah dengan Peraturan Menteri Kelautan dan Perikanan Nomor 46/PERMEN- KP/2019 tentang Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor 34/PERMEN-KP/2016 tentang Tanda Pengenal Pegawai di Lingkungan Kementerian Kelautan dan Perikanan sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Kartu Tanda Pengenal Pegawai di Lingkungan Kementerian Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, spesifikasi kartu tanda pengenal, bentuk format dan kode warna , pengadaan kartu tanda pengenal, penggantian kartu tanda pengenal, penggunaan dan pengawasan.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 07 November 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Kelautan dan Perikanan Nomor 34/PERMEN-KP/2016 tentang Tanda Pengenal Pegawai di Lingkungan Kementerian Kelautan dan Perikanan dan . Peraturan Menteri Kelautan dan Perikanan Nomor 46/PERMEN-KP/2019 tentang Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor\n34/PERMEN-KP/2016 tentang Tanda Pengenal Pegawai\ndi Lingkungan Kementerian Kelautan dan Perikanan",
+ "citations": [
+  "PERATURANMENTERI-2016-34",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408433/-2025permenkp019_1762831438.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:06Z"
+}

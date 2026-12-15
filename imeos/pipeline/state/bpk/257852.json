@@ -1,0 +1,47 @@
+{
+ "id": "PERMENTAN-2023-16",
+ "source": "bpk",
+ "bpk_id": 257852,
+ "url": "https://peraturan.bpk.go.id/Details/257852/permentan-no-16-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 16 Tahun 2023 tentang Organisasi dan Tata Kerja Museum Tanah dan Pertanian",
+ "about": "Organisasi dan Tata Kerja Museum Tanah dan Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-01-17",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (122): 6 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317535,
+   "label": "Permentan No. 11 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 201272,
+   "label": "Permentan No. 48 Tahun 2020",
+   "about": "Organisasi dan Tata Kerja Museum Tanah dan Pertanian"
+  }
+ ],
+ "abstract": "Untuk mendukung peningkatan efektivitas pelaksanaan tugas dan fungsi unit pelaksana teknis serta penyesuaian tugas dan fungsi dari Kementerian Pertanian, perlu dilakukan penyesuaian tugas dan fungsi serta organisasi dan tata kerja unit pelaksana teknis di Kementerian Pertanian.\nDasar Hukum Peraturan Kementan ini adalah; Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; Perpres No. 117 Tahun 2022; dan Peraturan Kementan No. 19 Tahun 2022.\nPermentan ini mengatur tentang organisasi dan tata kerja museum tanah dan pertanian dengan menetapkan batasan istilah yang digunakan delam pengaturannya. Museum Tanah dan Pertanian berada di bawah Pusat Perpustakaan dan Literasi Pertanian dan bertanggung jawab kepada Kepala Pusat Perpustakaan dan Literasi Pertanian. Museum Tanah dan Pertanian mempunyai tugas melaksanakan pengelolaan Museum Tanah dan Pertanian. Dalam melaksanakan tugas tersebut, Museum Tanah dan Pertanian menyelenggarakan fungsi: a. penyusunan rencana program dan anggaran, serta evaluasi dan pelaporan; b. pelaksanaan pengumpulan, pengadaan dan pengelolaan koleksi museum; c. pelaksanaan pencatatan koleksi museum; d. pelaksanaan penyajian, penyimpanan, dan pemeliharaan koleksi museum; e. pelaksanaan pengamanan dan penyelamatan koleksi museum; f. pelaksanaan layanan edukasi koleksi museum; g. pelaksanaan kemitraan dan promosi museum; dan h. pelaksanaan urusan tata usaha dan rumah tangga Museum Tanah dan Pertanian.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 30 Januari 2023.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pertanian Nomor 48 Tahun 2020 tentang Organisasi dan Tata Kerja Museum Tanah dan Pertanian (Berita Negara Republik Indonesia Tahun 2020 Nomor 1762), dicabut dan dinyatakan tidak berlaku.\nLampiran File; 7 Halaman",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314692/Permentan_Nomor_16_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:24Z"
+}

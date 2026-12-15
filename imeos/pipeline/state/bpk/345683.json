@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLH-2025-28",
+ "source": "bpk",
+ "bpk_id": 345683,
+ "url": "https://peraturan.bpk.go.id/Details/345683/permen-lhbplh-no-28-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "28",
+ "number_raw": "28",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 28 Tahun 2025 tentang Pelaksanaan Hibah Barang",
+ "about": "Pelaksanaan Hibah Barang",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-12-17",
+ "date_promulgated": "2025-12-23",
+ "date_effective": "2025-12-23",
+ "gazette": "BN 2025 (1109) : 26 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 286849,
+   "label": "Permen LHK No. 34 Tahun 2019",
+   "about": "Pendelegasian Sebagian Wewenang Penggunaan Barang di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan dalam Pelaksanaan Hibah Barang Milik Negara dari Awal Direncanakan untuk Diserahkan"
+  }
+ ],
+ "abstract": "bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri\nLingkungan\nHidup/Badan Pengendalian\nLingkungan Hidup tentang Pelaksanaan Hibah Barang\nMilik Negara yang Berada pada Kementerian Lingkungan\nHidup/Badan Pengendalian Lingkungan Hidup yang dari\nSejak Awal Pengadaannya Dimaksudkan untuk\nDihibahkan\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 27 Tahun 2014; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permenkeu Nomor 4/PMK.06/2015; PMK Nomor 111/PMK.06/2016 sebagaimana diubah dengan Permenkeu Nomor 165/PMK.06/2021; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024 sebagaimana diubah dengan Permen LH/BPLH Nomor 9 Tahun 2025\nPeraturan ini mengatur mengenai BMN berada pada pengguna barang; Pihak yang menerima; Kewenangan tanggung jawab pengguna barang; Persetujuan hibah; Tahapan pelaksanaan",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 23 Desember 2025.\nPeraturan yang dicabut adalah Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor P.34/MENLHK/SETJEN/KAP.3/6/2019",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2014-27",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183",
+  "PMK-2016-111"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409030/permenklhbph-no-28-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:07Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "PERMENKKP-2026-1",
+ "source": "bpk",
+ "bpk_id": 344510,
+ "url": "https://peraturan.bpk.go.id/Details/344510/permen-kkp-no-1-tahun-2026",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 1 Tahun 2026 tentang Desa Wisata Bahari",
+ "about": "Desa Wisata Bahari",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-01-20",
+ "date_promulgated": "2026-01-22",
+ "date_effective": "2026-01-22",
+ "gazette": "BN.2025 (52)/ 26 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187747,
+   "label": "Permen KKP No. 93/PERMEN-KP/2020 Tahun 2020",
+   "about": "Desa Wisata Bahari"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan kesejahteraan masyarakat wilayah pesisir dan pulau-pulau kecil, perlu mengembangkan wisata bahari dengan memanfaatkan sumber daya kelautan dan perikanan;\nb. bahwa untuk efektivitas penyelenggaraan kegiatan Desa Wisata Bahari, perlu dilakukan penyederhanaan kriteria dan tahapan penetapan Desa Wisata Bahari;\nc. bahwa Peraturan Menteri Kelautan dan Perikanan Nomor\n93/PERMEN-KP/2020 tentang Desa Wisata Bahari sudah tidak sesuai dengan kebutuhan masyarakat dan perkembangan hukum, serta perlu dilakukan penyesuaian dengan perubahan organisasi, sehingga perlu diganti;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Desa Wisata Bahari;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengatur tentang ketentuan umum, pendekatan dan kegiatan, kriteria dan tata cara penetapan, rencana aksi, pelaksanaan serta monitoring dan evaluasi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 22 Januari 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri ini mulai berlaku, Peraturan Menteri Kelautan dan Perikanan Nomor 93/PERMEN-KP/2020 tentang Desa Wisata Bahari",
+ "citations": [
+  "PERATURANMENTERI-2020-93",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/407774/2026permenkp001.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:22Z"
+}

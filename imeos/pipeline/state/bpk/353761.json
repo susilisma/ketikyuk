@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2026-7",
+ "source": "bpk",
+ "bpk_id": 353761,
+ "url": "https://peraturan.bpk.go.id/Details/353761/permen-kkp-no-7-tahun-2026",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 7 Tahun 2026 tentang Kesyahbandaran Di Pelabuhan Perikanan",
+ "about": "Kesyahbandaran Di Pelabuhan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-06-03",
+ "date_promulgated": "2026-06-12",
+ "date_effective": "2026-06-22",
+ "gazette": "BN.2026 (381)/106 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158246,
+   "label": "Permen KKP No. 3/PERMEN-KP/2013 Tahun 2013",
+   "about": "Kesyahbandaran di Pelabuhan Perikanan"
+  }
+ ],
+ "abstract": "Untuk optimalisasi pelaksanaan\nkesyahbandaran di pelabuhan perikanan, perlu\ndilakukan penyempurnaan pengaturan mengenai\nkesyahbandaran di pelabuhan perikanan; Peraturan Menteri Kelautan dan Perikanan\nNomor 3/PERMEN-KP/2013 tentang Kesyahbandaran\ndi Pelabuhan Perikanan sudah tidak sesuai dengan\nperkembangan hukum dan kebutuhan dalam\npelaksanaan kesyahbandaran di pelabuhan perikanan,\nsehingga perlu diganti.\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan sebagaimana telah diubah dengan Peraturan Presiden Nomor 112 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan, Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan.\nMengatur perubahan ketentuan mengenai pelaksanaan pengelolaan hasil sedimentasi di laut, meliputi perencanaan, pemanfaatan, pengangkutan, penjualan, dan pengawasan hasil sedimentasi di laut dalam rangka mendukung pengelolaan sumber daya laut yang berkelanjutan.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 22 Juni 2026.",
+ "citations": [
+  "PERATURANMENTERI-2013-3",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/417664/permenkkp-no-7-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:09Z"
+}

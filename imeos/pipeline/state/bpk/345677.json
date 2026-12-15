@@ -1,0 +1,42 @@
+{
+ "id": "PERMENLH-2025-25",
+ "source": "bpk",
+ "bpk_id": 345677,
+ "url": "https://peraturan.bpk.go.id/Details/345677/permen-lhbplh-no-25-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "25",
+ "number_raw": "25",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 25 Tahun 2025 tentang Tata Cara",
+ "about": "Tata Cara",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-12-04",
+ "date_promulgated": "2025-12-11",
+ "date_effective": "2025-12-11",
+ "gazette": "BN 2025 (1045) : 36 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 286575,
+   "label": "Permen LHK No. 7 Tahun 2024",
+   "about": "Tata Cara Penerbitan Rekomendasi Persetujuan Impor Bahan Perusak Lapisan Ozon dan Hidrofluorokarbon"
+  }
+ ],
+ "abstract": "bahwa\nberdasarkan\npertimbangan\nsebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan\nPeraturan\nMenteri\nLingkungan\nHidup/Badan\nPengendalian Lingkungan Hidup tentang Tata Cara\nPenerbitan Rekomendasi Persetujuan Impor Bahan\nPerusak Lapisan Ozon dan Hidrofluorokarbon\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024 sebagaimana diubah dengan Permen LH/BPLH Nomor 9 Tahun 2025\nPeraturan ini mengatur mengenai Importir; Rekomendasi persetujuan impor bahan perusak lapisan ozon; Rekomendasi persetujuan impor hidrofluorokarbon",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 11 Desember 2025.\nPeraturan yang dicabut adalah Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 7\nTahun 2024",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409024/permenklhbph-no-25-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:12Z"
+}

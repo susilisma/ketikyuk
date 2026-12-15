@@ -1,0 +1,54 @@
+{
+ "id": "PERMENLHK-2018-P19MENLHKSETJENKUM162018",
+ "source": "bpk",
+ "bpk_id": 331185,
+ "url": "https://peraturan.bpk.go.id/Details/331185/permen-lhk-no-p19menlhksetjenkum162018-tahun",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "P19MENLHKSETJENKUM162018",
+ "number_raw": "P.19/MENLHK/SETJEN/KUM.1/6/2018",
+ "year": 2018,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor P.19/MENLHK/SETJEN/KUM.1/6/2018 Tahun 2018 tentang Pedoman Penyelenggaraan Statistik Lingkungan Hidup dan Kehutanan",
+ "about": "Pedoman Penyelenggaraan Statistik Lingkungan Hidup dan Kehutanan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN - STANDAR / PEDOMAN - STATISTIK",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2018-06-22",
+ "date_promulgated": "2018-06-29",
+ "date_effective": "2018-06-29",
+ "gazette": "BN.2018 (822)/23 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345150,
+   "label": "Permen LH/BPLH No. 1 Tahun 2026",
+   "about": "Satu Data Bidang Lingkungan Hidup"
+  },
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345155,
+   "label": "Permenhan No. 9 Tahun 2025",
+   "about": "Pengembangan Kompetensi Pegawai Kementerian Pertahanan"
+  }
+ ],
+ "abstract": "a. bahwa berdasarkan Peraturan Menteri Kehutanan\nNomor P.6/MENHUT-II/2008 telah diatur ketentuan\ntentang Pedoman Penyelenggaraan Statistik\nKehutanan;\nb. bahwa adanya perubahan Organisasi dan Tata Kerja\nKementerian Kehutanan menjadi Kementerian\nLingkungan Hidup dan Kehutanan, perlu dilakukan\npenyempurnaan Peraturan sebagaimana dimaksud\ndalam huruf a;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu\nmenetapkan Peraturan Menteri Lingkungan Hidup dan\nKehutanan tentang Pedoman Penyelenggaraan Statistik\nLingkungan Hidup dan Kehutanan;\nUU No 16 Tahun 1997, UU No 31 Tahun 1999, UU No 14 Tahun 2008, UU No 32 Tahun 2009, UU No 23 Tahun 2014, PP No 51 Tahun 1999, PP No 20 Tahun 2001, PP No 38 Tahun 2007, Perpres No 16 Tahun 2017 dan Permen LHK No P.18/MENLHK-II/2015\nPeraturan ini mengatur tentang ketentuan umum, statistik lingkungan hidup, data dan informasi, penerbitan dan penyebarluasan, koordinasi dan kerjasama, monitoring, evaluasi dan pembinaan dan penutup",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 29 Juni 2018.\nPeraturan Menteri Kehutanan Nomor P.6/MENHUT-II/2008 tentang Pedoman Penyelenggaraan Statistik Kehutanan, dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "UU-1997-16",
+  "UU-1999-31",
+  "UU-2008-14",
+  "UU-2009-32",
+  "UU-2014-23",
+  "PP-1999-51",
+  "PP-2001-20",
+  "PP-2007-38",
+  "PERPRES-2017-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/393213/P.19-2018%20STATISTIK%20LHK.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:59Z"
+}

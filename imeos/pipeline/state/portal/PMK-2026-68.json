@@ -1,0 +1,37 @@
+{
+ "id": "PMK-2026-68",
+ "source": "portal",
+ "portal": "kemenkeu",
+ "portal_name": "JDIH Kemenkeu",
+ "url": "https://jdih.kemenkeu.go.id/dok/pmk-68-tahun-2026",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "68",
+ "number_raw": "68",
+ "year": 2026,
+ "title": "Peraturan Menteri Keuangan Nomor 68 Tahun 2026 tentang Perubahan Keempat atas Peraturan Menteri Keuangan Nomor 26/PMK.010/2022 tentang Penetapan Sistem Klasifikasi Barang dan Pembebanan Tarif Bea Masuk atas Barang Impor",
+ "about": "Perubahan Keempat atas Peraturan Menteri Keuangan Nomor 26/PMK.010/2022 tentang Penetapan Sistem Klasifikasi Barang dan Pembebanan Tarif Bea Masuk atas Barang Impor",
+ "issuer": "Kementerian Keuangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-09-28",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-09-28",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PMK-2022-26",
+   "label": "PMK 26/PMK.010/2022",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [],
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:18:06"
+}

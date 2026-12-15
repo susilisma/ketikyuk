@@ -1,0 +1,43 @@
+{
+ "id": "PERMENATRBPN-2024-19",
+ "source": "bpk",
+ "bpk_id": 311985,
+ "url": "https://peraturan.bpk.go.id/Details/311985/permen-atrkepala-bpn-no-19-tahun-2024",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2024,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 19 Tahun 2024 tentang Jabatan dan Kelas Jabatan Pelaksana di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Jabatan dan Kelas Jabatan Pelaksana di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-12-23",
+ "date_promulgated": "2024-12-31",
+ "date_effective": "2024-12-31",
+ "gazette": "BN 2024 (1049); 8 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350229,
+   "label": "Permen ATR/Kepala BPN No. 7 Tahun 2026",
+   "about": "Jabatan dan Kelas Jabatan di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "bahwa untuk mendukung transformasi birokrasi yang\ndinamis, lincah, dan profesional serta memberikan\nkedudukan, peran, tugas dan tanggung jawab yang jelas\nkepada setiap jabatan pelaksana sesuai dengan\nkeahliannya dalam meningkatkan pelayanan serta\nberdasarkan validasi hasil evaluasi jabatan di lingkungan\nKementerian Agraria dan Tata Ruang/Badan Pertanahan\nNasional dibutuhkan penetapan nomenklatur jabatan dan\nkelas jabatan pelaksana di lingkungan Kementerian\nAgraria dan Tata Ruang/Badan Pertanahan Nasional\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 20 Tahun 2023; Perpres Nomor 6 Tahun 6 Tahun 2024; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permenpan Nomor 39 Tahun 2013; Permen ATR BPN Nomor 16 Tahun 2020; Permen ATR BPN Nomor 17 Tahun 2020; PErmenpan Nomor 45 Tahun 2022\nPeraturan ini mengatur mengenai klasifikasi dan nomenklatur jabatan pelaksana yang terdiri atas: Klerek dan Operator serta tunjangan kinerja",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 31 Desember 2024.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2023-20",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/372729/permen-atrbpn-no-19-tahun-2024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:56Z"
+}

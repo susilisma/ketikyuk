@@ -1,0 +1,55 @@
+{
+ "id": "PERMENTAN-2025-15",
+ "source": "bpk",
+ "bpk_id": 319663,
+ "url": "https://peraturan.bpk.go.id/Details/319663/permentan-no-15-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi",
+ "about": "Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-05-15",
+ "date_promulgated": "2025-05-19",
+ "date_effective": "2025-05-19",
+ "gazette": "BN.2025 (343)/22 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 350110,
+   "label": "Permentan No. 3 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 313799,
+   "label": "Permentan No. 4 Tahun 2025",
+   "about": "Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 224621,
+   "label": "Permentan No. 10 Tahun 2022",
+   "about": "Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 13 dan Pasal 17 serta menjalankan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi, perlu menetapkan Peraturan Menteri Pertanian tentang Peraturan\nPelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi;\nPasal 17 ayat (3) Undang-Undang Dasar Republik Indonesia Tahun 1945, Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi, dan Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian\nPeraturan ini memuat ketentuan umum, penetapan pupuk bersubsidi, pengadaan dan penyaluran, penagihan dan pembayaran, pembinaan, pengawasan, dan evaluasi, ketentuan sanksi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 19 Mei 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Pertanian Nomor 04 Tahun 2025 tentang Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian",
+ "citations": [
+  "PERPRES-2025-6",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/381259/Permentan_15-2025_TTE4.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:16Z"
+}

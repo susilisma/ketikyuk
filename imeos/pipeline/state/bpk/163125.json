@@ -1,0 +1,49 @@
+{
+ "id": "PERMENESDM-2020-16",
+ "source": "bpk",
+ "bpk_id": 163125,
+ "url": "https://peraturan.bpk.go.id/Details/163125/permen-esdm-no-16-tahun-2020",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2020,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 16 Tahun 2020 tentang Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2020 - 2024",
+ "about": "Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2020 - 2024",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2020-09-18",
+ "date_promulgated": "2020-09-25",
+ "date_effective": "2020-09-25",
+ "gazette": "BN 2020/ NO 1098; JDIH ESDM.GO.ID : 6 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350293,
+   "label": "Permen ESDM No. 20 Tahun 2025",
+   "about": "Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2025-2029"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 265976,
+   "label": "Permen ESDM No. 9 Tahun 2023",
+   "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 16 Tahun 2020 tentang Rencana Strategis Kementerian Energi dan Sumber Daya Mineral Tahun 2020-2024"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 25 September 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/155835/Permen%20ESDM%20Nomor%2016%20Tahun%202020_1.pdf",
+  "https://peraturan.bpk.go.id/Download/155836/Permen%20ESDM%20Nomor%2016%20Tahun%202020_2.pdf",
+  "https://peraturan.bpk.go.id/Download/155837/Permen%20ESDM%20Nomor%2016%20Tahun%202020_3.pdf",
+  "https://peraturan.bpk.go.id/Download/155838/Permen%20ESDM%20Nomor%2016%20Tahun%202020_4.pdf",
+  "https://peraturan.bpk.go.id/Download/155839/Permen%20ESDM%20Nomor%2016%20Tahun%202020_5.pdf",
+  "https://peraturan.bpk.go.id/Download/155840/Permen%20ESDM%20Nomor%2016%20Tahun%202020_6.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:22Z"
+}

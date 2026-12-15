@@ -1,0 +1,40 @@
+{
+ "id": "PERMENESDM-2026-4",
+ "source": "bpk",
+ "bpk_id": 350247,
+ "url": "https://peraturan.bpk.go.id/Details/350247/permen-esdm-no-4-tahun-2026",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2026,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 4 Tahun 2026 tentang Pedoman Penggunaan Sumber Daya Air pada Air Tanah dan Tata Cara Pengenaan, Penghitungan, Pembayaran dan/atau Penyetoran Penerimaan Negara Bukan Pajak Berupa Denda Administratif Penataan Izin Pengusahaan Air Tanah dan Persetujuan Penggunaan Air Tanah",
+ "about": "Pedoman Penggunaan Sumber Daya Air pada Air Tanah dan Tata Cara Pengenaan, Penghitungan, Pembayaran dan/atau Penyetoran Penerimaan Negara Bukan Pajak Berupa Denda Administratif Penataan Izin Pengusahaan Air Tanah dan Persetujuan Penggunaan Air Tanah",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK - SUMBER DAYA ALAM",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-01-13",
+ "date_promulgated": "2026-01-22",
+ "date_effective": "2026-01-22",
+ "gazette": "BN.2026(51)34 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 350256,
+   "label": "Permen ESDM No. 14 Tahun 2024",
+   "about": "Penyelenggaraan Izin Pengusahaan Air Tanah dan Persetujuan Penggunaan Air Tanah"
+  }
+ ],
+ "abstract": "bahwa untuk menjaga keberlanjutan air tanah serta meningkatkan efektivitas dan efisiensi dalam pelaksanaan kegiatan penggunaan sumber daya air pada sumber air tanah, diperlukan upaya perlindungan air tanah dari kerusakan baik kuantitas maupun kualitas air tanah, serta bahwa untuk melaksanakan ketentuan Pasal 120 dan Pasal 147 ayat (1) dan ayat (3) Peraturan Pemerintah Nomor 30 Tahun 2024 tentang Pengelolaan Sumber Daya Air, perlu mengatur mengenai persetujuan penggunaan air tanah, serta bahwa untuk melaksanakan ketentuan Pasal 8 Peraturan Pemerintah Nomor 19 Tahun 2025 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Energi dan Sumber Daya Mineral, perlu mengatur tata cara pengenaan, penghitungan, pembayaran dan/atau penyetoran penerimaan negara bukan pajak berupa denda administratif penataan izin pengusahaan air tanah dan persetujuan penggunaan air tanah, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Pedoman Penggunaan Sumber Daya Air pada Air Tanah dan Tata Cara Pengenaan, Penghitungan, Pembayaran dan/atau Penyetoran Penerimaan Negara Bukan Pajak Berupa Denda Administratif Penataan Izin Pengusahaan Air Tanah dan Persetujuan Penggunaan Air Tanah.\nDasar Hukum Permen ini adalah:\nPasal 17 ayat (3) UUD Th 1945; UU No. 39 Th 2008 jo UU No. 61 Th 2024; PP No. 30 Th 2024;\nPP No. 19 Th 2025; PERPRES No. 169 Th 2024; PERMEN ESDM 12 Th 2025.\nPermen ini mengatur mengenai:\nPeraturan ini mengatur secara menyeluruh penyelenggaraan penggunaan air tanah untuk kegiatan usaha dan bukan usaha melalui mekanisme Izin Pengusahaan Air Tanah dan Persetujuan Penggunaan Air Tanah, yang dilaksanakan berdasarkan kondisi Air Tanah yang tercantum dalam Zona Konservasi Air Tanah dan kewenangan pemerintah pusat maupun daerah.\nPengaturan mencakup persyaratan, tata cara permohonan, penerbitan, perpanjangan,\nperubahan, hingga pencabutan persetujuan penggunaan air tanah, termasuk ketentuan\nteknis pengeboran, kewajiban pemasangan alat ukur, pembangunan sumur resapan,\npemantauan lingkungan, serta pelaporan kegiatan. Peraturan ini juga mengatur secara\nkhusus penggunaan air tanah untuk kegiatan tertentu seperti dewatering, sumur pantau, dan sumur imbuhan, serta menetapkan masa berlaku persetujuan berdasarkan peruntukan penggunaannya.\nPeraturan ini mengatur tata cara penghitungan, pembayaran, penyetoran, penagihan,\nmonitoring, serta mekanisme keberatan, keringanan, dan pengembalian PNBP denda\nadministratif. Untuk menjamin efektivitas pelaksanaan, diatur pula pembinaan, pengawasan, pengembangan kompetensi sumber daya manusia, serta kerja sama antarinstansi.",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 22 Januari 2026.\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2024 tentang Penyelenggaraan Izin Pengusahaan Air Tanah dan Persetujuan Penggunaan Air\nTanah (Berita Negara Republik Indonesia Tahun 2024 Nomor 927)\n34",
+ "citations": [
+  "PP-2024-30",
+  "PP-2025-19"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413959/Permen%204%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:07Z"
+}

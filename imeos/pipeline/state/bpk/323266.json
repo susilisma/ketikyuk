@@ -1,0 +1,43 @@
+{
+ "id": "PERMENTAN-2025-17",
+ "source": "bpk",
+ "bpk_id": 323266,
+ "url": "https://peraturan.bpk.go.id/Details/323266/permentan-no-17-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 17 Tahun 2025 tentang Perubahan Atas Peraturan Menteri Pertanian Nomor 29 Tahun 2021 tentang Penamaan dan Pendaftaran Varietas Tanaman",
+ "about": "Perubahan Atas Peraturan Menteri Pertanian Nomor 29 Tahun 2021 tentang Penamaan dan Pendaftaran Varietas Tanaman",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-06-30",
+ "date_promulgated": "2025-07-03",
+ "date_effective": "2025-07-03",
+ "gazette": "BN.2025 (468)/9hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 224988,
+   "label": "Permentan No. 29 Tahun 2021",
+   "about": "Penamaan dan Pendaftaran Varietas Tanaman"
+  }
+ ],
+ "abstract": "a. bahwa untuk menyesuaikan dengan perkembangan\nlingkungan strategis serta untuk meningkatkan\nkualitas pelayanan penamaan dan pendaftaran\nvarietas tanaman perlu mengubah Peraturan Menteri\nPertanian Nomor 29 Tahun 2021 tentang Penamaan\ndan Pendaftaran Varietas Tanaman;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Pertanian tentang Perubahan atas Peraturan\nMenteri Pertanian Nomor 29 Tahun 2021 tentang\nPenamaan dan Pendaftaran Varietas Tanaman\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945,\nUndang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 13 Tahun 2004, Peraturan Presiden Nomor 192 Tahun 2024, Peraturan Menteri Pertanian Nomor 29 Tahun 2021 dan Peraturan Menteri Pertanian Nomor 2 Tahun 2025\nPeraturan ini memuat perubahan dan penambahan atas Peraturan Menteri Pertanian Nomor 29 Tahun 2021 tentang Penamaan dan Pendaftaran Varietas Tanaman dan perbaikan, pembatalan dan pencabutan tanda daftar varietas tanaman.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 03 Juli 2025.",
+ "citations": [
+  "UU-2008-39",
+  "PP-2004-13",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2021-29",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/385090/Permentan_No__17_Tahun_2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:14Z"
+}

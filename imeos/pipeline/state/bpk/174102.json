@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2020-17",
+ "source": "bpk",
+ "bpk_id": 174102,
+ "url": "https://peraturan.bpk.go.id/Details/174102/permenkumham-no-17-tahun-2020",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2020,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 17 Tahun 2020 tentang Tata Cara Permohonan Data Jaminan Fidusia",
+ "about": "Tata Cara Permohonan Data Jaminan Fidusia",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "HUKUM PIDANA, PERDATA, DAN DAGANG - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2020-07-02",
+ "date_promulgated": "2020-07-09",
+ "date_effective": "2020-10-09",
+ "gazette": "BN.2020/No.734, peraturan.go.id : 6 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361400,
+   "label": "Permenkum No. 18 Tahun 2026",
+   "about": "Layanan di Bidang Jaminan Fidusia, Wasiat, dan Legalisasi Dokumen Publik"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 09 Oktober 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/167298/17%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:03Z"
+}

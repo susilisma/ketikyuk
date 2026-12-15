@@ -1,0 +1,65 @@
+{
+ "id": "PERMENATRBPN-2021-11",
+ "source": "bpk",
+ "bpk_id": 209795,
+ "url": "https://peraturan.bpk.go.id/Details/209795/permen-agrariakepala-bpn-no-11-tahun-2021",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "11",
+ "number_raw": "11",
+ "year": 2021,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 11 Tahun 2021 tentang Tata Cara Penyusunan, Peninjauan Kembali, Revisi, dan Penerbitan Persetujuan Substansi Rencana Tata Ruang Wilayah Provinsi, Kabupaten, Kota, dan Rencana Detail Tata Ruang",
+ "about": "Tata Cara Penyusunan, Peninjauan Kembali, Revisi, dan Penerbitan Persetujuan Substansi Rencana Tata Ruang Wilayah Provinsi, Kabupaten, Kota, dan Rencana Detail Tata Ruang",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2021-03-31",
+ "date_promulgated": "2021-04-01",
+ "date_effective": "2021-04-01",
+ "gazette": "BN.2021/No.329, https://jdih.atrbpn.go.id: 37 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 349128,
+   "label": "Permen ATR/Kepala BPN No. 6 Tahun 2026",
+   "about": "Perubahan atas\r\nPeraturan Menteri Agraria dan Tata Ruang/Kepala\r\nBadan Pertanahan Nasional Nomor 11 Tahun 2021\r\ntentang Tata Cara Penyusunan, Peninjauan Kembali, \r\nRevisi, dan Penerbitan Persetujuan Substansi  Rencana\r\nTata Ruang Wilayah Provinsi, Kabupaten, Kota, dan\r\nRencana Detail Tata Ruang"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 217570,
+   "label": "Permen Agraria/Kepala BPN No. 16 Tahun 2018",
+   "about": "Pedoman Penyusunan Rencana Detail Tata Ruang dan Peraturan Zonasi Kabupaten/Kota"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103682,
+   "label": "Permen Agraria/Kepala BPN No. 1 Tahun 2018",
+   "about": "Pedoman Penyusunan Rencana Tata Ruang Wilayah  Provinsi, Kabupaten Dan Kota"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103771,
+   "label": "Permen Agraria/Kepala BPN No. 8 Tahun 2017",
+   "about": "Pedoman Pemberian Persetujuan Substansi Dalam Rangka Penetapan Peraturan Daerah Tentang Rencana Tata Ruang Provinsi Dan Rencana Tata Ruang Kabupaten/Kota"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103769,
+   "label": "Permen Agraria/Kepala BPN No. 6 Tahun 2017",
+   "about": "Tata Cara Peninjauan Kembali Rencana Tata Ruang Wilayah"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 01 April 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/203892/Nomor%2011%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:04Z"
+}

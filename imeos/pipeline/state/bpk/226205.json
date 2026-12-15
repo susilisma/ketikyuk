@@ -1,0 +1,37 @@
+{
+ "id": "PERMENHUB-2022-17",
+ "source": "bpk",
+ "bpk_id": 226205,
+ "url": "https://peraturan.bpk.go.id/Details/226205/permenhub-no-17-tahun-2022",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2022,
+ "title": "Peraturan Menteri Perhubungan Nomor 17 Tahun 2022 tentang Organisasi dan Tata Kerja Kementerian Perhubungan",
+ "about": "Organisasi dan Tata Kerja Kementerian Perhubungan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2022-08-24",
+ "date_promulgated": "2022-08-26",
+ "date_effective": "2022-08-26",
+ "gazette": "BN.2022/No.815, jdih.dephub.go.id : 370 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 315085,
+   "label": "Permenhub No. 4 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Kementerian Perhubungan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 26 Agustus 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/220878/PM_17_TAHUN_2022_compressed.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:39Z"
+}

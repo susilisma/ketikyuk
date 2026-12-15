@@ -1,0 +1,42 @@
+{
+ "id": "PERMENHUB-2025-7",
+ "source": "bpk",
+ "bpk_id": 327389,
+ "url": "https://peraturan.bpk.go.id/Details/327389/permenhub-no-7-tahun-2025",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2025,
+ "title": "Peraturan Menteri Perhubungan Nomor 7 Tahun 2025 tentang Perubahan atas Peraturan Menteri Perhubungan Nomor PM 87 Tahun 2021 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan",
+ "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 87 Tahun 2021 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-07-11",
+ "date_promulgated": "2025-07-23",
+ "date_effective": "2025-07-23",
+ "gazette": "BN 2025 (534): 3 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 284785,
+   "label": "Permenhub No. 87 Tahun 2021",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan"
+  }
+ ],
+ "abstract": "Lampiran Peraturan Menteri Perhubungan Nomor PM 87 Tahun 2021 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan, sudah tidak sesuai dengan perkembangan hukum, sehingga perlu diubah.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008; UU No. 1 Tahun 2009; PP No. 32 Tahun 2021; Perpres No. 173 Tahun 2024; Permenhub No. 87 Tahun 2021; dan Permenhub No. 4 Tahun 2025.\nLampiran Peraturan Menteri Perhubungan Nomor PM 87 Tahun 2021 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 69 tentang Lisensi, Rating, Pelatihan, dan Kecakapan Personel Navigasi Penerbangan (Berita Negara Republik Indonesia Tahun 2021 Nomor 1319) diubah, sehingga menjadi sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 23 Juli 2025.\nPermenhub ini mengubah Permenhub Nomor 87 Tahun 2021.\nLampiran file: 26 hlm. (batang tubuh hlm 1 s.d. 3 dan lampiran hlm 4 sd 26)",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-1",
+  "PP-2021-32",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/389178/Permenhub%20Nomor%207%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:33Z"
+}

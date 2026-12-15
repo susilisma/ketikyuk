@@ -1,0 +1,49 @@
+{
+ "id": "PERMENTAN-2023-23",
+ "source": "bpk",
+ "bpk_id": 257897,
+ "url": "https://peraturan.bpk.go.id/Details/257897/permentan-no-23-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "23",
+ "number_raw": "23",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 23 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-05-09",
+ "date_promulgated": "2023-05-16",
+ "date_effective": "2023-05-16",
+ "gazette": "BN 2023 (391): 4 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 350175,
+   "label": "Permentan No. 5 Tahun 2026",
+   "about": "Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 Tentang Pelepasan Varietas Tanaman"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 161251,
+   "label": "Permentan No. 38 Tahun 2019",
+   "about": "Pelepasan Varietas Tanaman"
+  }
+ ],
+ "abstract": "Untuk memberikan kepastian hukum dalam pelaksanaan pelepasan varietas tanaman, perlu mengubah Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman.\nDasar Hukum Permentan ini adalah Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 22 Tahun 2019; Perpres No. 117 Tahun 2022; Peraturan Kementan No. 38 Tahun 2019; dan Peraturan Kementan No. 19 Tahun 2022.\nBeberapa ketentuan dalam Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman (Berita Negara Republik Indonesia Tahun 2019 Nomor 844) diubah, yaitu Pasal 1 dan Pasal 33.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 16 Mei 2023.\nPermentan ini mengubah Permentan Nomor 38 Tahun 2019\nLampiran File; 4 Halaman",
+ "citations": [
+  "PERATURANMENTERI-2019-38",
+  "UU-2008-39",
+  "UU-2019-22",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314738/Permentan_Nomor_23_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:11Z"
+}

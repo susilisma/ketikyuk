@@ -1,0 +1,44 @@
+{
+ "id": "PERMENESDM-2015-12",
+ "source": "bpk",
+ "bpk_id": 143504,
+ "url": "https://peraturan.bpk.go.id/Details/143504/permen-esdm-no-12-tahun-2015",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2015,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2015 tentang Perubahan Ketiga Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun 2008 tentang Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain",
+ "about": "Perubahan Ketiga Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun 2008 tentang Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2015-03-18",
+ "date_promulgated": "2015-03-18",
+ "date_effective": "2015-04-01",
+ "gazette": "BN 2015/ NO 406; JDIH ESDM.GO.ID : 3 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317626,
+   "label": "Permen ESDM No. 4 Tahun 2025",
+   "about": "Pengusahaan dan Pemanfaatan Bahan Bakar Nabati"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 143505,
+   "label": "Permen ESDM No. 32 Tahun 2008",
+   "about": "Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 01 April 2015.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/259361/Permen%20ESDM%20Nomor%2012%20Tahun%202015.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:53Z"
+}

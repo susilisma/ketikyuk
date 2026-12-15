@@ -1,0 +1,50 @@
+{
+ "id": "PERMENTAN-2023-30",
+ "source": "bpk",
+ "bpk_id": 262975,
+ "url": "https://peraturan.bpk.go.id/Details/262975/permentan-no-30-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "30",
+ "number_raw": "30",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian",
+ "about": "Fasilitasi Asuransi Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "ASURANSI - PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-08-01",
+ "date_promulgated": "2023-08-07",
+ "date_effective": "2023-08-07",
+ "gazette": "BN.2023 (599): 10 hlm.; jdih.pertanian.go.id.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 350201,
+   "label": "Permentan No. 36 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160548,
+   "label": "Permentan No. 40/Permentan/SR.230/7/2015  Tahun 2015",
+   "about": "Fasilitas Asuransi Pertanian"
+  }
+ ],
+ "abstract": "Dalam rangka memberikan perlindungan kepada petani dan kegiatan usaha tani dari risiko kerusakan dan kerugian, pemerintah memberikan fasilitasi asuransi pertanian.\nDasar hukum Permentan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945; UU Nomor 39 Tahun 2008; UU Nomor 19 Tahun 2013; UU Nomor 40 Tahun 2014; Perpres Nomor 68 Tahun 2019; Perpres Nomor 117 Tahun 2022; dan Permentan Nomor 19 Tahun 2022.\nPermentan ini mengatur tentang fasilitasi asuransi pertanian dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Asuransi Pertanian dilaksanakan menggunakan asuransi dan asuransi syariah yang diselenggarakan oleh perusahaan asuransi dan perusahaan asuransi syariah. Perusahaan asuransi dan perusahaan asuransi syariah harus memperoleh persetujuan produk Asuransi Pertanian oleh Otoritas Jasa Keuangan. Fasilitasi pelaksanaan Asuransi Pertanian dilakukan oleh tim pusat, provinsi, dan kabupaten/kota. Pembinaan dilakukan oleh perusahaan asuransi dan perusahaan asuransi syariah, Dinas provinsi, dan Dinas kabupaten/kota.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 07 Agustus 2023.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pertanian Nomor 40/Permentan/SR.230/7/2015 tentang Fasilitasi Asuransi Pertanian (Berita Negara Republik Indonesia Tahun 2015 Nomor 1063), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 10 hlm.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2013-19",
+  "UU-2014-40",
+  "PERPRES-2019-68",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/320056/Permentan%20Nomor%2030%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:44Z"
+}

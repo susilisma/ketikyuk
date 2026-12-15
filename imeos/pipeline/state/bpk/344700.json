@@ -1,0 +1,41 @@
+{
+ "id": "PERMENKKP-2025-12",
+ "source": "bpk",
+ "bpk_id": 344700,
+ "url": "https://peraturan.bpk.go.id/Details/344700/permen-kkp-no-12-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 12 Tahun 2025 tentang Penanganan Nelayan Indonesia yang Tertangkap di Luar Negeri Karena Melakukan Penangkapan Ikan Tanpa Izin di Negara Lain.",
+ "about": "Penanganan Nelayan Indonesia yang Tertangkap di Luar Negeri Karena Melakukan Penangkapan Ikan Tanpa Izin di Negara Lain.",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-07-16",
+ "date_promulgated": "2025-07-17",
+ "date_effective": "2025-07-17",
+ "gazette": "BN.2025 (511/12 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158624,
+   "label": "Permen KKP No. 39/PERMEN-KP/2016 Tahun 2016",
+   "about": "Tata Cara Pemulangan Nelayan Indonesia  Yang Ditangkap Di Luar Negeri Karena Melakukan  Penangkapan Ikan Di Negara Lain Tanpa Izin"
+  }
+ ],
+ "abstract": "a. bahwa untuk optimalisasi penanganan nelayan yang\ntertangkap di luar negeri karena melakukan\npenangkapan ikan tanpa izin di negara lain, Peraturan\nMenteri Kelautan dan Perikanan Nomor 39/PERMENKP/2016 tentang Tata Cara Pemulangan Nelayan\nIndonesia yang Ditangkap di Luar Negeri Karena\nMelakukan Penangkapan Ikan di Negara Lain Tanpa\nIzin perlu diganti;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Penanganan\nNelayan Indonesia yang Tertangkap di Luar Negeri\nKarena Melakukan Penangkapan Ikan Tanpa Izin di\nNegara Lain;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengatur tentang ketentuan umum, tata cara penanganan nelayan, partisipasi masyarakat, pelaporan dan evaluasi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 17 Juli 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas eraturan\nMenteri Kelautan dan Perikanan Nomor 39/PERMENKP/2016 tentang Tata Cara Pemulangan Nelayan Indonesia\nyang Ditangkap di Luar Negeri Karena Melakukan\nPenangkapan Ikan di Negara Lain Tanpa Izin",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/407971/2025permenkp011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:23Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2011-PER13MEN2011",
+ "source": "bpk",
+ "bpk_id": 158078,
+ "url": "https://peraturan.bpk.go.id/Details/158078/permen-kkp-no-per13men2011-tahun-2011",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "PER13MEN2011",
+ "number_raw": "PER.13/MEN/2011",
+ "year": 2011,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor PER.13/MEN/2011 Tahun 2011 tentang Pedoman Penyusunan Program Penyuluhan Perikanan",
+ "about": "Pedoman Penyusunan Program Penyuluhan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2011-05-13",
+ "date_promulgated": "2011-05-20",
+ "date_effective": "2011-05-13",
+ "gazette": "BN.2011 No. 302",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345156,
+   "label": "Permen KKP No. 20 Tahun 2025",
+   "about": "Penyelenggaraan Penyuluhan Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 13 Mei 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/150555/Permen%20KKP%20Nomor%2013%20Tahun%202011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:04Z"
+}

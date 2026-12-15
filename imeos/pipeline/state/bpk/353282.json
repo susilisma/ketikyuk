@@ -1,0 +1,47 @@
+{
+ "id": "PERMENKKP-2026-5",
+ "source": "bpk",
+ "bpk_id": 353282,
+ "url": "https://peraturan.bpk.go.id/Details/353282/permen-kkp-no-5-tahun-2026",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2026 tentang Perubahan Atas Peraturan Menteri Kelautan dan Perikanan",
+ "about": "Perubahan Atas Peraturan Menteri Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-03-03",
+ "date_promulgated": "2026-03-04",
+ "date_effective": "2026-03-04",
+ "gazette": "BN.2026 (151)/39 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 282945,
+   "label": "Permen KKP No. 7 Tahun 2024",
+   "about": "Pengelolaan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.)"
+  }
+ ],
+ "abstract": "Untuk menjaga keberlanjutan dan ketersediaan\nsumber daya perikanan, meningkatkan kesejahteraan\nnelayan, pelaku usaha, dan masyarakat, mendorong\npengembangan investasi budi daya di dalam negeri, serta\nmendukung pengembangan pembudidayaan lobster\n(Panulirus spp.) di dalam wilayah Negara Republik\nIndonesia, telah ditetapkan Peraturan Menteri Kelautan\ndan Perikanan Nomor 7 Tahun 2024 tentang Pengelolaan\nLobster (Panulirus spp.), Kepiting (Scylla spp.), dan\nRajungan (Portunus spp.);berdasarkan hasil evaluasi pelaksanaan\npembudidayaan benih bening lobster di luar wilayah\nnegara Republik Indonesia, perlu dilakukan penyesuaian\nkebijakan untuk memperkuat pengelolaan dan\npembudidayaan lobster di dalam wilayah negara Republik\nIndonesia, sehingga Peraturan Menteri Kelautan dan\nPerikanan Nomor 7 Tahun 2024 tentang Pengelolaan\nLobster (Panulirus spp.), Kepiting (Scylla spp.), dan\nRajungan (Portunus spp.) perlu diubah.\nDasar Hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 31 Tahun 2004 tentang Perikanan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan sebagaimana telah diubah dengan Peraturan Presiden Nomor 112 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan, Peraturan Menteri Kelautan dan Perikanan Nomor 7 Tahun 2024 tentang Pengelolaan Lobster (Panulirus spp), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.), Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan.\nPeraturan ini pada pokoknya mengatur perubahan tata kelola pengelolaan lobster, khususnya Benih Bening Lobster (BBL), serta penguatan pembudidayaan lobster di dalam negeri. Peraturan ini merupakan perubahan atas Permen KP Nomor 7 Tahun 2024.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 04 Maret 2026.",
+ "citations": [
+  "UU-2004-31",
+  "UU-2023-6",
+  "PERPPU-2022-2",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "PERATURANMENTERI-2024-7",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/417164/permenkkp-no-5-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:14Z"
+}

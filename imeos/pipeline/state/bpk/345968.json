@@ -1,0 +1,42 @@
+{
+ "id": "PERMENKKP-2025-27",
+ "source": "bpk",
+ "bpk_id": 345968,
+ "url": "https://peraturan.bpk.go.id/Details/345968/permen-kkp-no-27-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 27 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Bidang Pengelolaan Kelautan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Bidang Pengelolaan Kelautan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-12-31",
+ "date_promulgated": "2025-12-31",
+ "date_effective": "2025-12-31",
+ "gazette": "BN.2025 (1256/13 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 190287,
+   "label": "Permen KKP No. 37 Tahun 2021",
+   "about": "Perubahan Atas Peraturan Menteri Kelautan Dan Perikanan Nomor 65/PERMEN-KP/2020 Tentang Organisasi Dan Tata Kerja Unit Pelaksana Teknis Pengelolaan Ruang Laut"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja\nyang efektif dan efisien guna meningkatkan kinerja\npelaksanaan tugas dan fungsi Direktorat Jenderal\nPengelolaan Kelautan, perlu melakukan penataan\norganisasi dan tata kerja unit pelaksana teknis\npengelolaan ruang laut;\nb. bahwa penataan organisasi dan tata kerja unit\npelaksana teknis pengelolaan ruang laut sebagaimana\ndimaksud dalam huruf a telah mendapatkan\npersetujuan tertulis dari Menteri Pendayagunaan\nAparatur Negara dan Reformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, serta untuk\nmelaksanakan ketentuan Pasal 42 Peraturan Presiden\nNomor 193 Tahun 2024 tentang Kementerian Kelautan\ndan Perikanan sebagaimana telah diubah dengan\nPeraturan Presiden Nomor 112 Tahun 2025 tentang\nPerubahan atas Peraturan Presiden Nomor 193 Tahun\n2024 tentang Kementerian Kelautan dan Perikanan,\nperlu menetapkan Peraturan Menteri Kelautan dan\nPerikanan tentang Organisasi dan Tata Kerja Unit\nPelaksana Teknis Bidang Pengelolaan Kelautan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara\nRepublik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, kedudukan dan klasifikasi, tugas, fungsi dan susunan organisasi, jabatan fungsional dan jabatan pelaksana, nama, wilayah kerja dan satuan pelayanan, tata kerja, jabatan, pengangkatan dan pemberhentian, penataan organisasi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 31 Desember 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Pasal 12 huruf a sampai dengan huruf f, huruf h, dan\nhuruf i, Lampiran I, Lampiran II, Lampiran III, dan\nlokasi, satuan kerja, dan wilayah kerja pada Balai\nPengelolaan Sumber Daya Pesisir dan Laut Denpasar,\nProvinsi Bali dan Balai Pengelolaan Sumber Daya\nPesisir dan Laut Pontianak, Provinsi Kalimantan Barat\ndalam Lampiran VI Peraturan Menteri Kelautan dan\nPerikanan Nomor 65/PERMEN-KP/2020 tentang Unit\nPelaksana Teknis Pengelolaan Ruang Laut\nb. Peraturan Menteri Kelautan dan Perikanan Nomor 37\nTahun 2021 tentang Perubahan atas Peraturan Menteri\nKelautan dan Perikanan Nomor 65/PERMEN-KP/2020\ntentang Unit Pelaksana Teknis Pengelolaan Ruang Laut",
+ "citations": [
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "UU-2008-39",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409322/peraturan2025permenkp027.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:48Z"
+}

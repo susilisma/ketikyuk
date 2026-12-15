@@ -1,0 +1,47 @@
+{
+ "id": "PERMENTAN-2025-2",
+ "source": "bpk",
+ "bpk_id": 313783,
+ "url": "https://peraturan.bpk.go.id/Details/313783/permentan-no-2-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian",
+ "about": "Organisasi dan Tata Kerja Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN - STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-01-08",
+ "date_promulgated": "2025-01-10",
+ "date_effective": "2025-01-10",
+ "gazette": "BN.2025 (14)/78 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 342572,
+   "label": "Permentan No. 30 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian."
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 257930,
+   "label": "Permentan No. 19 Tahun 2022",
+   "about": "Organisasi dan Tata Kerja Kementerian Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Kementerian Pertanian, perlu melakukan penataan organisasi dan tata kerja Kementerian Pertanian;\nb. bahwa penataan organisasi dan tata kerja Kementerian Pertanian telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk melaksanakan ketentuan Pasal 54 ayat (1) huruf b Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, perlu menetapkan Peraturan Menteri Pertanian tentang Organisasi dan Tata Kerja Kementerian Pertanian;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 dan Peraturan Presiden Republik Indonesia Nomor 192 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas dan fungsi, susunan organisasi, sekretariat jenderal, Direktorat Jenderal Lahan dan Irigasi Pertanian, Direktorat Jenderal Prasarana dan Sarana Pertanian, Direktorat Jenderal Tanaman Pangan, Direktorat Jenderal Hortikultura, Direktorat Jenderal Perkebunan, Direktorat Jenderal Peternakan dan Kesehatan Hewan, Inspektorat Jenderal, Badan Perakitan dan Modernisasi Pertanian, Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian, staf ahli, pusat data dan sistem informasi pertanian, pusat perlindungan varietas tanaman dan perizinan pertanian, pusat sosial ekonomi dan kebijakan pertanian, jabatan fungsional dan jabatan pelaksana, unit pelaksana teknis, tata kerja, jabatan, pengelolaan sumber daya dan pendanaan, penataan organisasi, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 10 Januari 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Pertanian Nomor 19 Tahun 2022 tentang Organisasi dan Tata Kerja Kementerian Pertanian",
+ "citations": [
+  "PERPRES-2024-192",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/374679/Permentan_02-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:54Z"
+}

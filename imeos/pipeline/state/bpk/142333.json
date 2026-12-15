@@ -1,0 +1,51 @@
+{
+ "id": "PERMENESDM-2017-27",
+ "source": "bpk",
+ "bpk_id": 142333,
+ "url": "https://peraturan.bpk.go.id/Details/142333/permen-esdm-no-27-tahun-2017",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2017,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan Dan Biaya Yang Terkait Dengan Penyaluran Tenaga Listrik Oleh PT Perusahaan Listrik Negara (Persero)",
+ "about": "Tingkat Mutu Pelayanan Dan Biaya Yang Terkait Dengan Penyaluran Tenaga Listrik Oleh PT Perusahaan Listrik Negara (Persero)",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2017-03-29",
+ "date_promulgated": "2017-04-03",
+ "date_effective": "2017-04-03",
+ "gazette": "BN 2017/ NO 485; PERATURAN.GO.ID : 8 HLM",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 328927,
+   "label": "Permen ESDM No. 2 Tahun 2025",
+   "about": "Perubahan Kedua atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 142330,
+   "label": "Permen ESDM No. 18 Tahun 2019",
+   "about": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 27 Tahun 2017 Tentang Tingkat Mutu Pelayanan Dan Biaya Yang Terkait Dengan Penyaluran Tenaga Listrik Oleh PT Perusahaan Listrik Negara (Persero)"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 142335,
+   "label": "Permen ESDM No. 33 Tahun 2014",
+   "about": "Tingkat Mutu Pelayanan Dan Biaya Yang Terkait Dengan Penyaluran Tenaga Listrik Oleh Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 03 April 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/133751/Permen%20ESDM%20Nomor%2027%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:58Z"
+}

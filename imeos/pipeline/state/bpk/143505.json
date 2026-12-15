@@ -1,0 +1,65 @@
+{
+ "id": "PERMENESDM-2008-32",
+ "source": "bpk",
+ "bpk_id": 143505,
+ "url": "https://peraturan.bpk.go.id/Details/143505/permen-esdm-no-32-tahun-2008",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "32",
+ "number_raw": "32",
+ "year": 2008,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun 2008 tentang Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain",
+ "about": "Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2008-09-26",
+ "date_promulgated": null,
+ "date_effective": "2008-09-26",
+ "gazette": "JDIH.ESDM.GO.ID : 15 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317626,
+   "label": "Permen ESDM No. 4 Tahun 2025",
+   "about": "Pengusahaan dan Pemanfaatan Bahan Bakar Nabati"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 143504,
+   "label": "Permen ESDM No. 12 Tahun 2015",
+   "about": "Perubahan Ketiga Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun 2008 tentang Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 143508,
+   "label": "Permen ESDM No. 20 Tahun 2014",
+   "about": "Perubahan Kedua Atas Peraturan Menteri ESDM No. 32 Tahun 2008 Tentang Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 143507,
+   "label": "Permen ESDM No. 25 Tahun 2013",
+   "about": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 32 Tahun 2008 Tentang Penyediaan, Pemanfaatan, Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143506,
+   "label": "Permen ESDM No. 51 Tahun 2006",
+   "about": "Persyaratan dan Pedoman Izin Usaha Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 26 September 2008.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/134990/Permen%20ESDM%20Nomor%2032%20Tahun%202008.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:54Z"
+}

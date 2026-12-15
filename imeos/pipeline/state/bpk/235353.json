@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2021-25",
+ "source": "bpk",
+ "bpk_id": 235353,
+ "url": "https://peraturan.bpk.go.id/Details/235353/permen-lhk-no-25-tahun-2021",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "25",
+ "number_raw": "25",
+ "year": 2021,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 25 Tahun 2021 tentang Tata Kelola Satu Data Indonesia Lingkup Kementerian Lingkungan Hidup Dan Kehutanan",
+ "about": "Tata Kelola Satu Data Indonesia Lingkup Kementerian Lingkungan Hidup Dan Kehutanan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP - SATU DATA INDONESIA",
+ "field": "Alias",
+ "date_enacted": "2021-12-16",
+ "date_promulgated": "2021-12-21",
+ "date_effective": "2021-12-21",
+ "gazette": "BN 2021/NO 1388 PERATURAN.GO.ID: 28 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345150,
+   "label": "Permen LH/BPLH No. 1 Tahun 2026",
+   "about": "Satu Data Bidang Lingkungan Hidup"
+  },
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345155,
+   "label": "Permenhan No. 9 Tahun 2025",
+   "about": "Pengembangan Kompetensi Pegawai Kementerian Pertahanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 21 Desember 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288642/Permen%20LHK%20Nomor%2025%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:58Z"
+}

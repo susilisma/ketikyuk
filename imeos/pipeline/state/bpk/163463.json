@@ -1,0 +1,51 @@
+{
+ "id": "PERMENLHK-2020-16",
+ "source": "bpk",
+ "bpk_id": 163463,
+ "url": "https://peraturan.bpk.go.id/Details/163463/permen-lhk-no-16-tahun-2020",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2020,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 16 Tahun 2020 tentang Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024",
+ "about": "Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "LINGKUNGAN HIDUP - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2020-08-07",
+ "date_promulgated": "2020-08-14",
+ "date_effective": null,
+ "gazette": "BN 2020/ NO 919; http://jdih.menlhk.co.id/: 6 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345651,
+   "label": "Permen LH/BPLH No. 16 Tahun 2025",
+   "about": "Rencana \r\nStrategis \r\nKementerian \r\nLingkungan \r\nHidup/Badan \r\nPengendalian Lingkungan Hidup Tahun 2025-2029"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 210843,
+   "label": "Permen LHK No. 1 Tahun 2022",
+   "about": "Perubahan atas Peraturan Menteri Lingkungan Hidupdan Kehutanan Nomor P.16/MENLHK/SETJEN/SET.1/8/2020 tentang Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163464,
+   "label": "Permen LHK No. 78 Tahun 2016",
+   "about": "Penetapan Indikator Kinerja Utama Kementerian Lingkungan Hidup dan Kehutanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal .",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/156211/Permen%20LHK%20Nomor%2016%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:30Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2021-27",
+ "source": "bpk",
+ "bpk_id": 235366,
+ "url": "https://peraturan.bpk.go.id/Details/235366/permen-lhk-no-27-tahun-2021",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2021,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 27 Tahun 2021 tentang Indeks Kualitas Lingkungan Hidup",
+ "about": "Indeks Kualitas Lingkungan Hidup",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "LINGKUNGAN HIDUP",
+ "field": "Alias",
+ "date_enacted": "2021-12-16",
+ "date_promulgated": "2021-12-27",
+ "date_effective": "2021-12-27",
+ "gazette": "BN 2021/NO 1426; PERATURAN.GO.ID: 82 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345631,
+   "label": "Permen LH/BPLH No. 14 Tahun 2025",
+   "about": "Status dan Kondisi Lingkungan Hidup \r\nserta Respon Terhadap Perubahan Lingkungan Hidup"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163464,
+   "label": "Permen LHK No. 78 Tahun 2016",
+   "about": "Penetapan Indikator Kinerja Utama Kementerian Lingkungan Hidup dan Kehutanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 27 Desember 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288705/Permen%20LHK%20Nomor%2027%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:34Z"
+}

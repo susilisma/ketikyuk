@@ -1,0 +1,58 @@
+{
+ "id": "PERMENLH-2025-5",
+ "source": "bpk",
+ "bpk_id": 345468,
+ "url": "https://peraturan.bpk.go.id/Details/345468/permen-lhbplh-no-5-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 5 Tahun 2025 tentang Penyelenggaraan Program Adiwiyata",
+ "about": "Penyelenggaraan Program Adiwiyata",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-07-24",
+ "date_promulgated": "2025-07-31",
+ "date_effective": "2025-07-31",
+ "gazette": "BN 2025 (562) : 24 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 235422,
+   "label": "Permen LHK No. 23 Tahun 2022",
+   "about": "Perubahan Atas Peraturan Menteri Lingkungan Hidup Dan\r\nKehutanan Nomor P.52/MENLHK/SETJEN/KUM.1/9/2019 Tentang\r\nGerakan Peduli Dan Berbudaya Lingkungan Hidup Di Sekolah"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 297091,
+   "label": "Permen LHK No. 53 Tahun 2019",
+   "about": "Penghargaan Adiwiyata"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 297090,
+   "label": "Permen LHK No. 52 Tahun 2019",
+   "about": "Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah"
+  }
+ ],
+ "abstract": "bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup\ntentang Penyelenggaraan Program Adiwiyata\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 32 Tahun 2009 sebagaimana diubah dengan UU Nomor 6 Tahun 2023; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024\nPeraturan ini mengatur mengenai Tahapan program adiwiyata; Perencanaan program; Pelaksanaan program; Pemberian penghargaan; Pemantauan; Evaluasi; Pendanaan; Ketentuan peralihan",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 31 Juli 2025.\nPeraturan yang dicabut Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor P.52/MENLHK/SETJEN/KUM.1/9/2019; Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 23 Tahun 2022; Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor P.53/MENLHK/SETJEN/KUM.1/9/2019",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2009-32",
+  "UU-2023-6",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408798/permenklhbph-no-5-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:47Z"
+}

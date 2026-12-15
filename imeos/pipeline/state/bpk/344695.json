@@ -1,0 +1,42 @@
+{
+ "id": "PERMENKKP-2025-10",
+ "source": "bpk",
+ "bpk_id": 344695,
+ "url": "https://peraturan.bpk.go.id/Details/344695/permen-kkp-no-10-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 10 Tahun 2025 tentang Pelaksanaan Pemberian Tunjangan Kinerja di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Pelaksanaan Pemberian Tunjangan Kinerja di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-05-14",
+ "date_promulgated": "2025-05-14",
+ "date_effective": "2025-05-14",
+ "gazette": "BN.2025 (328/24 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 220751,
+   "label": "Permen KKP No. 13 Tahun 2022",
+   "about": "Pelaksanaan Pemberian Tunjangan Kinerja di Lingkungan Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa ketentuan mengenai pelaksanaan pemberian\ntunjangan kinerja di lingkungan Kementerian Kelautan\ndan Perikanan sebagaimana diatur dalam Peraturan\nMenteri Kelautan dan Perikanan Nomor 13 Tahun 2022\ntentang Pelaksanaan Pemberian Tunjangan Kinerja\ndi Lingkungan Kementerian Kelautan dan Perikanan\nsudah tidak sesuai dengan perkembangan hukum dan\nkebutuhan organisasi, sehingga perlu diganti;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Pelaksanaan\nPemberian Tunjangan Kinerja di Lingkungan\nKementerian Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 131 Tahun 2017, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengatur tentang ketentuan umum, tunjangan kinerja, tambahan tunjangan kinerja, pengurangan tunjangan kinerja, tata cara pembayaran tunjangan kinerja, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 14 Mei 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan\nMenteri Kelautan dan Perikanan Nomor 13 Tahun 2022\ntentang Pelaksanaan Pemberian Tunjangan Kinerja di\nLingkungan Kementerian Kelautan dan Perikanan",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2017-131",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/407965/2025permenkp010.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:26Z"
+}

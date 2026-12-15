@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKUMHAM-2014-31",
+ "source": "bpk",
+ "bpk_id": 133358,
+ "url": "https://peraturan.bpk.go.id/Details/133358/permenkumham-no-31-tahun-2014",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "31",
+ "number_raw": "31",
+ "year": 2014,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 31 Tahun 2014 tentang Tata Cara Pengelolaan Anggaran yang Bersumber dari Penerimaan Negara Bukan Pajak Pelayanan Jasa Hukum di Bidang Notariat, Fidusia, dan Kewarganegaraan pada Kementerian Hukum dan Hak Asasi Manusia",
+ "about": "Tata Cara Pengelolaan Anggaran yang Bersumber dari Penerimaan Negara Bukan Pajak Pelayanan Jasa Hukum di Bidang Notariat, Fidusia, dan Kewarganegaraan pada Kementerian Hukum dan Hak Asasi Manusia",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2014-12-31",
+ "date_promulgated": "2015-01-12",
+ "date_effective": "2015-03-13",
+ "gazette": "BN.2014/No.38, peraturan.go.id :10 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361451,
+   "label": "Permenkum No. 27 Tahun 2026",
+   "about": "Pengelolaan Penerimaan Negara Bukan Pajak pada Direktorat Jenderal Administrasi Hukum Umum"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 134391,
+   "label": "Permenkumham No. 32 Tahun 2013",
+   "about": "Perubahan atas Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor M.HH-01.Ku.02.02 Tahun 2012 Tentang Tata Cara Pengelolaan dan Pelaporan Penerimaan  Negara Bukan Pajak Atas Biaya Pelayanan Jasa Hukum di Bidang Notariat, Fidusia, dan Kewarganegaraan Berbasis Teknologi Informasi pada Kementerian Hukum dan Hak Asasi Manusia"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 13 Maret 2015.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/124145/Permenkumham%20Nomor%2031%20Tahun%202014.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:02:53Z"
+}

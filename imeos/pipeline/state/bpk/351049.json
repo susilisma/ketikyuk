@@ -1,0 +1,43 @@
+{
+ "id": "PERMENESDM-2025-16",
+ "source": "bpk",
+ "bpk_id": 351049,
+ "url": "https://peraturan.bpk.go.id/Details/351049/permen-esdm-no-16-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 16 Tahun 2025 tentang Pencabutan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral",
+ "about": "Pencabutan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-08-19",
+ "date_promulgated": "2025-08-21",
+ "date_effective": "2025-08-21",
+ "gazette": "BN.2025(617)3 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143325,
+   "label": "Permen ESDM No. 17 Tahun 2016",
+   "about": "Petunjuk Pelaksanaan Evaluasi Atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah Di Lingkungan Kementerian Energi Dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "a. bahwa Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral sudah\ntidak sesuai dengan perkembangan regulasi di bidang evaluasi akuntabilitas kinerja instansi pemerintah dan kebutuhan organisasi, sehingga perlu dicabut;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Pencabutan\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja\nInstansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral;\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;\n2. Undang-Undang Nomor 39 Tahun 2008\n3. Peraturan Presiden Nomor 169 Tahun 2024\n4. Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 88 Tahun 2021\n5. Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2025\nMencabut Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 21 Agustus 2025.\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral\n3",
+ "citations": [
+  "PERATURANMENTERI-2016-17",
+  "UU-2008-39",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2021-88",
+  "PERATURANMENTERI-2025-12"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414806/Permen%2016%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:27Z"
+}

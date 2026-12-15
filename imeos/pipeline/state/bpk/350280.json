@@ -1,0 +1,47 @@
+{
+ "id": "PERMENESDM-2026-6",
+ "source": "bpk",
+ "bpk_id": 350280,
+ "url": "https://peraturan.bpk.go.id/Details/350280/permen-esdm-no-6-tahun-2026",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2026,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 6 Tahun 2026 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025 tentang Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya Serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+ "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025 tentang Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya Serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-06-08",
+ "date_promulgated": "2026-06-12",
+ "date_effective": "2026-06-12",
+ "gazette": "BN.2026(384)8 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 350283,
+   "label": "Permen ESDM No. 17 Tahun 2025",
+   "about": "Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara"
+  }
+ ],
+ "abstract": "a. bahwa untuk memastikan keandalan penyediaan batubara untuk kebutuhan ketenagalistrikan dan industri di dalam negeri, kegiatan pencampuran batubara\npada kegiatan usaha pertambangan batubara perlu dilakukan secara akuntabel guna menjaga kualitas batubara dan penerimaan negara;\nb. bahwa Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025 tentang Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana\nKerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara memerlukan penyempurnaan terkait dengan\nkewajiban pelaporan kegiatan pencampuran batubara dan ketentuan perbaikan administratif atas evaluasi rencana kerja dan anggaran biaya, sehingga perlu diubah;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral\ntentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025 tentang Tata Cara Penyusunan, Penyampaian, dan Persetujuan\nRencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan\nMineral dan Batubara.\nDasar Hukum Permen ini adalah:\nPasal 17 ayat (3) UUD Tahun 1945; UU No. 39 Tahun 2008 jo UU No. 61 Tahun 2024; UU No. 4 Tahun 2009 jo UU No. 2 Tahun 2025; PP No. 96 Tahun 2021 jo UU No. 39 Tahun 2025; PERPRES No. 55 Tahun 2022; PERPRES No. 169 Tahun 2024; PERMEN ESDM No. 12 Tahun 2025; Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025\nPermen ini mengatur mengenai perubahan beberapa ketentuan dalam Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025 tentang Tata\nCara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan\nBatubara (Berita Negara Republik Indonesia Tahun 2025 Nomor 743)",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 12 Juni 2026.\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2025\n8",
+ "citations": [
+  "PERATURANMENTERI-2025-17",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2009-4",
+  "UU-2025-2",
+  "PP-2021-96",
+  "UU-2025-39",
+  "PERPRES-2022-55",
+  "PERPRES-2024-169"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413993/Permen%206%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:02Z"
+}

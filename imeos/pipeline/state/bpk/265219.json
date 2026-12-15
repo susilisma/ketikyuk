@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2023-4",
+ "source": "bpk",
+ "bpk_id": 265219,
+ "url": "https://peraturan.bpk.go.id/Details/265219/permen-kkp-no-4-tahun-2023",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2023,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 4 Tahun 2023 tentang Pakan Ikan",
+ "about": "Pakan Ikan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2023-01-24",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (113): 22 halaman, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345174,
+   "label": "Permen KKP No. 21 Tahun 2025",
+   "about": "Pakan Ikan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159056,
+   "label": "Permen KKP No. 55/PERMEN-KP/2018 Tahun 2018",
+   "about": "Pakan Ikan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Januari 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/322388/2023permenkp004.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:58Z"
+}

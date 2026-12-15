@@ -14,7 +14,7 @@
  "issuer": "Kementerian Kesehatan",
  "subject": "",
  "field": "",
- "date_enacted": null,
+ "date_enacted": "2026-09-14",
  "date_promulgated": null,
  "date_effective": null,
  "date_listed": null,
@@ -24,7 +24,10 @@
  "abstract": "",
  "note": "",
  "citations": [],
- "pdf": [],
+ "pdf": [
+  "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes963.pdf"
+ ],
  "first_seen": "2026-12-07",
- "fetched_at": "2026-12-07T12:33:56"
+ "fetched_at": "2026-12-15T17:17:39",
+ "detail_read": true
 }

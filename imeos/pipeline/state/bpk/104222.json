@@ -1,0 +1,44 @@
+{
+ "id": "PERMENATRBPN-2014-13",
+ "source": "bpk",
+ "bpk_id": 104222,
+ "url": "https://peraturan.bpk.go.id/Details/104222/permen-agrariakepala-bpn-no-13-tahun-2014",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2014,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 13 Tahun 2014 tentang Kelas jabatan Di Lingkungan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Kelas jabatan Di Lingkungan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "Alias",
+ "date_enacted": "2014-11-26",
+ "date_promulgated": "2014-11-26",
+ "date_effective": "2014-11-26",
+ "gazette": "BN 2014/NO 1822; ATRBPN; 25 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350229,
+   "label": "Permen ATR/Kepala BPN No. 7 Tahun 2026",
+   "about": "Jabatan dan Kelas Jabatan di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 104171,
+   "label": "Permen Agraria/Kepala BPN No. 24 Tahun 2015",
+   "about": "Perubahan atas Kepala Badan Pertanahan Nasional Nomor 13 Tahun 2014 Tentang Kelas Jabatan Di Lingkungan Kementerian Agraria Dan  Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 26 November 2014.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/247390/PERMEN%20ATR_KBPN%20NO.%2013%20TAHUN%202014_KELAS%20JABATAN.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:01Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "PERMENKKP-2025-28",
+ "source": "bpk",
+ "bpk_id": 345969,
+ "url": "https://peraturan.bpk.go.id/Details/345969/permen-kkp-no-28-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "28",
+ "number_raw": "28",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 28 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis pada Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis pada Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN - STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-12-31",
+ "date_promulgated": "2025-12-31",
+ "date_effective": "2025-12-31",
+ "gazette": "BN.2025 (1257/25 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 202467,
+   "label": "Permen KKP No. 92/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Karantina Ikan, Pengendalian Mutu, dan Keamanan Hasil Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja\nyang efektif dan efisien guna meningkatkan kinerja\npelaksanaan tugas dan fungsi Badan Pengendalian dan\nPengawasan Mutu Hasil Kelautan dan Perikanan, perlu\nmelakukan penataan organisasi dan tata kerja unit\npelaksana teknis karantina ikan, pengendalian mutu,\ndan keamanan hasil perikanan;\nb. bahwa penataan organisasi dan tata kerja unit\npelaksana teknis karantina ikan, pengendalian mutu,\ndan keamanan hasil perikanan sebagaimana dimaksud\ndalam huruf a telah mendapatkan persetujuan tertulis\ndari Menteri Pendayagunaan Aparatur Negara dan\nReformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, serta untuk\nmelaksanakan ketentuan Pasal 42 Peraturan Presiden\nNomor 193 Tahun 2024 tentang Kementerian Kelautan\ndan Perikanan sebagaimana telah diubah dengan\nPeraturan Presiden Nomor 112 Tahun 2025 tentang\nPerubahan atas Peraturan Presiden Nomor 193 Tahun\n2024 tentang Kementerian Kelautan dan Perikanan,\nperlu menetapkan Peraturan Menteri Kelautan dan\nPerikanan tentang Organisasi dan Tata Kerja Unit\nPelaksana Teknis pada Badan Pengendalian dan\nPengawasan Mutu Hasil Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara\nRepublik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengatur tentang ketentuan umum, kedudukan dan klasifikasi, tugas, fungsi dan susunan organisasi, jabatan fungsional dan jabatan pelaksana, nama dan wilyah kerja, tata kerja, penataan organisasi, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 31 Desember 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Pasal 3 huruf e Peraturan Menteri Kelautan dan\nPerikanan Nomor 68/PERMEN-KP/2020 tentang\nOrganisasi dan Tata Kerja Balai Besar Pengujian\nPenerapan Produk Kelautan dan Perikanan\nb. Peraturan Menteri Kelautan dan Perikanan Nomor\n92/PERMEN-KP/2020 tentang Unit Pelaksana Teknis\nKarantina Ikan, Pengendalian Mutu, dan Keamanan Hasil\nPerikanan",
+ "citations": [
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "UU-2008-39",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409323/peraturan2025permenkp028.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:45Z"
+}

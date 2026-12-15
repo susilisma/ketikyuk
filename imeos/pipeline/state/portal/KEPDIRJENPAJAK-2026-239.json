@@ -11,7 +11,7 @@
  "year": 2026,
  "title": "Keputusan Direktur Jenderal Pajak Nomor KEP-239/PJ/2026 tentang Kebijakan Perpajakan sehubungan dengan Pengurangan atau Penghapusan Sanksi Administratif",
  "about": "Kebijakan Perpajakan sehubungan dengan Pengurangan atau Penghapusan Sanksi Administratif",
- "issuer": "Kementerian Keuangan",
+ "issuer": "Direktorat Jenderal Pajak",
  "subject": "",
  "field": "",
  "date_enacted": "2026-10-08",
@@ -24,7 +24,10 @@
  "abstract": "",
  "note": "",
  "citations": [],
- "pdf": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/a6d66bec-b87a-455e-a525-8eace5bb7851/KEP-239_PJ_2026.pdf"
+ ],
+ "detail_read": true,
  "first_seen": "2026-12-07",
- "fetched_at": "2026-12-07T12:34:01"
+ "fetched_at": "2026-12-15T17:18:06"
 }

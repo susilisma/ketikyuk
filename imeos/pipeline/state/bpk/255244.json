@@ -1,0 +1,45 @@
+{
+ "id": "PERMENATRBPN-2023-1",
+ "source": "bpk",
+ "bpk_id": 255244,
+ "url": "https://peraturan.bpk.go.id/Details/255244/permen-agrariakepala-bpn-no-1-tahun-2023",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2023,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 1 Tahun 2023 tentang Penyelenggaraan Informasi Geospasial Tematik Pertanahan dan Ruang",
+ "about": "Penyelenggaraan Informasi Geospasial Tematik Pertanahan dan Ruang",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - SATU DATA INDONESIA - GEOSPASIAL, RUANG KEBUMIAN",
+ "field": "Alias",
+ "date_enacted": "2023-01-18",
+ "date_promulgated": "2023-01-20",
+ "date_effective": "2023-01-20",
+ "gazette": "BN 2023 (93): 24 hlm, peraturan.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 314654,
+   "label": "Permen ATR/Kepala BPN No. 1 Tahun 2025",
+   "about": "Pedoman Penyusunan Basis Data Informasi Geospasial Tematik Pertanahan"
+  }
+ ],
+ "abstract": "Untuk menjamin terwujudnya pengelolaan sistem informasi dalam layanan informasi geospasial tematik pertanahan dan ruang multiguna yang didukung oleh informasi geospasial yang benar, tepat, aman, terintegrasi, mudah diakses, tepat, aman, terintegrasi, mudah diakses atau dibagipakaikan secara umum serta dapat dipertanggungjawabkan secara berkelanjutan, diperlukan pedoman mengenai penyelenggaraan informasi geospasial tematik pertanahan dan ruang.\nDasar hukum Peraturan Menteri ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 39 Tahun 2008; UU Nomor 4 Tahun 2011; Perpres Nomor 27 Tahun 2014; Perpres Nomor 9 Tahun 2016; Perpres Nomor 39 Tahun 2019; Perpres Nomor 47 Tahun 2020; Perpres Nomor 48 Tahun 2020; Permen ATR/Kepala BPN Nomor 16 Tahun 2020; dan Permen ATR/Kepala BPN Nomor 16 Tahun 2020.\nPeraturan Menteri ini mengatur tentang Penyelenggaraan Informasi Geospasial Tematik (IGT) Pertanahan dan Ruang yang merupakan informasi geospasial yang menggambarkan satu atau lebih tema pertanahan dan ruang yang dibuat mengacu pada Informasi Geospasial Dasar (IGD). Penyelenggaraan IGT pertanahan dan ruang meliputi kegiatan: pengumpulan; pengolahan; penyimpanan dan pengamanan; penyebarluasan; dan penggunaan. Pendanaan penyelenggaraan IGT pertanahan dan ruang di lingkungan Kementerian ATR/BPN bersumber dari APBN dan/atau sumber lain yag sah sesuai dengan ketentuan peraturan perundang-undangan.",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 20 Januari 2023.\nLampiran file: 93 hlm. (batang tubuh hlm 1 sd 24, lampiran hlm 25 sd 93)",
+ "citations": [
+  "UU-2008-39",
+  "UU-2011-4",
+  "PERPRES-2014-27",
+  "PERPRES-2016-9",
+  "PERPRES-2019-39",
+  "PERPRES-2020-47",
+  "PERPRES-2020-48"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/311930/Permen%20ATR%20BPN%20Nomor%201%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:40Z"
+}

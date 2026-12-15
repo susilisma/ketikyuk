@@ -1,0 +1,37 @@
+{
+ "id": "PERMENATRBPN-2020-27",
+ "source": "bpk",
+ "bpk_id": 210609,
+ "url": "https://peraturan.bpk.go.id/Details/210609/permen-agrariakepala-bpn-no-27-tahun-2020",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2020,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 27 Tahun 2020 tentang Rencana Strategis Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional Tahun 2020-2024",
+ "about": "Rencana Strategis Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional Tahun 2020-2024",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2020-12-28",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN.2020/No.1792, https://jdih.atrbpn.go.id : 5 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 331712,
+   "label": "Permen ATR/Kepala BPN No. 12 Tahun 2025",
+   "about": "Rencana Strategis Kementerian Agraria Dan Tata Ruang/ Badan Pertanahan Nasional Tahun 2025 -2029"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/204730/27%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:22Z"
+}

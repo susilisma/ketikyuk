@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2011-32",
+ "source": "bpk",
+ "bpk_id": 160128,
+ "url": "https://peraturan.bpk.go.id/Details/160128/permentan-no-32permentanot14052011-tahun-2011",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "32",
+ "number_raw": "32/Permentan/OT.140/5/2011",
+ "year": 2011,
+ "title": "Peraturan Menteri Pertanian Nomor 32/Permentan/OT.140/5/2011 Tahun 2011 tentang Pengelolaan dan Pelayanan Informasi Publik di Lingkungan Kementerian Pertanian",
+ "about": "Pengelolaan dan Pelayanan Informasi Publik di Lingkungan Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PERS, POS, DAN PERIKLANAN - PANGAN, PERTANIAN DAN PETERNAKAN - PERIZINAN, PELAYANAN PUBLIK - INFORMASI PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2011-05-31",
+ "date_promulgated": "2011-06-28",
+ "date_effective": "2011-06-28",
+ "gazette": "BN. 2011 No. 369 jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 313769,
+   "label": "Permentan No. 1 Tahun 2025",
+   "about": "Layanan Informasi Publik Lingkup Kementerian Pertanian"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 160598,
+   "label": "Permentan No. 25/Permentan/HM.130/5/2016 Tahun 2016",
+   "about": "Perubahan Atas Peraturan Menteri Pertanian Nomor 32/Permentan/OT.140/5/2011 Tentang Pengelolaan Dan  Pelayanan Informasi Publik  Di Lingkungan  Kementerian Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 28 Juni 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/152717/Permentan%20Nomor%2032%20Tahun%202012%20(1).pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:48Z"
+}

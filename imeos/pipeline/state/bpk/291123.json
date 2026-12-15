@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2024-12",
+ "source": "bpk",
+ "bpk_id": 291123,
+ "url": "https://peraturan.bpk.go.id/Details/291123/permenhub-no-12-tahun-2024",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2024,
+ "title": "Peraturan Menteri Perhubungan Nomor 12 Tahun 2024 tentang Perubahan atas Peraturan Menteri Perhubungan Nomor PM 6 Tahun 2023 tentang Organisasi dan Tata Kerja Balai Pengelola Transportasi Darat",
+ "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 6 Tahun 2023 tentang Organisasi dan Tata Kerja Balai Pengelola Transportasi Darat",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-06-07",
+ "date_promulgated": "2024-06-25",
+ "date_effective": "2024-06-25",
+ "gazette": "BN 2024 (334) : 4 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 313631,
+   "label": "Permenhub No. 1 Tahun 2025",
+   "about": "Perubahan Kedua atas Peraturan Menteri Perhubungan Nomor PM 6 Tahun 2023 tentang Organisasi dan Tata Kerja Balai Pengelola Transportasi Darat"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 254372,
+   "label": "Permenhub No. 6 Tahun 2023",
+   "about": "Organisasi Dan Tata Kerja Balai Pengelola Transportasi Darat"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 25 Juni 2024.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/350405/Permenhub%20Nomor%2012%20Tahun%202024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:45Z"
+}

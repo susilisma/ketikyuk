@@ -1,0 +1,51 @@
+{
+ "id": "PERMENESDM-2021-4",
+ "source": "bpk",
+ "bpk_id": 175251,
+ "url": "https://peraturan.bpk.go.id/Details/175251/permen-esdm-no-4-tahun-2021",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2021,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 4 Tahun 2021 tentang Perubahan Kedua Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 44 Tahun 2018 tentang Pemberian Tunjangan Kinerja Kepada Pegawai Di Lingkungan Kementerian Energi dan Sumber Daya Mineral",
+ "about": "Perubahan Kedua Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 44 Tahun 2018 tentang Pemberian Tunjangan Kinerja Kepada Pegawai Di Lingkungan Kementerian Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK LAINNYA",
+ "field": "Alias",
+ "date_enacted": "2021-04-01",
+ "date_promulgated": "2021-04-09",
+ "date_effective": "2021-04-09",
+ "gazette": "BN 2021/ NO 412; JDIH ESDM.GO.ID : 5 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350258,
+   "label": "Permen ESDM No. 5 Tahun 2026",
+   "about": "Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Energi dan Sumber Daya Mineral"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 142217,
+   "label": "Permen ESDM No. 4 Tahun 2019",
+   "about": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 44 Tahun 2018 Tentang Pemberian Tunjangan Kinerja Kepada Pegawai Di Lingkungan Kementerian Energi Dan Sumber Daya Mineral"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 142218,
+   "label": "Permen ESDM No. 44 Tahun 2018",
+   "about": "Pemberian Tunjangan Kinerja Kepada Pegawai Di Lingkungan Kementerian Energi Dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 09 April 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/260785/Permen%20ESDM%20No.%204%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:06Z"
+}

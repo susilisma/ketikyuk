@@ -1,0 +1,40 @@
+{
+ "id": "PERMENKKP-2025-2",
+ "source": "bpk",
+ "bpk_id": 314437,
+ "url": "https://peraturan.bpk.go.id/Details/314437/permen-kkp-no-2-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan",
+ "about": "Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-10",
+ "date_promulgated": "2025-02-11",
+ "date_effective": "2025-02-11",
+ "gazette": "BN.2025 (96)/118 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 280154,
+   "label": "Permen KKP No. 5 Tahun 2024",
+   "about": "Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Kementerian Kelautan dan Perikanan, perlu melakukan penataan organisasi dan tata kerja Kementerian Kelautan dan Perikanan;\nb. bahwa penataan organisasi dan tata kerja Kementerian Kelautan dan Perikanan sebagaimana dimaksud dalam huruf a telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan\nReformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk\nmelaksanakan ketentuan Pasal 54 ayat (1) huruf b Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 dan Peraturan Presiden Nomor 193 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas dan fungsi, susunan organisasi, sekretariat jenderal, Direktorat Jenderal Penataan Ruang Laut, Direktorat Jenderal Pengelolaan Kelautan, Direktorat Jenderal Perikanan Tangkap, Direktorat Jendreal Perikanan Budi Daya, Direktorat Jenderal Penguatan Daya Saing Produk Kelautan dan Perikanan, Direktorat Jendreal Pengawasan Sumber Daya Kelautan dan Perikanan, Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Kelautan dan Perikanan, Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan, Pusat Data dan Informasi, Pusat Kebijakan Strategis, Jabatan Fungsional dan Jabatan Pelaksana, Unit Pelaksana Teknis, Tata Kerja, Jabatan, Pengelolaan Sumber Daya dan Pendanaan,Ketentuan Lain-Lain, Ketentuan Peralihan dan Ketentuan Penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 11 Februari 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan",
+ "citations": [
+  "PERPRES-2024-193",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/375398/-2025permenkp002.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:45Z"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PERMENLHK-2024-7",
+ "source": "bpk",
+ "bpk_id": 286575,
+ "url": "https://peraturan.bpk.go.id/Details/286575/permen-lhk-no-7-tahun-2024",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2024,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 7 Tahun 2024 tentang Tata Cara Penerbitan Rekomendasi Persetujuan Impor Bahan Perusak Lapisan Ozon dan Hidrofluorokarbon",
+ "about": "Tata Cara Penerbitan Rekomendasi Persetujuan Impor Bahan Perusak Lapisan Ozon dan Hidrofluorokarbon",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "LINGKUNGAN HIDUP",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2024-05-14",
+ "date_promulgated": "2024-05-16",
+ "date_effective": "2024-05-16",
+ "gazette": "BN.2024 (258)/40 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345677,
+   "label": "Permen LH/BPLH No. 25 Tahun 2025",
+   "about": "Tata Cara \r\nPenerbitan Rekomendasi Persetujuan Impor Bahan \r\nPerusak Lapisan Ozon dan Hidrofluorokarbon"
+  }
+ ],
+ "abstract": "a. bahwa salah satu upaya pemerintah dalam mengurangi dampak pemanasan global dengan melakukan pengendalian konsumsi bahan perusak lapisan ozon dan hidrofluorokarbon yang memiliki nilai potensi pemanasan global yang tinggi;\nb. bahwa Indonesia sebagai negara pihak Protokol Montreal yang telah mengesahkan Amendemen Kigali berkewajiban untuk mengendalikan konsumsi bahan perusak lapisan ozon dan hidrofluorokarbon\nPasal 17 ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 32 Tahun 2009; PP No. 74 Tahun 2001; PP No. 5 Tahun 2021; Perpres No. 33 Tahun 2005; Perpres No. 46 Tahun 2005; Perpres No. 92 Tahun 2020; Perpres No. 129 Tahun 2022; Permen LHK No 15 Tahun 2021; Permendag No. 36 Tahun 2023.\n1. Importir dapat mengimpor BPO atau HFC setelah memperoleh Persetujuan Impor;\n2. Persetujuan Impor BPO atau HFC sebagaimana dimaksud pada ayat (1) diterbitkan setelah Importir memperoleh Rekomendasi Persetujuan Impor;\n3. Menteri memiliki kewenangan untuk penetapan alokasi impor nasional BPO atau HFC dan menerbitkan Rekomendasi Persetujuan Impor BPO atau HFC;\n4. Menteri mendelegasikan kewenangan penetapan alokasi impor nasional BPO atau HFC dan penerbitan Rekomendasi Persetujuan Impor BPO atau HFC kepada Direktur Jenderal",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 16 Mei 2024.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-32",
+  "PP-2001-74",
+  "PP-2021-5",
+  "PERPRES-2005-33",
+  "PERPRES-2005-46",
+  "PERPRES-2020-92",
+  "PERPRES-2022-129",
+  "PERMENDAG-2023-36"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/345708/Permen%20LHK%20No%207%20Tahun%202024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:13Z"
+}

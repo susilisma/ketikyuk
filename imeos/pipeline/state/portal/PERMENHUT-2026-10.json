@@ -1,0 +1,33 @@
+{
+ "id": "PERMENHUT-2026-10",
+ "source": "portal",
+ "portal": "kemenhut",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permenhut-no-10-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 10 Tahun 2026 tentang Laporan Harta Kekayaan Aparatur Negara di Lingkungan Kementerian Kehutanan",
+ "about": "Laporan Harta Kekayaan Aparatur Negara di Lingkungan Kementerian Kehutanan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-10-09",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permenhut-no-10-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:20:30"
+}

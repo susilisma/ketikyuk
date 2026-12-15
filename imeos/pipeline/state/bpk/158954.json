@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2018-13",
+ "source": "bpk",
+ "bpk_id": 158954,
+ "url": "https://peraturan.bpk.go.id/Details/158954/permen-kkp-no-13permen-kp2018-tahun-2018",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "13",
+ "number_raw": "13/PERMEN-KP/2018",
+ "year": 2018,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 13/PERMEN-KP/2018 Tahun 2018 tentang Tugas Belajar Bagi Pegawai Negeri Sipil di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Tugas Belajar Bagi Pegawai Negeri Sipil di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA - PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2018-03-20",
+ "date_promulgated": "2018-03-27",
+ "date_effective": "2018-03-27",
+ "gazette": "BN.2018 No. 413, jdih.kkp.go.id; 32 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 316158,
+   "label": "Permen KKP No. 9 Tahun 2025",
+   "about": "Pengelolaan Tugas Belajar Bagi Pegawai Negeri Sipil Di Lingkungan Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 27 Maret 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/151437/Permen%20KKP%20Nomor%2013%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:30Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "PERMENLHK-2019-53",
+ "source": "bpk",
+ "bpk_id": 297091,
+ "url": "https://peraturan.bpk.go.id/Details/297091/permen-lhk-no-53-tahun-2019",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "53",
+ "number_raw": "53",
+ "year": 2019,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 53 Tahun 2019 tentang Penghargaan Adiwiyata",
+ "about": "Penghargaan Adiwiyata",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "LINGKUNGAN HIDUP",
+ "field": "REFERENSI",
+ "date_enacted": "2019-09-27",
+ "date_promulgated": "2019-11-01",
+ "date_effective": "2019-11-01",
+ "gazette": "BN.2019/1411 (10 hlm)",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345468,
+   "label": "Permen LH/BPLH No. 5 Tahun 2025",
+   "about": "Penyelenggaraan Program Adiwiyata"
+  }
+ ],
+ "abstract": "Untuk melaksanakan pendidikan lingkungan hidup bagi masyarakat, perlu dilakukan upaya pelestarian fungsi lingkungan hidup melalui gerakan peduli dan berbudaya lingkungan hidup di sekolah dan untuk memberikan apresiasi terhadap sekolah yang telah berhasil melaksanakan gerakan peduli dan berbudaya lingkungan hidup diberikan penghargaan adiwiyata\nUU No 20 Tahun 2003; UU No 32 Tahun 2009; UU No 23 Tahun 2014; Perpres No 16 Tahun 2015; Permen LHK No P.18/MENLHK-II/2015; dan Permen LHK No P.52/MENLHK/Setjen/Kum.1/9/2019\nPenghargaan Adiwiyata diberikan oleh Menteri, gubernur, dan bupati/wali kota kepada sekolah yang berhasil melaksanakan Gerakan PBLHS",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 01 November 2019.\nPermen LH No 05 Tahun 2013\n34",
+ "citations": [
+  "UU-2003-20",
+  "UU-2009-32",
+  "UU-2014-23",
+  "PERPRES-2015-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/356574/P.53-2019%20ADIWIYATA.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:49Z"
+}

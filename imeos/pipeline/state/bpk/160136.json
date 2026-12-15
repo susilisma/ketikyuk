@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2011-75",
+ "source": "bpk",
+ "bpk_id": 160136,
+ "url": "https://peraturan.bpk.go.id/Details/160136/permentan-no-75permentanot140112011-tahun-201",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "75",
+ "number_raw": "75/Permentan/OT.140/11/2011",
+ "year": 2011,
+ "title": "Peraturan Menteri Pertanian Nomor 75/Permentan/OT.140/11/2011 Tahun 2011 tentang Lembaga Sertifikasi Produk Bidang Pertanian",
+ "about": "Lembaga Sertifikasi Produk Bidang Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2011-11-30",
+ "date_promulgated": "2011-12-05",
+ "date_effective": "2011-12-05",
+ "gazette": "BN. 2011 No. 779 jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 160862,
+   "label": "Permentan No.  54/Permentan/PP.140/11/2016  Tahun 2016",
+   "about": "Perubahan Atas Peraturan Menteri Pertanian  Nomor 75/Permentan/OT.140/11/2011 Tentang Lembaga Sertifikasi Produk Bidang Pertanian"
+  },
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 341445,
+   "label": "Permentan No. 27 Tahun 2025",
+   "about": "Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 75/Permentan/OT.140/11/2011 tentang Lembaga Sertifikasi Produk Bidang Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 05 Desember 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/152725/Permentan%20Nomor%2075%20Tahun%202011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:58Z"
+}

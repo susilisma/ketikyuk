@@ -1,0 +1,44 @@
+{
+ "id": "PERMENATRBPN-2022-3",
+ "source": "bpk",
+ "bpk_id": 209763,
+ "url": "https://peraturan.bpk.go.id/Details/209763/permen-agrariakepala-bpn-no-3-tahun-2022",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2022,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 3 Tahun 2022 tentang Penerapan Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Penerapan Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2022-02-16",
+ "date_promulgated": "2022-03-08",
+ "date_effective": "2022-03-08",
+ "gazette": "BN.2022/No.238, https://jdih.atrbpn.go.id: 13 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344550,
+   "label": "Permen ATR/Kepala BPN No. 1 Tahun 2026",
+   "about": "Manajemen Risiko di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 128716,
+   "label": "Permen Agraria/Kepala BPN No. 16 Tahun 2019",
+   "about": "Penyelenggaraan Sistem Pengendalian Intern Pemerintah  Di Lingkungan Kementerian Agraria Dan Tata Ruang/ Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 08 Maret 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/203860/Permen%20ATR%20KBPN%20Nomor%203%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:10Z"
+}

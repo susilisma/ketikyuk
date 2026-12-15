@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2023-5",
+ "source": "bpk",
+ "bpk_id": 265220,
+ "url": "https://peraturan.bpk.go.id/Details/265220/permen-kkp-no-5-tahun-2023",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2023,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2023 tentang Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon Induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke dalam Wilayah Negara Republik Indonesia",
+ "about": "Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon Induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke dalam Wilayah Negara Republik Indonesia",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2023-01-24",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (114): 6 halaman, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345963,
+   "label": "Permen KKP No. 24 Tahun 2025",
+   "about": "Persyaratan dan Tata Cara Penerbitan Rekomendasi Teknis Pemasukan Calon induk, Induk, Benih Ikan, dan/atau Inti Mutiara ke Dalam Wilayah Negara Republik Indonesia"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159460,
+   "label": "Permen KKP No. 30/PERMEN-KP/2020 Tahun 2020",
+   "about": "Rekomendasi Pemasukan Calon Induk, Induk, Benih Ikan, Dan/Atau Inti Mutiara"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Januari 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/322389/2023permenkp005.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:54Z"
+}

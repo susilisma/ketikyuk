@@ -1,0 +1,40 @@
+{
+ "id": "PERMENHUB-2025-4",
+ "source": "bpk",
+ "bpk_id": 315085,
+ "url": "https://peraturan.bpk.go.id/Details/315085/permenhub-no-4-tahun-2025",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2025,
+ "title": "Peraturan Menteri Perhubungan Nomor 4 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Perhubungan",
+ "about": "Organisasi dan Tata Kerja Kementerian Perhubungan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-14",
+ "date_promulgated": "2025-02-21",
+ "date_effective": "2025-02-21",
+ "gazette": "BN 2025 (115) : 245 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 226205,
+   "label": "Permenhub No. 17 Tahun 2022",
+   "about": "Organisasi dan Tata Kerja Kementerian Perhubungan"
+  }
+ ],
+ "abstract": "Untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Kementerian Perhubungan, perlu melakukan penataan organisasi dan tata kerja Kementerian Perhubungan.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU Nomor 39 Tahun 2008; dan Perpres Nomor 173 Tahun 2024.\nPermenhub ini mengatur mengenai Organisasi dan Tata Kerja Kementerian Perhubungan dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Kementerian Perhubungan adalah kementerian yang menyelenggarakan urusan pemerintahan di bidang transportasi. Kementerian berada di bawah dan bertanggung jawab kepada Presiden yang dipimpin oleh Menteri. Kementerian mempunyai tugas menyelenggarakan urusan pemerintahan di bidang transportasi untuk membantu Presiden dalam menyelenggarakan pemerintahan negara. Pembinaan dan pengelolaan sumber daya manusia, keuangan, perlengkapan, kearsipan, dokumentasi, dan persandian diselenggarakan oleh Kementerian dengan menerapkan sistem pemerintahan berbasis elektronik dalam rangka mendukung transformasi digital. Pendanaan dalam pelaksanaan tugas Kementerian bersumber dari anggaran pendapatan dan belanja negara.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 21 Februari 2025.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Perhubungan Nomor PM 17 Tahun 2022 tentang Organisasi dan Tata Kerja Kementerian Perhubungan (Berita Negara Republik Indonesia Tahun 2022 Nomor 815), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 279 hlm. (batang tubuh hlm 1 s.d. 245 dan lampiran hlm 246 s.d. 279)",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/376117/Permenhub%20Nomor%204%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:38Z"
+}

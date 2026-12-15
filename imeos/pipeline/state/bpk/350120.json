@@ -1,0 +1,48 @@
+{
+ "id": "PERMENTAN-2026-4",
+ "source": "bpk",
+ "bpk_id": 350120,
+ "url": "https://peraturan.bpk.go.id/Details/350120/permentan-no-4-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 4 Tahun 2026 tentang Produksi, Sertifikasi, dan Pengawasan Peredaran Benih Hortikultura",
+ "about": "Produksi, Sertifikasi, dan Pengawasan Peredaran Benih Hortikultura",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-02-26",
+ "date_promulgated": "2026-02-27",
+ "date_effective": "2026-02-27",
+ "gazette": "BN.2026 (140)/21 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 195909,
+   "label": "Permentan No. 23 Tahun 2021",
+   "about": "Pembenihan Hortikultura"
+  }
+ ],
+ "abstract": "a. bahwa untuk melaksanakan ketentuan Pasal 113 ayat (4), Pasal 136 ayat (3), dan Pasal 138 ayat (2) Peraturan Pemerintah Nomor 26 Tahun 2021 tentang Penyelenggaraan Bidang Pertanian, telah ditetapkan Peraturan Menteri Pertanian Nomor 23 Tahun 2021 tentang Pembenihan Hortikultura; b. bahwa untuk menyesuaikan dengan perkembangan kebijakan terkait dengan produksi, sertifikasi dan peredaran benih hortikultura serta untuk mendukung program pemerintah, perlu dilakukan penggantian pengaturan mengenai pembenihan hortikultura; c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Produksi, Sertifikasi, dan Pengawasan Peredaran Benih Hortikultura.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 13 Tahun 2010 tentang Hortikultura sebagaimana telah beberapa kali diubah terakhir dengan UU Nomor 6 Tahun 2023 tentang Penetapan Perpu Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang; PP Nomor 26 Tahun 2021 tentang Penyelenggaraan Bidang Pertanian sebagaimana telah diubah dengan PP Nomor 52 Tahun 2023; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025.\nPeraturan ini mengatur mengenai ketentuan umum; produksi benih; sertifikasi benih; peredaran dan pengawasan benih; ketentuan peralihan; dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 27 Februari 2026.\nPada saat Peraturan Menteri ini mulai berlaku:\na. Peraturan Menteri Pertanian Nomor 23 Tahun 2021 tentang Pembenihan Hortikultura; dan\nb. Surat Keputusan Menteri Pertanian Nomor 610/Kpts/TP.630/6/97 tentang Peredaran Benih Jeruk,\ndicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PP-2021-26",
+  "PERATURANMENTERI-2021-23",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2010-13",
+  "UU-2023-6",
+  "PP-2023-52",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413826/Permentan%20Nomor%204%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:13Z"
+}

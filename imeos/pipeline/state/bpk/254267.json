@@ -1,0 +1,42 @@
+{
+ "id": "PERMENLHK-2023-6",
+ "source": "bpk",
+ "bpk_id": 254267,
+ "url": "https://peraturan.bpk.go.id/Details/254267/permen-lhk-no-6-tahun-2023",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2023,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 6 Tahun 2023 tentang Pengawasan Intern",
+ "about": "Pengawasan Intern",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "PENGAWASAN / AUDIT INTERNAL",
+ "field": "Alias",
+ "date_enacted": "2023-05-02",
+ "date_promulgated": "2023-05-08",
+ "date_effective": "2023-05-08",
+ "gazette": "BN 2023 (371) : 17 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345663,
+   "label": "Permen LH/BPLH No. 19 Tahun 2025",
+   "about": "Pengawasan Intern di Lingkungan Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup"
+  }
+ ],
+ "abstract": "a. bahwa untuk memperkuat dan menunjang efektivitas sistem pengendalian intern di lingkungan Kementerian Lingkungan Hidup dan Kehutanan dilakukan pengawasan intern atas penyelenggaraan tugas dan fungsi Kementerian Lingkungan Hidup dan Kehutanan termasuk akuntabilitas pengelolaan keuangan negara;\nb. bahwa pengawasan intern sebagaimana telah diatur dalam Peraturan Menteri Lingkungann Hidup dan Kehutanan Nomor P.83/MENLHK-SETJEN/2015 tentang Penyelenggaraan Pengawasan Intern Lingkup Kementerian Lingkungan Hidup dan Kehutanan perlu disempurnakan untuk mengikuti perkembangan pengawasan intern;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Lingkungan Hidup dan Kehutanan tentang Pengawasan Intern;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 60 Tahun 2008, Peraturan Presiden Nomor 92 Tahun 2020 dan Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 15 Tahun 2021\nPeraturan Menteri ini mengatur tentang ketentuan umum, penyelenggaraan pengawasan intern, penjaminan kualitas, kode etik profesi auditor dan penerapan perangkat profesi auditor, koordinasi pengawasan intern dan ketentuan penutup",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 08 Mei 2023.",
+ "citations": [
+  "UU-2008-39",
+  "PP-2008-60",
+  "PERPRES-2020-92",
+  "PERATURANMENTERI-2021-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/310922/permen%20LHK_6_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:23Z"
+}

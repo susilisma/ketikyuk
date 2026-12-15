@@ -1,0 +1,43 @@
+{
+ "id": "PERMENTAN-2026-16",
+ "source": "bpk",
+ "bpk_id": 357502,
+ "url": "https://peraturan.bpk.go.id/Details/357502/permentan-no-16-tahun-2026-pengelolaan-konflik-kepentingan-gratifikasi-dan-penga",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 16 Tahun 2026 tentang Pengelolaan Konflik Kepentingan, Gratifikasi, dan Pengaduan Masyarakat Lingkup Kementerian Pertanian",
+ "about": "Pengelolaan Konflik Kepentingan, Gratifikasi, dan Pengaduan Masyarakat Lingkup Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "GRATIFIKASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-10",
+ "date_promulgated": "2026-09-14",
+ "date_effective": "2026-09-14",
+ "gazette": "BN.2026 (632)/22 hlm; jdih.pertanian.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 224724,
+   "label": "Permentan No. 7 Tahun 2022",
+   "about": "Penanganan Benturan Kepentingan, Pengendalian Gratifikasi, dan Pengelolaan Pengaduan Masyarakat Lingkup Kementerian Pertanian"
+  }
+ ],
+ "abstract": "untuk menciptakan birokrasi pemerintah yang\nprofesional, berintegritas, bebas dan bersih dari\nkorupsi, kolusi, dan nepotisme, serta mampu melayani\npublik, sesuai dengan nilai-nilai dasar dan kode etik\nAparatur Sipil Negara, telah ditetapkan Peraturan\nMenteri Pertanian Nomor 7 Tahun 2022 tentang\nPenanganan Benturan Kepentingan, Pengendalian\nGratifikasi, dan Pengelolaan Pengaduan Masyarakat\nLingkup Kementerian Pertanian; untuk menyesuaikan dengan perkembangan\nkebijakan pengelolaan konflik kepentingan dan\npelaporan gratifikasi, perlu mengganti pengaturan\nmengenai penanganan benturan kepentingan,\npengendalian gratifikasi, dan pengelolaan pengaduan\nmasyarakat lingkup Kementerian Pertanian\nDasar Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur tentang Pengelolaan Konflik Kepentingan, Pengelolaan Gratifikasi, Pengelolaan Pengaduan Masyarakat, dan Monitoring, Evaluasi, dan Apresiasi pada lingkungan Kementerian Pertanian",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 14 September 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/421551/permentan-no-16-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:21Z"
+}

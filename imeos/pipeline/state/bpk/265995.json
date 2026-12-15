@@ -1,0 +1,58 @@
+{
+ "id": "PERMENESDM-2023-10",
+ "source": "bpk",
+ "bpk_id": 265995,
+ "url": "https://peraturan.bpk.go.id/Details/265995/permen-esdm-no-10-tahun-2023",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2023,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10 Tahun 2023 tentang Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+ "about": "Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2023-09-08",
+ "date_promulgated": "2023-09-11",
+ "date_effective": "2023-09-11",
+ "gazette": "BN 2023 (713) : 16 hlm.; jdih.esdm.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350283,
+   "label": "Permen ESDM No. 17 Tahun 2025",
+   "about": "Tata Cara Penyusunan, Penyampaian, dan Persetujuan Rencana Kerja dan Anggaran Biaya serta Tata Cara Pelaporan Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 328751,
+   "label": "Permen ESDM No. 15 Tahun 2024",
+   "about": "Perubahan atas Peraturan Menteri Energi dan Sumber\r\nDaya Mineral Nomor 10 Tahun 2023 tentang Tata Cara\r\nPenyusunan, Penyampaian, dan Persetujuan Rencana\r\nKerja dan Anggaran Biaya serta Tata Cara Pelaporan\r\nPelaksanaan Kegiatan Usaha Pertambangan Mineral dan\r\nBatubara"
+  },
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 175275,
+   "label": "Permen ESDM No. 16 Tahun 2021",
+   "about": "Perubahan Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 7 Tahun 2020 tentang Tata Cara Pemberian Wilayah, Perizinan, dan Pelaporan Pada Kegiatan Usaha Pertambangan Mineral dan Batubara"
+  },
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 142152,
+   "label": "Permen ESDM No. 7 Tahun 2020",
+   "about": "Tata Cara Pemberian Wilayah, Perizinan, Dan Pelaporan Pada Kegiatan Usaha Pertambangan Mineral Dan Batubara"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 11 September 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/325350/Permen%20ESDM%20Nomor%2010%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:25Z"
+}

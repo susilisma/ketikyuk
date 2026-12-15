@@ -1,0 +1,37 @@
+{
+ "id": "PERMENTAN-2019-46",
+ "source": "bpk",
+ "bpk_id": 161264,
+ "url": "https://peraturan.bpk.go.id/Details/161264/permentan-no-46-tahun-2019",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "46",
+ "number_raw": "46",
+ "year": 2019,
+ "title": "Peraturan Menteri Pertanian Nomor 46 Tahun 2019 tentang Pengembangan Komoditas Hortikultura Strategis",
+ "about": "Pengembangan Komoditas Hortikultura Strategis",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2019-10-17",
+ "date_promulgated": "2019-10-28",
+ "date_effective": "2019-10-28",
+ "gazette": "BN.2019 No. 1338, peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 353909,
+   "label": "Permentan No. 15 Tahun 2026",
+   "about": "Perubahan Atas Peraturan Menteri Pertanian\r\nNomor 46 Tahun 2019 Tentang Pengembangan Komoditas\r\nHortikultura Strategis"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 28 Oktober 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/153911/Permentan%20Nomor%2046%20tahun%202019.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:04:53Z"
+}

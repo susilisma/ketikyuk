@@ -1,0 +1,44 @@
+{
+ "id": "PERMENESDM-2022-2",
+ "source": "bpk",
+ "bpk_id": 215128,
+ "url": "https://peraturan.bpk.go.id/Details/215128/permen-esdm-no-2-tahun-2022",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2022,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2022 tentang Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi",
+ "about": "Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2022-01-11",
+ "date_promulgated": "2022-01-13",
+ "date_effective": "2022-01-13",
+ "gazette": "BN. 2022 No. 27, jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 351044,
+   "label": "Permen ESDM No. 15 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya MIneral Nomor 2 Tahun 2022 tentang Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143058,
+   "label": "Permen ESDM No. 17 Tahun 2017",
+   "about": "Organisasi Dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak Dan Gas Bumi"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 13 Januari 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/209399/Salinan%20Permen%20ESDM%20No%202%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:30Z"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PERMENKKP-2024-5",
+ "source": "bpk",
+ "bpk_id": 280154,
+ "url": "https://peraturan.bpk.go.id/Details/280154/permen-kkp-no-5-tahun-2024",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2024,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan",
+ "about": "Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM TATA NEGARA",
+ "date_enacted": "2024-02-23",
+ "date_promulgated": "2024-02-26",
+ "date_effective": "2024-02-26",
+ "gazette": "BN.2024 (213)/109 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 314437,
+   "label": "Permen KKP No. 2 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159478,
+   "label": "Permen KKP No. 48/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang lebih efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Kementerian Kelautan dan Perikanan, perlu melakukan penataan kembali organisasi dan tata kerja Kementerian\nKelautan dan Perikanan;\nb. bahwa penataan organisasi dan tata kerja Kementerian Kelautan dan Perikanan sebagaimana dimaksud dalam huruf a telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 49 Peraturan Presiden Nomor 38 Tahun 2023 tentang Kementerian Kelautan dan Perikanan, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 dan Peraturan Presiden Nomor 38 Tahun 2023\nPeraturan Menteri ini mengatur tentang kedudukan, tugas dan fungsi, susunan organisasi, sekretariat jenderal, Direktorat Jenderal Pengelolaan Kelautan dan Ruang Laut, Direktorat Jenderal Perikanan Tangkap, Direktorat Jenderal Perikanan Budi Daya, Direktorat Jenderal Pengutanan Daya Saing Produk Kelautan dan Perikanan, Inspektorat Jenderal, Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Kelautan dan Perikanan, staf ahli, pusat data, statistik dan informasi, pusat kebijakan strategis, kelompok jabatan fungsional, unit pelaksana teknis, tata kerja, jabatan, pengangkatan dan pemberhentian, pendanaan, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 26 Februari 2024.\nPeraturan Menteri Kelautan dan Perikanan Nomor 48/PERMEN- KP/2020 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PERPRES-2023-38",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/338904/2024permenkp005.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:46Z"
+}

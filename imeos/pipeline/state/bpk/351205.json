@@ -1,0 +1,49 @@
+{
+ "id": "PERMENHUB-2026-2",
+ "source": "bpk",
+ "bpk_id": 351205,
+ "url": "https://peraturan.bpk.go.id/Details/351205/permenhub-no-2-tahun-2026",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 2 Tahun 2026 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 19 tentang Sistem Manajemen Keselamatan Penyedia Jasa Penerbangan",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 19 tentang Sistem Manajemen Keselamatan Penyedia Jasa Penerbangan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-01-26",
+ "date_promulgated": "2026-02-03",
+ "date_effective": "2026-02-03",
+ "gazette": "BN 2026 (76): 24 hlm.; jdih.kemenhub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103068,
+   "label": "Permenhub No. 74 Tahun 2017",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 830 (Civil Aviation Safety Regulation Part 830) tentang Prosedur Investigasi Kecelakaan dan Kejadian Serius Pesawat Udara Sipil"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103009,
+   "label": "Permenhub No. 62 Tahun 2017",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 19 (Civil Aviation Safety Regulations Part 19) Tentang Sistem Manajemen Keselamatan (Safety Management System)"
+  }
+ ],
+ "abstract": "Peraturan Menteri Perhubungan Nomor PM 62 Tahun 2017 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 19 (Civil Aviation Safety Regulations Part 19) tentang Sistem Manajemen Keselamatan (Safety Management System) sudah tidak sesuai dengan perkembangan hukum, sehingga perlu diganti.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 1 Tahun 2009; PP No. 32 Tahun 2021; Perpres No. 173 Tahun 2024; dan Permenhub No. 4 Tahun 2025.\nPermenhub ini mengatur mengenai Peraturan Keselamatan Penerbangan Sipil Bagian 19 tentang Sistem Manajemen Keselamatan Penyedia Jasa Penerbangan. Setiap penyedia jasa penerbangan wajib membuat, melaksanakan, mengevaluasi, dan menyempurnakan secara berkelanjutan Sistem Manajemen Keselamatan dengan berpedoman pada program keselamatan penerbangan nasional.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 03 Februari 2026.\nPermenhub ini mencabut Permenhub Nomor 62 Tahun 2017 dan Permenhub Nomor 74 Tahun 2017.\nLampiran file: 24 hlm.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-1",
+  "PP-2021-32",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414979/2026pmkemenhub002.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:01Z"
+}

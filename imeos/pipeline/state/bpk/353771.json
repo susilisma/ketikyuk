@@ -1,0 +1,45 @@
+{
+ "id": "PERMENKKP-2026-8",
+ "source": "bpk",
+ "bpk_id": 353771,
+ "url": "https://peraturan.bpk.go.id/Details/353771/permen-kkp-no-8-tahun-2026",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 8 Tahun 2026 tentang Pengelolaan Konflik Kepentingan Di Lingkungan Kementerian",
+ "about": "Pengelolaan Konflik Kepentingan Di Lingkungan Kementerian",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-06-24",
+ "date_promulgated": "2026-06-25",
+ "date_effective": "2026-06-25",
+ "gazette": "BN.2026 (423)/43 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158536,
+   "label": "Permen KKP No. 13/PERMEN-KP/2016 Tahun 2016",
+   "about": "Pedoman Penanganan Benturan Kepentingan  Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "Untuk meningkatkan tata kelola pemerintahan\nyang bersih serta meningkatkan kualitas pelayanan\npublik di lingkungan Kementerian Kelautan dan\nPerikanan, diperlukan pengelolaan konflik kepentingan\ndalam pengambilan keputusan publik di lingkungan\nKementerian Kelautan dan Perikanan; Peraturan Menteri Kelautan dan Perikanan\nNomor 13/PERMEN-KP/2016 tentang Penanganan\nBenturan Kepentingan di Lingkungan Kementerian\nKelautan dan Perikanan sudah tidak sesuai dengan\nperkembangan hukum dan kebutuhan organisasi,\nsehingga perlu diganti\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan sebagaimana telah diubah dengan Peraturan Presiden Nomor 112 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan, Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 17 Tahun 2024 tentang Pengelolaan Konflik Kepentingan, Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan.\nPeraturan ini mengatur pengelolaan konflik kepentingan di lingkungan Kementerian Kelautan dan Perikanan dalam rangka mewujudkan penyelenggaraan pemerintahan yang berintegritas, objektif, transparan, dan akuntabel.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 25 Juni 2026.\nMencabut Peraturan\nMenteri Kelautan dan Perikanan Nomor 13/PERMEN-KP/2016 tentang Penanganan Benturan Kepentingan di\nLingkungan Kementerian Kelautan dan Perikanan",
+ "citations": [
+  "PERATURANMENTERI-2016-13",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "PERATURANMENTERI-2024-17",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/417674/permenkkp-no-8-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:06Z"
+}

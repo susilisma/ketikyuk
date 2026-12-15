@@ -1,0 +1,37 @@
+{
+ "id": "PERMENLHK-2021-18",
+ "source": "bpk",
+ "bpk_id": 235340,
+ "url": "https://peraturan.bpk.go.id/Details/235340/permen-lhk-no-18-tahun-2021",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2021,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 18 Tahun 2021 tentang Sertifikasi Kompetensi Analisis Mengenai Dampak Lingkungan",
+ "about": "Sertifikasi Kompetensi Analisis Mengenai Dampak Lingkungan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "Alias",
+ "date_enacted": "2021-10-14",
+ "date_promulgated": "2021-10-22",
+ "date_effective": "2021-10-22",
+ "gazette": "BN 2021/NO 1185; PERATURAN.GO.ID: 67 HLM",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 345674,
+   "label": "Permen LH/BPLH No. 22 Tahun 2025",
+   "about": "Kewenangan \r\nPenerbitan Persetujuan Lingkungan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 22 Oktober 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288623/Permen%20LHK%20Nomor%2018%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:18Z"
+}

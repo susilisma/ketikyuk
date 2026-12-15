@@ -1,0 +1,37 @@
+{
+ "id": "PERMENHUB-2012-8",
+ "source": "bpk",
+ "bpk_id": 147004,
+ "url": "https://peraturan.bpk.go.id/Details/147004/permenhub-no-8-tahun-2012",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2012,
+ "title": "Peraturan Menteri Perhubungan Nomor 8 Tahun 2012 tentang Penyelenggaraan dan Pengusahaan Angkutan Multimoda",
+ "about": "Penyelenggaraan dan Pengusahaan Angkutan Multimoda",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2012-01-26",
+ "date_promulgated": "2012-01-26",
+ "date_effective": "2012-01-26",
+ "gazette": "BN.2012/No.118, jdih.dephub.go.id : 22 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 351227,
+   "label": "Permenhub No. 4 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 8 Tahun 2012 tentang Penyelenggaraan dan Pengusahaan Angkutan Multimoda"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 26 Januari 2012.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/138882/pm_no._8_tahun_2012.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:58Z"
+}

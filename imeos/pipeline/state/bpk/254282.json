@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2023-7",
+ "source": "bpk",
+ "bpk_id": 254282,
+ "url": "https://peraturan.bpk.go.id/Details/254282/permen-lhk-no-7-tahun-2023",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2023,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 7 Tahun 2023 tentang Tata Cara Perdagangan Karbon Sektor Kehutanan",
+ "about": "Tata Cara Perdagangan Karbon Sektor Kehutanan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI",
+ "field": "Alias",
+ "date_enacted": "2023-06-14",
+ "date_promulgated": "2023-06-15",
+ "date_effective": "2023-06-15",
+ "gazette": "BN 2023 (457) : 18 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350948,
+   "label": "Permenhut No. 6 Tahun 2026",
+   "about": "Tata Cara Perdagangan Karbon Melalui \r\nOffset Emisi Gas Rumah Kaca Sektor Kehutanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendukung pencapaian target kontribusi yang ditetapkan secara nasional atau Nationally Determined Contribution sektor kehutanan perlu dilakukan penyelenggaraan nilai ekonomi karbon berupa perdagangan karbon sektor kehutanan;\nb. bahwa Peraturan Menteri Lingkungan Hidup dan\nKehutanan Nomor 21 Tahun 2022 tentang Tata Laksana Penerapan Nilai Ekonomi Karbon perlu dijabarkan lebih lanjut mengenai tata cara perdagangan karbon sektor kehutanan;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Lingkungan Hidup dan Kehutanan tentang Tata Cara Perdagangan Karbon sektor Kehutanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 23 Tahun 2021,Peraturan Presiden Nomor 92 Tahun 2020, Peraturan Presiden Nomor 98 Tahun 2021,Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 15 Tahun 2021 dan Peraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor 21 Tahun 2022\nPeraturan Menteri ini mengatur tentang ketentuan umum, pelaksanaan perdagangan emisi dan offset emisi GRK sektor kehutanan, penerimaan negara bukan pajak atas perdagangan karbon, laporan, evaluasi dan pembinaan dan ketentuan penutup",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 15 Juni 2023.",
+ "citations": [
+  "UU-2008-39",
+  "PP-2021-23",
+  "PERPRES-2020-92",
+  "PERPRES-2021-98",
+  "PERATURANMENTERI-2021-15",
+  "PERATURANMENTERI-2022-21"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/310937/PERMEN%20LHK_7_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:07Z"
+}

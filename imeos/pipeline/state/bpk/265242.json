@@ -1,0 +1,51 @@
+{
+ "id": "PERMENKKP-2023-27",
+ "source": "bpk",
+ "bpk_id": 265242,
+ "url": "https://peraturan.bpk.go.id/Details/265242/permen-kkp-no-27-tahun-2023",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "27",
+ "number_raw": "27",
+ "year": 2023,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 27 Tahun 2023 tentang Jabatan dan Kelas Jabatan Pegawai di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Jabatan dan Kelas Jabatan Pegawai di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-07-27",
+ "date_promulgated": "2023-07-28",
+ "date_effective": "2023-07-28",
+ "gazette": "BN 2023 (574): 5 halaman, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344515,
+   "label": "Permen KKP No. 3 Tahun 2026",
+   "about": "Jabatan dan Kelas Jabatan Pegawai di Lingkungan Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 289274,
+   "label": "Permen KKP No. 11 Tahun 2024",
+   "about": "Perubahan Atas Peraturan Menteri Kelautan Dan Perikanan Nomor 27 Tahun 2023 Tentang Jabatan Dan Kelas Jabatan Pegawai Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159456,
+   "label": "Permen KKP No. 27/PERMEN-KP/2020 Tahun 2020",
+   "about": "Jabatan Dan Kelas Jabatan Aparatur Sipil Negara Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 28 Juli 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/322411/2023permenkp027.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:20Z"
+}

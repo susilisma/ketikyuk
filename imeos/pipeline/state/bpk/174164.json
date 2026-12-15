@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKUMHAM-2021-25",
+ "source": "bpk",
+ "bpk_id": 174164,
+ "url": "https://peraturan.bpk.go.id/Details/174164/permenkumham-no-25-tahun-2021",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "25",
+ "number_raw": "25",
+ "year": 2021,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 25 Tahun 2021 tentang Tata Cara Pendaftaran, Perubahan, dan Penghapusan Jaminan Fidusia",
+ "about": "Tata Cara Pendaftaran, Perubahan, dan Penghapusan Jaminan Fidusia",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "HUKUM PIDANA, PERDATA, DAN DAGANG - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2021-07-13",
+ "date_promulgated": "2021-07-19",
+ "date_effective": "2021-07-19",
+ "gazette": "BN.2021/No.823, peraturan.go.id : 16 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361400,
+   "label": "Permenkum No. 18 Tahun 2026",
+   "about": "Layanan di Bidang Jaminan Fidusia, Wasiat, dan Legalisasi Dokumen Publik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 174250,
+   "label": "Permenkumham No. 10 Tahun 2013",
+   "about": "Tata Cara Pendaftaran Jaminan Fidusia secara Elektronik"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 19 Juli 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/167361/25%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:02Z"
+}

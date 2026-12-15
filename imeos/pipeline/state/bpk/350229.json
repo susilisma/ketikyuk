@@ -1,0 +1,72 @@
+{
+ "id": "PERMENATRBPN-2026-7",
+ "source": "bpk",
+ "bpk_id": 350229,
+ "url": "https://peraturan.bpk.go.id/Details/350229/permen-atrkepala-bpn-no-7-tahun-2026",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2026,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 7 Tahun 2026 tentang Jabatan dan Kelas Jabatan di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Jabatan dan Kelas Jabatan di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-06-09",
+ "date_promulgated": "2026-06-11",
+ "date_effective": "2026-06-11",
+ "gazette": "BN 2026 (379); 150 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 311985,
+   "label": "Permen ATR/Kepala BPN No. 19 Tahun 2024",
+   "about": "Jabatan dan Kelas Jabatan Pelaksana di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 294813,
+   "label": "Permen ATR/Kepala BPN No. 16 Tahun 2024",
+   "about": "Jabatan dan Kelas Jabatan Fungsional Analis Anggaran, Jabatan Fungsional Analis\r\nPengelolaan Keuangan Anggaran Pendapatan Belanja\r\nNegara, Jabatan Fungsional Analis Hukum, Jabatan\r\nFungsional Analis Pengembangan Kompetensi Aparatur\r\nSipil Negara, Jabatan Fungsional Penerjemah, Jabatan\r\nFungsional Pengembang Teknologi Pembelajaran,\r\nJabatan Fungsional Penggerak Swadaya Masyarakat,\r\nJabatan Fungsional Penata Laksana Barang, dan\r\nJabatan Fungsional Pranata Keuangan Anggaran\r\nPendapatan Belanja Negara di Lingkungan Kementerian\r\nAgraria dan Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 255214,
+   "label": "Permen Agraria/Kepala BPN No. 18 Tahun 2022",
+   "about": "Jabatan dan Kelas Jabatan Fungsional Bidang Agraria/Pertanahan dan Tata Ruang"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 104171,
+   "label": "Permen Agraria/Kepala BPN No. 24 Tahun 2015",
+   "about": "Perubahan atas Kepala Badan Pertanahan Nasional Nomor 13 Tahun 2014 Tentang Kelas Jabatan Di Lingkungan Kementerian Agraria Dan  Tata Ruang/Badan Pertanahan Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 104222,
+   "label": "Permen Agraria/Kepala BPN No. 13 Tahun 2014",
+   "about": "Kelas jabatan Di Lingkungan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "bahwa dengan adanya penataan organisasi di lingkungan\nKementerian Agraria dan Tata Ruang/Badan Pertanahan\nNasional, perlu dilakukan evaluasi jabatan di lingkungan\nKementerian Agraria dan Tata Ruang/Badan Pertanahan\nNasional\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD NRI Tahun 1945; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 20 Tahun 2023; Perpres Nomor 6 Tahun 2024; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permen ATR/BPN Nomor 17 Tahun 2020; Permen ATR/BPN Nomor 6 Tahun 2025.\nPeraturan ini mengatur mengenai jabatan di lingkungan\nKementerian Agraria dan Tata Ruang/Badan Pertanahan\nNasional yang terdiri\natas:\na. Jabatan Manajerial; dan\nb. Jabatan Nonmanajerial.",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 11 Juni 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2023-20",
+  "PERPRES-2024-6",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413941/permen-atrbpn-no-7-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:55Z"
+}

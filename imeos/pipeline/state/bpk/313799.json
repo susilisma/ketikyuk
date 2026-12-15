@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2025-4",
+ "source": "bpk",
+ "bpk_id": 313799,
+ "url": "https://peraturan.bpk.go.id/Details/313799/permentan-no-4-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 4 Tahun 2025 tentang Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian",
+ "about": "Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-01-31",
+ "date_promulgated": "2025-02-03",
+ "date_effective": "2025-02-03",
+ "gazette": "BN.2025 (74)/5 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 319663,
+   "label": "Permentan No. 15 Tahun 2025",
+   "about": "Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendukung swasembada pangan, perlu mengatur kembali ketentuan mengenai pengelolaan dan penyaluran pupuk bersubsidi pada sektor pertanian;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu melakukan penyesuaian terhadap Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran\nTertinggi Pupuk Bersubsidi Sektor Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 1 Tahun 2024 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran\nTertinggi Pupuk Bersubsidi Sektor Pertanian;\nPasal 17 ayat (3) Undang-Undang Dasar Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 77 Tahun 2005, Peraturan Presiden Nomor 192 Tahun 2024 , Peraturan Menteri Pertanian Nomor 10 Tahun 2022 dan Peraturan Menteri Pertanian Nomor 2 Tahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan\nHarga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian yaitu peruntukan pupuk bersubsidi, Penetapan alokasi Pupuk Bersubsidi, Alokasi Pupuk Bersubsidi tingkat provinsi dan Alokasi Pupuk Bersubsidi tingkat kabupaten/kota.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 03 Februari 2025.",
+ "citations": [
+  "PERATURANMENTERI-2022-10",
+  "PERATURANMENTERI-2024-1",
+  "UU-2008-39",
+  "PERPRES-2005-77",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/374695/Permentan_04-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:16Z"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "PERMENIMIPAS-2026-15",
+ "source": "portal",
+ "portal": "imipas",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permenimipas-no-15-tahun-2026",
+ "form": "PERMENIMIPAS",
+ "form_long": "Peraturan Menteri Imigrasi dan Pemasyarakatan",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2026,
+ "title": "Peraturan Menteri Imigrasi dan Pemasyarakatan Nomor 15 Tahun 2026 tentang Akses Data Keimigrasian",
+ "about": "Akses Data Keimigrasian",
+ "issuer": "Kementerian Imigrasi dan Pemasyarakatan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-10-13",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/Permenpkp2-no-15-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:20:07"
+}

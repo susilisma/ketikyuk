@@ -1,0 +1,54 @@
+{
+ "id": "PERMENKUM-2026-25",
+ "source": "bpk",
+ "bpk_id": 361438,
+ "url": "https://peraturan.bpk.go.id/Details/361438/permenkum-no-25-tahun-2026-penyelenggaraan-berita-negara-republik-indonesia-dan",
+ "form": "PERMENKUM",
+ "form_long": "Peraturan Menteri Hukum",
+ "number": "25",
+ "number_raw": "25",
+ "year": 2026,
+ "title": "Peraturan Menteri Hukum Nomor 25 Tahun 2026 tentang Penyelenggaraan Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia selain Peraturan Perundang-undangan",
+ "about": "Penyelenggaraan Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia selain Peraturan Perundang-undangan",
+ "issuer": "Kementerian Hukum",
+ "subject": "DASAR PEMBENTUKAN PERATURAN PERUNDANG-UNDANGAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-11-24",
+ "date_promulgated": "2026-11-24",
+ "date_effective": "2026-11-24",
+ "gazette": "BN 2026 (844): 12 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 357188,
+   "label": "Permenkum No. 14 Tahun 2026",
+   "about": "Tata Cara Pengumuman Perseroan Terbatas dalam Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia dan Pengumuman Yayasan dalam Tambahan Berita Negara Republik Indonesia"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 174152,
+   "label": "Permenkumham No. 34 Tahun 2020",
+   "about": "Tata Cara Penerbitan Berita Negara Republik Indonesia terhadap Putusan Mahkamah Konstitusi"
+  }
+ ],
+ "abstract": "Penyelenggaraan Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia selain peraturan perundang-undangan perlu dilaksanakan secara tertib, terpadu, efektif, dan efisien serta disesuaikan dengan perkembangan kebutuhan hukum, kebutuhan pelayanan, dan penyelenggaraan administrasi pemerintahan, guna menjamin kepastian proses, ketepatan informasi, serta kemudahan pelayanan kepada masyarakat.\nDasar hukum Permenkum ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 16 Tahun 2001 sebagaimana telah diubah dengan UU No. 28 Tahun 2004; UU No. 24 Tahun 2003 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 7 Tahun 2020; UU No. 40 Tahun 2007 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; dan Perpres No. 155 Tahun 2024.\nPermenkum ini mengatur mengenai Penyelenggaraan Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia selain Peraturan Perundang-undangan. Pengumuman Perseroan dalam Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia dan Pengumuman Yayasan dalam Tambahan Berita Negara Republik Indonesia dilaksanakan oleh Menteri yang dimandatkan kepada Direktur Jenderal Peraturan Perundang-undangan. Pengumuman dimaksud dilaksanakan terhadap pendirian Perseroan, perubahan anggaran dasar Perseroan, pembubaran Perseroan, pendirian Yayasan yang telah disahkan sebagai badan hukum, perubahan anggaran dasar Yayasan yang telah disetujui, atau perubahan anggaran dasar yang telah diberitahukan.",
+ "note": "Peraturan Menteri Hukum ini mulai berlaku pada tanggal 24 November 2026.\nPada saat Peraturan Menteri ini mulai berlaku: a) Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 34 Tahun 2020 tentang Tata Cara Penerbitan Berita Negara Republik Indonesia Terhadap Putusan Mahkamah Konstitusi (Berita Negara Republik Indonesia Tahun 2020 Nomor 1764); dan b) Peraturan Menteri Hukum nomor 14 Tahun 2026 tentang Tata Cara Pengumuman Perseroan Terbatas Dalam Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia dan Pengumuman Yayasan Dalam Tambahan Berita Negara Republik Indonesia (Berita Negara Republik Indonesia Tahun 2026 Nomor 583), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 12 hlm.",
+ "citations": [
+  "UU-2001-16",
+  "UU-2004-28",
+  "UU-2003-24",
+  "UU-2020-7",
+  "UU-2007-40",
+  "UU-2023-6",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-155"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427327/Permenkum%20Nomor%2025%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:10Z"
+}

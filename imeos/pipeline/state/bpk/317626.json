@@ -1,0 +1,55 @@
+{
+ "id": "PERMENESDM-2025-4",
+ "source": "bpk",
+ "bpk_id": 317626,
+ "url": "https://peraturan.bpk.go.id/Details/317626/permen-esdm-no-4-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 4 Tahun 2025 tentang Pengusahaan dan Pemanfaatan Bahan Bakar Nabati",
+ "about": "Pengusahaan dan Pemanfaatan Bahan Bakar Nabati",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-19",
+ "date_promulgated": "2025-02-25",
+ "date_effective": "2025-02-25",
+ "gazette": "BN.2025 (122)/38 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143504,
+   "label": "Permen ESDM No. 12 Tahun 2015",
+   "about": "Perubahan Ketiga Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun 2008 tentang Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143505,
+   "label": "Permen ESDM No. 32 Tahun 2008",
+   "about": "Penyediaan, Pemanfaatan Dan Tata Niaga Bahan Bakar Nabati (Biofuel) Sebagai Bahan Bakar Lain"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendorong kemandirian bangsa melalui swasembada energi dan mewujudkan komitmen pengurangan emisi gas rumah kaca dan pemanfaatan energi terbarukan, perlu pengelolaan bahan bakar nabati yang selaras dengan kebijakan transisi energi;\nb. bahwa untuk memberikan acuan dalam keberlanjutan penahapan pemanfaatan bahan bakar nabati, mengakomodasi perkembangan teknologi, serta menerapkan kaidah keteknikan, keselamatan dan kesehatan kerja, dan pengelolaan lingkungan hidup dalam pengelolaan bahan bakar nabati, perlu mengatur pengusahaan dan pemanfaatan bahan bakar nabati;\nc. bahwa Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun 2008 tentang Penyediaan, Pemanfaatan, dan Tata Niaga Bahan Bakar Nabati (Biofuel) sebagai Bahan Bakar Lain sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12\nTahun 2015 tentang Perubahan Ketiga atas Peraturan\nMenteri Energi dan Sumber Daya Mineral Nomor 32\nTahun 2008 tentang Penyediaan, Pemanfaatan, dan\nTata Niaga Bahan Bakar Nabati (Biofuel) sebagai Bahan Bakar Lain sudah tidak sesuai dengan kebutuhan hukum dalam pengaturan penyediaan dan pemanfaatan bahan bakar nabati sehingga perlu diganti;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c serta untuk melaksanakan ketentuan Pasal 12 Peraturan Presiden Nomor 40 Tahun 2023 tentang Percepatan Swasembada Gula Nasional dan Penyediaan Bioetanol sebagai Bahan Bakar Nabati (Biofuel), perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Pengusahaan dan Pemanfaatan Bahan Bakar Nabati;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 22 Tahun 2001, Undang-Undang Nomor 30 Tahun 2007, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 191 Tahun 2014, Peraturan Presiden Nomor 40 Tahun 2023, Peraturan Presiden Nomor 169 Tahun 2024, Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 24 Tahun 2021 dan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, pengusahaan bahan bakar nabati, pemanfaatan bahan bakar nabati, harga, penerapan kaidah keteknikan, keselamatan dan kesehatan kerja, dan pengelolaan lingkungan hidup, insentif, penerapan nilai ekonomi karbon, pelaporan, pembinaan dan pengawasan, sanksi administratif, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 25 Februari 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 32 Tahun\n2008 tentang Penyediaan, Pemanfaatan, dan Tata Niaga\nBahan Bakar Nabati (Biofuel) sebagai Bahan Bakar Lain\nsebagaimana telah beberapa kali diubah terakhir dengan\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor\n12 Tahun 2015 tentang Perubahan Ketiga atas Peraturan\nMenteri Energi dan Sumber Daya Mineral Nomor 32 Tahun\n2008 tentang Penyediaan, Pemanfaatan, dan Tata Niaga Bahan Bakar Nabati (Biofuel) sebagai Bahan Bakar Lain",
+ "citations": [
+  "PERATURANMENTERI-2008-32",
+  "PERATURANMENTERI-2015-12",
+  "PERPRES-2023-40",
+  "UU-2001-22",
+  "UU-2007-30",
+  "UU-2008-39",
+  "PERPRES-2014-191",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2021-24",
+  "PERATURANMENTERI-2024-9"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/378987/permen-esdm-no-4-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:52Z"
+}

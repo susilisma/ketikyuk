@@ -1,0 +1,43 @@
+{
+ "id": "PERMENLHK-2024-6",
+ "source": "bpk",
+ "bpk_id": 286574,
+ "url": "https://peraturan.bpk.go.id/Details/286574/permen-lhk-no-6-tahun-2024",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2024,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 6 Tahun 2024 tentang Tata Cara Pemberian Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan",
+ "about": "Tata Cara Pemberian Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-05-07",
+ "date_promulgated": "2024-05-07",
+ "date_effective": "2024-05-07",
+ "gazette": "BN.2024 (242)/18 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350456,
+   "label": "Permenhut No. 5 Tahun 2026",
+   "about": "Tata Cara Pemberian Tunjangan Kinerja Bagi Pegawai di Lingkungan Kementerian Kehutanan"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 7 ayat (2) dan Pasal 12 Peraturan Presiden Nomor 34 Tahun 2024 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan, perlu menetapkan Peraturan Menteri Lingkungan Hidup dan Kehutanan tentang Tata Cara Pemberian Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan\nPasal 17 ayat (3) UUD Tahun 1945; UU No. 39 Tahun 2008; UU No. 20 Tahun 2023; PP No. 11 Tahun 2017; Perpres No. 92 Tahun 2020; Perpres No. 34 Tahun 2024; Permen LHK No. 15 Tahun 2021\nPegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan selain diberikan penghasilan sesuai dengan ketentuan peraturan perundang-undangan, diberikan Tunjangan Kinerja setiap bulan.",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 07 Mei 2024.\nPeraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.86/MENLHK/SETJEN/KUM.1/7/2018 tentang Tata Cara Pemberian Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PERPRES-2024-34",
+  "UU-2008-39",
+  "UU-2023-20",
+  "PP-2017-11",
+  "PERPRES-2020-92"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/345707/Permen%20LHK%20No%206%20Tahun%202024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:10Z"
+}

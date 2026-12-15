@@ -1,0 +1,49 @@
+{
+ "id": "PERMENHUB-2023-13",
+ "source": "bpk",
+ "bpk_id": 254438,
+ "url": "https://peraturan.bpk.go.id/Details/254438/permenhub-no-13-tahun-2023",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2023,
+ "title": "Peraturan Menteri Perhubungan Nomor 13 Tahun 2023 tentang Perubahan Atas Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 Tentang Standar Kegiatan Usaha Dan Produk Pada Peyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi",
+ "about": "Perubahan Atas Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 Tentang Standar Kegiatan Usaha Dan Produk Pada Peyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2023-04-12",
+ "date_promulgated": "2023-04-18",
+ "date_effective": "2023-04-18",
+ "gazette": "BN 2023 (347) : 3 Halaman, jdih.dephub.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351212,
+   "label": "Permenhub No. 1 Tahun 2026",
+   "about": "Standar Kegiatan Usaha dan/atau Standar Produk/Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 169235,
+   "label": "Permenhub No. 12 Tahun 2021",
+   "about": "Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Resiko Sektor Transportasi"
+  }
+ ],
+ "abstract": "Bahwa untuk memberikan kemudahan berusaha serta menjaga keberlangsungan usaha dan daya tahan industri angkutan umum, perlu dilakukan penyesuaian pengaturan persyaratan standar usaha penyelenggaraan\nangkutan umum penumpang dan angkutan barang.\nPasl 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 6 Tahun 2023; PP No. 5 Tahun 2021; Perpres No. 23 Tahun 2022; Permenhub No. PM 12 Tahun 2021; Dan Permenhub No. PM 17 Tahun 2022\nPasal I\nKetentuan dalam Lampiran huruf A. Transportasi Darat Standar Usaha Angkutan Barang Khusus, Standar Usaha Angkutan Orang dengan Kendaraan Bermotor Umum Dalam Trayek, Standar U saha Angkutan Orang dengan Kendaraan Bermotor Umum Tidak Dalam Trayek, dan Standar Usaha\nAngkutan Barang Umum yang tercantum dalam Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi (Berita Negara Republik Indonesia Tahun 2021 Nomor 257)\ndiubah sehingga menjadi sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 18 April 2023.\nPerubahan Atas Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 Tentang Standar Kegiatan Usaha Dan Produk Pada Penyelenggaraan Perizinan Beusaha Berbasis Risiko Sektor Transportasi.\nLampiran file: 28 hlm.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2023-6",
+  "PP-2021-5",
+  "PERPRES-2022-23"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/311095/2023pmkemenhub013.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:06Z"
+}

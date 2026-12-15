@@ -1,0 +1,43 @@
+{
+ "id": "PERMENESDM-2026-7",
+ "source": "bpk",
+ "bpk_id": 350238,
+ "url": "https://peraturan.bpk.go.id/Details/350238/permen-esdm-no-7-tahun-2026",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2026,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 7 Tahun 2026 tentang Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
+ "about": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-06-08",
+ "date_promulgated": "2026-06-12",
+ "date_effective": "2026-06-12",
+ "gazette": "BN.2026(385)324 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175252,
+   "label": "Permen ESDM No. 5 Tahun 2021",
+   "about": "Standar Kegiatan Usaha dan Produk Pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 5 ayat (7) Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral;\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;\n2. Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916) sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan Lembaran Negara Republik Indonesia Nomor 6694);\n3. Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko (Lembaran Negara Republik Indonesia Tahun 2025 Nomor\n98, Tambahan Lembaran Negara Republik Indonesia Nomor 7115);\n4. Peraturan Presiden Nomor 169 Tahun 2024 tentang Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 365);\n5. Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral (Berita Negara Republik Indonesia Tahun 2025 Nomor 290);\nStandar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 12 Juni 2026.\nmencabut Peraturan Pemerintah Republik Indonesia Nomor 5 Tahun 2021 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko\nPerizinan Berusaha Berbasis Risiko\n324",
+ "citations": [
+  "PP-2025-28",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2025-12"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413950/Permen%20ESDM%20Nomor%207%20Th%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:59Z"
+}

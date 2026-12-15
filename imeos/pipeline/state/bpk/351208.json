@@ -1,0 +1,43 @@
+{
+ "id": "PERMENHUB-2026-3",
+ "source": "bpk",
+ "bpk_id": 351208,
+ "url": "https://peraturan.bpk.go.id/Details/351208/permenhub-no-3-tahun-2026",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 3 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perhubungan Nomor PM 59 Tahun 2021 tentang Penyelenggaraan Usaha Jasa Terkait dengan Angkutan di Perairan",
+ "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 59 Tahun 2021 tentang Penyelenggaraan Usaha Jasa Terkait dengan Angkutan di Perairan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-01-11",
+ "date_promulgated": "2026-03-11",
+ "date_effective": "2026-03-11",
+ "gazette": "BN 2026 (171): 8 hlm.; jdih.kemenhub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 284692,
+   "label": "Permenhub No. 59 Tahun 2021",
+   "about": "Penyelenggaraan Usaha Jasa Terkait dengan Angkutan di Perairan"
+  }
+ ],
+ "abstract": "Untuk memenuhi kebutuhan sumber daya manusia di bidang usaha jasa terkait dengan angkutan di perairan yang profesional, kompeten, disiplin, dan bertanggung jawab serta memenuhi standar nasional dan internasional, perlu mengatur mengenai pendidikan dan pelatihan sumber daya manusia di bidang usaha jasa terkait dengan angkutan di perairan.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) UUD 1945; UU No. 17 Tahun 2008; UU No. 39 Tahun 2008; PP No. 31 Tahun 2021; Perpres No. 140 Tahun 2024; Perpres No. 173 Tahun 2024; dan Permenhub No. 17 Tahun 2022.\nPermenhub ini mengubah beberapa ketentuan dalam Permenhub No. 59 Tahun 2021.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 11 Maret 2026.\nPermenhub ini mengubah Permenhub No. 59 Tahun 2021.\nLampiran file: 8 hlm.",
+ "citations": [
+  "UU-2008-17",
+  "UU-2008-39",
+  "PP-2021-31",
+  "PERPRES-2024-140",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414982/2026pmkemenhub003.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:59Z"
+}

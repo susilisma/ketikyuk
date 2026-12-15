@@ -1,0 +1,45 @@
+{
+ "id": "PERMENHUB-2026-11",
+ "source": "bpk",
+ "bpk_id": 361237,
+ "url": "https://peraturan.bpk.go.id/Details/361237/permenhub-no-11-tahun-2026-peraturan-keselamatan-penerbangan-sipil-bagian-175-te",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "11",
+ "number_raw": "11",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 11 Tahun 2026 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 175 tentang Penyelenggara Pelayanan Informasi Aeronautika",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 175 tentang Penyelenggara Pelayanan Informasi Aeronautika",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-10-21",
+ "date_promulgated": "2026-11-04",
+ "date_effective": "2026-11-04",
+ "gazette": "BN 2026 (765): 6 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 254396,
+   "label": "Permenhub No. 9 Tahun 2023",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 175 Tentang Penyelenggara Pelayanan Informasi Aeronautika"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan kepastian hukum bagi penyelenggara pelayanan informasi aeronautika dan pemenuhan standar International Civil Aviation Organization Annex 4 mengenai Aeronautical Charts dan Annex 15 mengenai Aeronautical Information Services, perlu mengatur mengenai penyelenggara pelayanan informasi aeronautika;\nb. bahwa Peraturan Menteri Perhubungan Nomor PM 9 Tahun 2023 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 175 tentang Penyelenggara Pelayanan Informasi Aeronautika sudah tidak sesuai dengan perkembangan hukum, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 286 Undang-Undang Nomor 1 Tahun 2009 tentang Penerbangan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, perlu menetapkan Peraturan Menteri Perhubungan tentang Peraturan Keselamatan Penerbangan Sipil Bagian 175 tentang Penyelenggara Pelayanan Informasi Aeronautika;\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; UU No. 1 Tahun 2009 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; Perpres No. 173 Tahun 2024 sebagaimana telah diubah dengan Perpres No. 16 Tahun 2026; dan Permenhub No. PM 4 Tahun 2025 sebagaimana telah diubah dengan Permenhub No. PM 7 Tahun 2026.\nPeraturan Menteri ini mengatur mengenai:\na. sertifikasi Penyelenggara Pelayanan Informasi Aeronautika;\nb. penyelenggaraan pelayanan Informasi Aeronautika;\nc. kewenangan dan kewajiban Penyelenggara Pelayanan Informasi Aeronautika; dan\nd. pengenaan sanksi administratif.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 04 November 2026.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Perhubungan Nomor PM 9 Tahun 2023 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 175 tentang Penyelenggara Pelayanan Informasi Aeronautika (Berita Negara Republik Indonesia Tahun 2023 Nomor 266), dicabut dan dinyatakan tidak berlaku.\n133",
+ "citations": [
+  "UU-2009-1",
+  "UU-2023-6",
+  "PERPPU-2022-2",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-173",
+  "PERPRES-2026-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427075/permenhub-no-11-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:16Z"
+}

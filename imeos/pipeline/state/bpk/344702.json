@@ -1,0 +1,41 @@
+{
+ "id": "PERMENKKP-2025-13",
+ "source": "bpk",
+ "bpk_id": 344702,
+ "url": "https://peraturan.bpk.go.id/Details/344702/permen-kkp-no-13-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 13 Tahun 2025 tentang Tata Naskah Dinas di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Tata Naskah Dinas di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PEDOMAN PENULISAN / TATA NASKAH DINAS",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-08-12",
+ "date_promulgated": "2025-08-13",
+ "date_effective": "2025-08-13",
+ "gazette": "BN.2025 (596)/186 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 265216,
+   "label": "Permen KKP No. 42 Tahun 2022",
+   "about": "Tata Naskah Dinas di Lingkungan Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa ketentuan mengenai tata naskah dinas di\nlingkungan Kementerian Kelautan dan Perikanan\nsebagaimana diatur dalam Peraturan Menteri Kelautan\ndan Perikanan Nomor 42 Tahun 2022 tentang Tata\nNaskah Dinas di Lingkungan Kementerian Kelautan\ndan Perikanan sudah tidak sesuai dengan\nperkembangan hukum dan kebutuhan organisasi,\nsehingga perlu diganti;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Tata Naskah\nDinas di Lingkungan Kementerian Kelautan dan\nPerikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengatur tentang ketentuan umum, jenis, susunan dan bentuk naskah dinas, pembuatan naskah dinas, pengamanan naskah dinas, pejabat penandatangan naskah dinas, pengendalian naskah dinas, pemrosesan naskah dinas dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 13 Agustus 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan\nMenteri Kelautan dan Perikanan Nomor 42 Tahun 2022\ntentang Tata Naskah Dinas di Lingkungan Kementerian\nKelautan dan Perikanan.",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/407973/2025permenkp013.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:20Z"
+}

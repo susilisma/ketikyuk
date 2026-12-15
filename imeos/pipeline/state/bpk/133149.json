@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKUMHAM-2018-7",
+ "source": "bpk",
+ "bpk_id": 133149,
+ "url": "https://peraturan.bpk.go.id/Details/133149/permenkumham-no-7-tahun-2018",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2018,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 7 Tahun 2018 tentang Tata Cara Pembayaran Penerimaan Negara Bukan Pajak Atas Pelayanan Jasa Hukum Pada Direktorat Jenderal Administrasi Hukum Umum",
+ "about": "Tata Cara Pembayaran Penerimaan Negara Bukan Pajak Atas Pelayanan Jasa Hukum Pada Direktorat Jenderal Administrasi Hukum Umum",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK",
+ "field": "Alias",
+ "date_enacted": "2018-03-15",
+ "date_promulgated": "2018-03-20",
+ "date_effective": "2018-03-20",
+ "gazette": "BN.2018/NO.397, peraturan.go.id: 15 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361451,
+   "label": "Permenkum No. 27 Tahun 2026",
+   "about": "Pengelolaan Penerimaan Negara Bukan Pajak pada Direktorat Jenderal Administrasi Hukum Umum"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133269,
+   "label": "Permenkumham No. 46 Tahun 2016",
+   "about": "Tata Cara Pembayaran Penerimaan Negara Bukan Pajak atas Pelayanan Jasa Hukum pada Direktorat Jenderal Administrasi Hukum Umum"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 20 Maret 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/123936/Permenkumham%20Nomor%207%20Tahun%202918.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:02:51Z"
+}

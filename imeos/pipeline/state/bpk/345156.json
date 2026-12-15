@@ -1,0 +1,66 @@
+{
+ "id": "PERMENKKP-2025-20",
+ "source": "bpk",
+ "bpk_id": 345156,
+ "url": "https://peraturan.bpk.go.id/Details/345156/permen-kkp-no-20-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "20",
+ "number_raw": "20",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 20 Tahun 2025 tentang Penyelenggaraan Penyuluhan Kelautan dan Perikanan",
+ "about": "Penyelenggaraan Penyuluhan Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-11-14",
+ "date_promulgated": "2025-11-17",
+ "date_effective": "2025-11-17",
+ "gazette": "BN.2025 (940)/25 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158372,
+   "label": "Permen KKP No. 30/PERMEN-KP/2014 Tahun 2014",
+   "about": "Mekanisme Kerja dan Metode Penyuluhan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158293,
+   "label": "Permen KKP No. 38/PERMEN-KP/2013 Tahun 2013",
+   "about": "Kebijakan dan Strategi Penyuluhan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158270,
+   "label": "Permen KKP No. 27/PERMEN-KP/2013 Tahun 2013",
+   "about": "Pemanfaatan Sarana dan Prasarana Penyuluhan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158078,
+   "label": "Permen KKP No. PER.13/MEN/2011 Tahun 2011",
+   "about": "Pedoman Penyusunan Program Penyuluhan Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mengoptimalkan penyuluhan kelautan\ndan perikanan secara efektif, efisien, dan berkelanjutan,\nperlu mengatur penyelenggaraan penyuluhan kelautan\ndan perikanan;\nb. bahwa pengaturan mengenai programa penyuluhan\nperikanan sebagaimana telah diatur dalam Peraturan\nMenteri Kelautan dan Perikanan Nomor\nPER.13/MEN/2011 tentang Pedoman Penyusunan Programa Penyuluhan Perikanan, pengaturan mengenai pemanfaatan sarana dan prasarana penyuluhan perikanan sebagaimana telah diatur dalam Peraturan Menteri Kelautan dan Perikanan Nomor\n27/PERMEN-KP/2013 tentang Pemanfaatan Sarana dan Prasarana Penyuluhan Perikanan, pengaturan mengenai kebijakan dan strategi penyuluhan perikanan sebagaimana telah diatur dalam Peraturan Menteri Kelautan dan Perikanan Nomor 38/PERMEN-KP/2013 tentang Kebijakan dan Strategi Penyuluhan Perikanan, dan pengaturan mengenai mekanisme kerja dan metode penyuluhan perikanan sebagaimana telah diatur dalam Peraturan Menteri Kelautan dan Perikanan Nomor\n30/PERMEN-KP/2014 tentang Mekanisme Kerja dan\nMetode Penyuluhan Perikanan sudah tidak sesuai\ndengan perkembangan kebutuhan dalam penyelenggaraan penyuluhan kelautan dan perikanan kepada pelaku usaha dan pelaku pendukung sektor kelautan dan perikanan, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Penyelenggaraan Penyuluhan Kelautan dan Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 16 Tahun 2006, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengatur tentang ketentuan umum, kebijakan dan strategis penyuluhan, kelembagaan, ketenagaan, perencanaan, pelaksanaan, prasaranan dan sarana, mekanisme kerja, pelaporan, pembinaan dan pengawasan, pendanaa dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 17 November 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Peraturan Menteri Kelautan dan Perikanan Nomor PER.13/MEN/2011 tentang Pedoman Penyusunan Programa Penyuluhan Perikanan\nb. Peraturan Menteri Kelautan dan Perikanan Nomor\n27/PERMEN-KP/2013 tentang Pemanfaatan Sarana dan Prasarana Penyuluhan Perikanan\nc. Peraturan Menteri Kelautan dan Perikanan Nomor\n38/PERMEN-KP/2013 tentang Kebijakan dan Strategi\nPenyuluhan Perikanan\nd. Peraturan Menteri Kelautan dan Perikanan Nomor\n30/PERMEN-KP/2014 tentang Mekanisme Kerja dan Metode Penyuluhan Perikanan",
+ "citations": [
+  "PERATURANMENTERI-2013-27",
+  "PERATURANMENTERI-2013-38",
+  "PERATURANMENTERI-2014-30",
+  "UU-2006-16",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408437/-2025permenkp020_1763693002.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:00Z"
+}

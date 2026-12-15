@@ -1,0 +1,49 @@
+{
+ "id": "PERMENESDM-2025-8",
+ "source": "bpk",
+ "bpk_id": 317641,
+ "url": "https://peraturan.bpk.go.id/Details/317641/permen-esdm-no-8-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 8 Tahun 2025 tentang Manajemen Energi",
+ "about": "Manajemen Energi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-07",
+ "date_promulgated": "2025-03-13",
+ "date_effective": "2025-03-13",
+ "gazette": "BN.2025 (194)/29hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143690,
+   "label": "Permen ESDM No. 41 Tahun 2015",
+   "about": "Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Kategori Jasa Profesional, Ilmiah Dan Teknis Golongan Pokok Jasa Profesional, Ilmiah Dan Teknis Lainnya Pada Jabatan Kerja Manajer Energi di Industri Dan Bangunan Gedung"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143823,
+   "label": "Permen ESDM No. 14 Tahun 2012",
+   "about": "Manajemen Energi"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 12, Pasal 49, Pasal 53, dan Pasal 61 Peraturan Pemerintah Nomor 33 Tahun\n2023 tentang Konservasi Energi, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Manajemen Energi;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 33 Tahun 2023, Peraturan Presiden Nomor 169 Tahun 2024 dan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, pelaksanaan manajemen energi, pembiayaan, sertifikasi kompetensi, insentif dan disinsentif, penerapan nilai ekonomi karbon, pembinaan dan pengawasan, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 13 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2012 tentang Manajemen Energi.\nb. Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 41 Tahun 2015 tentang Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Kategori Jasa Profesional, Ilmiah dan Teknis Golongan Pokok Jasa Profesional, Ilmiah dan Teknis Lainnya pada Jabatan Kerja Manajer Energi di Industri dan Bangunan Gedung.",
+ "citations": [
+  "PP-2023-33",
+  "UU-2008-39",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2024-9"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/379003/permen-esdm-no-8-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:42Z"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "PERMENKKP-2026-9",
+ "source": "bpk",
+ "bpk_id": 361424,
+ "url": "https://peraturan.bpk.go.id/Details/361424/permen-kkp-no-9-tahun-2026-pembebasan-biaya-pendidikan-bagi-peserta-didik-pada-s",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 9 Tahun 2026 tentang Pembebasan Biaya Pendidikan Bagi Peserta Didik pada Satuan Pendidikan Menengah dan Satuan Pendidikan Tinggi di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Pembebasan Biaya Pendidikan Bagi Peserta Didik pada Satuan Pendidikan Menengah dan Satuan Pendidikan Tinggi di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PENDIDIKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-03",
+ "date_promulgated": "2026-09-04",
+ "date_effective": "2026-09-04",
+ "gazette": "BN.2026 (615)/7 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158154,
+   "label": "Permen KKP No. PER.14/MEN/2012 Tahun 2012",
+   "about": "Bantuan Biaya Pendidikan Bagi Peserta Didik Yang Berasal Dari Anak Pelaku Utama Kelautan dan Perikanan pada Satuan Pendidikan Menengah dan Satuan Pendidikan TInggi di Bidang Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "bahwa penyelenggaraan pendidikan vokasi di bidang\nkelautan dan perikanan bertujuan untuk menghasilkan\nsumber daya manusia yang kompeten dan berdaya saing,\nsehingga perlu perluasan akses pendidikan bagi pelaku\nusaha, anak pelaku usaha, pelaku pendukung, dan/atau\nanak pelaku pendukung sektor kelautan dan perikanan\nyang termasuk dalam kategori tidak mampu; untuk menjamin perluasan akses pendidikan\nberupa pembebasan biaya pendidikan yang tepat sasaran,\ntransparan, dan akuntabel, perlu dilakukan penyesuaian\nterhadap mekanisme pemberian pembebasan biaya\npendidikan sesuai dengan perkembangan peraturan\nperundang-undangan dan penyelenggaraan pendidikan\nvokasi di bidang kelautan dan perikanan.\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara; Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan sebagaimana telah diubah dengan Peraturan Presiden Nomor 112 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan; Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan.\nPeraturan Menteri ini mengatur mengenai pembebasan biaya pendidikan bagi peserta didik pada satuan pendidikan menengah dan satuan pendidikan tinggi di lingkungan Kementerian Kelautan dan Perikanan, yang meliputi ketentuan mengenai pemberian pembebasan biaya pendidikan, cakupan peserta didik, jenis biaya pendidikan yang dibebaskan, persyaratan dan tata cara pemberian pembebasan biaya pendidikan, serta pelaksanaan dan pengelolaan pembebasan biaya pendidikan dalam rangka mendukung akses pendidikan di bidang kelautan dan perikanan.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 04 September 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427313/permenkkp-no-9-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:24Z"
+}

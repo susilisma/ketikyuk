@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2014-30",
+ "source": "bpk",
+ "bpk_id": 158372,
+ "url": "https://peraturan.bpk.go.id/Details/158372/permen-kkp-no-30permen-kp2014-tahun-2014",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "30",
+ "number_raw": "30/PERMEN-KP/2014",
+ "year": 2014,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 30/PERMEN-KP/2014 Tahun 2014 tentang Mekanisme Kerja dan Metode Penyuluhan Perikanan",
+ "about": "Mekanisme Kerja dan Metode Penyuluhan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2014-08-12",
+ "date_promulgated": "2014-08-14",
+ "date_effective": "2014-08-14",
+ "gazette": "BN.2014 No. 1135, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345156,
+   "label": "Permen KKP No. 20 Tahun 2025",
+   "about": "Penyelenggaraan Penyuluhan Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 14 Agustus 2014.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/150850/Permen%20KKP%20Nomor%2030%20Tahun%202014.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:01Z"
+}

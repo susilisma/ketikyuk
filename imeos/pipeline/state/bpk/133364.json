@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2013-9",
+ "source": "bpk",
+ "bpk_id": 133364,
+ "url": "https://peraturan.bpk.go.id/Details/133364/permenkumham-no-9-tahun-2013",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2013,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 9 Tahun 2013 tentang Pemberlakuan Pendaftaran Jaminan Fidusia Secara Elektronik",
+ "about": "Pemberlakuan Pendaftaran Jaminan Fidusia Secara Elektronik",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PERLINDUNGAN KONSUMEN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2013-03-05",
+ "date_promulgated": "2013-03-14",
+ "date_effective": "2013-03-14",
+ "gazette": "BN.2013/No.418, peraturan.go.id : 3 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361400,
+   "label": "Permenkum No. 18 Tahun 2026",
+   "about": "Layanan di Bidang Jaminan Fidusia, Wasiat, dan Legalisasi Dokumen Publik"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 14 Maret 2013.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/124151/Permenkumham%20Nomor%209%20Tahun%202013.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:03:04Z"
+}

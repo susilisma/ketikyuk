@@ -17,8 +17,16 @@
  "date_promulgated": "2024-06-19",
  "date_effective": "2024-06-19",
  "gazette": "BN 2024 (325) : 18 hlm.; peraturan.go.id",
- "status_bpk": "Berlaku",
- "relations": [],
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361428,
+   "label": "Permenkum No. 19 Tahun 2026",
+   "about": "Layanan di Bidang Hak Cipta dan Kekayaan Intelektual Komunal"
+  }
+ ],
  "abstract": "Untuk memberikan kepastian hukum terhadap masyarakat dalam melakukan penggandaan ciptaan buku dan/atau karya tulis lainnya secara fisik maupun digital dan/atau virtual, perlu mengatur mengenai mekanisme pelaksanaan penarikan, penghimpunan, dan pendistribusian royalti dari penggandaan ciptaan buku dan/atau karya tulis lainnya secara fisik maupun digital dan/atau virtual.\nDasar hukum Permenkumham ini adalah Pasal 17 ayat (3) UUD 1945; UU Nomor 28 Tahun 2014; UU Nomor 3 Tahun 2017; PP Nomor 36 Tahun 2018; Perpres Nomor 18 Tahun 2023; Permenkumham Nomor 36 Tahun 2018; dan Permenkumham Nomor 28 Tahun 2023.\nPermenkumham ini mengatur mengenai Pengelolaan Royalti atas Lisensi Penggunaan Sekunder untuk Hak Cipta Buku dan/atau Karya Tulis Lainnya dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Ruang lingkup Peraturan Menteri ini meliputi: a. izin operasional LMK di bidang Buku dan/atau Karya Tulis Lainnya; b. lisensi Buku dan/atau Karya Tulis Lainnya; c. pembatasan dan pengecualian penggunaan Ciptaan; d. penarikan, penghimpunan, dan pendistribusian Royalti; e. evaluasi LMK di bidang Buku dan/atau Karya Tulis Lainnya; f. audit keuangan; dan g. laporan kinerja dan keuangan LMK di bidang Buku dan/atau Karya Tulis Lainnya. Lembaga Manajemen Kolektif di bidang Buku dan/atau Karya Tulis Lainnya (LMK di bidang Buku dan/atau Karya Tulis Lainnya) adalah institusi yang berbentuk badan hukum nirlaba yang diberi kuasa oleh Pencipta dan/atau Pemegang Hak Cipta untuk mengelola hak ekonominya dengan menghimpun dan mendistribusikan hasilnya kepada Pencipta dan/atau Pemegang Hak Cipta.",
  "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 19 Juni 2024.\nLampiran file: 18 hlm.",
  "citations": [
@@ -30,5 +38,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/357691/Permenkumham%20Nomor%2015%20Tahun%202024.pdf"
  ],
- "fetched_at": "2026-09-14T06:42:42Z"
+ "fetched_at": "2026-12-15T10:03:08Z"
 }

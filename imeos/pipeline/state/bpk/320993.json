@@ -1,0 +1,43 @@
+{
+ "id": "PERMENTAN-2025-13",
+ "source": "bpk",
+ "bpk_id": 320993,
+ "url": "https://peraturan.bpk.go.id/Details/320993/permentan-no-13-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 13 Tahun 2025 tentang Penetapan dan Pelepasan Rumpun atau Galur dari Sumber Daya Genetik Hewan",
+ "about": "Penetapan dan Pelepasan Rumpun atau Galur dari Sumber Daya Genetik Hewan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-04-09",
+ "date_promulgated": "2025-04-16",
+ "date_effective": "2025-04-16",
+ "gazette": "BN.2025 (261)/28 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 161706,
+   "label": "Permentan No. 117/Permentan/SR.120/10/2014 Tahun 2014",
+   "about": "Penetapan dan Pelepasan Rumpun Atau Galur Hewan"
+  }
+ ],
+ "abstract": "a. bahwa pengaturan mengenai penetapan dan pelepasan rumpun atau galur dari sumber daya\ngenetik hewan dalam perkembangannya, perlu dilakukan penyesuaian dengan ilmu pengetahuan dan teknologi serta kebutuhan hukum;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a serta untuk melaksanakan\nketentuan Pasal 49 dan Pasal 53 Peraturan Pemerintah Nomor 48 Tahun 2011 tentang Sumber\nDaya Genetik Hewan dan Perbibitan Ternak, perlu menetapkan Peraturan Menteri Pertanian tentang\nPenetapan dan Pelepasan Rumpun atau Galur dari Sumber Daya Genetik Hewan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Pemerintah Nomor 48 Tahun 2011 tentang Sumber Daya Genetik Hewan dan Perbibitan Ternak, Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 02 Tahun 2025\ntentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur ketentuan umum, peryaratan penetapan atau pelepasan rumpun atau galur, tata cara penetapan dan pelepasan, pelaporan dan evaluasi, pendaftaran rumpun atau galur, ketentuan peralihan, ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 16 April 2025.\nPeraturan Menteri Pertanian Nomor 117/Permentan/SR.120/10/2014 tentang Penetapan dan Pelepasan Rumpun atau Galur Hewan dicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PP-2011-48",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/382733/Permentan_No_13-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:20Z"
+}

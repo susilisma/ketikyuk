@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKKP-2012-PER14MEN2012",
+ "source": "bpk",
+ "bpk_id": 158154,
+ "url": "https://peraturan.bpk.go.id/Details/158154/permen-kkp-no-per14men2012-tahun-2012",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "PER14MEN2012",
+ "number_raw": "PER.14/MEN/2012",
+ "year": 2012,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor PER.14/MEN/2012 Tahun 2012 tentang Bantuan Biaya Pendidikan Bagi Peserta Didik Yang Berasal Dari Anak Pelaku Utama Kelautan dan Perikanan pada Satuan Pendidikan Menengah dan Satuan Pendidikan TInggi di Bidang Kelautan dan Perikanan",
+ "about": "Bantuan Biaya Pendidikan Bagi Peserta Didik Yang Berasal Dari Anak Pelaku Utama Kelautan dan Perikanan pada Satuan Pendidikan Menengah dan Satuan Pendidikan TInggi di Bidang Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PENDIDIKAN - PERIKANAN DAN KELAUTAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA",
+ "field": "Alias",
+ "date_enacted": "2012-07-10",
+ "date_promulgated": "2012-07-16",
+ "date_effective": "2012-07-16",
+ "gazette": "BN.2012 No. 712, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361424,
+   "label": "Permen KKP No. 9 Tahun 2026",
+   "about": "Pembebasan Biaya Pendidikan Bagi Peserta Didik pada Satuan Pendidikan Menengah dan Satuan Pendidikan Tinggi di Lingkungan Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 16 Juli 2012.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/150631/Permen%20KKP%20Nomor%2014%20Tahun%202012.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:26Z"
+}

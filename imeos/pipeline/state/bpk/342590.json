@@ -1,0 +1,46 @@
+{
+ "id": "PERMENTAN-2025-33",
+ "source": "bpk",
+ "bpk_id": 342590,
+ "url": "https://peraturan.bpk.go.id/Details/342590/permentan-no-33-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "33",
+ "number_raw": "33",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 33 Tahun 2025 tentang Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Terhadap Usaha Perkebunan Kelapa Sawit",
+ "about": "Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Terhadap Usaha Perkebunan Kelapa Sawit",
+ "issuer": "Kementerian Pertanian",
+ "subject": "KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-11-21",
+ "date_promulgated": "2025-11-26",
+ "date_effective": "2025-11-26",
+ "gazette": "BN.2025 (971)/274 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 201269,
+   "label": "Permentan No. 38 Tahun 2020",
+   "about": "Penyelenggaraan Sertifikasi Perkebunan Kelapa Sawit Berkelanjutan Indonesia"
+  }
+ ],
+ "abstract": "Bahwa untuk menjamin usaha perkebunan kelapa sawit yang layak secara sosial, ekonomi, dan lingkungan guna meningkatkan keberterimaan pasar dan menjamin pengembangan perkebunan kelapa sawit berkelanjutan, serta untuk melaksanakan ketentuan Pasal 3 ayat (4) huruf a, Pasal 5 ayat (3) huruf a, Pasal 13 huruf a, Pasal 14 ayat (3) huruf a, dan Pasal 16 ayat (4) Perpres Nomor 16 Tahun 2025 tentang Sistem Sertifikasi Kelapa Sawit Berkelanjutan Indonesia, perlu menetapkan Peraturan Menteri Pertanian tentang Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Terhadap Usaha Perkebunan Kelapa Sawit.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 39 Tahun 2014 tentang Perkebunan sebagaimana telah beberapa kali diubah terakhir dengan UU Nomor 6 Tahun 2023 tentang Penetapan Perppu Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi UU; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Perpres Nomor 16 Tahun 2025 tentang Sistem Sertifikasi Kelapa Sawit Berkelanjutan Indonesia; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur mengenai ketentuan umum; prinsip dan kriteria kelapa sawit berkelanjutan indonesia terhadap usaha perkebunan kelapa sawit; syarat dan tata cara sertifikasi kelapa sawit berkelanjutan indonesia terhadap usaha perkebunan kelapa sawit; pembinaan dan pengawasan; biaya sertifikasi dan fasilitasi pembiayaan untuk pekebun; sanksi administratif; insentif pekebun; ketentuan peralihan; dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 26 November 2025.\nPeraturan Menteri Pertanian Nomor 38 Tahun 2020 tentang Penyelenggaraan Sertifikasi Perkebunan Kelapa Sawit Berkelanjutan Indonesia dicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERPRES-2025-16",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2014-39",
+  "UU-2023-6",
+  "PERPPU-2022-2",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/405743/Permentan%20Nomor%2033%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:48Z"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "PERMENKKP-2011-PER10MEN2011",
+ "source": "bpk",
+ "bpk_id": 158071,
+ "url": "https://peraturan.bpk.go.id/Details/158071/permen-kkp-no-per10men2011-tahun-2011",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "PER10MEN2011",
+ "number_raw": "PER.10/MEN/2011",
+ "year": 2011,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor PER.10/MEN/2011 Tahun 2011 tentang Izin Belajar Bagi Pegawai Negeri Sipil di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Izin Belajar Bagi Pegawai Negeri Sipil di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2011-03-16",
+ "date_promulgated": "2011-03-16",
+ "date_effective": "2011-03-16",
+ "gazette": "BN.2011 No. 146, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 316158,
+   "label": "Permen KKP No. 9 Tahun 2025",
+   "about": "Pengelolaan Tugas Belajar Bagi Pegawai Negeri Sipil Di Lingkungan Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 159333,
+   "label": "Permen KKP No. 22/PERMEN-KP/2019 Tahun 2019",
+   "about": "Perubahan Ketiga Atas Peraturan Menteri Kelautan Dan Perikanan Nomor PER.10/MEN/2011 Tentang Izin Belajar Bagi Pegawai Negeri Sipil Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 158164,
+   "label": "Permen KKP No. PER.23/09/2012 Tahun 2012",
+   "about": "Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor PER.10/MEN/2011 tentang Izin Belajar Bagi Pegawai Negeri Sipil di Lingkungan kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 16 Maret 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/150548/Permen%20KKP%20Nomor%2010%20Tahun%202011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:31Z"
+}

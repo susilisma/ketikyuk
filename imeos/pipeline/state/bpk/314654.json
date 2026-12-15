@@ -1,0 +1,47 @@
+{
+ "id": "PERMENATRBPN-2025-1",
+ "source": "bpk",
+ "bpk_id": 314654,
+ "url": "https://peraturan.bpk.go.id/Details/314654/permen-atrkepala-bpn-no-1-tahun-2025",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2025,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 1 Tahun 2025 tentang Pedoman Penyusunan Basis Data Informasi Geospasial Tematik Pertanahan",
+ "about": "Pedoman Penyusunan Basis Data Informasi Geospasial Tematik Pertanahan",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-14",
+ "date_promulgated": "2025-02-18",
+ "date_effective": "2025-02-18",
+ "gazette": "BN 2025 (107); 214 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 255244,
+   "label": "Permen Agraria/Kepala BPN No. 1 Tahun 2023",
+   "about": "Penyelenggaraan Informasi Geospasial Tematik Pertanahan dan Ruang"
+  }
+ ],
+ "abstract": "bahwa untuk menjamin penyelenggaraan informasigeospasial tematik pertanahan yang benar, tepat, aman,terintegrasi, mudah diakses, atau dibagipakaikan, diperlukan dukungan ketersediaan acuan basis data guna penyeragaman data informasi geospasial tematik pertanahan\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 4 Tahun 2011; UU Nomor 6 Tahun 2023; Perpres Nomor 9 Tahun 2016 sebagaimana telah diubah dengan Perpres Nomor 23 Tahun 2021; Perpres Nomor 39 Tahun 2019; Perpres Nomor 176 Tahun 2024; Perpres Nomor 177 Tahun 2024; Permen ATR BPN Nomor 16 Tahun 2020; Permen ATR BPN Nomor 17 Tahun 2020; Permen ATR BPN Nomor 23 Tahun 2021; Permen ATR BPN Nomor 1 Tahun 2023\nPeraturan ini mengatur mengenai Spesifikasi data Informasi Geospasial Dasar Tematik Pertanahan yang meliputi a. sistem koordinat geodetik yang mengacu kepada\nsistem referensi geospasial Indonesia;\nb. isi dan struktur data;\nc. penyajian visualisasi data; serta mengatur basis data Informasi Geospasial Dasar Tematik Pertanahan yang meliputi a. skala;\nb. bentuk geometri;\nc. unit produksi;\nd. informasi unsur IGT; dan\ne. tahun pembuatan",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 18 Februari 2025.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2011-4",
+  "UU-2023-6",
+  "PERPRES-2016-9",
+  "PERPRES-2021-23",
+  "PERPRES-2019-39",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/375645/permen-atrbpn-no-1-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:39Z"
+}

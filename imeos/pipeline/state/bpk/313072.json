@@ -1,0 +1,44 @@
+{
+ "id": "PERMENESDM-2025-1",
+ "source": "bpk",
+ "bpk_id": 313072,
+ "url": "https://peraturan.bpk.go.id/Details/313072/permen-esdm-no-1-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 1 Tahun 2025 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 37 Tahun 2016 tentang Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) pada Wilayah Kerja Minyak dan Gas Bumi",
+ "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 37 Tahun 2016 tentang Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) pada Wilayah Kerja Minyak dan Gas Bumi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PENANAMAN MODAL DAN INVESTASI - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-01-02",
+ "date_promulgated": "2025-01-06",
+ "date_effective": "2025-01-06",
+ "gazette": "BN 2025 (3) : 11 hlm.; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 143368,
+   "label": "Permen ESDM No. 37 Tahun 2016",
+   "about": "Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) Pada Wilayah Kerja Minyak Dan Gas Bumi"
+  }
+ ],
+ "abstract": "Untuk optimalisasi dan efektivitas peran daerah dan nasional serta meningkatkan daya tarik investasi kegiatan usaha hulu minyak dan gas bumi melalui kepemilikan participating interest dalam kontrak kerja sama, perlu melakukan penyesuaian terhadap beberapa ketentuan yang diatur dalam Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 37 Tahun 2016 tentang Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) pada Wilayah Kerja Minyak dan Gas Bumi.\nDasar hukum Permen ESDM ini adalah Pasal 17 ayat (3) UUD 1945; UU Nomor 22 Tahun 2001; UU Nomor 39 Tahun 2008; PP Nomor 35 Tahun 2004; Perpres Nomor 9 Tahun 2013; Perpres Nomor 169 Tahun 2024; Permen ESDM Nomor 37 Tahun 2016; Permen ESDM Nomor 23 Tahun 2021; dan Permen ESDM Nomor 9 Tahun 2024.\nPermen ESDM ini mengatur tentang perubahan beberapa ketentuan dalam Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 37 Tahun 2016 tentang Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) pada Wilayah Kerja Minyak dan Gas Bumi (Berita Negara Republik Indonesia Tahun 2016 Nomor 1795).",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 06 Januari 2025.\nPermen ESDM ini mengubah Permen ESDM Nomor 37 Tahun 2016.\nLampiran file: 11 hlm.",
+ "citations": [
+  "PERATURANMENTERI-2016-37",
+  "UU-2001-22",
+  "UU-2008-39",
+  "PP-2004-35",
+  "PERPRES-2013-9",
+  "PERPRES-2024-169"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/373918/2025pmesdm1.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:59Z"
+}

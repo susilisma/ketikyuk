@@ -1,0 +1,49 @@
+{
+ "id": "PERMENESDM-2026-9",
+ "source": "bpk",
+ "bpk_id": 350286,
+ "url": "https://peraturan.bpk.go.id/Details/350286/permen-esdm-no-9-tahun-2026",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2026,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2026 tentang Kode Etik dan Kode Perilaku Pegawai Kementerian Energi dan Sumber Daya Mineral",
+ "about": "Kode Etik dan Kode Perilaku Pegawai Kementerian Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-06-17",
+ "date_promulgated": "2026-06-23",
+ "date_effective": "2026-06-23",
+ "gazette": "BN.2026(417)36 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143845,
+   "label": "Permen ESDM No. 13 Tahun 2011",
+   "about": "Kode Etik Pegawai Negeri Sipil Kementerian Energi Dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "a. bahwa untuk penguatan budaya kerja dan mewujudkan nilai dasar Aparatur Sipil Negara dalam pelaksanaan tugas dan fungsi pegawai Kementerian Energi dan Sumber Daya Mineral, perlu mengatur mengenai kode etik dan kode perilaku pegawai Kementerian Energi dan Sumber Daya Mineral;\nb. bahwa Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 13 Tahun 2011 tentang Kode Etik Pegawai Negeri Sipil Kementerian Energi dan Sumber Daya Mineral\nsudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Kode Etik dan Kode Perilaku Pegawai Kementerian Energi dan Sumber Daya Mineral;\nUndang-Undang Dasar Negara Republik Indonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008; Undang-Undang Nomor 20 Tahun 2023; Peraturan Pemerintah Nomor 42 Tahun 2004; Peraturan Pemerintah Nomor 11 Tahun 2017; Peraturan Pemerintah Nomor 49 Tahun 2018; Peraturan Pemerintah Nomor 94 Tahun 2021; Peraturan Presiden Nomor 169 Tahun 2024; Peraturan Menteri Energi dan Sumber Daya Mineral\nNomor 21 Tahun 2021; Peraturan Menteri Energi dan Sumber Daya Mineral\nNomor 37 Tahun 2021; Peraturan Menteri Energi dan Sumber Daya Mineral\nNomor 12 Tahun 2025\nPeraturan ini diterbitkan untuk memperkuat budaya kerja dan menegakkan nilai dasar Aparatur Sipil Negara (ASN) dalam pelaksanaan tugas pegawai Kementerian ESDM. Regulasi ini menggantikan Permen ESDM Nomor 13 Tahun 2011 yang dianggap tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi.",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 23 Juni 2026.\nPeraturan Menteri Energi dan Sumber Daya\nMineral Nomor 13 Tahun 2011\n36",
+ "citations": [
+  "PERATURANMENTERI-2011-13",
+  "UU-2008-39",
+  "UU-2023-20",
+  "PP-2004-42",
+  "PP-2017-11",
+  "PP-2018-49",
+  "PP-2021-94",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2021-21",
+  "PERATURANMENTERI-2021-37",
+  "PERATURANMENTERI-2025-12"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413999/Permen%209%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:56Z"
+}

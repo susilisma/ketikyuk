@@ -1,0 +1,46 @@
+{
+ "id": "PERMENTAN-2025-36",
+ "source": "bpk",
+ "bpk_id": 350201,
+ "url": "https://peraturan.bpk.go.id/Details/350201/permentan-no-36-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "36",
+ "number_raw": "36",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 36 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-12-01",
+ "date_promulgated": "2025-12-08",
+ "date_effective": "2025-12-08",
+ "gazette": "BN.2025 (1023)/5 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 262975,
+   "label": "Permentan No. 30 Tahun 2023",
+   "about": "Fasilitasi Asuransi Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk memberikan perlindungan kepada petani dan kegiatan usaha tani dari risiko kerusakan dan kerugian yang dapat terjadi karena suatu peristiwa yang tidak pasti, telah diatur mengenai fasilitasi asuransi pertanian dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian; b. bahwa untuk mengoptimalkan efektivitas fasilitasi asuransi pertanian, perlu mengubah Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian; c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 19 Tahun 2013 tentang Perlindungan dan Pemberdayaan Petani sebagaimana telah diubah dengan UU Nomor 6 Tahun 2023; PP Nomor 81 Tahun 2020 tentang Pembiayaan Usaha Tani; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian; Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur tentang Perubahan atas Peraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 08 Desember 2025.\nPeraturan Menteri Pertanian Nomor 30 Tahun 2023 tentang Fasilitasi Asuransi Pertanian, diubah sebagian.",
+ "citations": [
+  "PERATURANMENTERI-2023-30",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2013-19",
+  "UU-2023-6",
+  "PP-2020-81",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413912/Permentan%20Nomor%2036%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:42Z"
+}

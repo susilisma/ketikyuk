@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2026-17",
+ "source": "bpk",
+ "bpk_id": 357518,
+ "url": "https://peraturan.bpk.go.id/Details/357518/permentan-no-17-tahun-2026-perubahan-atas-peraturan-menteri-pertanian-nomor-11-t",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 17 Tahun 2026 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 11 Tahun 2026 tentang Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan ke dan dari Wilayah Negara Republik Indonesia",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 11 Tahun 2026 tentang Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan ke dan dari Wilayah Negara Republik Indonesia",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-28",
+ "date_promulgated": "2026-09-30",
+ "date_effective": "2026-09-30",
+ "gazette": "BN.2026 (681)/3 hlm; jdih.pertanian.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 350191,
+   "label": "Permentan No. 11 Tahun 2026",
+   "about": "Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan ke dan dari Wilayah Negara Republik Indonesia"
+  }
+ ],
+ "abstract": "untuk menjamin kelancaran dan\nkesinambungan pasokan bahan pakan asal tumbuhan\nyang menjadi komoditas larangan dan/atau\npembatasan serta memperhatikan kesiapan\nkementerian/lembaga pemerintah nonkementerian,\nperlu mengatur kembali kebijakan untuk pemenuhan\nbahan pakan asal tumbuhan.\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 11 Tahun 2026 tentang Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan ke dan dari Wilayah Negara Republik Indonesia.\nPeraturan Menteri ini mengatur perubahan ketentuan pemasukan bahan pakan asal tumbuhan ke wilayah Negara Republik Indonesia, khususnya bahan pakan yang belum ditetapkan dalam neraca komoditas, dengan menggunakan rekomendasi atau pertimbangan teknis sebagai persyaratan untuk memperoleh persetujuan impor, guna menjamin kelancaran dan kesinambungan pasokan serta menyesuaikan kebijakan pemenuhan bahan pakan",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 30 September 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30",
+  "PERATURANMENTERI-2026-11"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/421568/permentan-no-17-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:25Z"
+}

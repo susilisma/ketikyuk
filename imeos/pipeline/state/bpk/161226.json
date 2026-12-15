@@ -1,0 +1,58 @@
+{
+ "id": "PERMENTAN-2019-17",
+ "source": "bpk",
+ "bpk_id": 161226,
+ "url": "https://peraturan.bpk.go.id/Details/161226/permentan-no-17-tahun-2019",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2019,
+ "title": "Peraturan Menteri Pertanian Nomor 17 Tahun 2019 tentang Tata Cara Pemberian Tunjangan Kinerja Bagi Pegawai di Lingkungan Kementerian Pertanian",
+ "about": "Tata Cara Pemberian Tunjangan Kinerja Bagi Pegawai di Lingkungan Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK LAINNYA",
+ "field": "Alias",
+ "date_enacted": "2019-03-29",
+ "date_promulgated": "2019-04-02",
+ "date_effective": "2019-04-02",
+ "gazette": "BN.2019/No.365, peraturan.go.id: 19 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 341340,
+   "label": "Permentan No. 20 Tahun 2025",
+   "about": "Pemberian Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 224998,
+   "label": "Permentan No. 32 Tahun 2021",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 17 Tahun 2019 tentang Tata Cara Pemberian Tunjangan Kinerja bagi Pegawai Lingkup Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 161049,
+   "label": "Permentan No. 49/Permentan/KU.060/12/2018 Tahun 2018",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 06/Permentan/KU.060/12/2016 Tentang Pedoman Pemberian Tunjangan Kinerja Bagi Pegawai di Lingkungan Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160574,
+   "label": "Permentan No. 06/Permentan/KU.060/2/2016 Tahun 2016",
+   "about": "Pedoman Pemberian Tunjangan Kinerja Bagi Pegawai Di Lingkungan Kementerian Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 02 April 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/153873/Permentan%20Nomor%2017%20Tahun%202019.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:11Z"
+}

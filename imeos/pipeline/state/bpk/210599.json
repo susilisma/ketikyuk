@@ -1,0 +1,58 @@
+{
+ "id": "PERMENATRBPN-2020-17",
+ "source": "bpk",
+ "bpk_id": 210599,
+ "url": "https://peraturan.bpk.go.id/Details/210599/permen-agrariakepala-bpn-no-17-tahun-2020",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2020,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 17 Tahun 2020 tentang Organisasi dan Tata Kerja Kantor Wilayah Badan Pertanahan Nasional dan Kantor Pertanahan",
+ "about": "Organisasi dan Tata Kerja Kantor Wilayah Badan Pertanahan Nasional dan Kantor Pertanahan",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2020-09-01",
+ "date_promulgated": "2020-09-02",
+ "date_effective": "2020-09-02",
+ "gazette": "BN.2020/No.986, https://jdih.atrbpn.go.id : 19 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 354096,
+   "label": "Permen ATR/Kepala BPN No. 9 Tahun 2026",
+   "about": "Organisasi dan Tata Kerja Kantor Wilayah Badan Pertanahan Nasional dan Kantor Pertanahan"
+  },
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 217909,
+   "label": "Permen Agraria/Kepala BPN No. 12 Tahun 2022",
+   "about": "Pemecahan Kantor Pertanahan Kabupaten Bogor Provinsi Jawa Barat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103695,
+   "label": "Permen Agraria/Kepala BPN No. 4 Tahun 2018",
+   "about": "Perubahan Atas Peraturan Menteri Agraria Dan Tata Ruang/ Kepala Badan Pertanahan Nasional  Nomor 38 Tahun 2016 Tentang Organisasi Dan Tata Kerja  Kantor Wilayah Badan Pertanahan Nasional Dan Kantor Pertanahan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 104050,
+   "label": "Permen Agraria/Kepala BPN No. 38 Tahun 2016",
+   "about": "Organisasi Dan Tata Kerja  Kantor Wilayah Badan Pertanahan Nasional  Dan Kantor Pertanahan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 02 September 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/204720/17%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:52Z"
+}

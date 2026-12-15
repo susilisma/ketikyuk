@@ -1,0 +1,64 @@
+{
+ "id": "PERMENHUB-2023-6",
+ "source": "bpk",
+ "bpk_id": 254372,
+ "url": "https://peraturan.bpk.go.id/Details/254372/permenhub-no-6-tahun-2023",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2023,
+ "title": "Peraturan Menteri Perhubungan Nomor 6 Tahun 2023 tentang Organisasi Dan Tata Kerja Balai Pengelola Transportasi Darat",
+ "about": "Organisasi Dan Tata Kerja Balai Pengelola Transportasi Darat",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA - STRUKTUR ORGANISASI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2023-02-21",
+ "date_promulgated": "2023-02-28",
+ "date_effective": "2023-02-28",
+ "gazette": "BN 2023 (185) : 15 Halaman, jdih.dephub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 313631,
+   "label": "Permenhub No. 1 Tahun 2025",
+   "about": "Perubahan Kedua atas Peraturan Menteri Perhubungan Nomor PM 6 Tahun 2023 tentang Organisasi dan Tata Kerja Balai Pengelola Transportasi Darat"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 291123,
+   "label": "Permenhub No. 12 Tahun 2024",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 6 Tahun 2023 tentang Organisasi dan Tata Kerja Balai Pengelola Transportasi Darat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 102526,
+   "label": "Permenhub No. 8 Tahun 2018",
+   "about": "Perubahan Ketiga atas Peraturan Menteri Perhubungan Nomor Pm 40 Tahun 2014 Tentang Organisasi dan Tata Kerja Kantor Unit Penyelenggara Bandar Udara"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103366,
+   "label": "Permenhub No. 154 Tahun 2016",
+   "about": "Organisasi Dan Tata Kerja Balai Pengelola Transportasi Darat"
+  }
+ ],
+ "abstract": "Bahwa penataan organisasi dan tata kerja pada Balai Pengelola Transportasi Darat sebagaimana dimaksud dalam huruf a, telah mendapatkan persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi melalui Surat Nomor B/1164/M.KT.01/2022 tanggal 21 Oktober 2022 hal Penataan Organisasi dan Tata Kerja Balai Pengelola Transportasi Darat.\nPasal 17 Ayat (3) UUD 1945; UU No. 17 Tahun 2008; UU No. 39 Tahun 2008; UU No. 22 Tahun 2009; UU No. 23 Tahun 2014; Perpres No. 23 Tahun 2022; Permenhub No. PM 17 Tahun 2022; Permenhub No PM 5 Tahun 2023\nPasal 2\nBalai Pengelola Transportasi Darat sebagaimana dimaksud dalam Pasal 1 ayat (1), mempunyai tugas melaksanakan pengelolaan terminal tipe A, terminal barang untuk umum, unit pelaksana penimbangan kendaraan bermotor, dan pelabuhan sungai, danau, penyeberangan, pengendalian dan pengawasan\nkeselamatan sarana, prasarana, lalu lintas dan angkutan jalan, serta keselamatan dan keamanan pelayaran angkutan sungai, danau dan penyeberangan.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 28 Februari 2023.\nLampiran file: 35 hlm.",
+ "citations": [
+  "UU-2008-17",
+  "UU-2008-39",
+  "UU-2009-22",
+  "UU-2014-23",
+  "PERPRES-2022-23"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/311031/2023pmkemenhub006.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:46Z"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "PERMENHUB-2021-59",
+ "source": "bpk",
+ "bpk_id": 284692,
+ "url": "https://peraturan.bpk.go.id/Details/284692/permenhub-no-59-tahun-2021",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "59",
+ "number_raw": "59",
+ "year": 2021,
+ "title": "Peraturan Menteri Perhubungan Nomor 59 Tahun 2021 tentang Penyelenggaraan Usaha Jasa Terkait dengan Angkutan di Perairan",
+ "about": "Penyelenggaraan Usaha Jasa Terkait dengan Angkutan di Perairan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2021-06-16",
+ "date_promulgated": "2021-07-07",
+ "date_effective": "2021-07-07",
+ "gazette": "BN 2021 (778): 74 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 351208,
+   "label": "Permenhub No. 3 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 59 Tahun 2021 tentang Penyelenggaraan Usaha Jasa Terkait dengan Angkutan di Perairan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 149253,
+   "label": "Permenhub No. 65 Tahun 2019",
+   "about": "Penyelenggaraan dan Pengusahaan Keagenan Kapal"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 102984,
+   "label": "Permenhub No. 49 Tahun 2017",
+   "about": "Penyelenggaraan dan Pengusahaan Jasa Pengurusan Transportasi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103279,
+   "label": "Permenhub No. 83 Tahun 2016",
+   "about": "Penyelenggaraan dan Pengusahaan Depo Peti Kemas"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103364,
+   "label": "Permenhub No. 152 Tahun 2016",
+   "about": "Penyelenggaraan dan Pengusahaan Bongkar Muat Barang dari dan ke Kapal"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 147735,
+   "label": "Permenhub No. 84 Tahun 2013",
+   "about": "Perekrutan dan Penempatan Awak Kapal"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 07 Juli 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/343761/Permenhub%20Nomor%2059%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:00Z"
+}

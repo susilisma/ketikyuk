@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2016-25",
+ "source": "bpk",
+ "bpk_id": 160598,
+ "url": "https://peraturan.bpk.go.id/Details/160598/permentan-no-25permentanhm13052016-tahun-2016",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "25",
+ "number_raw": "25/Permentan/HM.130/5/2016",
+ "year": 2016,
+ "title": "Peraturan Menteri Pertanian Nomor 25/Permentan/HM.130/5/2016 Tahun 2016 tentang Perubahan Atas Peraturan Menteri Pertanian Nomor 32/Permentan/OT.140/5/2011 Tentang Pengelolaan Dan Pelayanan Informasi Publik Di Lingkungan Kementerian Pertanian",
+ "about": "Perubahan Atas Peraturan Menteri Pertanian Nomor 32/Permentan/OT.140/5/2011 Tentang Pengelolaan Dan Pelayanan Informasi Publik Di Lingkungan Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN - INFORMASI PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2016-05-20",
+ "date_promulgated": "2016-06-03",
+ "date_effective": "2016-06-03",
+ "gazette": "BN. 2016 Nomor 785, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 313769,
+   "label": "Permentan No. 1 Tahun 2025",
+   "about": "Layanan Informasi Publik Lingkup Kementerian Pertanian"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 160128,
+   "label": "Permentan No. 32/Permentan/OT.140/5/2011 Tahun 2011",
+   "about": "Pengelolaan dan Pelayanan Informasi Publik di Lingkungan Kementerian Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 03 Juni 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/153190/Permentan%20Nomor%2025%20Tahun%202016%20(2).pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:47Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2018-52",
+ "source": "bpk",
+ "bpk_id": 102595,
+ "url": "https://peraturan.bpk.go.id/Details/102595/permenhub-no-52-tahun-2018",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "52",
+ "number_raw": "52",
+ "year": 2018,
+ "title": "Peraturan Menteri Perhubungan Nomor 52 Tahun 2018 tentang",
+ "about": "",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2018-05-31",
+ "date_promulgated": "2018-06-21",
+ "date_effective": "2018-06-21",
+ "gazette": "BN. 2018, No. 779, jdih.kemenhub.go.id : 5Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 353194,
+   "label": "Permenhub No. 6 Tahun 2026",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 47 tentang Pendaftaran Pesawat Udara"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 284278,
+   "label": "Permenhub No. 26 Tahun 2021",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 52 Tahun 2018 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 47 (Civil Aviation Safety Regulation Part 47) tentang Pendaftaran Pesawat Udara (Aircraft Registration)"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 21 Juni 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/93244/PM_52_TAHUN_2018_REV.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:54Z"
+}

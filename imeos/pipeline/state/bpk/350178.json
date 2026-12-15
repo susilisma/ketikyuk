@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2026-6",
+ "source": "bpk",
+ "bpk_id": 350178,
+ "url": "https://peraturan.bpk.go.id/Details/350178/permentan-no-6-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 6 Tahun 2026 tentang Tata Cara Perhitungan Nilai Komersial Dan Komponen Bahan",
+ "about": "Tata Cara Perhitungan Nilai Komersial Dan Komponen Bahan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM AGRARIA",
+ "date_enacted": "2026-03-03",
+ "date_promulgated": "2026-03-05",
+ "date_effective": "2026-03-05",
+ "gazette": "BN.2026 (156)/13 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 201267,
+   "label": "Permentan No. 28 Tahun 2020",
+   "about": "Komponen Harga Pokok Penjualan Pupuk Bersubsidi untuk Sektor Pertanian"
+  }
+ ],
+ "abstract": "bahwa untuk mewujudkan tata kelola yang baik dalam\npengadaan dan penyaluran pupuk bersubsidi melalui\nkepastian pengadaan bahan baku sesuai dengan ketentuan\nPasal 14 ayat (2) dan untuk melaksanakan ketentuan Pasal\n14B ayat (6) Peraturan Presiden Nomor 6 Tahun 2025 tentang\nTata Kelola Pupuk Bersubsidi sebagaimana telah diubah\ndengan Peraturan Presiden Nomor 113 Tahun 2025 tentang\nPerubahan atas Peraturan Presiden Nomor 6 Tahun 2025\ntentang Tata Kelola Pupuk Bersubsidi, perlu menetapkan\nPeraturan Menteri Pertanian tentang Tata Cara Perhitungan\nNilai Komersial dan Komponen Bahan Baku Pupuk Bersubsidi\nDasar Hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara; Peraturan Presiden Nomor 192 Tahun 2024 tentang\nKementerian Pertanian; Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata\nKelola Pupuk Bersubsidi; Peraturan Menteri Pertanian Nomor 02 Tahun 2025\ntentang Organisasi dan Tata Kerja Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Peraturan Presiden Nomor\n6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi\nPeraturan ini mengatur tentang perhitungan Nilai Komersial dan penentuan komponen Bahan Baku,\nPupuk Bersubsidi dengan tujuan agar efektif, efisien, dan akuntabel.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 05 Maret 2026.\nPeraturan\nMenteri Pertanian Nomor 28 Tahun 2020 tentang Komponen\nHarga Pokok Penjualan Pupuk Bersubsidi untuk Sektor\nPertanian",
+ "citations": [
+  "PERPRES-2025-6",
+  "PERPRES-2025-113",
+  "UU-2008-39",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413887/Permentan%20No%206%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:08Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "PERMENESDM-2022-5",
+ "source": "bpk",
+ "bpk_id": 215134,
+ "url": "https://peraturan.bpk.go.id/Details/215134/permen-esdm-no-5-tahun-2022",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2022,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2022 tentang Organisasi dan Tata Kerja Balai Besar Pengujian Minyak dan Gas Bumi",
+ "about": "Organisasi dan Tata Kerja Balai Besar Pengujian Minyak dan Gas Bumi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2022-01-27",
+ "date_promulgated": "2022-01-28",
+ "date_effective": "2022-01-28",
+ "gazette": "BN. 2022 No. 123, jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 350288,
+   "label": "Permen ESDM No. 10 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2022 tentang Organisasi dan Tata Kerja Balai Besar Pengujian Minyak dan Gas Bumi"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 28 Januari 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/209405/salinan%20Permen%20ESDM%20Nomor%205%20Tahun%202022-1.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:55Z"
+}

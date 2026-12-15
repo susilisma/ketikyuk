@@ -1,0 +1,33 @@
+{
+ "id": "PERMENTAN-2026-18",
+ "source": "portal",
+ "portal": "kementan",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permentan-no-18-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 18 Tahun 2026 tentang Tata Cara Perdagangan Karbon Melalui Offset Emisi Gas Rumah Kaca Sektor Pertanian",
+ "about": "Tata Cara Perdagangan Karbon Melalui Offset Emisi Gas Rumah Kaca Sektor Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-10-06",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permentan-no-18-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:20:28"
+}

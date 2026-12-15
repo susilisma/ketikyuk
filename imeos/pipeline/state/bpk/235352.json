@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2021-24",
+ "source": "bpk",
+ "bpk_id": 235352,
+ "url": "https://peraturan.bpk.go.id/Details/235352/permen-lhk-no-24-tahun-2021",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "24",
+ "number_raw": "24",
+ "year": 2021,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 24 Tahun 2021 tentang Tata Cara Penyelenggaraan Informasi Geospasial Tematik",
+ "about": "Tata Cara Penyelenggaraan Informasi Geospasial Tematik",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "PERS, POS, DAN PERIKLANAN - KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP",
+ "field": "Alias",
+ "date_enacted": "2021-12-16",
+ "date_promulgated": "2021-12-21",
+ "date_effective": "2021-12-21",
+ "gazette": "BN 2021/NO 1387; PERATURAN.GO.ID: 27 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 343646,
+   "label": "Permenhut No. 2 Tahun 2026",
+   "about": "Penyelenggaraan Informasi Geospasial Tematik Kehutanan"
+  },
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 345660,
+   "label": "Permen LH/BPLH No. 18 Tahun 2025",
+   "about": "Penyelenggaraan \r\nInformasi Geospasial \r\nTematik Lingkungan Hidup"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 21 Desember 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288636/Permen%20LHK%20Nomor%2024%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:25Z"
+}

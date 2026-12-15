@@ -1,0 +1,42 @@
+{
+ "id": "PERMENHUT-2026-2",
+ "source": "bpk",
+ "bpk_id": 343646,
+ "url": "https://peraturan.bpk.go.id/Details/343646/permenhut-no-2-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 2 Tahun 2026 tentang Penyelenggaraan Informasi Geospasial Tematik Kehutanan",
+ "about": "Penyelenggaraan Informasi Geospasial Tematik Kehutanan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEHUTANAN DAN PERKEBUNAN - INFORMASI PUBLIK",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-01-13",
+ "date_promulgated": "2026-01-27",
+ "date_effective": "2026-01-27",
+ "gazette": "BN RI Tahun 2026 Nomor 63",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 235352,
+   "label": "Permen LHK No. 24 Tahun 2021",
+   "about": "Tata Cara Penyelenggaraan Informasi Geospasial Tematik \r\nLingkup Kementerian Lingkungan Hidup Dan Kehutanan"
+  }
+ ],
+ "abstract": "Bahwa informasi geospasial tematik kehutanan memiliki peran sebagai alat bantu dalam perumusan kebijakan dan pengambilan keputusan, serta pertimbangan dalam pelaksanaan tugas, fungsi, dan kewenangan Kementerian Kehutanan, sehingga perlu mengatur mengenai penyelenggaraan informasi geospasial tematik kehutanan;\nBahwa untuk memperoleh data dan informasi geospasial tematik kehutanan yang akurat, mutakhir, terpadu, dapat dipertanggungjawabkan, mudah diakses, dan dibagipakaikan untuk mewujudkan keterpaduan perencanaan, pelaksanaan, evaluasi, dan pengendalian pembangunan lingkungan hidup, diperlukan peningkatan tata kelola data dan informasi geospasial tematik melalui penyelenggaraan informasi geospasial tematik kehutanan;\nPasal 17 ayat (3) UUD 1945; UU No 41 Tahun 1999; UU No 39 Tahun 2008; PP No 45 Tahun 2021; Perpres No 175 Tahun 2024; Permenhut No 1 Tahun 2024.\nIGT kehutanan meliputi:\na. bidang planologi kehutanan;\nb. bidang konservasi sumber daya alam dan ekosistem;\nc. bidang pengelolaan daerah aliran sungai dan\nrehabilitasi hutan;\nd. bidang pengelolaan hutan lestari;\ne. bidang perhutanan sosial;\nf. bidang penegakan hukum kehutanan; dan\ng. bidang kehutanan lainnya",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 27 Januari 2026.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 24 Tahun 2021 tentang Tata Cara Penyelenggaraan Informasi Geospasial Tematik Lingkup Kementerian Lingkungan Hidup dan Kehutanan (Berita Negara Republik Indonesia Tahun 2021 Nomor 1387), dicabut dan dinyatakan tidak berlaku.\n14",
+ "citations": [
+  "UU-1999-41",
+  "UU-2008-39",
+  "PP-2021-45",
+  "PERPRES-2024-175"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/406865/PERMENHUT_2_2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:15Z"
+}

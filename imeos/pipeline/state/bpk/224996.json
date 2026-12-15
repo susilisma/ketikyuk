@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2021-31",
+ "source": "bpk",
+ "bpk_id": 224996,
+ "url": "https://peraturan.bpk.go.id/Details/224996/permentan-no-31-tahun-2021",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "31",
+ "number_raw": "31",
+ "year": 2021,
+ "title": "Peraturan Menteri Pertanian Nomor 31 Tahun 2021 tentang Pedoman Pemberian Tugas Belajar dan Izin Belajar Pegawai Negeri Sipil Lingkup Kementerian Pertanian",
+ "about": "Pedoman Pemberian Tugas Belajar dan Izin Belajar Pegawai Negeri Sipil Lingkup Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA - PENDIDIKAN - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2021-09-30",
+ "date_promulgated": "2021-10-08",
+ "date_effective": "2021-10-08",
+ "gazette": "BN.2021/No.1140, peraturan.go.id: 33 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 341370,
+   "label": "Permentan No. 21 Tahun 2025",
+   "about": "Pemberian Tugas Belajar Pegawai Negeri Sipil Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160530,
+   "label": "Permentan No. 10/Permentan/OT.140/3/2015  Tahun 2015",
+   "about": "Pedoman Tugas Belajar Dan Izin Belajar Pegawai Negeri Sipil Lingkup Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 08 Oktober 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/219622/Nomor%2031%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:10Z"
+}

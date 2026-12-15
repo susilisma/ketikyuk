@@ -1,0 +1,52 @@
+{
+ "id": "PERMENESDM-2024-6",
+ "source": "bpk",
+ "bpk_id": 288524,
+ "url": "https://peraturan.bpk.go.id/Details/288524/permen-esdm-no-6-tahun-2024",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2024,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 6 Tahun 2024 tentang Penyelesaian Pembangunan Fasilitas Pemurnian Mineral di Dalam Negeri",
+ "about": "Penyelesaian Pembangunan Fasilitas Pemurnian Mineral di Dalam Negeri",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-05-29",
+ "date_promulgated": "2024-05-30",
+ "date_effective": "2024-06-01",
+ "gazette": "BN.2024 (282)/18 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 317658,
+   "label": "Permen ESDM No. 6 Tahun 2025",
+   "about": "Perubahan Atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 6 Tahun 2024 tentang Penyelesaian Pembangunan Fasilitas Pemurnian Mineral Logam di Dalam Negeri"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 257361,
+   "label": "Permen ESDM No. 7 Tahun 2023",
+   "about": "Kelanjutan Pembangunan Fasilitas Pemurnian Mineral Logam di Dalam Negeri"
+  }
+ ],
+ "abstract": "a. bahwa pembangunan fasilitas pemurnian mineral logam di dalam negeri yang dilakukan oleh pemegang izin usaha pertambangan dan pemegang izin usaha pertambangan khusus tahap kegiatan operasi produksi mineral logam komoditas tembaga, besi, timbal, dan seng yang telah memasuki tahap commisioning memerlukan tambahan waktu hingga dapat berproduksi secara optimal dan memberikan kontribusi bagi pertumbuhan perekonomian;\nb. bahwa kelanjutan pembangunan fasilitas pemurnian mineral logam di dalam negeri berdasarkan ketentuan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 7 Tahun 2023 tentang Kelanjutan Pembangunan Fasilitas Pemurnian Mineral Logam di Dalam Negeri telah ditindaklanjuti oleh pemegang izin usaha pertambangan dan pemegang izin usaha pertambangan khusus sehingga sudah tidak sesuai lagi dan memerlukan penggantian;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Penyelesaian Pembangunan Fasilitas Pemurnian Mineral Logam di Dalam Negeri;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 4 Tahun 2009, Peraturan Pemerintah Nomor 96 Tahun 2021, Peraturan Presiden Nomor 97 Tahun 2021, Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 dan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 15 Tahun 2021\nPeraturan ini mengatur tentang ketentuan umum, ruang lingkup, pemegang IUP, rekomendasi, Pedoman pelaksanaan permohonan, evaluasi, dan persetujuan pemberian rekomendasi ekspor dan pengawasan",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 01 Juni 2024.\nPeraturanMenteri Energi dan Sumber Daya Mineral Nomor 7 Tahun\n2023 tentang Kelanjutan Pembangunan Fasilitas Pemurnian Mineral Logam di Dalam Negeri dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PERATURANMENTERI-2023-7",
+  "UU-2008-39",
+  "UU-2009-4",
+  "PP-2021-96",
+  "PERPRES-2021-97",
+  "PERATURANMENTERI-2018-25",
+  "PERATURANMENTERI-2021-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/347769/permen-esdm-no-6-tahun-2024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:47Z"
+}

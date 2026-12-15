@@ -1,0 +1,40 @@
+{
+ "id": "PERDIRJENBC-2026-15",
+ "source": "portal",
+ "portal": "kemenkeu",
+ "portal_name": "JDIH Kemenkeu",
+ "url": "https://jdih.kemenkeu.go.id/dok/15bc2026",
+ "form": "PERDIRJENBC",
+ "form_long": "Peraturan Direktur Jenderal Bea dan Cukai",
+ "number": "15",
+ "number_raw": "PER-15/BC/2026",
+ "year": 2026,
+ "title": "Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-15/BC/2026 tentang Perubahan Ketiga atas Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-22/BC/2021 tentang Tata Laksana Pemasukan dan Pengeluaran Barang Ke dan Dari Kawasan yang Telah Ditetapkan Sebagai Kawasan Perdagangan Bebas dan Pelabuhan Bebas",
+ "about": "Perubahan Ketiga atas Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-22/BC/2021 tentang Tata Laksana Pemasukan dan Pengeluaran Barang Ke dan Dari Kawasan yang Telah Ditetapkan Sebagai Kawasan Perdagangan Bebas dan Pelabuhan Bebas",
+ "issuer": "Direktorat Jenderal Bea dan Cukai",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-02",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-12-02",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERDIRJENBC-2021-22",
+   "label": "PERDIRJENBC PER-22/BC/2021",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/f214627b-6b22-452b-9ce6-eed4eb35d508/PER-15_BC_2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-15",
+ "fetched_at": "2026-12-15T17:18:06"
+}

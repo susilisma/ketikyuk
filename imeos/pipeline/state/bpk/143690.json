@@ -1,0 +1,51 @@
+{
+ "id": "PERMENESDM-2015-41",
+ "source": "bpk",
+ "bpk_id": 143690,
+ "url": "https://peraturan.bpk.go.id/Details/143690/permen-esdm-no-41-tahun-2015",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "41",
+ "number_raw": "41",
+ "year": 2015,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 41 Tahun 2015 tentang Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Kategori Jasa Profesional, Ilmiah Dan Teknis Golongan Pokok Jasa Profesional, Ilmiah Dan Teknis Lainnya Pada Jabatan Kerja Manajer Energi di Industri Dan Bangunan Gedung",
+ "about": "Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Kategori Jasa Profesional, Ilmiah Dan Teknis Golongan Pokok Jasa Profesional, Ilmiah Dan Teknis Lainnya Pada Jabatan Kerja Manajer Energi di Industri Dan Bangunan Gedung",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI - PERINDUSTRIAN - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2015-12-28",
+ "date_promulgated": "2015-12-29",
+ "date_effective": "2015-12-29",
+ "gazette": "BN 2015/ NO 1975; JDIH.ESDM.GO.ID : 6 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317641,
+   "label": "Permen ESDM No. 8 Tahun 2025",
+   "about": "Manajemen Energi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143693,
+   "label": "Permen ESDM No. 14 Tahun 2010",
+   "about": "Penetapan dan Pemberlakuan Standar Kompetensi Manajer Energi Bidang Bangunan Gedung Sub Bidang Pengelolaan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 143692,
+   "label": "Permen ESDM No. 13 Tahun 2010",
+   "about": "Penetapan Pemberlakuan Standar Kompetensi Manajer Energi Bidang Industri"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 29 Desember 2015.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/135217/Permen%20ESDM%20Nomor%2041%20Tahun%202015.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:43Z"
+}

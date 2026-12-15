@@ -1,0 +1,45 @@
+{
+ "id": "PERMENKKP-2021-30",
+ "source": "bpk",
+ "bpk_id": 190277,
+ "url": "https://peraturan.bpk.go.id/Details/190277/permen-kkp-no-30-tahun-2021",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "30",
+ "number_raw": "30",
+ "year": 2021,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut",
+ "about": "Pengawasan Ruang Laut",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2021-06-09",
+ "date_promulgated": "2021-07-01",
+ "date_effective": "2021-07-01",
+ "gazette": "BN 2021/ NO 746 ; PERATURAN.GO.ID;38 HLM",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 315394,
+   "label": "Permen KKP No. 5 Tahun 2025",
+   "about": "Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 189 ayat (7),\nPasal 217 ayat (7), dan Pasal 222 ayat (2) Peraturan Pemerintah\nNomor 21 Tahun 2021 tentang Penyelenggaraan Penataan\nRuang, serta untuk memastikan pelaksanaan kegiatan usaha\nsesuai dengan standar pelaksanaan kegiatan usaha pada\nsubsektor pengelolaan ruang laut yang dilakukan melalui\npendekatan berbasis risiko, perlu menetapkan Peraturan\nMenteri Kelautan dan Perikanan tentang Pengawasan Ruang\nLaut;\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945;\n2. Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara (Lembaran Negara Republik\nIndonesia Tahun 2008 Nomor 166, Tambahan Lembaran\nNegara Republik Indonesia Nomor 4916);\n3. Peraturan Pemerintah Nomor 5 Tahun 2021 tentang\nPenyelenggaraan Perizinan Berusaha Berbasis Risiko\n(Lembaran Negara Republik Indonesia Tahun 2021\nNomor 15, Tambahan Lembaran Negara Republik\nIndonesia Nomor 6617);\n4. Peraturan Pemerintah Nomor 21 Tahun 2021 tentang\nPenyelenggaraan Penataan Ruang (Lembaran Negara\nRepublik Indonesia Tahun 2021 Nomor 31, Tambahan\nLembaran Negara Republik Indonesia Nomor 6633);\n5. Peraturan Pemerintah Nomor 27 Tahun 2021 tentang\nPenyelenggaraan Bidang Kelautan dan Perikanan\n(Lembaran Negara Republik Indonesia Tahun 2021\nNomor 37, Tambahan Lembaran Negara Republik\nIndonesia Nomor 6639);\n6. Peraturan Presiden Nomor 63 Tahun 2015 tentang\nKementerian Kelautan dan Perikanan (Lembaran\nNegara Republik Indonesia Tahun 2015 Nomor 111)\nsebagaimana telah diubah dengan Peraturan Presiden\nNomor 2 Tahun 2017 tentang Perubahan atas\nPeraturan Presiden Nomor 63 Tahun 2015 tentang\nKementerian Kelautan dan Perikanan (Lembaran\nNegara Republik Indonesia Tahun 2017 Nomor 5);\n7. Peraturan Menteri Kelautan dan Perikanan Nomor\n48/PERMEN-KP/2020 tentang Organisasi dan Tata\nKerja Kementerian Kelautan dan Perikanan (Berita\nNegara Republik Indonesia Tahun 2020 Nomor 1114);\nMengatur tentang:\na. ketentuan umum\nb. Tata cara pengawasan\nc. Laporan hasil pengawasan\nd. audit tata ruang laut",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 01 Juli 2021.\n55 halaman dengan lampiran",
+ "citations": [
+  "PP-2021-21",
+  "UU-2008-39",
+  "PP-2021-5",
+  "PP-2021-27",
+  "PERPRES-2015-63",
+  "PERPRES-2017-2",
+  "PERATURANMENTERI-2020-48"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/183955/PERMEN-KP%20%20%20%20%20%20%2030%20%20%20%20%20%20%20%20%20Tahun%202021%20ttg%20Pengawasan%20Ruang%20Laut.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:40Z"
+}

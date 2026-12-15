@@ -1,0 +1,49 @@
+{
+ "id": "PERMENTAN-2024-7",
+ "source": "bpk",
+ "bpk_id": 306820,
+ "url": "https://peraturan.bpk.go.id/Details/306820/permentan-no-7-tahun-2024",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2024,
+ "title": "Peraturan Menteri Pertanian Nomor 7 Tahun 2024 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 12 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 12 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-10-04",
+ "date_promulgated": "2024-10-09",
+ "date_effective": "2024-10-09",
+ "gazette": "BN.2024 (653)/14 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317534,
+   "label": "Permentan No. 9 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan"
+  },
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 257838,
+   "label": "Permentan No. 12 Tahun 2023",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan"
+  }
+ ],
+ "abstract": "a. bahwa untuk memperhatikan lingkungan strategis\ndan kebutuhan peningkatan layanan veteriner di\nwilayah Papua, perlu dilakukan peningkatan\norganisasi Unit Pelaksana Teknis Loka Veteriner\nJayapura menjadi Balai Veteriner Jayapura di\nKementerian Pertanian;\nb. bahwa peningkatan organisasi Unit Pelaksana Teknis\nLoka Veteriner menjadi Balai Veteriner Jayapura telah\nmendapatkan persetujuan tertulis dari Menteri\nPendayagunaan Aparatur Negara dan Reformasi\nBirokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu\nmenetapkan Peraturan Menteri Pertanian tentang\nPerubahan atas Peraturan Menteri Pertanian Nomor\n12 Tahun 2023 tentang Organisasi dan Tata Kerja Unit\nPelaksana Teknis Lingkup Direktorat Jenderal\nPeternakan dan Kesehatan Hewan\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 117 Tahun 2022 tentang Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 19 Tahun 2022\ntentang Organisasi dan Tata Kerja Kementerian Pertanian Peraturan Menteri Pertanian Nomor 12 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana\nTeknis Lingkup Direktorat Jenderal Peternakan dan\nKesehatan Hewan\nOrganisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Peternakan dan Kesehatan Hewan",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 09 Oktober 2024.\nPeraturan Menteri Pertanian Nomor 12 Tahun 2023 diubah",
+ "citations": [
+  "PERATURANMENTERI-2023-12",
+  "UU-2008-39",
+  "PERPRES-2022-117",
+  "PERATURANMENTERI-2022-19"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/367125/Permentan_07-2024_OTK%20UPT%20PKH.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:29Z"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "PERMENTAN-2026-5",
+ "source": "bpk",
+ "bpk_id": 350175,
+ "url": "https://peraturan.bpk.go.id/Details/350175/permentan-no-5-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 5 Tahun 2026 tentang Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 Tentang Pelepasan Varietas Tanaman",
+ "about": "Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 Tentang Pelepasan Varietas Tanaman",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM AGRARIA",
+ "date_enacted": "2026-02-24",
+ "date_promulgated": "2026-02-28",
+ "date_effective": "2026-02-28",
+ "gazette": "BN.2026 (141)/6 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 257897,
+   "label": "Permentan No. 23 Tahun 2023",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman"
+  }
+ ],
+ "abstract": "bahwa pelepasan calon varietas tanaman baik berasal\ndari pemuliaan di dalam negeri, introduksi dari luar\nnegeri, atau varietas lokal yang mempunyai\nkeunggulan dapat dilakukan setelah memenuhi\npersyaratan pelepasan varietas tanaman\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara\nRepublik Indonesia Tahun 1945; Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara; Undang-Undang Nomor 32 Tahun 2009 tentang\nPerlindungan dan Pengelolaan Lingkungan Hidup; Peraturan Pemerintah Nomor 21 Tahun 2005 tentang Keamanan Hayati Produk Rekayasa Genetik; Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 38 Tahun 2019\ntentang Pelepasan Varietas Tanaman; Peraturan Menteri Pertanian Nomor 02 Tahun 2025\ntentang Organisasi dan Tata Kerja Kementerian Pertanian\nPeraturan ini merubah beberapa ketentuan, antara lain Pasal 1, Pasal 32, dan Pasal 33 pada Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas\nTanaman sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 23 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 28 Februari 2026.\nMerubah sebagian Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 23 Tahun 2023 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 38 Tahun 2019 tentang Pelepasan Varietas Tanaman",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-32",
+  "PP-2005-21",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2019-38",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2023-23"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413884/Permentan%20No.%205%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:10Z"
+}

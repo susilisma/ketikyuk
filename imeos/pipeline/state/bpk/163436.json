@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2021-1",
+ "source": "bpk",
+ "bpk_id": 163436,
+ "url": "https://peraturan.bpk.go.id/Details/163436/permen-lhk-no-1-tahun-2021",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2021,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 1 Tahun 2021 tentang Program Penilaian Peringkat Kinerja Perusahaan Dalam Pengelolaan Lingkungan Hidup",
+ "about": "Program Penilaian Peringkat Kinerja Perusahaan Dalam Pengelolaan Lingkungan Hidup",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2021-01-27",
+ "date_promulgated": "2021-02-02",
+ "date_effective": "2021-02-02",
+ "gazette": "BN 2021/ NO 82; http://jdih.menlhk.co.id/: 34 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345480,
+   "label": "Permen LH/BPLH No. 7 Tahun 2025",
+   "about": "Program Penilaian Peringkat Kinerja Pengelolaan Lingkungan Hidup"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163437,
+   "label": "Permen LH No. 3 Tahun 2014",
+   "about": "Program Penilaian Peringkat Kinerja Perusahaan Dalam Pengelolaan Lingkungan Hidup"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 02 Februari 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/156185/Permen%20LHK%20Nomor%201%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:45Z"
+}

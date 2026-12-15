@@ -1,0 +1,51 @@
+{
+ "id": "PERMENESDM-2025-13",
+ "source": "bpk",
+ "bpk_id": 328930,
+ "url": "https://peraturan.bpk.go.id/Details/328930/permen-esdm-no-13-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 13 Tahun 2025 tentang Ruang Bebas Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah, Bangunan, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik",
+ "about": "Ruang Bebas Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah, Bangunan, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-04-25",
+ "date_promulgated": "2025-04-30",
+ "date_effective": "2025-04-30",
+ "gazette": "BN.2025 (295)/100 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 257415,
+   "label": "Permen ESDM No. 13 Tahun 2021",
+   "about": "Ruang Bebas dan Jarak Bebas Minimum Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah, Bangunan, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik"
+  },
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 143358,
+   "label": "Permen ESDM No. 33 Tahun 2016",
+   "about": "Penyelesaian Teknis Terhadap Tanah, Bangunan, Dan/Atau Tanaman Yang Dikuasai Masyarakat Pada Kawasan Hutan Dalam Rangka Percepatan Pembangunan Infrastruktur Ketenagalistrikan"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan pelayanan dan\nmenyederhanakan proses pelaksanaan kompensasi atas\ntanah, bangunan, dan/atau tanaman yang berada di\nbawah ruang bebas jaringan transmisi tenaga listrik,\nperlu mengatur mengenai ruang bebas jaringan transmisi\ntenaga listrik dan kompensasi atas tanah, bangunan,\ndan/atau tanaman yang berada di bawah ruang bebas\njaringan transmisi tenaga listrik;\nb. bahwa pengaturan yang berkaitan dengan kompensasi\natas tanah, bangunan, dan/atau tanaman yang berada di\nbawah ruang bebas jaringan transmisi tenaga listrik\ntermasuk penyelesaian teknis untuk penggunaan tanah\nsecara tidak langsung di kawasan hutan sudah tidak\nsesuai dengan kebutuhan hukum serta untuk\nmempercepat proses kompensasi berupa penyelesaian\nteknis pada kawasan hutan, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu menetapkan\nPeraturan Menteri Energi dan Sumber Daya Mineral\ntentang Ruang Bebas Jaringan Transmisi Tenaga Listrik\ndan Kompensasi atas Tanah, Bangunan, dan/atau\nTanaman yang Berada di Bawah Ruang Bebas Jaringan\nTransmisi Tenaga Listrik;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 30 Tahun 2009, Peraturan Pemerintah Nomor 14 Tahun 2012, Peraturan Pemerintah Nomor 25 Tahun 2021, Peraturan Presiden Nomor 169 Tahun 2024 dan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, ruang bebas dan jarak bebas minimum, kompensasi atas tanah, bangunan, dan/atau tanaman, pemeliharaan area ruang bebas jaringan transmisi, pembinaan dan pengawasan, sanksi administratif, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 30 April 2025.\nMencabut dan menyatakan tidak berlaku sebagian Permen ESDM Nomor 33 Tahun 2016 yaitu ketentuan terkait penyelesaian teknis untuk penggunaan tanah secara tidak langsung di Kawasan Hutan dan mencabut Permen ESDM No. 13 Tahun 2021",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-30",
+  "PP-2012-14",
+  "PP-2021-25",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2024-9"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/390825/permen-esdm-no-13-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:32Z"
+}

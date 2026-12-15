@@ -1,0 +1,37 @@
+{
+ "id": "PERMENTAN-2014-117",
+ "source": "bpk",
+ "bpk_id": 161706,
+ "url": "https://peraturan.bpk.go.id/Details/161706/permentan-no-117permentansr120102014-tahun-20",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "117",
+ "number_raw": "117/Permentan/SR.120/10/2014",
+ "year": 2014,
+ "title": "Peraturan Menteri Pertanian Nomor 117/Permentan/SR.120/10/2014 Tahun 2014 tentang Penetapan dan Pelepasan Rumpun Atau Galur Hewan",
+ "about": "Penetapan dan Pelepasan Rumpun Atau Galur Hewan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2014-10-06",
+ "date_promulgated": "2014-10-09",
+ "date_effective": "2014-10-09",
+ "gazette": "BN.2013 No. 1513, peraturan.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 320993,
+   "label": "Permentan No. 13 Tahun 2025",
+   "about": "Penetapan dan Pelepasan Rumpun atau Galur dari Sumber Daya Genetik Hewan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 09 Oktober 2014.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/192970/Permentan%20Nomor%20117%20Tahun%202014.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:21Z"
+}

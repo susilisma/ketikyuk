@@ -1,0 +1,55 @@
+{
+ "id": "PERMENKKP-2023-33",
+ "source": "bpk",
+ "bpk_id": 271199,
+ "url": "https://peraturan.bpk.go.id/Details/271199/permen-kkp-no-33-tahun-2023",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "33",
+ "number_raw": "33",
+ "year": 2023,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 33 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut",
+ "about": "Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2023-10-16",
+ "date_promulgated": "2023-10-18",
+ "date_effective": "2023-10-18",
+ "gazette": "BN 2023 (831) : 24 hlm.; jdih.kkp.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 353286,
+   "label": "Permen KKP No. 6 Tahun 2026",
+   "about": "Perubahan Kedua Atas Peraturan Menteri Kelautan dan \r\nPerikanan Nomor 33 Tahun 2023 Tentang Peraturan \r\nPelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 \r\nTentang Pengelolaan Hasil Sedimentasi di Laut"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 315392,
+   "label": "Permen KKP No. 3 Tahun 2025",
+   "about": "Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 33 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi Di Laut"
+  },
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 189816,
+   "label": "Permen KKP No. 10 Tahun 2021",
+   "about": "Standar Kegiatan Usaha Dan Produk Pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 5 ayat (7), Pasal 12 ayat (5), Pasal 15 ayat (5), dan Pasal 21 ayat (7) Peraturan Pemerintah Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut diperlukan pengaturan lebih lanjut mengenai tata cara penyusunan dokumen perencanaan pengelolaan hasil sedimentasi di laut, laporan realisasi volume pengangkutan dan penempatan hasil sedimentasi di laut, permintaan hasil sedimentasi di laut untuk memenuhi kebutuhan dalam negeri dan ekspor, dan tata cara pelaksanaan monitoring dan evaluasi.\nDasar hukum Permen Kelautan dan Perikanan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 39 Tahun 2008; PP Nomor 26 Tahun 2023; Perpres Nomor 38 Tahun 2023; dan Permen Kelautan dan Perikanan Nomor 48/PERMEN-KP/2020.\nPermen Kelautan dan Perikanan ini mengatur tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Pengelolaan Hasil Sedimentasi di Laut dilakukan untuk: a) menanggulangi sedimentasi yang dapat menurunkan daya dukung dan daya tampung ekosistem pesisir dan laut serta kesehatan laut; dan b) mengoptimalkan Hasil Sedimentasi di Laut untuk kepentingan pembangunan dan rehabilitasi ekosistem pesisir dan laut.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 18 Oktober 2023.\nPada saat Peraturan Menteri ini mulai berlaku, ketentuan mengenai standar usaha penggalian pasir: pemanfaatan pasir laut yang tercantum dalam Lampiran I huruf A angka 3 Peraturan Menteri Kelautan dan Perikanan Nomor 10 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Kelautan dan Perikanan (Berita Negara Republik Indonesia Tahun 2021 Nomor 317), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 34 hlm.",
+ "citations": [
+  "PP-2023-26",
+  "UU-2008-39",
+  "PERPRES-2023-38"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/329172/2023permenkp033.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:12Z"
+}

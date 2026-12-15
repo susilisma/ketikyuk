@@ -1,0 +1,43 @@
+{
+ "id": "PERMENTAN-2025-21",
+ "source": "bpk",
+ "bpk_id": 341370,
+ "url": "https://peraturan.bpk.go.id/Details/341370/permentan-no-21-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "21",
+ "number_raw": "21",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 21 Tahun 2025 tentang Pemberian Tugas Belajar Pegawai Negeri Sipil Kementerian Pertanian",
+ "about": "Pemberian Tugas Belajar Pegawai Negeri Sipil Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-09-19",
+ "date_promulgated": "2025-09-24",
+ "date_effective": "2025-09-24",
+ "gazette": "BN.2025 (713)/54 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 224996,
+   "label": "Permentan No. 31 Tahun 2021",
+   "about": "Pedoman Pemberian Tugas Belajar dan Izin Belajar Pegawai Negeri Sipil Lingkup Kementerian Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk optimalisasi pengembangan kompetensi dan pengembangan karier Pegawai Negeri Sipil yang sesuai dengan kebutuhan organisasi, telah diatur mengenai pemberian tugas belajar dan izin belajar Pegawai Negeri Sipil Kementerian Pertanian dalam Peraturan Menteri Pertanian Nomor 31 Tahun 2021 tentang Pedoman Pemberian Tugas Belajar dan Izin Belajar Pegawai Negeri Sipil Lingkup Kementerian Pertanian; b. bahwa untuk menyesuaikan dengan perubahan strategis dalam melaksanakan pengembangan kompetensi Pegawai Negeri Sipil melalui jalur pendidikan, perlu mengganti Peraturan Menteri Pertanian Nomor 31 Tahun 2021 tentang Pedoman Pemberian Tugas Belajar dan Izin Belajar Pegawai Negeri Sipil Lingkup Kementerian Pertanian; c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Pemberian Tugas Belajar Pegawai Negeri Sipil Kementerian Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur mengenai ketentuan umum; perencanaan; persyaratan dan penetapan petugas belajar; jenis, program, dan jangka waktu; pembatalan, perpanjangan, dan penghentian tugas belajar; hak dan kewajiban petugas belajar; pembiayaan; pengaktifan bekerja kembali; pengembalian biaya tugas belajar; tugas belajar biaya mandiri; pemantauan dan evaluasi; ketentuan peralihan; dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 24 September 2025.\nPeraturan Menteri Pertanian Nomor 31 Tahun 2021 tentang Pedoman Tugas Belajar dan Izin Belajar Pegawai Negeri Sipil Lingkup Kementerian Pertanian dicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERATURANMENTERI-2021-31",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/404484/Permentan%20Nomor%2021%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:09Z"
+}

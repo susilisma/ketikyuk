@@ -1,0 +1,40 @@
+{
+ "id": "PERMENHUB-2023-9",
+ "source": "bpk",
+ "bpk_id": 254396,
+ "url": "https://peraturan.bpk.go.id/Details/254396/permenhub-no-9-tahun-2023",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2023,
+ "title": "Peraturan Menteri Perhubungan Nomor 9 Tahun 2023 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 175 Tentang Penyelenggara Pelayanan Informasi Aeronautika",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 175 Tentang Penyelenggara Pelayanan Informasi Aeronautika",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PERS, POS, DAN PERIKLANAN - TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2023-03-16",
+ "date_promulgated": "2023-03-24",
+ "date_effective": "2023-03-24",
+ "gazette": "BN 2023 (266) : 6 Halaman, jdih.dephub.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361237,
+   "label": "Permenhub No. 11 Tahun 2026",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 175 tentang Penyelenggara Pelayanan Informasi Aeronautika"
+  }
+ ],
+ "abstract": "Bahwa untuk menjamin terpenuhinya ketentuan nasional dan internasional dalam pelaksanaan pelayanan navigasi penerbangan perlu mengganti\nPeraturan Menteri Perhubungan Nomor PM 111 Tahun 2018 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 175 (Civil Aviation Safety Regulation Part 175) tentang Pelayanan Informasi Aeronautika, karena\nsudah tidak sesuai dengan perkembangan dan kebutuhan hukum.\nPasal 17 AYAT (30) UUD 1945; UU No. 39 Tahun 2008; UU No. 1 Tahun 2009; Dan Permenhub No. PM 17 Tahun 2022\nPasal 2\nPeraturan Menteri ini mengatur mengenai:\na. sertifikasi Penyelenggara Pelayanan Informasi\nAeronautika;\nb. penyelenggaraan pelayanan informasi aeronautika;\nc. kewenangan dan kewajiban Penyelenggara Pelayanan\nInformasi Aeronautika; dan\nd. pengenaan sanksi administratif.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 24 Maret 2023.\nLampiran file: 48 hlm.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/311055/2023pmkemenhub009-compressed-1.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:18Z"
+}

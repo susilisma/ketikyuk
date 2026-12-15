@@ -1,0 +1,46 @@
+{
+ "id": "PERMENTAN-2025-6",
+ "source": "bpk",
+ "bpk_id": 317529,
+ "url": "https://peraturan.bpk.go.id/Details/317529/permentan-no-6-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 6 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 05/Permentan/KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 05/Permentan/KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar",
+ "issuer": "Kementerian Pertanian",
+ "subject": "KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-19",
+ "date_promulgated": "2025-03-21",
+ "date_effective": "2025-03-21",
+ "gazette": "BN.2025 (213)/24 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 160991,
+   "label": "Permentan No. 05/PERMENTAN/KB.410/1/2018  Tahun 2018",
+   "about": "Pembukaan Dan/Atau Pengolahan Lahan Perkebunan Tanpa Membakar"
+  }
+ ],
+ "abstract": "a. bahwa untuk mengantisipasi dan menanggulangi kebakaran lahan perkebunan telah ditetapkan Peraturan Menteri Pertanian Nomor 05/Permentan/ KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar;\nb. bahwa untuk menyesuaikan dengan perkembangan teknologi dan meningkatkan efektivitas penanggulangan kebakaran lahan perkebunan,\nPeraturan Menteri Pertanian Nomor 05/Permentan/ KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar perlu\ndiubah;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 05/Permentan/KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Undang-Undang Nomor 39 Tahun 2014 tentang Perkebunan sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, Peraturan Menteri Pertanian Nomor 05/PERMENTAN/ KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar dan Peraturan Menteri Pertanian Nomor 02 Tahun 2025\ntentang Organisasi dan Tata Kerja Kementerian Pertanian.\nPeraturan ini mengatur tentang perubahan Pasal 1, Pasal 4, Pasal 6, Pasal 7, Pasal 11, Pasal 14, Pasal 15, Pasal 17, Pasal 21, Pasal 22, Pasal 23, Pasal 25, Pasal 30, Pasal 34, Pasal 35, dan Lampiran III, IV, V peraturan sebelumnya",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 21 Maret 2025.\nPeraturan ini mengubah Peraturan Menteri Pertanian Nomor 05/Permentan/KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar",
+ "citations": [
+  "PERATURANMENTERI-2018-5",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2014-39",
+  "UU-2023-6",
+  "PERPPU-2022-2",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/378887/Permentan_06-2025_TTE.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:37Z"
+}

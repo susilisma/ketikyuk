@@ -1,0 +1,58 @@
+{
+ "id": "PERMENTAN-2025-1",
+ "source": "bpk",
+ "bpk_id": 313769,
+ "url": "https://peraturan.bpk.go.id/Details/313769/permentan-no-1-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 1 Tahun 2025 tentang Layanan Informasi Publik Lingkup Kementerian Pertanian",
+ "about": "Layanan Informasi Publik Lingkup Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN - INFORMASI PUBLIK",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-01-07",
+ "date_promulgated": "2025-01-13",
+ "date_effective": "2025-01-13",
+ "gazette": "BN.2025 (20)/15 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 161019,
+   "label": "Permentan No. 32/PERMENTAN/HM.130/7/2018 Tahun 2018",
+   "about": "Pedoman Pengujian Konsekuensi Informasi  Di Lingkungan Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160598,
+   "label": "Permentan No. 25/Permentan/HM.130/5/2016 Tahun 2016",
+   "about": "Perubahan Atas Peraturan Menteri Pertanian Nomor 32/Permentan/OT.140/5/2011 Tentang Pengelolaan Dan  Pelayanan Informasi Publik  Di Lingkungan  Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160128,
+   "label": "Permentan No. 32/Permentan/OT.140/5/2011 Tahun 2011",
+   "about": "Pengelolaan dan Pelayanan Informasi Publik di Lingkungan Kementerian Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk mengimplementasikan kewajiban Kementerian Pertanian selaku badan publik untuk membuka akses atas informasi publik, telah ditetapkan Peraturan Menteri Pertanian Nomor\n32/Permentan/OT.140/5/2011 tentang Pengelolaan\ndan Pelayanan Informasi Publik lingkup Kementerian\nPertanian sebagaimana telah diubah dengan Peraturan\nMenteri Pertanian Nomor 25/Permentan/HM.130/\n5/2016 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 32/Permentan/OT.140/5/2011 tentang Pengelolaan dan Pelayanan Informasi Publik lingkup Kementerian Pertanian;\nb. bahwa Peraturan Menteri Pertanian Nomor\n32/Permentan/OT.140/5/2011 tentang Pengelolaan dan Pelayanan Informasi Publik lingkup Kementerian\nPertanian sebagaimana telah diubah dengan Peraturan\nMenteri Pertanian Nomor 25/Permentan/HM.130/\n5/2016 tentang Perubahan atas Peraturan Menteri\nPertanian Nomor 32/Permentan/OT.140/5/2011 tentang Pengelolaan dan Pelayanan Informasi Publik lingkup Kementerian Pertanian sudah tidak sesuai dengan perkembangan hukum, dan untuk meningkatkan Iayanan informasi publik di lingkungan Kementerian Pertanian, serta simplifikasi peraturan perundang-undangan, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Pertanian tentang Layanan Informasi Publik Lingkup Kementerian Pertanian;\nPasal 17 ayat (3) Undang-Undang Dasar Republik Indonesia Tahun 1945, Undang-undang Nomor 14 Tahun 2008, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 61 Tahun 2010, Peraturan Presiden Nomor 192 Tahun 2024 dan Peraturan Menteri Pertanian Nomor 19 Tahun 2022\nPeraturan ini mengatur tentang ketentuan umum, pengelola informasi publik, klasifikasi informasi publik, pelayanan informasi publik, pemantauan, evaluasi dan pelaporan, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 13 Januari 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Pertanian Nomor 32/Permentan/ OT.140/5/2011 tentang Pengelolaan dan Pelayanan Informasi Publik lingkup Kementerian Pertanian sebagaimana telah diubah dengan Peraturan\nMenteri Pertanian Nomor 25/Permentan/\nHM.130/5/2016 tentang Perubahan atas Peraturan\nMenteri Pertanian Nomor 32/Permentan/\nOT.140/5/2011 tentang Pengelolaan dan Pelayanan\nInformasi Publik lingkup Kementerian Pertanian\ndan Peraturan Menteri Pertanian Nomor 32/Permentan/\nHM.130/7/2018 tentang Pedoman Pengujian\nKonsekuensi Informasi lingkup Kementerian Pertanian",
+ "citations": [
+  "PERATURANMENTERI-2011-32",
+  "UU-2008-14",
+  "UU-2008-39",
+  "PP-2010-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2022-19"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/374665/Permentan_01-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:44Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "PERMENTAN-2011-38",
+ "source": "bpk",
+ "bpk_id": 161488,
+ "url": "https://peraturan.bpk.go.id/Details/161488/permentan-no-38permentanot14072011-tahun-2011",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "38",
+ "number_raw": "38/Permentan/OT.140/7/2011",
+ "year": 2011,
+ "title": "Peraturan Menteri Pertanian Nomor 38/Permentan/OT.140/7/2011 Tahun 2011 tentang Pendaftaran Varietas Tanaman Hortikultura",
+ "about": "Pendaftaran Varietas Tanaman Hortikultura",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2011-07-14",
+ "date_promulgated": "2011-07-20",
+ "date_effective": "2011-07-20",
+ "gazette": "BN.2011 No. 436, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 341415,
+   "label": "Permentan No. 24 Tahun 2025",
+   "about": "Pendaftaran Varietas Tanaman Hortikultura"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 20 Juli 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/154149/Permentan%20Nomor%2038%20Tahun%202011.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:03Z"
+}

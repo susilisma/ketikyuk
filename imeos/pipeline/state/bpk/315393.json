@@ -1,0 +1,43 @@
+{
+ "id": "PERMENKKP-2025-4",
+ "source": "bpk",
+ "bpk_id": 315393,
+ "url": "https://peraturan.bpk.go.id/Details/315393/permen-kkp-no-4-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 4 Tahun 2025 tentang Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 tentang Pelaksanaan Tugas Pengawasan Perikanan",
+ "about": "Perubahan Atas Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 tentang Pelaksanaan Tugas Pengawasan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-02-24",
+ "date_promulgated": "2025-03-03",
+ "date_effective": "2025-03-03",
+ "gazette": "BN.2025 (143)/15 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 159477,
+   "label": "Permen KKP No. 47/PERMEN-KP/2020 Tahun 2020",
+   "about": "Pelaksanaan Tugas Pengawas Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mengakomodasi perkembangan pengawasan yang semakin kompleks, perlu dilakukan penguatan pelaksanaan pengawasan perikanan yang efektif dan efisien;\nb. bahwa Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 tentang Pelaksanaan Tugas Pengawas Perikanan sudah tidak sesuai dengan perkembangan pelaksanaan tugas dan perkembangan hukum, sehingga perlu diubah;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 tentang Pelaksanaan Tugas Pengawas Perikanan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 31 Tahun 2004, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 193 Tahun 2024, Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 tentang Pelaksanaan Tugas Pengawas Perikanan yaitu tentang ketentuan umum, pengawas perikanan, tugas Pengawas Perikanan di WPPNRI, Pelaksanaan tugas Pengawas Perikanan di Kapal Perikanan, Pelaksanaan tugas Pengawas Perikanan di Pelabuhan Perikanan, Pelaksanaan tugas Pengawas Perikanan di area Pembenihan Ikan, Pelaksanaan tugas Pengawas Perikanan di UPI, Hasil Pengawasan Perikanan dan Pengenaan tindakan lain menurut hukum",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 03 Maret 2025.\nPeraturan Menteri Kelautan dan Perikanan Nomor 47/PERMEN-KP/2020 tentang Pelaksanaan Tugas Pengawas Perikanan diubah sebagian",
+ "citations": [
+  "PERATURANMENTERI-2020-47",
+  "UU-2004-31",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/376472/2025permenkp004.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:41Z"
+}

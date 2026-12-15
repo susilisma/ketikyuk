@@ -1,0 +1,52 @@
+{
+ "id": "PERMENLH-2025-16",
+ "source": "bpk",
+ "bpk_id": 345651,
+ "url": "https://peraturan.bpk.go.id/Details/345651/permen-lhbplh-no-16-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 16 Tahun 2025 tentang Rencana",
+ "about": "Rencana",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM LINGKUNGAN",
+ "date_enacted": "2025-09-17",
+ "date_promulgated": "2025-09-24",
+ "date_effective": "2025-09-24",
+ "gazette": "BN 2025 (716) : 289 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 210843,
+   "label": "Permen LHK No. 1 Tahun 2022",
+   "about": "Perubahan atas Peraturan Menteri Lingkungan Hidupdan Kehutanan Nomor P.16/MENLHK/SETJEN/SET.1/8/2020 tentang Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163463,
+   "label": "Permen LHK No. 16 Tahun 2020",
+   "about": "Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024"
+  }
+ ],
+ "abstract": "bahwa untuk melaksanakan ketentuan Pasal 19 ayat (2)\nUndang-Undang Nomor 25 Tahun 2004 tentang Sistem\nPerencanaan Pembangunan Nasional, Pasal 17 ayat (3)\nPeraturan Pemerintah Nomor 40 Tahun 2006 tentang Tata\nCara Penyusunan Rencana Pembangunan Nasional, dan\nPasal 19 ayat (1) Peraturan Presiden Nomor 80 Tahun\n2025 tentang Penyusunan Rencana Strategis dan Rencana\nKerja\nKementerian/Lembaga,\nPeraturan\nMenteri\nperlu\nLingkungan\nmenetapkan\nHidup/Badan\nPengendalian Lingkungan Hidup tentang Rencana\nStrategis\nKementerian\nLingkungan\nHidup/Badan\nPengendalian Lingkungan Hidup Tahun 2025-2029\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 25 Tahun 2004; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 40 Tahun 2006; Perpres Nomor 182 Tahun 2024; Perpres Nomor I83 Tahun\n2024; Perpres Nomor 12 Tahun 2025; Perpres Nomor 80 Tahun 2025; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024 sebagaimana diubah dengan Permen LH/BPLH Nomor 9 Tahun 2025\nPeraturan ini mengatur mengenai Rencana Strategis Kementerian LH; Data dan informasi kinerja rencana",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 24 September 2025.\nPeraturan yang dicabut Peraturan Menteri Lingkungan Hidup dan\nKehutanan Nomor 16 Tahun 2020",
+ "citations": [
+  "UU-2004-25",
+  "PP-2006-40",
+  "PERPRES-2025-80",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-182",
+  "PERPRES-2025-12"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408997/permenklhbph-no-16-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:28Z"
+}

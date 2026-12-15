@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2022-1",
+ "source": "bpk",
+ "bpk_id": 210843,
+ "url": "https://peraturan.bpk.go.id/Details/210843/permen-lhk-no-1-tahun-2022",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2022,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 1 Tahun 2022 tentang Perubahan atas Peraturan Menteri Lingkungan Hidupdan Kehutanan Nomor P.16/MENLHK/SETJEN/SET.1/8/2020 tentang Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024",
+ "about": "Perubahan atas Peraturan Menteri Lingkungan Hidupdan Kehutanan Nomor P.16/MENLHK/SETJEN/SET.1/8/2020 tentang Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "Alias",
+ "date_enacted": "2022-01-12",
+ "date_promulgated": "2022-01-20",
+ "date_effective": "2022-01-20",
+ "gazette": "BN. 2022 No. 80, jdih.menlhk.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345651,
+   "label": "Permen LH/BPLH No. 16 Tahun 2025",
+   "about": "Rencana \r\nStrategis \r\nKementerian \r\nLingkungan \r\nHidup/Badan \r\nPengendalian Lingkungan Hidup Tahun 2025-2029"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 163463,
+   "label": "Permen LHK No. 16 Tahun 2020",
+   "about": "Rencana Strategis Kementerian Lingkungan Hidup dan Kehutanan Tahun 2020-2024"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 20 Januari 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/204984/permen%20LHK%20No.%201%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:29Z"
+}

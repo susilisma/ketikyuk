@@ -1,0 +1,42 @@
+{
+ "id": "PERMENLHK-2019-52",
+ "source": "bpk",
+ "bpk_id": 297090,
+ "url": "https://peraturan.bpk.go.id/Details/297090/permen-lhk-no-52-tahun-2019",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "52",
+ "number_raw": "52",
+ "year": 2019,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 52 Tahun 2019 tentang Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah",
+ "about": "Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "LINGKUNGAN HIDUP - PENDIDIKAN",
+ "field": "REFERENSI",
+ "date_enacted": "2019-09-27",
+ "date_promulgated": "2019-10-08",
+ "date_effective": "2019-10-08",
+ "gazette": "BN.2019/1152 (21 hlm)",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345468,
+   "label": "Permen LH/BPLH No. 5 Tahun 2025",
+   "about": "Penyelenggaraan Program Adiwiyata"
+  }
+ ],
+ "abstract": "Berdasarkan ketentuan Pasal 28H ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 ditegaskan hak masyarakat untuk mendapatkan lingkungan hidup yang baik dan sehat, yang\nditindaklanjuti pelaksanaannya dalam Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup, di antaranya melalui langkah-langkah pengelolaan lingkungan hidup, pengawasan dan penegakan hukum, serta edukasi publik atau pendidikan lingkungan hidup bagi masyarakat\nPasal 28H ayat (1) UUD 1945; UU No 20 Tahun 2003; UU No 32 Tahun 2009; UU No 23 Tahun 2014; Perpres No 16 Tahun 2015; dan Permen LHK No P.18/Menlhk-II/2015\nGerakan PBLHS untuk mewujudkan:\na. perilaku warga sekolah yang bertanggung jawab dalam upaya pelestarian fungsi lingkungan hidup; dan\nb. peningkatan kualitas lingkungan hidup.",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 08 Oktober 2019.\n21",
+ "citations": [
+  "UU-2009-32",
+  "UU-2003-20",
+  "UU-2014-23",
+  "PERPRES-2015-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/356573/P.52-GERAKAN%20PEDULI%20LINGKUNGAN%20SEKOLAH.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:51Z"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "PERMENKKP-2025-21",
+ "source": "bpk",
+ "bpk_id": 345174,
+ "url": "https://peraturan.bpk.go.id/Details/345174/permen-kkp-no-21-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "21",
+ "number_raw": "21",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 21 Tahun 2025 tentang Pakan Ikan",
+ "about": "Pakan Ikan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-11-14",
+ "date_promulgated": "2025-11-14",
+ "date_effective": "2025-11-14",
+ "gazette": "BN.2025 (941)/30 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 265219,
+   "label": "Permen KKP No. 4 Tahun 2023",
+   "about": "Pakan Ikan"
+  }
+ ],
+ "abstract": "a. bahwa dengan terdapat perubahan organisasi dan tata kerja di lingkungan Kementerian Kelautan dan Perikanan, perlu melakukan perubahan terhadap kewenangan penerbitan perizinan berusaha untuk menunjang kegiatan usaha di bidang pakan ikan;\nb. bahwa untuk meningkatkan produksi dan mutu pakan ikan yang beredar di dalam negeri, serta terdapatnya kebutuhan masyarakat terhadap bahan baku pakan ikan, perlu melakukan perubahan pengaturan pada layanan pemasukan bahan baku pakan ikan dan/atau pakan ikan;\nc. bahwa Peraturan Menteri Kelautan dan Perikanan\nNomor 4 Tahun 2023 tentang Pakan Ikan sudah tidak\nsesuai dengan kebutuhan hukum dan kebutuhan organisasi, sehingga perlu diganti;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, serta untuk melaksanakan ketentuan Pasal 31 ayat (4) dan Pasal 33 ayat (3) Peraturan Pemerintah Nomor 28\nTahun 2017 tentang Pembudidayaan Ikan, perlu menetapkan Peraturan Menteri Kelautan dan\nPerikanan tentang Pakan Ikan;\nPasal 17 ayat (3) Undang-Undang Dasar Negara\nRepublik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 28 Tahun 2017, Peraturan Presiden Nomor 193 Tahun 2024 dan Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025\nPeraturan ini mengatur tentang ketentuan umum, penyediaan, layanan perizinan di bidang pakan ikan, pelaporan, pengawasan, pemantauan dan evaluasi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 14 November 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Kelautan dan Perikanan Nomor 4\nTahun 2023 tentang Pakan Ikan dan ketentuan mengenai pembinaan dalam rangka\npemenuhan penerapan prinsip CPPIB dalam Peraturan\nPeraturan Menteri Kelautan dan Perikanan Nomor 16\nTahun 2024 tentang Kewenangan Pembinaan dan\nPengendalian dalam rangka Penerbitan Sertifikat Jaminan Mutu dan Keamanan Hasil Perikanan",
+ "citations": [
+  "PERATURANMENTERI-2023-4",
+  "PP-2017-28",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/408456/-2025permenkp021_1763706616.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:57Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2019-20",
+ "source": "bpk",
+ "bpk_id": 104353,
+ "url": "https://peraturan.bpk.go.id/Details/104353/permenhub-no-20-tahun-2019",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "20",
+ "number_raw": "20",
+ "year": 2019,
+ "title": "Peraturan Menteri Perhubungan Nomor 20 Tahun 2019 tentang Tata Cara dan Formulasi Perhitungan Tarif Batas Atas Penumpang Pelayanan Kelas Ekonomi Angkutan Udara Niaga Berjadwal Dalam Negeri",
+ "about": "Tata Cara dan Formulasi Perhitungan Tarif Batas Atas Penumpang Pelayanan Kelas Ekonomi Angkutan Udara Niaga Berjadwal Dalam Negeri",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2019-03-28",
+ "date_promulgated": "2019-03-28",
+ "date_effective": "2019-03-28",
+ "gazette": "BN.2019/NO.347, jdih.dephub. go.id : 17 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361227,
+   "label": "Permenhub No. 8 Tahun 2026",
+   "about": "Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103181,
+   "label": "Permenhub No. 14 Tahun 2016",
+   "about": "Mekanisme Formulasi Perhitungan Dan Penetapan Tarif Batas Bawah Penumpang Pelayanan Kelas Ekonomi Angkutan Udara Niaga Berjadwal Dalam Negeri"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 28 Maret 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/270799/PM_20_Tahun_2019.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:10Z"
+}

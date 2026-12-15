@@ -1,0 +1,44 @@
+{
+ "id": "PERMENHUB-2017-74",
+ "source": "bpk",
+ "bpk_id": 103068,
+ "url": "https://peraturan.bpk.go.id/Details/103068/permenhub-no-74-tahun-2017",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "74",
+ "number_raw": "74",
+ "year": 2017,
+ "title": "Peraturan Menteri Perhubungan Nomor 74 Tahun 2017 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 830 (Civil Aviation Safety Regulation Part 830) tentang Prosedur Investigasi Kecelakaan dan Kejadian Serius Pesawat Udara Sipil",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 830 (Civil Aviation Safety Regulation Part 830) tentang Prosedur Investigasi Kecelakaan dan Kejadian Serius Pesawat Udara Sipil",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2017-08-21",
+ "date_promulgated": "2017-08-22",
+ "date_effective": "2017-08-22",
+ "gazette": "BN.2017/No.1155, jdih.dephub.go.id : 5 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351205,
+   "label": "Permenhub No. 2 Tahun 2026",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 19 tentang Sistem Manajemen Keselamatan Penyedia Jasa Penerbangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 103392,
+   "label": "Permenhub No. 14 Tahun 2015",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 830 (Civil Aviation Safety Regulation Part 830) Tentang Pemberitahuan dan Pelaporan Kecelakaan, Kejadian Serius Pesawat Udara Sipil Serta Prosedur Investigasi Kecelakaan dan Kejadian Serius Pesawat Udara Sipil"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 22 Agustus 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/93740/PM_74_TAHUN_2017_REV.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:03Z"
+}

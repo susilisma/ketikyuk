@@ -1,0 +1,37 @@
+{
+ "id": "PERMENESDM-2012-14",
+ "source": "bpk",
+ "bpk_id": 143823,
+ "url": "https://peraturan.bpk.go.id/Details/143823/permen-esdm-no-14-tahun-2012",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "14",
+ "number_raw": "14",
+ "year": 2012,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2012 tentang Manajemen Energi",
+ "about": "Manajemen Energi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2012-05-29",
+ "date_promulgated": "2012-05-30",
+ "date_effective": "2012-05-30",
+ "gazette": "BN 2012/ NO 557; PERATURAN.GO.ID : 13 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317641,
+   "label": "Permen ESDM No. 8 Tahun 2025",
+   "about": "Manajemen Energi"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 30 Mei 2012.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/135358/Permen%20ESDM%20Nomor%2014%20Tahun%202012.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:45Z"
+}

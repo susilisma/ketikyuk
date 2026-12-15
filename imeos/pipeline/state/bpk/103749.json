@@ -1,0 +1,52 @@
+{
+ "id": "PERMENATRBPN-2017-4",
+ "source": "bpk",
+ "bpk_id": 103749,
+ "url": "https://peraturan.bpk.go.id/Details/103749/permen-agrariakepala-bpn-no-4-tahun-2017",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2017,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 4 Tahun 2017 tentang Standar Pelayanan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional",
+ "about": "Standar Pelayanan Kementerian Agraria Dan Tata Ruang/Badan Pertanahan Nasional",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - PERIZINAN, PELAYANAN PUBLIK - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2017-03-15",
+ "date_promulgated": "2017-03-17",
+ "date_effective": "2017-03-17",
+ "gazette": "BN 2017/ No 431, atrbpn.go.id : 8 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 209796,
+   "label": "Permen Agraria/Kepala BPN No. 12 Tahun 2021",
+   "about": "Pertimbangan Teknis Pertanahan"
+  },
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 103736,
+   "label": "Permen Agraria/Kepala BPN No. 15 Tahun 2018",
+   "about": "Pertimbangan Teknis Pertanahan"
+  },
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 317287,
+   "label": "Permen ATR/Kepala BPN No. 3 Tahun 2025",
+   "about": "Standar\r\nPelayanan Penataan Ruang di Lingkungan Kementerian\r\nAgraria dan Tata Ruang/Badan Pertanahan Nasional"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 17 Maret 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/94434/Permen%204%20Tahun%202017%20tentang%20SP%20Kementerian.pdf",
+  "https://peraturan.bpk.go.id/Download/94436/lampiran%20%20Peraturan%20menteri%20ATR%20Nomor%204%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:38Z"
+}

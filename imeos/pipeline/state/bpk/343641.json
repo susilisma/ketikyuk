@@ -1,0 +1,42 @@
+{
+ "id": "PERMENHUT-2026-1",
+ "source": "bpk",
+ "bpk_id": 343641,
+ "url": "https://peraturan.bpk.go.id/Details/343641/permenhut-no-1-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 1 Tahun 2026 tentang Manajemen Risiko Di Lingkungan Kementerian Kehutanan",
+ "about": "Manajemen Risiko Di Lingkungan Kementerian Kehutanan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - SISTEM PENGENDALIAN INTERN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-01-07",
+ "date_promulgated": "2026-01-28",
+ "date_effective": "2026-01-28",
+ "gazette": "BN RI Tahun 2026 Nomor 66",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut sebagian",
+   "target": null,
+   "target_bpk_id": 253768,
+   "label": "Permen LHK No. 5 Tahun 2023",
+   "about": "Manajemen Risiko"
+  }
+ ],
+ "abstract": "Bahwa untuk mewujudkan tata kelola pemerintahan yang efektif, efisien, transparan, dan akuntabel, perlu diatur manajemen risiko di lingkungan Kementerian Kehutanan yang sinergi dengan sistem perencanaan, penganggaran, dan pengendalian internal pemerintah;\nPasal 17 ayat (3) UUD 1945; UU No 39 Tahun 2008; PP No 60 Tahun 2008; Perpres No 39 Tahun 2023; Perpres No 175 Tahun 2024; dan Permenhut No 1 Tahun 2024.\nManajemen Risiko bertujuan untuk:\na. mewujudkan tata kelola pemerintahan yang baik;\nb. mengoptimalkan implementasi SPIP;\nc. menetapkan dan mengelola Risiko yang dihadapi, serta meminimalisasi dampak yang ditimbulkan;\nd. melindungi organisasi dari Risiko yang signifikan yang berpotensi menghambat pencapaian tujuan dan/atau sasaran;\ne. meningkatkan kinerja organisasi dalam pencapaian tujuan dan/atau sasaran yang telah ditetapkan; dan\nf. menciptakan kesadaran dan kepedulian pegawai mengenai pentingnya Manajemen Risiko.",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 28 Januari 2026.\nMencabut sebagian ketentuan yang mengatur mengenai Manajemen Risiko di lingkungan Kementerian berdasarkan Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 5 Tahun 2023\n15",
+ "citations": [
+  "UU-2008-39",
+  "PP-2008-60",
+  "PERPRES-2023-39",
+  "PERPRES-2024-175"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/406859/PERMENHUT_1_2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:13:16Z"
+}

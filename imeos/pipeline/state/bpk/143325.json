@@ -1,0 +1,37 @@
+{
+ "id": "PERMENESDM-2016-17",
+ "source": "bpk",
+ "bpk_id": 143325,
+ "url": "https://peraturan.bpk.go.id/Details/143325/permen-esdm-no-17-tahun-2016",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2016,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi Atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah Di Lingkungan Kementerian Energi Dan Sumber Daya Mineral",
+ "about": "Petunjuk Pelaksanaan Evaluasi Atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah Di Lingkungan Kementerian Energi Dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "Alias",
+ "date_enacted": "2016-06-21",
+ "date_promulgated": "2016-06-24",
+ "date_effective": "2016-06-24",
+ "gazette": "BN 2016/ NO 930; PERATURAN.GO.ID : 12 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351049,
+   "label": "Permen ESDM No. 16 Tahun 2025",
+   "about": "Pencabutan Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 17 Tahun 2016 tentang Petunjuk Pelaksanaan Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 24 Juni 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/134785/Permen%20ESDM%20Nomor%2017%20Tahun%202016.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:28Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "PERMENTAN-2021-29",
+ "source": "bpk",
+ "bpk_id": 224988,
+ "url": "https://peraturan.bpk.go.id/Details/224988/permentan-no-29-tahun-2021",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "29",
+ "number_raw": "29",
+ "year": 2021,
+ "title": "Peraturan Menteri Pertanian Nomor 29 Tahun 2021 tentang Penamaan dan Pendaftaran Varietas Tanaman",
+ "about": "Penamaan dan Pendaftaran Varietas Tanaman",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2021-07-28",
+ "date_promulgated": "2021-08-02",
+ "date_effective": "2021-08-02",
+ "gazette": "BN.2021/No.886, peraturan.go.id: 18 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 323266,
+   "label": "Permentan No. 17 Tahun 2025",
+   "about": "Perubahan Atas Peraturan Menteri Pertanian Nomor 29 Tahun 2021 tentang Penamaan dan Pendaftaran Varietas Tanaman"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 02 Agustus 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/219614/Nomor%2029%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:15Z"
+}

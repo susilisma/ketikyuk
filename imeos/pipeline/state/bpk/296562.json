@@ -1,0 +1,48 @@
+{
+ "id": "PERMENESDM-2024-9",
+ "source": "bpk",
+ "bpk_id": 296562,
+ "url": "https://peraturan.bpk.go.id/Details/296562/permen-esdm-no-9-tahun-2024",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2024,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024 tentang Organisasi Dan Tata Kerja Kementerian Energi Dan Sumber Daya Mineral",
+ "about": "Organisasi Dan Tata Kerja Kementerian Energi Dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-07-11",
+ "date_promulgated": "2024-07-26",
+ "date_effective": "2024-07-26",
+ "gazette": "BN.2024 (414)/125 hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 327375,
+   "label": "Permen ESDM No. 12 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175268,
+   "label": "Permen ESDM No. 15 Tahun 2021",
+   "about": "Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan tata kelola organisasi\nKementerian Energi dan Sumber Daya Mineral yang lebih efektif dan efisien dengan birokrasi yang lincah dan dinamis, perlu melakukan penataan kembali organisasi\ndan tata kerja Kementerian Energi dan Sumber Daya Mineral;\nb. bahwa penataan organisasi dan tata kerja di lingkungan\nKementerian Energi dan Sumber Daya Mineral telah\nmendapatkan persetujuan Menteri Pendayagunaan\nAparatur Negara dan Reformasi Birokrasi berdasarkan surat Nomor B/115/M.KT.01/2024;\nc. bahwa Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 15 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral sudah tidak sesuai dengan kebutuhan organisasi sehingga perlu diganti, serta untuk melaksanakan ketentuan Pasal 44 Peraturan Presiden Nomor 97 Tahun\n2021 tentang Kementerian Energi dan Sumber Daya\nMineral;\nd. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 dan Peraturan Presiden Nomor 97 Tahun 2021\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas dan fungsi, susunan organisasi, sekretariat jenderal, Direktorat Jenderal Minyak dan Gas Bumi, Direktorat Jenderal Ketenagalistrikan, Direktorat Jenderal Mineral dan Batubara, Direktorat Jenderal Energi Baru, Terbarukan dan Konservasi Energi, Inspektorat Jenderal, Badan Geologi, Badan Pengembangan Sumber Daya Manusia Energi Dan Sumber Daya Mineral, Staf Ahli, Pusat Data dan Teknologi Informasi Energi dan Sumber Daya Mineral, pusat pengelolaan barang milik negara, kelompok jabatan fungsional, unit pelaksana teknis, bagan organisasi, tata kerja, jabatan, pengangkatan dan pemberhentian, pendanaan, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 26 Juli 2024.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 15 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral",
+ "citations": [
+  "PERATURANMENTERI-2021-15",
+  "PERPRES-2021-97",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/355987/Permen%20ESDM%20Nomor%209%20Tahun%202024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:37Z"
+}

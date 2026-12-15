@@ -1,0 +1,57 @@
+{
+ "id": "PERMENTAN-2026-14",
+ "source": "bpk",
+ "bpk_id": 352699,
+ "url": "https://peraturan.bpk.go.id/Details/352699/permentan-no-14-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "14",
+ "number_raw": "14",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 14 Tahun 2026 tentang Pemasukan dan Pengeluaran Benih Hortikultura",
+ "about": "Pemasukan dan Pengeluaran Benih Hortikultura",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-07-29",
+ "date_promulgated": "2026-07-31",
+ "date_effective": "2026-07-31",
+ "gazette": "BN.2026 (536)/33 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 161012,
+   "label": "Permentan No. 26/PERMENTAN/HR.060/5/2018 Tahun 2018",
+   "about": "Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 15/PERMENTAN/HR.060/5/2017 Tentang  Pemasukan dan Pengeluaran Benih Hortikultura"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160954,
+   "label": "Permentan No. 15/PERMENTAN/HR.060/5/2017 Tahun 2017",
+   "about": "Pemasukan dan Pengeluaran Benih Hortikultura"
+  }
+ ],
+ "abstract": "a. bahwa untuk mengikuti perkembangan ilmu pengetahuan dan teknologi serta mendukung penyederhanaan proses pelayanan perizinan, diperlukan upaya menjaga ketersediaan benih secara cukup dan berkesinambungan; b. bahwa dalam upaya mendorong perkembangan industri benih dalam negeri, melestarikan sumber daya genetik, meningkatkan keragaman genetik, menjaga keamanan hayati, serta meningkatkan devisa negara, khususnya melalui perdagangan benih hortikultura sehingga diperlukan pengaturan mengenai ketentuan pemasukan dan pengeluaran benih hortikultura; c. bahwa pengaturan pemasukan benih dan pengeluaran benih yang diatur dengan Peraturan Menteri Pertanian Nomor 15/PERMENTAN/HR.060/5/2017 tentang Pemasukan dan Pengeluaran Benih Hortikultura sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Pertanian Nomor 26/PERMENTAN/HR.060/5/2018 sudah tidak sesuai dengan perkembangan kebijakan dan lingkungan strategis, sehingga perlu diganti; d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Pertanian tentang Pemasukan dan Pengeluaran Benih Hortikultura.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; UU Nomor 13 Tahun 2010 tentang Hortikultura sebagaimana telah beberapa kali diubah terakhir dengan UU Nomor 6 Tahun 2023 tentang Penetapan Perppu Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi UU; PP Nomor 26 Tahun 2021 tentang Penyelenggaraan Bidang Pertanian sebagaimana telah diubah dengan PP Nomor 52 Tahun 2023; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025.\nPeraturan ini mengatur mengenai ketentuan umum; pemasukan benih; pengeluaran benih; pengawasan pemasukan dan pengeluaran benih; ketentuan peralihan; ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 31 Juli 2026.\na. Peraturan Menteri Pertanian Nomor 15/PERMENTAN/ HR.060/5/2017 tentang Pemasukan dan Pengeluaran Benih Hortikultura sebagaimana telah beberapa kali diubah terakhir dengan Permentan Nomor 26/PERMENTAN/HR.060/5/2018 tentang Perubahan Kedua atas Peraturan Menteri Pertanian Nomor 15/PERMENTAN/HR.060/5/2017 tentang Pemasukan dan Pengeluaran Benih Hortikultura, dicabut dan dinyatakan tidak berlaku.\nb. Ketentuan terkait izin Pemasukan Benih dan izin Pengeluaran Benih yang telah diatur dalam Peraturan Menteri Pertanian Nomor 15 Tahun 2021 tentang Standar Kegiatan Usaha dan Standar Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Pertanian, dinyatakan tidak berlaku.",
+ "citations": [
+  "PERATURANMENTERI-2017-15",
+  "PERATURANMENTERI-2018-26",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2010-13",
+  "UU-2023-6",
+  "PERPPU-2022-2",
+  "PP-2021-26",
+  "PP-2023-52",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/416537/Permentan%20Nomor%2014%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:04:54Z"
+}

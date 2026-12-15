@@ -1,0 +1,47 @@
+{
+ "id": "PERMENTAN-2023-11",
+ "source": "bpk",
+ "bpk_id": 257832,
+ "url": "https://peraturan.bpk.go.id/Details/257832/permentan-no-11-tahun-2023",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "11",
+ "number_raw": "11",
+ "year": 2023,
+ "title": "Peraturan Menteri Pertanian Nomor 11 Tahun 2023 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Perkebunan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Perkebunan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-01-17",
+ "date_promulgated": "2023-01-30",
+ "date_effective": "2023-01-30",
+ "gazette": "BN 2023 (117): 8 Halaman, jdih.pertanian.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 317533,
+   "label": "Permentan No. 8 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Perkebunan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 175740,
+   "label": "Permentan No. 42 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Perkebunan"
+  }
+ ],
+ "abstract": "Untuk mendukung peningkatan efektivitas pelaksanaan tugas dan fungsi unit pelaksana teknis serta penyesuaian tugas dan fungsi dari Kementerian Pertanian, perlu dilakukan penyesuaian tugas dan fungsi serta organisasi dan tata kerja unit pelaksana teknis di Kementerian Pertanian.\nDasar Hukum Peraturan Kementan ini adalah; Pasal 17 Ayat (3) UUD 1945; UU No. 39 Tahun 2008; Perpres No. 117 Tahun 2022; Peraturan Kementan No. 19 Tahun 2022\nPermentan ini mengatur tentang organisasi dan tata kerja unit pelaksana teknis lingkup Dirjen Perkebunan dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. UPT lingkup Direktorat Jenderal Perkebunan terdiri atas: a. BBPPTP; dan b. Balai Proteksi Tanaman Perkebunan Pontianak. Balai Besar Perbenihan dan Proteksi Tanaman Perkebunan (BBPPTP) adalah UPT Direktorat Jenderal Perkebunan yang melaksanakan pengelolaan perbenihan dan proteksi tanaman perkebunan. Balai Proteksi Tanaman Perkebunan Pontianak (BPTP Pontianak) adalah UPT Direktorat Jenderal Perkebunan yang melaksanakan proteksi tanaman perkebunan. BBPPTP mempunyai tugas melaksanakan pengelolaan perbenihan dan proteksi tanaman perkebunan. BPTP Pontianak mempunyai tugas melaksanakan proteksi tanaman perkebunan.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 30 Januari 2023.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pertanian Nomor 42 Tahun 2020 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Direktorat Jenderal Perkebunan (Berita Negara Republik Indonesia Tahun 2020 Nomor 1756), dicabut dan dinyatakan tidak berlaku.\nLampiran File; 13 Halaman",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2022-117"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/314671/Permentan_Nomor_11_Tahun_2023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:33Z"
+}

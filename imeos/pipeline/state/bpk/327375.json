@@ -1,0 +1,40 @@
+{
+ "id": "PERMENESDM-2025-12",
+ "source": "bpk",
+ "bpk_id": 327375,
+ "url": "https://peraturan.bpk.go.id/Details/327375/permen-esdm-no-12-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral",
+ "about": "Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-04-23",
+ "date_promulgated": "2025-04-28",
+ "date_effective": "2025-04-28",
+ "gazette": "BN 2025 (290): 89 hlm.; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 296562,
+   "label": "Permen ESDM No. 9 Tahun 2024",
+   "about": "Organisasi Dan Tata Kerja Kementerian Energi Dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "Untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Kementerian Energi dan Sumber Daya Mineral, perlu melakukan penataan organisasi dan tata kerja Kementerian Energi dan Sumber Daya Mineral.\nDasar hukum Permen ESDM ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008; dan Perpres No. 169 Tahun 2024.\nPermen ESDM ini mengatur mengenai Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral. Kementerian berada di bawah dan bertanggung jawab kepada Presiden yang dipimpin oleh Menteri. Kementerian mempunyai tugas menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral untuk membantu Presiden dalam menyelenggarakan pemerintahan negara.",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 28 April 2025.\nPada saat Peraturan Menteri ini mulai berlaku Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral (Berita Negara Republik Indonesia Tahun 2024 Nomor 414), dicabut dan dinyatakan tidak berlaku.\nPada saat Peraturan Menteri ini mulai berlaku, semua peraturan pelaksanaan dari Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 9 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Energi dan Sumber Daya Mineral (Berita Negara Republik Indonesia Tahun 2024 Nomor 414), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Menteri ini.\nLampiran file: 150 hlm. (batang tubuh hlm 1 s.d. 89 dan lampiran hlm 90 sd 150)",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-169"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/389166/Permen%20ESDM%20Nomor%2012%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:36Z"
+}

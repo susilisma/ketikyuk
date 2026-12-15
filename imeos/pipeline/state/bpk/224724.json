@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2022-7",
+ "source": "bpk",
+ "bpk_id": 224724,
+ "url": "https://peraturan.bpk.go.id/Details/224724/permentan-no-7-tahun-2022",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2022,
+ "title": "Peraturan Menteri Pertanian Nomor 7 Tahun 2022 tentang Penanganan Benturan Kepentingan, Pengendalian Gratifikasi, dan Pengelolaan Pengaduan Masyarakat Lingkup Kementerian Pertanian",
+ "about": "Penanganan Benturan Kepentingan, Pengendalian Gratifikasi, dan Pengelolaan Pengaduan Masyarakat Lingkup Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PERIZINAN, PELAYANAN PUBLIK - GRATIFIKASI",
+ "field": "Alias",
+ "date_enacted": "2022-06-10",
+ "date_promulgated": "2022-07-04",
+ "date_effective": "2022-07-04",
+ "gazette": "BN.2022/No.630, peraturan.go.id: 34 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 357502,
+   "label": "Permentan No. 16 Tahun 2026",
+   "about": "Pengelolaan Konflik Kepentingan, Gratifikasi, dan Pengaduan Masyarakat Lingkup Kementerian Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 160369,
+   "label": "Permentan No. 77/Permentan/OT.140/8/2013 Tahun 2013",
+   "about": "Pedoman Pengelolaan Pengaduan Masyarakat  Di Lingkungan Kementerian Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 04 Juli 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/219338/Permentan%20Nomor%207%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:22Z"
+}

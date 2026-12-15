@@ -1,0 +1,47 @@
+{
+ "id": "PERMENATRBPN-2025-9",
+ "source": "bpk",
+ "bpk_id": 329772,
+ "url": "https://peraturan.bpk.go.id/Details/329772/permen-atrkepala-bpn-no-9-tahun-2025",
+ "form": "PERMENATRBPN",
+ "form_long": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2025,
+ "title": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia Nomor 9 Tahun 2025 tentang Perubahan Atas Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah",
+ "about": "Perubahan Atas Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah",
+ "issuer": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-09-25",
+ "date_promulgated": "2025-09-26",
+ "date_effective": "2025-09-26",
+ "gazette": "BN 2025(720); 11 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 318212,
+   "label": "Permen ATR/Kepala BPN No. 5 Tahun 2025",
+   "about": "Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah"
+  }
+ ],
+ "abstract": "- bahwa untuk peningkatan pelayanan publik dan pelaksanaan program pemerintah di bidang agraria/pertanahan dan tata ruang, kantor wilayah Badan Pertanahan Nasional dan kantor pertanahan telah menerapkan tata kelola pemerintahan yang baik, manajemen risiko, dan kepatuhan terhadap regulasi sehingga dinilai layak dan memenuhi syarat untuk diberikan pelimpahan kewenangan yang lebih luas;\n- bahwa Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah masih memerlukan penyempurnaan untuk dapat menampung kebutuhan hukum dan mempercepat pelayanan masyarakat di bidang pertanahan, sehingga perlu diubah;\n- bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional tentang Perubahan atas Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah;\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD 1945 Tahun 1945;\nUU No. 5 Tahun 1960; UU No. 39 Tahun 2008; UU No. 61 Tahun 2024; UU No. 30 Tahun 2014; PP No. 24 Tahun 1997; PP No. 18 Tahun 2021; Perpres No. 176 Tahun 2024; Perpres No. 177 Tahun 2024; Permen ATR/BPN No. 17 Tahun 2020; Permen ATR/BPN No. 5 Tahun 2025; Permen ATR/BPN No. 6 Tahun 2025\nPeraturan ini mengatur tentang perubahan atas peraturan menteri agraria dan tata ruang/ kepala badan pertanahan nasional nomor 5 tahun 2025 tentang pelimpahan kewenangan penetapan hak atas tanah dan kegiatan pendaftaran tanah",
+ "note": "Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Republik Indonesia ini mulai berlaku pada tanggal 26 September 2025.\nPeraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor 5 Tahun 2025 tentang Pelimpahan Kewenangan Penetapan Hak Atas Tanah dan Kegiatan Pendaftaran Tanah",
+ "citations": [
+  "PERMENATRBPN-2025-5",
+  "UU-1960-5",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2014-30",
+  "PP-1997-24",
+  "PP-2021-18",
+  "PERPRES-2024-176",
+  "PERPRES-2024-177"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/391733/2025pmatrkbpn009.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:11:25Z"
+}

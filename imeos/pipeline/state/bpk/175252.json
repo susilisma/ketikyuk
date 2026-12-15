@@ -1,0 +1,37 @@
+{
+ "id": "PERMENESDM-2021-5",
+ "source": "bpk",
+ "bpk_id": 175252,
+ "url": "https://peraturan.bpk.go.id/Details/175252/permen-esdm-no-5-tahun-2021",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2021,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk Pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
+ "about": "Standar Kegiatan Usaha dan Produk Pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2021-04-01",
+ "date_promulgated": "2021-04-01",
+ "date_effective": "2021-04-01",
+ "gazette": "BN 2021/ NO 318; JDIH ESDM.GO.ID : 4 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 350238,
+   "label": "Permen ESDM No. 7 Tahun 2026",
+   "about": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 01 April 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/168529/Permen%20ESDM%20No.%205%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:01Z"
+}

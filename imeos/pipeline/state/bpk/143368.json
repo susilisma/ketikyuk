@@ -1,0 +1,37 @@
+{
+ "id": "PERMENESDM-2016-37",
+ "source": "bpk",
+ "bpk_id": 143368,
+ "url": "https://peraturan.bpk.go.id/Details/143368/permen-esdm-no-37-tahun-2016",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "37",
+ "number_raw": "37",
+ "year": 2016,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 37 Tahun 2016 tentang Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) Pada Wilayah Kerja Minyak Dan Gas Bumi",
+ "about": "Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) Pada Wilayah Kerja Minyak Dan Gas Bumi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI",
+ "field": "Alias",
+ "date_enacted": "2016-11-25",
+ "date_promulgated": "2016-11-29",
+ "date_effective": "2016-11-29",
+ "gazette": "BN 2016/ NO 1795; PERATURAN.GO.ID : 18 HLM",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 313072,
+   "label": "Permen ESDM No. 1 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 37 Tahun 2016 tentang Ketentuan Penawaran Participating Interest 10% (Sepuluh Persen) pada Wilayah Kerja Minyak dan Gas Bumi"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 29 November 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/134828/Permen%20ESDM%20Nomor%2037%20Tahun%202016.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:08:00Z"
+}

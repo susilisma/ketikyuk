@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2020-15",
+ "source": "bpk",
+ "bpk_id": 174092,
+ "url": "https://peraturan.bpk.go.id/Details/174092/permenkumham-no-15-tahun-2020",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2020,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 15 Tahun 2020 tentang Tata Cara Pemeriksaan Majelis Pengawas terhadap Notaris",
+ "about": "Tata Cara Pemeriksaan Majelis Pengawas terhadap Notaris",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "Alias",
+ "date_enacted": "2020-05-27",
+ "date_promulgated": "2020-06-02",
+ "date_effective": "2020-06-02",
+ "gazette": "BN.2020/No.545, peraturan.go.id : 25 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361453,
+   "label": "Permenkum No. 28 Tahun 2026",
+   "about": "Kenotariatan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 02 Juni 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/167288/15%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:02:57Z"
+}

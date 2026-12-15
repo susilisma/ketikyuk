@@ -1,0 +1,46 @@
+{
+ "id": "PERMENESDM-2025-15",
+ "source": "bpk",
+ "bpk_id": 351044,
+ "url": "https://peraturan.bpk.go.id/Details/351044/permen-esdm-no-15-tahun-2025",
+ "form": "PERMENESDM",
+ "form_long": "Peraturan Menteri Energi dan Sumber Daya Mineral",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2025,
+ "title": "Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 15 Tahun 2025 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya MIneral Nomor 2 Tahun 2022 tentang Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi",
+ "about": "Perubahan atas Peraturan Menteri Energi dan Sumber Daya MIneral Nomor 2 Tahun 2022 tentang Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi",
+ "issuer": "Kementerian Energi dan Sumber Daya Mineral",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-07-04",
+ "date_promulgated": "2025-07-09",
+ "date_effective": "2025-07-09",
+ "gazette": "BN.2025(481)9 hlm; jdih.esdm.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 215128,
+   "label": "Permen ESDM No. 2 Tahun 2022",
+   "about": "Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan kelancaran, efektivitas, dan efisiensi atas pelaksanaan tugas dan fungsi organisasi Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu\nMinyak dan Gas Bumi serta mendorong penguatan koordinasi dan sinergi kebijakan di sektor energi dan sumber daya mineral, perlu melakukan penataan organisasi dan tata kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi;\nb. bahwa beberapa ketentuan dalam Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2022 sudah tidak sesuai dengan perkembangan hukum dan\nkebutuhan organisasi, sehingga perlu diubah;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Energi dan Sumber Daya Mineral tentang\nPerubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2022 tentang Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan\nUsaha Hulu Minyak dan Gas Bumi.\n1. Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;\n2. Undang-Undang Nomor 22 Tahun 2001\n3. Undang-Undang Nomor 39 Tahun 2008\n4. Peraturan Pemerintah Nomor 35 Tahun 2004\n5. Peraturan Presiden Nomor 95 Tahun 2012\n6. Peraturan Presiden Nomor 9 Tahun 2013\n7. Peraturan Presiden Nomor 169 Tahun 2024\n8. Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2022\n9. Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2025\nMengubah beberapa ketentuan dalam Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2022 tentang Organisasi dan Tata Kerja Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi",
+ "note": "Peraturan Menteri Energi dan Sumber Daya Mineral ini mulai berlaku pada tanggal 09 Juli 2025.\nPeraturan Menteri Energi dan Sumber Daya Mineral Nomor 2 Tahun 2022\n9",
+ "citations": [
+  "PERATURANMENTERI-2022-2",
+  "UU-2001-22",
+  "UU-2008-39",
+  "PP-2004-35",
+  "PERPRES-2012-95",
+  "PERPRES-2013-9",
+  "PERPRES-2024-169",
+  "PERATURANMENTERI-2025-12"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/414801/Permen%2015%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:07:29Z"
+}

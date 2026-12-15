@@ -1,0 +1,37 @@
+{
+ "id": "PERMENHUB-2024-1",
+ "source": "bpk",
+ "bpk_id": 276940,
+ "url": "https://peraturan.bpk.go.id/Details/276940/permenhub-no-1-tahun-2024",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2024,
+ "title": "Peraturan Menteri Perhubungan Nomor 1 Tahun 2024 tentang Kelas Jabatan di Lingkungan Kementerian Perhubungan",
+ "about": "Kelas Jabatan di Lingkungan Kementerian Perhubungan",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-01-03",
+ "date_promulgated": "2024-01-09",
+ "date_effective": "2024-01-09",
+ "gazette": "BN 2024 (11); 98 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 351039,
+   "label": "Permenhub No. 11 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 1 Tahun 2024 tentang tentang Kelas Jabatan di Lingkungan Kementerian Perhubungan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 09 Januari 2024.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/335504/Permenhub%20Nomor%201%20tahun%202024.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:27Z"
+}

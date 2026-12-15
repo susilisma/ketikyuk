@@ -1,0 +1,49 @@
+{
+ "id": "PERMENHUB-2026-6",
+ "source": "bpk",
+ "bpk_id": 353194,
+ "url": "https://peraturan.bpk.go.id/Details/353194/permenhub-no-6-tahun-2026",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 6 Tahun 2026 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 47 tentang Pendaftaran Pesawat Udara",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 47 tentang Pendaftaran Pesawat Udara",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-07-06",
+ "date_promulgated": "2026-07-21",
+ "date_effective": "2026-07-21",
+ "gazette": "BN 2026 (494): 28 hlm.; jdih.kemenhub.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 284278,
+   "label": "Permenhub No. 26 Tahun 2021",
+   "about": "Perubahan atas Peraturan Menteri Perhubungan Nomor PM 52 Tahun 2018 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 47 (Civil Aviation Safety Regulation Part 47) tentang Pendaftaran Pesawat Udara (Aircraft Registration)"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 102595,
+   "label": "Permenhub No. 52 Tahun 2018",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 47 (Civil Aviation Safety Regulations Part 47) Tentang Pendaftaran Pesawat Udara (Aircraft Registration)"
+  }
+ ],
+ "abstract": "Untuk mewujudkan kepastian hukum pendaftaran pesawat udara dan pemenuhan standar internasional sebagaimana diatur dalam International Civil Aviation Organization Annex 7 mengenai Aircraft Nationality and Registration Marks, perlu menyesuaikan pengaturan mengenai pendaftaran pesawat udara.\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) UUD 1945; UU No. 39 Tahun 2008; UU No. 1 Tahun 2009; PP No. 32 Tahun 2021; Perpres No. 173 Tahun 2024; dan Permenhub No. 4 Tahun 2025.\nPermenhub ini mengatur mengenai Peraturan Keselamatan Penerbangan Sipil Bagian 47 tentang Pendaftaran Pesawat Udara. Setiap Pesawat Udara yang dioperasikan di Indonesia wajib mempunyai tanda pendaftaran. Tanda pendaftaran dimaksud dapat berupa tanda pendaftaran Indonesia atau tanda pendaftaran asing.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 21 Juli 2026.\nPermenhub ini mencabut Permenhub Nomor 52 Tahun 2018 dan Permenhub Nomor 26 Tahun 2021.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-1",
+  "PP-2021-32",
+  "PERPRES-2024-173"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/417073/2026pmkemenhub006.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:52Z"
+}

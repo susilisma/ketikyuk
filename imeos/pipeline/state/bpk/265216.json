@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2022-42",
+ "source": "bpk",
+ "bpk_id": 265216,
+ "url": "https://peraturan.bpk.go.id/Details/265216/permen-kkp-no-42-tahun-2022",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "42",
+ "number_raw": "42",
+ "year": 2022,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 42 Tahun 2022 tentang Tata Naskah Dinas di Lingkungan Kementerian Kelautan dan Perikanan",
+ "about": "Tata Naskah Dinas di Lingkungan Kementerian Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PEDOMAN PENULISAN / TATA NASKAH DINAS",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2022-12-27",
+ "date_promulgated": "2022-12-29",
+ "date_effective": "2022-12-29",
+ "gazette": "BN 2022 (1358): 40 halaman, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344702,
+   "label": "Permen KKP No. 13 Tahun 2025",
+   "about": "Tata Naskah Dinas di Lingkungan Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 159337,
+   "label": "Permen KKP No. 26/PERMEN-KP/2019 Tahun 2019",
+   "about": "Tata Naskah Dinas Di Lingkungan Kementerian Kelautan Dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 29 Desember 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/322385/2022permenkp042.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:21Z"
+}

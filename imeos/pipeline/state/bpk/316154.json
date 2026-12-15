@@ -1,0 +1,42 @@
+{
+ "id": "PERMENKKP-2025-8",
+ "source": "bpk",
+ "bpk_id": 316154,
+ "url": "https://peraturan.bpk.go.id/Details/316154/permen-kkp-no-8-tahun-2025",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2025,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 8 Tahun 2025 tentang Tata Kelola Kapal Pengawas",
+ "about": "Tata Kelola Kapal Pengawas",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-07",
+ "date_promulgated": "2025-03-07",
+ "date_effective": "2025-03-07",
+ "gazette": "BN.2025 (162)/96 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 165801,
+   "label": "Permen KKP No. 4 Tahun 2021",
+   "about": "Tata Kelola Kapal Pengawas Perikanan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendukung pengawasan di bidang kelautan dan perikanan dengan menggunakan kapal pengawas, perlu mengatur mengenai tata kelola kapal pengawas;\nb. bahwa pengaturan mengenai tata kelola kapal\npengawas perikanan sebagaimana diatur dalam\nPeraturan Menteri Kelautan dan Perikanan Nomor 4\nTahun 2021 tentang Tata Kelola Kapal Pengawas Perikanan sudah tidak sesuai dengan perkembangan kebutuhan hukum, sehingga perlu diganti;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Tata Kelola Kapal Pengawas;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 193 Tahun 2024 tentang Kementerian Kelautan dan Perikanan dan Peraturan Menteri Kelautan dan Perikanan Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan\nPeraturan ini mengatur tentang ketentuan umum, fungsi kapal pengawas, klasifikasi, pengadaan, penandaan dan pendaftaran kapal pengawas, penempatan dan pengendalian operasional kapal pengawas, pengawakan kapal pengawas, logistik kapan pengawas, operasi kapal pengawas, pemeliharaan dan perawatan kapal pengawas, senjata api, pusat pemantauan kapal, pengawasan melalui udara, pemantauan dan evaluasi dan ketentuan penutup",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 07 Maret 2025.\nPeraturan Menteri Kelautan dan Perikanan Nomor 4 Tahun 2021 tentang Tata Kelola Kapal Pengawas Perikanan dicabut dan dinyatakan tidak berlaku",
+ "citations": [
+  "PERATURANMENTERI-2021-4",
+  "UU-2008-39",
+  "PERPRES-2024-193",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/377378/8%20th%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:32Z"
+}

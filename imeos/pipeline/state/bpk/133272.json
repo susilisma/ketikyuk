@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2016-48",
+ "source": "bpk",
+ "bpk_id": 133272,
+ "url": "https://peraturan.bpk.go.id/Details/133272/permenkumham-no-48-tahun-2016",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "48",
+ "number_raw": "48",
+ "year": 2016,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 48 Tahun 2016 tentang Sistem Pembayaran Penerimaan Negara Bukan Pajak pada Direktorat Jenderal Administrasi Hukum Umum",
+ "about": "Sistem Pembayaran Penerimaan Negara Bukan Pajak pada Direktorat Jenderal Administrasi Hukum Umum",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK",
+ "field": "Alias",
+ "date_enacted": "2016-12-07",
+ "date_promulgated": "2016-12-20",
+ "date_effective": "2016-12-20",
+ "gazette": "BN.2016/No.1939, peraturan.go.id : 9 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361451,
+   "label": "Permenkum No. 27 Tahun 2026",
+   "about": "Pengelolaan Penerimaan Negara Bukan Pajak pada Direktorat Jenderal Administrasi Hukum Umum"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 20 Desember 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/124059/Permenkumham%20Nomor%2048%20Tahun%202016.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:02:52Z"
+}

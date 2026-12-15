@@ -1,0 +1,51 @@
+{
+ "id": "PERMENTAN-2022-10",
+ "source": "bpk",
+ "bpk_id": 224621,
+ "url": "https://peraturan.bpk.go.id/Details/224621/permentan-no-10-tahun-2022",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2022,
+ "title": "Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian",
+ "about": "Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN - SUBSIDI, PSO",
+ "field": "Alias",
+ "date_enacted": "2022-07-06",
+ "date_promulgated": "2022-07-08",
+ "date_effective": "2022-07-08",
+ "gazette": "BN.2022/No.656, peraturan.go.id: 13 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 319663,
+   "label": "Permentan No. 15 Tahun 2025",
+   "about": "Peraturan Pelaksanaan Peraturan Presiden Nomor 6 Tahun 2025 tentang Tata Kelola Pupuk Bersubsidi"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 286362,
+   "label": "Permentan No. 1 Tahun 2024",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2022 tentang Tata Cara Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 198766,
+   "label": "Permentan No. 41 Tahun 2021",
+   "about": "Penetapan Alokasi dan Harga Eceran Tertinggi Pupuk Bersubsidi Sektor Pertanian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 08 Juli 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/219234/Permentan%20Nomor%2010%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:17Z"
+}

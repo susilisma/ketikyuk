@@ -1,0 +1,45 @@
+{
+ "id": "PERMENHUB-2026-8",
+ "source": "bpk",
+ "bpk_id": 361227,
+ "url": "https://peraturan.bpk.go.id/Details/361227/permenhub-no-8-tahun-2026-tata-cara-penetapan-tarif-penumpang-angkutan-udara-nia",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2026,
+ "title": "Peraturan Menteri Perhubungan Nomor 8 Tahun 2026 tentang Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi",
+ "about": "Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "PNBP / PENERIMAAN NEGARA BUKAN PAJAK - TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-10-21",
+ "date_promulgated": "2026-11-04",
+ "date_effective": "2026-11-04",
+ "gazette": "BN 2026 (762): 12 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 104353,
+   "label": "Permenhub No. 20 Tahun 2019",
+   "about": "Tata Cara dan Formulasi Perhitungan Tarif Batas Atas Penumpang Pelayanan Kelas Ekonomi Angkutan Udara Niaga Berjadwal Dalam Negeri"
+  }
+ ],
+ "abstract": "a. bahwa untuk memberikan perlindungan kepada konsumen serta memberikan kepastian, kewajaran, transparansi serta akuntabilitas dalam penerapan tarif penumpang oleh badan usaha angkutan udara niaga berjadwal, perlu mengatur mengenai tata cara penetapan\ntarif penumpang angkutan udara niaga berjadwal dalam negeri kelas ekonomi;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 70 Peraturan Pemerintah Nomor 32 Tahun 2021 tentang Penyelenggaraan Bidang Penerbangan, perlu menetapkan Peraturan Menteri Perhubungan tentang Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi;\nDasar hukum Permenhub ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; UU No. 1 Tahun 2009 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; PP No. 32 Tahun 2021; Perpres No. 173 Tahun 2024 sebagaimana telah diubah dengan Perpres No. 16 Tahun 2026; dan Permenhub No. PM 4 Tahun 2025 sebagaimana telah diubah dengan Permenhub No. PM 7 Tahun 2026.\nPermenhub ini menatur mengenai Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi. Tarif penumpang pelayanan kelas ekonomi angkutan udara niaga berjadwal dalam negeri dihitung berdasarkan komponen: a. tarif jarak; b. pajak; c. iuran wajib asuransi; dan d. biaya tuslah/tambahan.",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 04 November 2026.\nPada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Perhubungan Nomor PM 20 Tahun 2019 tentang Tata Cara dan Formulasi Perhitungan Tarif Batas atas Penumpang Pelayanan Kelas Ekonomi Angkutan Udara Niaga Berjadwal Dalam Negeri (Berita Negara Republik Indonesia Tahun 2019 Nomor 347), dicabut dan dinyatakan tidak berlaku.\n21",
+ "citations": [
+  "PP-2021-32",
+  "UU-2008-39",
+  "UU-2024-61",
+  "UU-2009-1",
+  "UU-2023-6",
+  "PERPRES-2024-173",
+  "PERPRES-2026-16"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427065/permenhub-no-8-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:09Z"
+}

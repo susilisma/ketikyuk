@@ -1,0 +1,37 @@
+{
+ "id": "PERMENHUB-2017-62",
+ "source": "bpk",
+ "bpk_id": 103009,
+ "url": "https://peraturan.bpk.go.id/Details/103009/permenhub-no-62-tahun-2017",
+ "form": "PERMENHUB",
+ "form_long": "Peraturan Menteri Perhubungan",
+ "number": "62",
+ "number_raw": "62",
+ "year": 2017,
+ "title": "Peraturan Menteri Perhubungan Nomor 62 Tahun 2017 tentang Peraturan Keselamatan Penerbangan Sipil Bagian 19 (Civil Aviation Safety Regulations Part 19) Tentang Sistem Manajemen Keselamatan (Safety Management System)",
+ "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 19 (Civil Aviation Safety Regulations Part 19) Tentang Sistem Manajemen Keselamatan (Safety Management System)",
+ "issuer": "Kementerian Perhubungan",
+ "subject": "TRANSPORTASI DARAT / LAUT / UDARA",
+ "field": "Alias",
+ "date_enacted": "2017-08-04",
+ "date_promulgated": "2017-08-08",
+ "date_effective": "2017-08-08",
+ "gazette": "BN.2017/No.1098, jdih.dephub.go.id : 5 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 351205,
+   "label": "Permenhub No. 2 Tahun 2026",
+   "about": "Peraturan Keselamatan Penerbangan Sipil Bagian 19 tentang Sistem Manajemen Keselamatan Penyedia Jasa Penerbangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Perhubungan ini mulai berlaku pada tanggal 08 Agustus 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/93680/PM_62_Tahun_2017_new.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:10:04Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2017-45",
+ "source": "bpk",
+ "bpk_id": 158901,
+ "url": "https://peraturan.bpk.go.id/Details/158901/permen-kkp-no-45permen-kp2017-tahun-2017",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "45",
+ "number_raw": "45/PERMEN-KP/2017",
+ "year": 2017,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 45/PERMEN-KP/2017 Tahun 2017 tentang Pelaksana Tugas Dan Pelaksana Harian Jabatan Pimpinan Tinggi Dan Jabatan Administrasi Di Lingkungan Kementerian Kelautan Dan Perikanan",
+ "about": "Pelaksana Tugas Dan Pelaksana Harian Jabatan Pimpinan Tinggi Dan Jabatan Administrasi Di Lingkungan Kementerian Kelautan Dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "PERIKANAN DAN KELAUTAN",
+ "field": "Alias",
+ "date_enacted": "2017-10-12",
+ "date_promulgated": "2017-10-25",
+ "date_effective": "2017-10-25",
+ "gazette": "BN.2017 No. 1488, jdih.kkp.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 344809,
+   "label": "Permen KKP No. 14 Tahun 2025",
+   "about": "Pelaksana Harian dan Pelaksana Tugas di Lingkungan Kementerian Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158268,
+   "label": "Permen KKP No. 25/PERMEN-KP/2013 Tahun 2013",
+   "about": "Pelaksana Tugas dan Pelaksana Harian Pejabat Struktural di Lingkungan Kementerian Kelautan dan Perikanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 25 Oktober 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/151384/Permen%20KKP%20Nomor%2045%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:09:19Z"
+}

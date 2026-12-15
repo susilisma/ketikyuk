@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2018-5",
+ "source": "bpk",
+ "bpk_id": 160991,
+ "url": "https://peraturan.bpk.go.id/Details/160991/permentan-no-05permentankb41012018-tahun-2018",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "5",
+ "number_raw": "05/PERMENTAN/KB.410/1/2018",
+ "year": 2018,
+ "title": "Peraturan Menteri Pertanian Nomor 05/PERMENTAN/KB.410/1/2018 Tahun 2018 tentang Pembukaan Dan/Atau Pengolahan Lahan Perkebunan Tanpa Membakar",
+ "about": "Pembukaan Dan/Atau Pengolahan Lahan Perkebunan Tanpa Membakar",
+ "issuer": "Kementerian Pertanian",
+ "subject": "PANGAN, PERTANIAN DAN PETERNAKAN",
+ "field": "Alias",
+ "date_enacted": "2018-01-15",
+ "date_promulgated": "2018-01-18",
+ "date_effective": "2018-01-18",
+ "gazette": "BN.2018 No. 125, jdih.pertanian.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 317529,
+   "label": "Permentan No. 6 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 05/Permentan/KB.410/1/2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 198389,
+   "label": "Permentan No. 47/Permentan/OT.140/4/2014 Tahun 2014",
+   "about": "Brigade dan Pedoman Pelaksanaan Pencegahan serta Pengendalian Kebakaran Lahan dan Kebun"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 18 Januari 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/153615/Permentan%20Nomor%205%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:06:38Z"
+}

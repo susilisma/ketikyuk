@@ -1,0 +1,48 @@
+{
+ "id": "PERMENTAN-2026-2",
+ "source": "bpk",
+ "bpk_id": 350102,
+ "url": "https://peraturan.bpk.go.id/Details/350102/permentan-no-2-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 2 Tahun 2026 tentang Pedoman Umum Pengelolaan Bantuan Pemerintah Lingkup Kementerian Pertanian",
+ "about": "Pedoman Umum Pengelolaan Bantuan Pemerintah Lingkup Kementerian Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STANDAR / PEDOMAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-01-23",
+ "date_promulgated": "2026-01-27",
+ "date_effective": "2026-01-27",
+ "gazette": "BN.2026 (65)/19 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 341978,
+   "label": "Permentan No. 29 Tahun 2025",
+   "about": "Pedoman Umum Bantuan Pemerintah Lingkup Kementerian Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan akuntabilitas, efektivitas, efisiensi, dan transparansi dalam penyaluran bantuan pemerintah lingkup Kementerian Pertanian, perlu mengatur pedoman umum pengelolaan bantuan pemerintah lingkup Kementerian Pertanian; b. bahwa Peraturan Menteri Pertanian Nomor 29 Tahun 2025 sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi, sehingga perlu diganti; c. bahwa berdasarkan ketentuan Pasal 6 Peraturan Menteri Keuangan Nomor 168/PMK.05/2015 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 132/PMK.05/2021, menteri selaku pengguna anggaran perlu menetapkan pedoman umum pengelolaan bantuan pemerintah pada lingkup Kementerian Pertanian; d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Pertanian tentang Pedoman Umum Pengelolaan Bantuan Pemerintah Lingkup Kementerian Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Keuangan Nomor 168/PMK.05/2015 tentang Mekanisme Pelaksanaan Anggaran Bantuan Pemerintah pada Kementerian Negara/Lembaga sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 132/PMK.05/2021; Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025; Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Pertanian Nomor 39 Tahun 2025.\nPeraturan ini mengatur mengenai ketentuan umum; pemberian bantuan pemerintah; mekanisme pencairan dan penyaluran bantuan pemerintah; petunjuk teknis dan sosialisasi bantuan pemerintah; pembinaan, pengendalian, dan pengawasan; pemantauan, evaluasi, dan pelaporan; ketentuan lain-lain; ketentuan peralihan; dan ketentuan penutup.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 27 Januari 2026.\nPada saat Peraturan Menteri ini mulai berlaku:\na. Peraturan Menteri Pertanian Nomor 29 Tahun 2025 tentang Pedoman Umum Bantuan Pemerintah Lingkup Kementerian Pertanian; dan\nb. Peraturan Menteri Pertanian Nomor 41/Permentan/OT.140/3/2014 tentang Pedoman Perencanaan Pembangunan Pertanian Berbasis E-Planning,\ndicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERATURANMENTERI-2025-29",
+  "PMK-2015-168",
+  "PMK-2021-132",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30",
+  "PERATURANMENTERI-2025-10",
+  "PERATURANMENTERI-2025-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413806/Permentan%20Nomor%202%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:17Z"
+}

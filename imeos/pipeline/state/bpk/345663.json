@@ -1,0 +1,43 @@
+{
+ "id": "PERMENLH-2025-19",
+ "source": "bpk",
+ "bpk_id": 345663,
+ "url": "https://peraturan.bpk.go.id/Details/345663/permen-lhbplh-no-19-tahun-2025",
+ "form": "PERMENLH",
+ "form_long": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2025,
+ "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 19 Tahun 2025 tentang Pengawasan Intern di Lingkungan Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "about": "Pengawasan Intern di Lingkungan Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "issuer": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+ "subject": "SISTEM PENGENDALIAN INTERN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-10-02",
+ "date_promulgated": "2025-10-15",
+ "date_effective": "2025-10-15",
+ "gazette": "BN 2025 (829) : 17 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 254267,
+   "label": "Permen LHK No. 6 Tahun 2023",
+   "about": "Pengawasan Intern"
+  }
+ ],
+ "abstract": "bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a, perlu menetapkan Peraturan\nMenteri Lingkungan Hidup/Badan Pengendalian\nLingkungan Hidup tentang Pengawasan Intern di\nLingkungan Kementerian Lingkungan Hidup/Badan\nPengendalian Lingkungan Hidup\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) UUD; UU Nomor 39 Tahun 2008 sebagaimana diubah dengan UU Nomor 61 Tahun 2024; PP Nomor 60 Tahun 2008; Perpres Nomor 182 Tahun 2024; Perpres Nomor 183 Tahun 2024; Permen LH/ Kepala BPLH Nomor 1 Tahun 2024 sebagaimana diubah dengan Permen LH/BPLH Nomor 9 Tahun 2025\nPeraturan ini mengatur mengenai Penyelenggaraan pengawasan intern; Penjamin; Peningkatan kualitas, Kode etik profesi auditor; Penerapan perangkat profesi; Kerja sama pengawasan Intern",
+ "note": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup ini mulai berlaku pada tanggal 15 Oktober 2025.\nPeraturan Menteri Lingkungan Hidup dan Kehutanan\nNomor 6 Tahun 2023",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PP-2008-60",
+  "PERPRES-2024-182",
+  "PERPRES-2024-183"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/409009/permenklhbph-no-19-tahun-2025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:21Z"
+}

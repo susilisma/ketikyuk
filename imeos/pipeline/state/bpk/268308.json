@@ -1,0 +1,42 @@
+{
+ "id": "PERMENLHK-2023-10",
+ "source": "bpk",
+ "bpk_id": 268308,
+ "url": "https://peraturan.bpk.go.id/Details/268308/permen-lhk-no-10-tahun-2023",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2023,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 10 Tahun 2023 tentang Pedoman Tata Naskah Dinas",
+ "about": "Pedoman Tata Naskah Dinas",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "PEDOMAN PENULISAN / TATA NASKAH DINAS",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-08-28",
+ "date_promulgated": "2023-09-11",
+ "date_effective": "2023-09-11",
+ "gazette": "BN 2023 (701): 21 hlm.; jdih.menlhk.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 345454,
+   "label": "Permen LH/BPLH No. 4 Tahun 2025",
+   "about": "Tata Naskah Dinas di Lingkungan Kementerian Lingkungan \r\nHidup/Badan Pengendalian Lingkungan Hidup"
+  }
+ ],
+ "abstract": "untuk memberikan kemudahan, ketertiban, kepastian, dan efektivitas atas penyelenggaraan tata naskah dinas, terutama yang diselenggarakan dengan menggunakan media elektronik, perlu menyusun pedoman umum tata naskah dinas Kementerian Lingkungan Hidup dan Kehutanan.\nDasar hukum Peraturan Menteri ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 39 Tahun 2008; UU Nomor 43 Tahun 2009; PP Nomor 28 Tahun 2012; Perpres Nomor 92 Tahun 2020; Permen LHK Nomor 15 Tahun 2021; dan Peraturan ANRI Nomor 5 Tahun 2021.\nPeraturan ini mengatur tentang tata naskah dinas dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Tata Naskah Dinas menjadi acuan bagi unit kerja di Kementerian dalam menyusun Naskah Dinas. Pembuatan Naskah Dinas dapat menggunakan: a. media rekam kertas; atau b. media rekam elektronik. Jenis Naskah Dinas terdiri atas: a. Naskah Dinas arahan; b. Naskah Dinas korespondensi; dan c. Naskah Dinas khusus.",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 11 September 2023.\nPada saat Peraturan Menteri ini mulai berlaku: Pada saat Peraturan Menteri ini mulai berlaku Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor P.63/MENLHKSETJEN/2015 tentang Pedoman Tata Naskah Dinas Kementerian Lingkungan Hidup dan Kehutanan (Berita Negara Republik Indonesia Tahun 2016 Nomor 163), dicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2009-43",
+  "PP-2012-28",
+  "PERPRES-2020-92"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/325656/Permen%20LHK%20Nomor%2010%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:12:53Z"
+}

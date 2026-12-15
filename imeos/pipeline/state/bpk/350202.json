@@ -1,0 +1,44 @@
+{
+ "id": "PERMENTAN-2025-37",
+ "source": "bpk",
+ "bpk_id": 350202,
+ "url": "https://peraturan.bpk.go.id/Details/350202/permentan-no-37-tahun-2025",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "37",
+ "number_raw": "37",
+ "year": 2025,
+ "title": "Peraturan Menteri Pertanian Nomor 37 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian",
+ "about": "Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian",
+ "issuer": "Kementerian Pertanian",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-12-18",
+ "date_promulgated": "2025-12-22",
+ "date_effective": "2025-12-22",
+ "gazette": "BN.2025 (1104)/14 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah sebagian",
+   "target": null,
+   "target_bpk_id": 320998,
+   "label": "Permentan No. 10 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan layanan penerapan hasil perakitan dan perekayasaan paket teknologi dan modernisasi pertanian di wilayah Kalimantan Utara dan Provinsi baru wilayah Papua, perlu melakukan penataan organisasi dan tata kerja unit pelaksana teknis penerapan modernisasi pertanian; b. beberapa ketentuan dalam Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Lingkup Badan Perakitan dan Modernisasi Pertanian sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi, sehingga perlu diubah; c. bahwa penataan organisasi dan tata kerja unit pelaksana teknis penerapan modernisasi pertanian telah mendapatkan persetujuan tertulis dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi; d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Pertanian tentang Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian.\nPasal 17 ayat (3) UUD 1945; UU Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan UU Nomor 61 Tahun 2024; Perpres Nomor 192 Tahun 2024 tentang Kementerian Pertanian; Peraturan Menteri Pertanian Nomor 2 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian sebagaimana telah diubah dengan Peraturan Menteri Pertanian Nomor 30 Tahun 2025; Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian.\nPeraturan ini mengatur tentang Perubahan atas Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian.",
+ "note": "Peraturan Menteri Pertanian ini mulai berlaku pada tanggal 22 Desember 2025.\nPeraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis lingkup Badan Perakitan dan Modernisasi Pertanian, diubah sebagian.",
+ "citations": [
+  "PERATURANMENTERI-2025-10",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-192",
+  "PERATURANMENTERI-2025-2",
+  "PERATURANMENTERI-2025-30"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/413913/Permentan%20Nomor%2037%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-15T10:05:41Z"
+}
