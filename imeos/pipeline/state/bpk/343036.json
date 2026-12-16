@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKOEKON-2025-9",
+ "source": "bpk",
+ "bpk_id": 343036,
+ "url": "https://peraturan.bpk.go.id/Details/343036/permenko-perekonomian-no-9-tahun-2025",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2025,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 9 Tahun 2025 tentang Pengelolaan Layanan dan Dokumentasi Informasi Publik di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "about": "Pengelolaan Layanan dan Dokumentasi Informasi Publik di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEREKONOMIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-05-21",
+ "date_promulgated": null,
+ "date_effective": "2025-05-21",
+ "gazette": "JDIH. KEMENTERIAN PEREKONOMIAN/53 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 198377,
+   "label": "Permenko Perekonomian No. 10 Tahun 2021",
+   "about": "Pengelolaan Layanan dan Dokumentasi Informasi Publik di Lingkungan Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "a. bahwa untuk menyesuaikan pelayanan informasi publik dengan perkembangan teknologi dan perubahan struktur orgamsasi Kementerian Koordinator Bidang Perekonomian, perlu disesuaikan kembali standar pelayanan pengelolaan informasi pu blik dan dokumen tasi informasi publik di lingkungan Kementerian Koordinator Bidang Perekonomian;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Pengelolaan Layanan dan Dokumentasi Informasi Publik di\nLingkungan Kementerian Koordinator Bidang\nPerekonomian;\nPasal 17 ayat (3) Undang-Undang Dasar Negera Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 14 Tahun 2008, Undang-Undang Nomor 25 Tahun 2009, Peraturan Pemerintah Nomor 61 Tahun 2010, Peraturan Presiden Nomor 143 Tahun 2024, Keputusan Presiden Nomor 133/P Tahun 2024, Peraturan Menteri Koordinator Bidang Perekonomian Nomor 15 Tahun 2024 dan Peraturan Komisi Informasi Nomor 1 Tahun 2021\nPeraturan ini mengatur tentang ketentuan umum, penyelenggara pengelolaan dan pelayanan informasi publik, kategori informasi publik, standar pengumuman informasi, standar permintaan informasi, standar pengajuan keberatan, standar penetapan pemutakhiran daftar informasi publik, standar dokumentasi informasi publik, standar maklumat pelayanan informasi publik, standar pengujian konsekuensi, laporan, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 21 Mei 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 10 Tahun 2021 tentang Pengelolaan Layanan dan Dokumentasi Informasi Publik di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "citations": [
+  "UU-2008-14",
+  "UU-2009-25",
+  "PP-2010-61",
+  "PERPRES-2024-143",
+  "KEPPRES-2024-133",
+  "PERMENKOEKON-2024-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/406210/2025PermenkoEkon009.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:54Z"
+}

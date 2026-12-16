@@ -1,0 +1,61 @@
+{
+ "id": "PERMENKOEKON-2023-8",
+ "source": "bpk",
+ "bpk_id": 286704,
+ "url": "https://peraturan.bpk.go.id/Details/286704/permenko-perekonomian-no-8-tahun-2023",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2023,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8 Tahun 2023 tentang Perubahan Keempat Atas Peraturan Meneteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 Tentang Perubahan Daftar Proyek Strategis Nasional",
+ "about": "Perubahan Keempat Atas Peraturan Meneteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 Tentang Perubahan Daftar Proyek Strategis Nasional",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEREKONOMIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2023-11-10",
+ "date_promulgated": "2023-11-14",
+ "date_effective": "2023-11-14",
+ "gazette": "BN.2023 (904)/16 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 322711,
+   "label": "Permenko Perekonomian No. 2 Tahun 2025",
+   "about": "Perubahan Ketujuh atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 323251,
+   "label": "Permenko Perekonomian No. 12 Tahun 2024",
+   "about": "Perubahan Keenam atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 198374,
+   "label": "Permenko Perekonomian No. 7 Tahun 2021",
+   "about": "Perubahan Daftar Proyek Strategis Nasional"
+  }
+ ],
+ "abstract": "a. bahwa berdasarkan hasil evaluasi atas usulan Proyek Strategis Nasional serta untuk mengakomodasi perkembangan dan kepastian hukum dalam mendukung kelancaran pelaksanaan Proyek Strategis Nasional maka diperlukan perubahan daftar Proyek Strategis Nasional sebagaimana tercantum dalam lampiran Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun\n2023 tentang Perubahan Ketiga atas Peraturan Menteri\nKoordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal\n3 ayat (4) Peraturan Pemerintah Nomor 42 Tahun 2021 tentang Kemudahan Proyek Strategis Nasional dan ketentuan Pasal 2 ayat (6) Peraturan Presiden Nomor 109\nTahun 2020 tentang Perubahan Ketiga atas Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Perubahan Keempat atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 42 Tahun 2021, Peraturan Presiden Nomor 75 Tahun 2014, Peraturan Presiden Nomor 3 Tahun 2016, Peraturan Presiden Nomor 37 Tahun 2020, Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8 Tahun 2021\nPeraturan ini mengatur tentang Daftar Proyek Strategis Nasional",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 14 November 2023.\nPeraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun\n2021 tentang Perubahan Daftar Proyek Strategis Nasional sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2023 tentang Perubahan Ketiga atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional diubah sebagian",
+ "citations": [
+  "PERMENKOEKON-2023-7",
+  "PP-2021-42",
+  "PERPRES-2020-109",
+  "PERPRES-2016-3",
+  "PERMENKOEKON-2021-7",
+  "UU-2008-39",
+  "PERPRES-2014-75",
+  "PERPRES-2020-37",
+  "PERMENKOEKON-2021-8"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/345844/permenko-perekonomian-no-8-tahun-2023.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:07Z"
+}

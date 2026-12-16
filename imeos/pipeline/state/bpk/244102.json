@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKOEKON-2022-13",
+ "source": "bpk",
+ "bpk_id": 244102,
+ "url": "https://peraturan.bpk.go.id/Details/244102/permenko-perekonomian-no-13-tahun-2022",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2022,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 13 Tahun 2022 tentang Mekanisme Kerja Pada Kementerian Koordinator Bidang Perekonomian",
+ "about": "Mekanisme Kerja Pada Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEREKONOMIAN",
+ "field": "Alias",
+ "date_enacted": "2022-08-22",
+ "date_promulgated": null,
+ "date_effective": "2022-08-22",
+ "gazette": "jdih.ekon.go.id: 7 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 313682,
+   "label": "Permenko Perekonomian No. 1 Tahun 2025",
+   "about": "Mekanisme Kerja Di Lingkungan Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian (Permenko Perekonomian) ini mulai berlaku pada tanggal 22 Agustus 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/299983/Permenko%2013%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:13Z"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "PERMENHUT-2025-9",
+ "source": "bpk",
+ "bpk_id": 322380,
+ "url": "https://peraturan.bpk.go.id/Details/322380/permenhut-no-9-tahun-2025",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "9",
+ "number_raw": "9",
+ "year": 2025,
+ "title": "Peraturan Menteri Kehutanan Nomor 9 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEHUTANAN DAN PERKEBUNAN - KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-19",
+ "date_promulgated": "2025-03-21",
+ "date_effective": "2025-03-21",
+ "gazette": "BN.2025 (220)/14 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 268406,
+   "label": "Permen LHK No. 15 Tahun 2022",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Badan Penyuluhan dan Pengembangan Sumber Daya Manusia, perlu melakukan penataan organisasi dan tata kerja unit pelaksana teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia;\nb. bahwa berdasarkan ketentuan Pasal 38 dan Pasal 39 Peraturan Presiden Nomor 175 Tahun 2024 tentang Kementerian Kehutanan, untuk melaksanakan tugas teknis operasional dan/atau tugas teknis penunjang di lingkungan Kementerian Kehutanan, Menteri Kehutanan\nberwenang membentuk dan menetapkan unit pelaksana teknis;\nc. bahwa penataan organisasi dan tata kerja pelaksana teknis Badan Penyuluhan dan Pengembangan Sumber\nDaya Manusia telah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di\nbidang aparatur negara;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Kehutanan tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia;\nPasal 17 ayat (3) UUD Tahun 1945, UU No 39 Tahun 2008, Perpres No 175 Tahun 2024 dan Permenhut No 1 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas, fungsi dan susunan organisasi, jabatan fungsional dan jabatan pelaksana, tata kerja, jabatan, pengangkatan dan pemberhentian, jumlah, nama, lokasi dan wilayah kerja, penataan organisasi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 21 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Permen LHK No 15 Tahun 2022 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia.",
+ "citations": [
+  "PERPRES-2024-175",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/384176/PERMENHUT_9_2025%20Organisasi%20dan%20Tata%20Kerja%20UPT%20BP2SDM.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:05:38Z"
+}

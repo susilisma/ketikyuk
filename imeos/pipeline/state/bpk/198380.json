@@ -1,0 +1,100 @@
+{
+ "id": "PERMENKOEKON-2022-1",
+ "source": "bpk",
+ "bpk_id": 198380,
+ "url": "https://peraturan.bpk.go.id/Details/198380/permenko-perekonomian-no-1-tahun-2022",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2022,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat",
+ "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PENGELOLAAN KEUANGAN NEGARA / DAERAH - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA",
+ "field": "Alias",
+ "date_enacted": "2022-01-18",
+ "date_promulgated": "2022-01-19",
+ "date_effective": "2022-01-19",
+ "gazette": "BN.2022/No.77, jdih.ekon.go.id: 48 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 342969,
+   "label": "Permenko Perekonomian No. 1 Tahun 2026",
+   "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 323494,
+   "label": "Permenko Perekonomian No. 7 Tahun 2025",
+   "about": "Perubahan Ketiga Atas Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 1 Tahun 2022 Tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 327401,
+   "label": "Permenko Perekonomian No. 12 Tahun 2025",
+   "about": "Perubahan Keempat atas Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 249011,
+   "label": "Permenko Perekonomian No. 1 Tahun 2023",
+   "about": "Perubahan Atas Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 1 Tahun 2022 Tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 173118,
+   "label": "Permenko Perekonomian No. 2 Tahun 2021",
+   "about": "Perubahan Kedua atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8 Tahun 2019 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 152205,
+   "label": "Permenko Perekonomian No. 15 Tahun 2020",
+   "about": "Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8 Tahun 2019 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 139319,
+   "label": "Permenko Perekonomian No. 8 Tahun 2019",
+   "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 136096,
+   "label": "Permenko Perekonomian No. 6 Tahun 2019",
+   "about": "Perubahan Kedua atas Peraturan Menteri Koordinator Bidang Perekonomian Selaku Ketua Komite Kebijakan Pembiayaan bagi Usaha Mikro, Kecil, dan Menengah Nomor 11 Tahun 2017 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 136097,
+   "label": "Permenko Perekonomian No. 8 Tahun 2018",
+   "about": "Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian selaku Ketua\r\nKomite Kebijakan Pembiayaan bagi Pedoman Pelaksanaan Kredit Usaha Rakyat Nomor 11 Tahun 2017 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 136098,
+   "label": "Permenko Perekonomian No. 11 Tahun 2017",
+   "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian (Permenko Perekonomian) ini mulai berlaku pada tanggal 19 Januari 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/192270/Permenko%20Perekonomian%201%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:21Z"
+}

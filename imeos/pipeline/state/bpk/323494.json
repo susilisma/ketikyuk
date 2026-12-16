@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKOEKON-2025-7",
+ "source": "bpk",
+ "bpk_id": 323494,
+ "url": "https://peraturan.bpk.go.id/Details/323494/permenko-perekonomian-no-7-tahun-2025",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2025,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2025 tentang Perubahan Ketiga Atas Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 1 Tahun 2022 Tentang Pedoman Pelaksanaan Kredit Usaha Rakyat",
+ "about": "Perubahan Ketiga Atas Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 1 Tahun 2022 Tentang Pedoman Pelaksanaan Kredit Usaha Rakyat",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - PEREKONOMIAN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2025-05-07",
+ "date_promulgated": "2025-05-19",
+ "date_effective": "2025-05-19",
+ "gazette": "BN.2025 (345/26 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 198380,
+   "label": "Permenko Perekonomian No. 1 Tahun 2022",
+   "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan kualitas dan kuantitas penyaluran kredit usaha rakyat serta ketepatan sasaran program kredit usaha rakyat, perlu dilakukan penyesuaian ketentuan terkait pedoman pelaksanaan kredit usaha rakyat;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu dilakukan penyesuaian terhadap Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2024 tentang Perubahan Kedua atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk melaksanakan tugas Menteri Koordinator Bidang Perekonomian selaku Ketua Komite Kebijakan Pembiayaan bagi Usaha Mikro, Kecil, dan Menengah, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Perubahan Ketiga atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 , Peraturan Presiden Nomor 143 Tahun 2024 tentang Kementerian Koordinator Bidang Perekonomian, Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2022 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2024, dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 15 Tahun 2024.\nPeraturan ini mengatur tentang ketentuan umum, pelaksanaan KUR, penyaluran KUR, Lembaga Keuangan, Penjamin/Asuransi KUR, kewajiban Penyalur KUR super mikro, pembinaan teknis pelaksanaan KUR, laporan Forum Koordinasi Pengawasan\nKUR dan penetapan Penjamin KUR.",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 19 Mei 2025.\nPeraturan ini mengaubah sebagian Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 1 Tahun 2022",
+ "citations": [
+  "PERMENKOEKON-2022-1",
+  "PERMENKOEKON-2024-7",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-143",
+  "PERMENKOEKON-2024-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/385327/PERMENKO-PEREKONOMIAN-7-2025.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:57Z"
+}

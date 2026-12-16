@@ -1,0 +1,42 @@
+{
+ "id": "KEPPRES-2025-30",
+ "source": "bpk",
+ "bpk_id": 335008,
+ "url": "https://peraturan.bpk.go.id/Details/335008/keppres-no-30-tahun-2025-perubahan-atas-keputusan-presiden-nomor-17-tahun-2024-t",
+ "form": "KEPPRES",
+ "form_long": "Keputusan Presiden (Keppres)",
+ "number": "30",
+ "number_raw": "30",
+ "year": 2025,
+ "title": "Keputusan Presiden (Keppres) Nomor 30 Tahun 2025 tentang Perubahan atas Keputusan Presiden Nomor 17 Tahun 2024 tentang Tim",
+ "about": "Perubahan atas Keputusan Presiden Nomor 17 Tahun 2024 tentang Tim",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL",
+ "field": "HUKUM INTERNASIONAL",
+ "date_enacted": "2025-10-28",
+ "date_promulgated": null,
+ "date_effective": "2025-10-28",
+ "gazette": "jdih.setneg.go.id: 6 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 283179,
+   "label": "Keppres No. 17 Tahun 2024",
+   "about": "Tim Nasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development)"
+  }
+ ],
+ "abstract": "Dalam rangka mengoptimalkan pelaksanaan tugas Tim Nasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development) dalam rangka pelaksanaan pembiayaan yang diperlukan dalam aksesi pada proses persiapan dan percepatan keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development), perlu dilakukan perubahan Keputusan Presiden Nomor 17 Tahun 2024 tentang Tim Nasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Co-operation and Development)\nDasar hukum Keppres ini adalah Pasal 4 ayat (1) UUD NRI Tahun 1945; UU No. 37 Tahun 1999; UU No. 24 Tahun 2000; Perpres No. 140 Tahun 2024; dan Keppres No. 17 Tahun 2024.\nKeppres ini mengubah beberapa ketentuan dalam Keppres No. 17 Tahun 2024.",
+ "note": "Keputusan Presiden (Keppres) ini mulai berlaku pada tanggal 28 Oktober 2025.\nLampiran file: 6 hlm.",
+ "citations": [
+  "KEPPRES-2024-17",
+  "UU-1999-37",
+  "UU-2000-24",
+  "PERPRES-2024-140"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/397574/Keppres%20Nomor%2030%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:41Z"
+}

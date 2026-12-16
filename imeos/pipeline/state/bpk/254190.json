@@ -1,0 +1,52 @@
+{
+ "id": "PERMENKOEKON-2022-21",
+ "source": "bpk",
+ "bpk_id": 254190,
+ "url": "https://peraturan.bpk.go.id/Details/254190/permenko-perekonomian-no-21-tahun-2022",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "21",
+ "number_raw": "21",
+ "year": 2022,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 21 Tahun 2022 tentang Perubahan Kedua Atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 Tentang Perubahan Daftar Proyek Strategis Nasional",
+ "about": "Perubahan Kedua Atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 Tentang Perubahan Daftar Proyek Strategis Nasional",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA",
+ "field": "Alias",
+ "date_enacted": "2022-12-12",
+ "date_promulgated": "2022-12-14",
+ "date_effective": "2022-12-14",
+ "gazette": "BN 2022 (21) : 4 Halaman, jdih.ekon.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 322711,
+   "label": "Permenko Perekonomian No. 2 Tahun 2025",
+   "about": "Perubahan Ketujuh atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 323251,
+   "label": "Permenko Perekonomian No. 12 Tahun 2024",
+   "about": "Perubahan Keenam atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional"
+  }
+ ],
+ "abstract": "Bahwa berdasarkan hasil evaluasi atas daftar Proyek Strategis Nasional dan/atau usulan Proyek Strategis Nasional serta untuk mengakomodasi perkembangan dan kepastian hukum dalam mendukung kelancaran pelaksanaan Proyek Strategis Nasional maka diperlukan perubahan daftar Proyek Strategis Nasional sebagaimana tercantum dalam lampiran Peraturan Menteri Koordinator Bidang Perekonomian Nomor 9 Tahun 2022 tentang Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;\nPasal 17 ayat (3) UUD 1945; UU No. 39 Tahun 2008; PP No. 42 Tahun 2021; Perpres No. 75 Tahun 2014; Perpres No. 3 Tahun 2016; Perpres No. 37 Tahun 2020; Permenko No. 7 Tahun 2021 Dan Permenko No.8 Tahun 2021.\nBahwa berdasarkan hasil evaluasi atas daftar Proyek Strategis Nasional dan/atau usulan Proyek Strategis Nasional serta untuk mengakomodasi perkembangan dan kepastian hukum dalam mendukung kelancaran pelaksanaan Proyek Strategis Nasional maka diperlukan perubahan daftar Proyek Strategis Nasional sebagaimana tercantum dalam lampiran Peraturan Menteri Koordinator Bidang Perekonomian Nomor 9 Tahun 2022 tentang Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian (Permenko Perekonomian) ini mulai berlaku pada tanggal 14 Desember 2022.\nPerubahan Kedua atas pertauran menteri koordinator bidang perekonomian noomo 8 tahun 2021 tentang perubahan daftar proyek strategis nasional\nLampiran file: 19 hlm.",
+ "citations": [
+  "PERMENKOEKON-2022-9",
+  "PERMENKOEKON-2021-7",
+  "UU-2008-39",
+  "PP-2021-42",
+  "PERPRES-2014-75",
+  "PERPRES-2016-3",
+  "PERPRES-2020-37"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/310840/Permenko%2021%20Tahun%202022%20publish%20(21).pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:11Z"
+}

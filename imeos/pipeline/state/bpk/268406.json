@@ -1,0 +1,37 @@
+{
+ "id": "PERMENLHK-2022-15",
+ "source": "bpk",
+ "bpk_id": 268406,
+ "url": "https://peraturan.bpk.go.id/Details/268406/permen-lhk-no-15-tahun-2022",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "15",
+ "number_raw": "15",
+ "year": 2022,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 15 Tahun 2022 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2022-07-26",
+ "date_promulgated": "2022-07-29",
+ "date_effective": "2022-07-29",
+ "gazette": "BN 2022 (721) : 8 hlm.; jdih.menlhk.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 322380,
+   "label": "Permenhut No. 9 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Badan Penyuluhan dan Pengembangan Sumber Daya Manusia"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 29 Juli 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/325757/Permen%20LHK%20Nomor%2015%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:05:40Z"
+}

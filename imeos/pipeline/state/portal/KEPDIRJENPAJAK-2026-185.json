@@ -24,7 +24,10 @@
  "abstract": "",
  "note": "",
  "citations": [],
- "pdf": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/1344f0a7-fb9e-4c56-bfe7-46a51a5875d2/KEP-185_PJ_2026.pdf"
+ ],
+ "detail_read": true,
  "first_seen": "2026-12-15",
- "fetched_at": "2026-12-15T17:18:06"
+ "fetched_at": "2026-12-16T07:11:45"
 }

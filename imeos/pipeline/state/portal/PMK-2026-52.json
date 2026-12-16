@@ -24,7 +24,10 @@
  "abstract": "",
  "note": "",
  "citations": [],
- "pdf": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/7c7911da-b6ba-4de4-b5a4-c6488ed33107/2026pmkeuangan052.pdf"
+ ],
+ "detail_read": true,
  "first_seen": "2026-12-15",
- "fetched_at": "2026-12-15T17:18:06"
+ "fetched_at": "2026-12-16T07:11:45"
 }

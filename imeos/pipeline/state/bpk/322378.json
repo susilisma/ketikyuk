@@ -1,0 +1,47 @@
+{
+ "id": "PERMENHUT-2025-8",
+ "source": "bpk",
+ "bpk_id": 322378,
+ "url": "https://peraturan.bpk.go.id/Details/322378/permenhut-no-8-tahun-2025",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "8",
+ "number_raw": "8",
+ "year": 2025,
+ "title": "Peraturan Menteri Kehutanan Nomor 8 Tahun 2025 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Direktorat Jenderal Penegakan Hukum Kehutanan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Direktorat Jenderal Penegakan Hukum Kehutanan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-19",
+ "date_promulgated": "2025-03-21",
+ "date_effective": "2025-03-21",
+ "gazette": "BN.2025 (219)/16 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 268401,
+   "label": "Permen LHK No. 13 Tahun 2022",
+   "about": "Organisasi dan Tata Kerja Balai Pengamanan dan Penegakan Hukum Lingkungan Hidup dan Kehutanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 268398,
+   "label": "Permen LHK No. 12 Tahun 2022",
+   "about": "Organisasi dan Tata Kerja Balai Pengendalian Perubahan Iklim"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Direktorat Jenderal\nPenegakan Hukum Kehutanan, perlu melakukan penataan organisasi dan tata kerja unit pelaksana teknis Direktorat Jenderal Penegakan Hukum Kehutanan;\nb. bahwa berdasarkan ketentuan Pasal 38 dan Pasal 39 Peraturan Presiden Nomor 175 Tahun 2024 tentang Kementerian Kehutanan, untuk melaksanakan tugas teknis operasional dan/atau tugas teknis penunjang di lingkungan Kementerian Kehutanan, Menteri Kehutanan berwenang membentuk dan menetapkan unit pelaksana teknis;\nc. bahwa penataan organisasi dan tata kerja pelaksana teknis Direktorat Jenderal Penegakan Hukum Kehutanan telah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Kehutanan tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Direktorat Jenderal Penegakan Hukum Kehutanan;\nPasal 17 ayat (3) UUD Tahun 1945, UU No 39 Tahun 2008, Perpres Nomor 175 Tahun 2024 dan Permenhut No 1 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas, fungsi dan susunan organisasi, jabatan fungsional dan jabatan pelaksana, tata kerja, jabatan, pengangkatan dan pemberhentian, jumlah, nama, lokasi, kantor seksi dan wilayah kerja, penataan organisasi, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 21 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas:\na. Permen LHK No 12 Tahun 2022 tentang Organisasi dan Tata Kerja\nBalai Pengendalian Perubahan Iklim.\nb.Permen LHK No 13 Tahun 2022 Organisasi dan Tata Kerja\nBalai Pengamanan dan Penegakan Hukum Lingkungan\nHidup dan Kehutanan",
+ "citations": [
+  "PERPRES-2024-175",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/384174/PERMENHUT_8_2025%20Organisasi%20dan%20Tata%20Kerja%20UPT%20Ditjen%20PHK.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:05:41Z"
+}

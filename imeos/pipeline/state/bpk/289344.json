@@ -1,0 +1,46 @@
+{
+ "id": "PERMENKOEKON-2024-2",
+ "source": "bpk",
+ "bpk_id": 289344,
+ "url": "https://peraturan.bpk.go.id/Details/289344/permenko-perekonomian-no-2-tahun-2024",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2024,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 2 Tahun 2024 tentang Penyelenggaraan Mass Rapid Transit Koridor Timur-Barat Fase I",
+ "about": "Penyelenggaraan Mass Rapid Transit Koridor Timur-Barat Fase I",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-02-05",
+ "date_promulgated": "2024-02-06",
+ "date_effective": "2024-02-06",
+ "gazette": "BN.2024 (81)/7 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 355006,
+   "label": "Permenko Perekonomian No. 5 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 2 Tahun 2024 tentang Penyelenggaraan Mass Rapid Transit Koridor Timur- Barat Fase I"
+  }
+ ],
+ "abstract": "a. bahwa untuk mendukung kelancaran pembangunan serta mengakomodasi perkembangan dalam pelaksanaan pembangunan Mass Rapid Transit Koridor Timur - Barat Fase I sebagai proyek strategis nasional, perlu mengatur mengenai penyelenggaraan Mass Rapid Transit Koridor Timur - Barat Fase I;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Penyelenggaraan Mass Rapid Transit Koridor Timur - Barat Fase I;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 23 Tahun 2007, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 42 Tahun 2021, Peraturan Presiden Nomor 75 Tahun 2014, Peraturan Presiden Nomor 3 Tahun 2016, Peraturan Presiden Nomor 37 Tahun 2020, Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8 Tahun 2021\nPeraturan ini mengatur tentang ketentuan umum, Penyelenggaraan pembangunan MRT Koridor Timur - Barat\nFase I , pelaksana, perjanjian pinjaman, peruntukan pinjaman, Pengadaan tanah untuk penyelenggaraan MRT Koridor Timur - Barat Fase I dan Laporan pelaksanaan penyelenggaraan MRT Koridor\nTimur - Barat Fase I",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 06 Februari 2024.",
+ "citations": [
+  "UU-2007-23",
+  "UU-2008-39",
+  "PP-2021-42",
+  "PERPRES-2014-75",
+  "PERPRES-2016-3",
+  "PERPRES-2020-37",
+  "PERMENKOEKON-2021-7",
+  "PERMENKOEKON-2021-8"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/348610/permenko2tahun2024.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:23Z"
+}

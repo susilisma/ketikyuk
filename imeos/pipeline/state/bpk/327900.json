@@ -1,0 +1,42 @@
+{
+ "id": "KEPPRES-2025-22",
+ "source": "bpk",
+ "bpk_id": 327900,
+ "url": "https://peraturan.bpk.go.id/Details/327900/keppres-no-22-tahun-2025-perubahan-atas-keputusan-presiden-nomor-2-tahun-2025-te",
+ "form": "KEPPRES",
+ "form_long": "Keputusan Presiden (Keppres)",
+ "number": "22",
+ "number_raw": "22",
+ "year": 2025,
+ "title": "Keputusan Presiden (Keppres) Nomor 22 Tahun 2025 tentang Perubahan atas Keputusan Presiden Nomor 2 Tahun 2025 tentang Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025",
+ "about": "Perubahan atas Keputusan Presiden Nomor 2 Tahun 2025 tentang Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025",
+ "issuer": "Pemerintah Pusat",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-08-15",
+ "date_promulgated": null,
+ "date_effective": "2025-08-15",
+ "gazette": "jdih.setneg.go.id: 3 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 312435,
+   "label": "Keppres No. 2 Tahun 2025",
+   "about": "Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025"
+  }
+ ],
+ "abstract": "Untuk meningkatkan persatuan, kesatuan, dan nasionalisme bangsa, Pemerintah memberikan apresiasi khusus bagi Pegawai Aparatur Sipil Negara untuk berpartisipasi dalam rangka Peringatan Ulang Tahun ke-80 Republik Indonesia.\nDasar hukum Keppres ini adalah Pasal 4 ayat (1) UUD 1945; UU Nomor 20 Tahun 2023; PP Nomor 11 Tahun 2017; PP Nomor 49 Tahun 2018; Keppres Nomor 8 Tahun 2024; dan Keppres Nomor 2 Tahun 2025.\nKeppres ini mengubah Diktum KESATU Keputusan Presiden Nomor 2 Tahun 2025 tentang Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025.",
+ "note": "Keputusan Presiden (Keppres) ini mulai berlaku pada tanggal 15 Agustus 2025.\nLampiran file: 3 hlm.",
+ "citations": [
+  "UU-2023-20",
+  "PP-2017-11",
+  "PP-2018-49",
+  "KEPPRES-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/389697/Keppres%20Nomor%2022%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:32Z"
+}

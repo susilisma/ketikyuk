@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKOEKON-2015-1",
+ "source": "bpk",
+ "bpk_id": 152061,
+ "url": "https://peraturan.bpk.go.id/Details/152061/permenko-perekonomian-no-1-tahun-2015",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2015,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2015 tentang Hari dan Jam Kerja di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "about": "Hari dan Jam Kerja di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "Alias",
+ "date_enacted": "2015-01-08",
+ "date_promulgated": "2015-01-15",
+ "date_effective": "2015-01-15",
+ "gazette": "BN.2015/No.59, ditjenpp.kemenkumham.go.id : 15 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 327398,
+   "label": "Permenko Perekonomian No. 3 Tahun 2025",
+   "about": "Kehadiran Kerja Pegawai Di Lingkungan Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian (Permenko Perekonomian) ini mulai berlaku pada tanggal 15 Januari 2015.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/144313/Peraturan%20Kemenko%20Perekonomian%20Nomor%201%20Tahun%202015.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:02Z"
+}

@@ -24,7 +24,10 @@
  "abstract": "",
  "note": "",
  "citations": [],
- "pdf": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/23d5e9a6-53f8-488b-a488-a0af45c5b476/PER_9_BC_2026.pdf"
+ ],
+ "detail_read": true,
  "first_seen": "2026-12-15",
- "fetched_at": "2026-12-15T17:18:06"
+ "fetched_at": "2026-12-16T07:11:45"
 }

@@ -1,0 +1,41 @@
+{
+ "id": "PERMENKOEKON-2026-4",
+ "source": "bpk",
+ "bpk_id": 354998,
+ "url": "https://peraturan.bpk.go.id/Details/354998/permenko-perekonomian-no-4-tahun-2026",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2026,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 4 Tahun 2026 tentang Perubahan Kesembilan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional",
+ "about": "Perubahan Kesembilan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-02-23",
+ "date_promulgated": "2026-02-24",
+ "date_effective": "2026-02-24",
+ "gazette": "BN.2026 (124/6 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 198374,
+   "label": "Permenko Perekonomian No. 7 Tahun 2021",
+   "about": "Perubahan Daftar Proyek Strategis Nasional"
+  }
+ ],
+ "abstract": "a. bahwa untuk sinkronisasi daftar program strategis nasional mengenai pembangunan smelter, perlu dilakukan perubahan lampiran Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 16 Tahun 2025 tentang Perubahan Kedelapan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dakam huruf a, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Perubahan Kesembilan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;\nPasal 17 ayat (3) UUD 1945, UU 39 Tahun 2008, PP 42 Tahun 2021, Perpres 75 Tahun 2014, Perpres 3 Tahun 2016, Perpres 143 Tahun 2024, Perpres 12 Tahun 2025, Perpres 79 Tahun 2025, Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 15 Tahun 2024\nPeraturan ini mengubah ketentuan bagian II angka 7 huruf g dalam Lampiran Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 24 Februari 2026.\neraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional diubah sebagian",
+ "citations": [
+  "PERMENKOEKON-2021-7",
+  "PERMENKOEKON-2025-16",
+  "PERMENKOEKON-2024-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/418980/2026PermenkoEkon004.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:28Z"
+}

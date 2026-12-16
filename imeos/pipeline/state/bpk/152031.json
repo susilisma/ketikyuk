@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKOEKON-2017-7",
+ "source": "bpk",
+ "bpk_id": 152031,
+ "url": "https://peraturan.bpk.go.id/Details/152031/permenko-perekonomian-no-7-tahun-2017",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2017,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2017 tentang Kode Etik Pegawai di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "about": "Kode Etik Pegawai di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA - KODE ETIK",
+ "field": "Alias",
+ "date_enacted": "2017-10-24",
+ "date_promulgated": "2017-10-27",
+ "date_effective": "2017-10-27",
+ "gazette": "BN.2017/No.1503, peraturan.go.id : 13 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 342587,
+   "label": "Permenko Perekonomian No. 18 Tahun 2025",
+   "about": "Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 18 Tahun 2025 tentang Nilai Dasar, Kode Etik, Dan Kode Perilaku Aparatur Sipil Negara Di Lingkungan Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian (Permenko Perekonomian) ini mulai berlaku pada tanggal 27 Oktober 2017.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/144283/Peraturan%20Kemenko%20Perekonomian%20Nomor%207%20Tahun%202017.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:45Z"
+}

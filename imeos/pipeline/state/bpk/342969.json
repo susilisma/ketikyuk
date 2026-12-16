@@ -1,0 +1,41 @@
+{
+ "id": "PERMENKOEKON-2026-1",
+ "source": "bpk",
+ "bpk_id": 342969,
+ "url": "https://peraturan.bpk.go.id/Details/342969/permenko-perekonomian-no-1-tahun-2026",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2026,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2026 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat",
+ "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PERBANKAN, LEMBAGA KEUANGAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-01-05",
+ "date_promulgated": "2026-01-13",
+ "date_effective": "2026-01-13",
+ "gazette": "BN.2026 (17)/54 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 198380,
+   "label": "Permenko Perekonomian No. 1 Tahun 2022",
+   "about": "Pedoman Pelaksanaan Kredit Usaha Rakyat"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan kapasitas daya saing usaha,\npenyerapan tenaga kerja, dan produktivitas usaha,\ndiperlukan perluasan akses kredit/pembiayaan yang\nmudah, terjangkau, dan inklusif guna mendukung\nperekonomian nasional;\nb. bahwa untuk mencapai perluasan dan peningkatan akses\nkredit/pembiayaan yang mudah meningkatkan dan\nmemperluas pelaksanaan kredit usaha rakyat, perlu\nmengatur kembali pedoman pelaksanaan kredit usaha\nrakyat;\nc. bahwa Peraturan Menteri Koordinator Bidang\nPerekonomian Nomor 1 Tahun 2022 tentang Pedoman\nPelaksanaan Kredit Usaha Rakyat sebagaimana telah\nbeberapa kali diubah terakhir dengan Peraturan Menteri\nKoordinator Bidang Perekonomian Nomor 12 Tahun 2025\ntentang Perubahan Keempat atas Peraturan Menteri\nKoordinator Bidang Perekonomian tentang Pedoman\nPelaksanaan Kredit Usaha Rakyat perlu disesuaikan\ndengan kebutuhan dan perkembangan hukum;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud\ndalam huruf a, huruf b, dan huruf c, serta untuk\nmelaksanakan tugas Menteri Koordinator Bidang\nPerekonomian selaku Ketua Komite Kebijakan Pembiayaan\nbagi Usaha Mikro, Kecil, dan Menengah, perlu\nmenetapkan Peraturan Menteri Koordinator Bidang\nPerekonomian tentang Pedoman Pelaksanaan Kredit\nUsaha Rakyat;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 143 Tahun 2024 dan Peraturan Menteri Koordinator Bidang Perekonomian\nNomor 15 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, pelaksanaan KUR, penyaluran KUR, pembinaan, pengawasan dan evaluasi, ketentuan lain-lain, ketentuan peralihan dan ketentuan penutup.",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 13 Januari 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Koordinator Bidang\nPerekonomian Nomor 1 Tahun 2022 tentang Pedoman\nPelaksanaan Kredit Usaha Rakyat",
+ "citations": [
+  "UU-2008-39",
+  "PERPRES-2024-143",
+  "PERMENKOEKON-2024-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/406143/2026PemenkoEkon001.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:19Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "KEPPRES-2025-2",
+ "source": "bpk",
+ "bpk_id": 312435,
+ "url": "https://peraturan.bpk.go.id/Details/312435/keppres-no-2-tahun-2025-cuti-bersama-pegawai-aparatur-sipil-negara-tahun-2025",
+ "form": "KEPPRES",
+ "form_long": "Keputusan Presiden (Keppres)",
+ "number": "2",
+ "number_raw": "2",
+ "year": 2025,
+ "title": "Keputusan Presiden (Keppres) Nomor 2 Tahun 2025 tentang Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025",
+ "about": "Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025",
+ "issuer": "Pemerintah Pusat",
+ "subject": "KEPEGAWAIAN, APARATUR NEGARA",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-01-16",
+ "date_promulgated": null,
+ "date_effective": "2025-01-16",
+ "gazette": "jdih.setneg.go.id : 4 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 327900,
+   "label": "Keppres No. 22 Tahun 2025",
+   "about": "Perubahan atas Keputusan Presiden Nomor 2 Tahun 2025 tentang Cuti Bersama Pegawai Aparatur Sipil Negara Tahun 2025"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 333 ayat (4) PP Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil sebagaimana telah diubah dengan PP Nomor 17 Tahun 2020, cuti bersama ditetapkan dengan Keppres.\nDasar hukum Keppres ini adalah Pasal 4 ayat (1) UUD 1945; UU Nomor 20 Tahun 2023; PP Nomor 11 Tahun 2017; PP Nomor 49 Tahun 2018; dan Keppres Nomor 8 Tahun 2024.\nKeppres ini mengatur mengenai cuti bersama pegawai ASN tahun 2025. Cuti bersama tidak mengurangi hak cuti tahunan pegawai ASN.",
+ "note": "Keputusan Presiden (Keppres) ini mulai berlaku pada tanggal 16 Januari 2025.\nLampiran file: 4 hlm.",
+ "citations": [
+  "PP-2017-11",
+  "PP-2020-17",
+  "UU-2023-20",
+  "PP-2018-49"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/373211/Keppres%20Nomor%202%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:31Z"
+}

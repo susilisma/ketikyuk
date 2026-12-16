@@ -1,0 +1,45 @@
+{
+ "id": "PERMENUMKM-2026-5",
+ "source": "bpk",
+ "bpk_id": 357834,
+ "url": "https://peraturan.bpk.go.id/Details/357834/permen-umkm-no-5-tahun-2026-organisasi-dan-tata-kerja-lembaga-layanan-pemasaran",
+ "form": "PERMENUMKM",
+ "form_long": "Peraturan Menteri Usaha Mikro Kecil dan Menengah",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2026,
+ "title": "Peraturan Menteri Usaha Mikro Kecil dan Menengah Nomor 5 Tahun 2026 tentang Organisasi dan Tata Kerja Lembaga Layanan Pemasaran Usaha Mikro, Kecil dan Menengah",
+ "about": "Organisasi dan Tata Kerja Lembaga Layanan Pemasaran Usaha Mikro, Kecil dan Menengah",
+ "issuer": "Kementerian Usaha Mikro Kecil dan Menengah",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-25",
+ "date_promulgated": "2026-09-29",
+ "date_effective": "2026-09-29",
+ "gazette": "BN.2026 (679/11 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 162323,
+   "label": "Permenkop UKM No. 07/PER/M.KUKM/XII/2010 Tahun 2010",
+   "about": "Organisasi Dan Tata Kerja Lembaga Layanan Pemasaran Koperasi Dan Usaha Kecil Dan Menengah"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan layanan pemasaran\nkepada usaha mikro, kecil, dan menengah yang sejalan\ndengan tugas dan fungsi Kementerian Usaha Mikro,\nKecil, dan Menengah, perlu dilakukan transformasi\ndan penataan organisasi dan tata kerja lembaga\nlayanan pemasaran usaha mikro, kecil, dan menengah;\nb. bahwa penataan organisasi dan tata kerja lembaga\nlayanan pemasaran usaha mikro, kecil, dan menengah\ntelah mendapatkan persetujuan tertulis dari Menteri\nPendayagunaan Aparatur Negara dan Reformasi\nBirokrasi;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b, perlu\nmenetapkan Peraturan Menteri Usaha Mikro, Kecil,\ndan Menengah tentang Organisasi dan Tata Kerja\nLembaga Layanan Pemasaran Usaha Mikro, Kecil, dan\nMenengah;\nPasal 17 ayat (3) Undang-Undang Dasar Negara\nRepublik Indonesia Tahun 1945, Undang-Undang Nomor 20 Tahun 2008, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 23 Tahun 2005, Peraturan Pemerintah Nomor 7 Tahun 2021, Peraturan Presiden Nomor 196 Tahun 2024, Peraturan Menteri Keuangan Nomor 129 Tahun 2020 dan Peraturan Menteri Usaha Mikro, Kecil, dan Menengah\nNomor 1 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tgas dan fungsi, susunan organisasi, tata kerja, penataan organisasi, ketentuan lain-lain dan ketentuan penutup",
+ "note": "Peraturan Menteri Usaha Mikro Kecil dan Menengah ini mulai berlaku pada tanggal 29 September 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan\nMenteri Negara Koperasi dan Usaha Kecil dan Menengah\nNomor 07/PER/M.KUKM/XII/2010 tentang Organisasi dan\nTata Kerja Lembaga Layanan Pemasaran Koperasi dan\nUsaha Kecil dan Menengah",
+ "citations": [
+  "UU-2008-20",
+  "UU-2008-39",
+  "PP-2005-23",
+  "PP-2021-7",
+  "PERPRES-2024-196",
+  "PMK-2020-129",
+  "PERATURANMENTERI-2024-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/421918/2026pmumkm005.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:03Z"
+}

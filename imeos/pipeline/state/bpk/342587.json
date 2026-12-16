@@ -1,0 +1,45 @@
+{
+ "id": "PERMENKOEKON-2025-18",
+ "source": "bpk",
+ "bpk_id": 342587,
+ "url": "https://peraturan.bpk.go.id/Details/342587/permenko-perekonomian-no-18-tahun-2025",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2025,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 18 Tahun 2025 tentang Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 18 Tahun 2025 tentang Nilai Dasar, Kode Etik, Dan Kode Perilaku Aparatur Sipil Negara Di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "about": "Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 18 Tahun 2025 tentang Nilai Dasar, Kode Etik, Dan Kode Perilaku Aparatur Sipil Negara Di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "KODE ETIK",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-11-20",
+ "date_promulgated": null,
+ "date_effective": "2025-11-20",
+ "gazette": "23 hlm. jdih.ekon.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 152031,
+   "label": "Permenko Perekonomian No. 7 Tahun 2017",
+   "about": "Kode Etik Pegawai di Lingkungan Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "a. bahwa untuk memberikan pedoman dalam bersikap,\nberperilaku, dan bertindak serta melaksanakan\npenerapan nilai dasar Aparatur Sipil Negara yaitu\nberorientasi pelayanan, akuntabel, kompeten, harmonis,\nloyal, adaptif dan kolaboratif dalam pelaksanaan tugas\ndan fungsi pegawai Kementerian Koordinator Bidang\nPerekonomian, perlu diatur ketentuan mengenai nilai\ndasar, kode etik dan kode perilaku Aparatur Sipil Negara\ndi lingkungan\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud\ndalam huruf a, perlu menetapkan Peraturan Menteri\nKoordinator Bidang Perekonomian tentang Nilai Dasar,\nKode Etik, dan Kode Perilaku Aparatur Sipil Negara di\nlingkungan Kementerian Koordinator Bidang\nPerekonomian;\nUndang-Undang Nomor 20 Tahun 2023, Peraturan Pemerintah Nomor 42 Tahun 2004, Peraturan Pemerintah Nomor 11 Tahun 2017, Peraturan Pemerintah Nomor 94 Tahun 2021, Peraturan Presiden Nomor 143 Tahun 2024, Keputusan Presiden Nomor 133/P Tahun 2024 dan Peraturan Menteri Koordinator Bidang Perekonomian\nNomor 15 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, penetapan nilai dasar, kode etik dan kode perilaku, penerapan kode etik dan kode perilaku di lingkungan kementerian koordinator bidang perekonomian, pencegahan pelanggaran, penegakan pelanggaran, penghargaan, pemantauan dan evaluasi, nilai dasar, kode etik dan kode perilaku bagi jabatan fungsional tertentu dan ketentuan penutup.",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 20 November 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Koordinator ini mulai berlaku,\nPeraturan Menteri Koordinator Bidang Perekonomian Nomor 7\nTahun 2017 tentang Kode Etik Pegawai di lingkungan\nKementerian Koordinator Bidang Perekonomian",
+ "citations": [
+  "UU-2023-20",
+  "PP-2004-42",
+  "PP-2017-11",
+  "PP-2021-94",
+  "PERPRES-2024-143",
+  "KEPPRES-2024-133",
+  "PERMENKOEKON-2024-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/405740/2025PermenkoEkon018.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:44Z"
+}

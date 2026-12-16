@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKOEKON-2025-1",
+ "source": "bpk",
+ "bpk_id": 313682,
+ "url": "https://peraturan.bpk.go.id/Details/313682/permenko-perekonomian-no-1-tahun-2025",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2025,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2025 tentang Mekanisme Kerja Di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "about": "Mekanisme Kerja Di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEREKONOMIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-01-10",
+ "date_promulgated": null,
+ "date_effective": "2025-01-10",
+ "gazette": "BN.2025/21 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 244102,
+   "label": "Permenko Perekonomian No. 13 Tahun 2022",
+   "about": "Mekanisme Kerja Pada Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "a. bahwa untuk melaksanakan ketentuan Pasal 163\nPeraturan Menteri Koordinator Bidang Perekonomian Nomor 15 Tahun 2024 tentang Organisasi dan Tata Kerja Kementerian Koordinator Bidang Perekonomian, dan dalam rangka mendukung efektivitas pelaksanaan tugas dan fungsi unit kerja di lingkungan Kementerian Koordinator Bidang Perekonomian, perlu menyusun mekanisme kerja yang mengedepankan kompetensi dan profesionalisme dalam pengelolaan unit organisasi yang fleksibel, dinamis, dan kolaboratif;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Mekanisme Kerja di Lingkungan Kementerian Koordinator Bidang Perekonomian;\nPeraturan Presiden Nomor 139 Tahun 2024, Peraturan Presiden Nomor 140 Tahun 2024, Peraturan Presiden Nomor 143 Tahun 2024, Keputusan Presiden Nomor 133/P Tahun 2024, Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 7 Tahun 2022 dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 15 Tahun 2024\nPeraturan ini mengatur tentang mekanisme kerja pada kementerian koordinator bidang perekonomian, pembinaan, monitoring, dan evaluasi pelaksanaan mekanisme kerja dan rincian dan penjelasan lebih lanjut terkait mekanisme kerja.",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 10 Januari 2025.\nPeraturan Menteri Koordinator Bidang Perekonomian Nomor 13 Tahun 2022 tentang Mekanisme Kerja pada Kementerian Koordinator Bidang Perekonomian, dicabut dan dinyatakan tidak berlaku.",
+ "citations": [
+  "PERMENKOEKON-2024-15",
+  "PERPRES-2024-139",
+  "PERPRES-2024-140",
+  "PERPRES-2024-143",
+  "KEPPRES-2024-133",
+  "PERATURANMENTERI-2022-7"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/374579/2025permenkoekon001.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:12Z"
+}

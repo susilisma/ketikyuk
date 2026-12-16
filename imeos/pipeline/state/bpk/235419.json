@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2022-19",
+ "source": "bpk",
+ "bpk_id": 235419,
+ "url": "https://peraturan.bpk.go.id/Details/235419/permen-lhk-no-19-tahun-2022",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "19",
+ "number_raw": "19",
+ "year": 2022,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 19 Tahun 2022 tentang Organisasi Dan Tata Kerja Balai Perhutanan Sosial Dan Kemitraan Lingkungan",
+ "about": "Organisasi Dan Tata Kerja Balai Perhutanan Sosial Dan Kemitraan Lingkungan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN - STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2022-07-26",
+ "date_promulgated": "2022-07-29",
+ "date_effective": "2022-07-29",
+ "gazette": "BN 2022/NO 725; PERATURAN.GO.ID: 12 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 322376,
+   "label": "Permenhut No. 7 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Balai Perhutanan Sosial"
+  },
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 322376,
+   "label": "Permenhut No. 7 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Balai Perhutanan Sosial"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 29 Juli 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288897/Permen%20LHK%20Nomor%2019%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:05:46Z"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PERMENHUT-2025-7",
+ "source": "bpk",
+ "bpk_id": 322376,
+ "url": "https://peraturan.bpk.go.id/Details/322376/permenhut-no-7-tahun-2025",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2025,
+ "title": "Peraturan Menteri Kehutanan Nomor 7 Tahun 2025 tentang Organisasi dan Tata Kerja Balai Perhutanan Sosial",
+ "about": "Organisasi dan Tata Kerja Balai Perhutanan Sosial",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "ADMINISTRASI DAN TATA USAHA NEGARA - KEHUTANAN DAN PERKEBUNAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-19",
+ "date_promulgated": "2025-03-21",
+ "date_effective": "2025-03-21",
+ "gazette": "BN Tahun 2025 Nomor 218",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 235419,
+   "label": "Permen LHK No. 19 Tahun 2022",
+   "about": "Organisasi Dan Tata Kerja Balai Perhutanan Sosial Dan Kemitraan Lingkungan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 235419,
+   "label": "Permen LHK No. 19 Tahun 2022",
+   "about": "Organisasi Dan Tata Kerja Balai Perhutanan Sosial Dan Kemitraan Lingkungan"
+  }
+ ],
+ "abstract": "a. bahwa untuk mewujudkan organisasi dan tata kerja yang efektif dan efisien guna meningkatkan kinerja pelaksanaan tugas dan fungsi Balai Perhutanan Sosial, perlu melakukan penataan organisasi dan tata kerja unit pelaksana teknis Balai Perhutanan Sosial;\nb. bahwa berdasarkan ketentuan Pasal 38 dan Pasal 39 Peraturan Presiden Nomor 175 Tahun 2024 tentang Kementerian Kehutanan, untuk melaksanakan tugas\nteknis operasional dan/atau tugas teknis penunjang di lingkungan Kementerian Kehutanan, Menteri Kehutanan berwenang membentuk dan menetapkan unit pelaksana\nteknis;\nc. bahwa penataan organisasi dan tata kerja pelaksana teknis Balai Perhutanan Sosial telah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Menteri Kehutanan tentang Organisasi dan Tata Kerja Balai Perhutanan Sosial;\nPasal 17 ayat (3) UUD Tahun 1945, UU No 39 Tahun 2008, Perpres No 175 Tahun 2024 dan Permenhut No 1 Tahun 2024.\nPeraturan ini mengatur tentang ketentuan umum, kedudukan, tugas, fungsi dan susunan organisasi, jabatan fungsional dan jabatan pelaksana, tata kerja, jumlah, nama, lokasi kantor seksi dan wilayah kerja, penataan organisasi, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Kehutanan ini mulai berlaku pada tanggal 21 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Permen LHK No 19 Tahun 2022 dan Permen LHK No 3 Tahun 2023.",
+ "citations": [
+  "PERPRES-2024-175",
+  "UU-2008-39"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/384172/PERMENHUT_7_2025%20Organisasi%20dan%20Tata%20Kerja%20Balai%20Perhutsos.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:05:45Z"
+}

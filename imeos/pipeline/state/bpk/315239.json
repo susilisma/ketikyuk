@@ -1,0 +1,54 @@
+{
+ "id": "PERMENKOEKON-2024-6",
+ "source": "bpk",
+ "bpk_id": 315239,
+ "url": "https://peraturan.bpk.go.id/Details/315239/permenko-perekonomian-no-6-tahun-2024",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2024,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 6 Tahun 2024 tentang Perubahan Kelima Atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional",
+ "about": "Perubahan Kelima Atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-05-15",
+ "date_promulgated": "2024-05-16",
+ "date_effective": "2024-05-16",
+ "gazette": "BN.2024 (257)/19 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 322711,
+   "label": "Permenko Perekonomian No. 2 Tahun 2025",
+   "about": "Perubahan Ketujuh atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 323251,
+   "label": "Permenko Perekonomian No. 12 Tahun 2024",
+   "about": "Perubahan Keenam atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional"
+  }
+ ],
+ "abstract": "a. bahwa berdasarkan hasil evaluasi atas usulan Proyek Strategis Nasional dan untuk mengakomodasi perkembangan dan kepastian hukum dalam mendukung kelancaran pelaksanaan Proyek Strategis Nasional maka diperlukan perubahan daftar Proyek Strategis Nasional sebagaimana tercantum dalam lampiran Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8\nTahun 2023 tentang Perubahan Keempat atas Peraturan\nMenteri Koordinator Bidang Perekonomian Nomor 7\nTahun 2021 tentang Perubahan Daftar Proyek Strategis\nNasional;\nb. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 3 ayat (4) Peraturan Pemerintah Nomor\n42 Tahun 2021 tentang Kemudahan Proyek Strategis Nasional dan ketentuan Pasal 2 ayat (6) Peraturan Presiden Nomor 109 Tahun 2020 tentang Perubahan Ketiga atas Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Perubahan Kelima atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 7 Tahun 2021 tentang Perubahan Daftar Proyek Strategis Nasional;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Peraturan Pemerintah Nomor 42 Tahun 2021, Peraturan Presiden Nomor 75 Tahun 2014, Peraturan Presiden Nomor 3 Tahun 2016, Peraturan Presiden Nomor 37 Tahun 2020, Peraturan Menteri Koordinator Bidang Perekonomian\nNomor 7 Tahun 2021 dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 8 Tahun 2021\nPeraturan ini mengatur tentang Daftar Proyek Strategis Nasional",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 16 Mei 2024.",
+ "citations": [
+  "PERMENKOEKON-2023-8",
+  "PP-2021-42",
+  "PERPRES-2020-109",
+  "PERPRES-2016-3",
+  "PERMENKOEKON-2021-7",
+  "UU-2008-39",
+  "PERPRES-2014-75",
+  "PERPRES-2020-37",
+  "PERMENKOEKON-2021-8"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/376293/2024PermenkoEkon006.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:05Z"
+}

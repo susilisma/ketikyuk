@@ -1,0 +1,45 @@
+{
+ "id": "PERMENKOEKON-2025-3",
+ "source": "bpk",
+ "bpk_id": 327398,
+ "url": "https://peraturan.bpk.go.id/Details/327398/permenko-perekonomian-no-3-tahun-2025",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2025,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 3 Tahun 2025 tentang Kehadiran Kerja Pegawai Di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "about": "Kehadiran Kerja Pegawai Di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEREKONOMIAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-03-20",
+ "date_promulgated": "2025-03-20",
+ "date_effective": "2025-03-20",
+ "gazette": "BN.2025/15 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 152061,
+   "label": "Permenko Perekonomian No. 1 Tahun 2015",
+   "about": "Hari dan Jam Kerja di Lingkungan Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan integritas, mendorong profesionalitas dan akuntabilitas, serta meningkatkan disiplin kerja Pegawai, dalam mewujudkan kelancaran pelaksanaan tugas dan prestasi kerja, perlu mengatur ketentuan terkait kehadiran kerja Pegawai di lingkungan Kementerian Koordinator Bidang Perekonomian;\nb. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian tentang Kehadiran Kerja Pegawai di Lingkungan Kementerian Koordinator Bidang Perekonomian;\nUndang-Undang Nomor 20 Tahun 2023, Peraturan Pemerintah Nomor 11 Tahun 2017, Peraturan Pemerintah Nomor 49 Tahun 2018, Peraturan Pemerintah Nomor 94 Tahun 2021, Peraturan Presiden Nomor 21 Tahun 2023, Peraturan Presiden Nomor 143 Tahun 2024 dan Peraturan Menteri Koordinator Bidang Perekonomian Nomor 15 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, hari kerja dan jam kerja, cuci pegawai dan ketentuan lainnya.",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 20 Maret 2025.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan Menteri Koordinator ini mulai berlaku, Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2015 tentang Hari dan Jam Kerja di Lingkungan Kementerian Koordinator Bidang Perekonomian",
+ "citations": [
+  "UU-2023-20",
+  "PP-2017-11",
+  "PP-2018-49",
+  "PP-2021-94",
+  "PERPRES-2023-21",
+  "PERPRES-2024-143",
+  "PERMENKOEKON-2024-15"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/389184/3%20th%202025.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:01Z"
+}

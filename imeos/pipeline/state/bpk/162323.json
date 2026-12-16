@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKOPUKM-2010-7",
+ "source": "bpk",
+ "bpk_id": 162323,
+ "url": "https://peraturan.bpk.go.id/Details/162323/permenkop-ukm-no-07permkukmxii2010-tahun-2010",
+ "form": "PERMENKOPUKM",
+ "form_long": "Peraturan Menteri Koperasi dan Usaha Kecil dan Menengah",
+ "number": "7",
+ "number_raw": "07/PER/M.KUKM/XII/2010",
+ "year": 2010,
+ "title": "Peraturan Menteri Koperasi dan Usaha Kecil dan Menengah Nomor 07/PER/M.KUKM/XII/2010 Tahun 2010 tentang Organisasi Dan Tata Kerja Lembaga Layanan Pemasaran Koperasi Dan Usaha Kecil Dan Menengah",
+ "about": "Organisasi Dan Tata Kerja Lembaga Layanan Pemasaran Koperasi Dan Usaha Kecil Dan Menengah",
+ "issuer": "Kementerian Koperasi dan UKM",
+ "subject": "DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - KOPERASI, UMKM",
+ "field": "Alias",
+ "date_enacted": "2010-12-30",
+ "date_promulgated": "2010-12-31",
+ "date_effective": "2010-12-31",
+ "gazette": "BN 2010/NO 717 DEPKUMHAM.GO.ID; 11 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 357834,
+   "label": "Permen UMKM No. 5 Tahun 2026",
+   "about": "Organisasi dan Tata Kerja Lembaga Layanan Pemasaran Usaha Mikro, Kecil dan Menengah"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Koperasi dan Usaha Kecil dan Menengah ini mulai berlaku pada tanggal 31 Desember 2010.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/155005/Permen%20UKM%20Nomor%207%20Tahun%202010.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:05Z"
+}

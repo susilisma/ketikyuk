@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKOEKON-2026-10",
+ "source": "bpk",
+ "bpk_id": 360020,
+ "url": "https://peraturan.bpk.go.id/Details/360020/permenko-perekonomian-no-10-tahun-2026-perubahan-atas-peraturan-menteri-koordina",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2026,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 10 Tahun 2026 tentang Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 4 Tahun 2025 tentang Pedoman Pelaksanaan Kredit Industri Padat Karya",
+ "about": "Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Nomor 4 Tahun 2025 tentang Pedoman Pelaksanaan Kredit Industri Padat Karya",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PEREKONOMIAN - PERINDUSTRIAN - STANDAR / PEDOMAN",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-24",
+ "date_promulgated": "2026-10-05",
+ "date_effective": "2026-10-05",
+ "gazette": "BN.2026 (696/12 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 322857,
+   "label": "Permenko Perekonomian No. 4 Tahun 2025",
+   "about": "Pedoman Pelaksanaan Kredit Industri Padat Karya"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan efektivitas pelaksanaan\nkredit industri padat karya guna memperluas akses\npembiayaan, meningkatkan produktivitas pelaku usaha\nskala mikro, kecil, dan menengah, serta memperluas\npenyerapan tenaga kerja, perlu dilakukan\npenyempurnaan beberapa ketentuan dalam Peraturan\nMenteri Koordinator Bidang Perekonomian Nomor 4\nTahun 2025 tentang Pedoman Pelaksanaan Kredit\nIndustri Padat Karya;\nb. bahwa berdasarkan hasil keputusan rapat koordinasi\nKomite Kebijakan Pembiayaan bagi Usaha Mikro, Kecil,\ndan Menengah pada tanggal 22 Juni 2026, perlu\ndilakukan penyesuaian terhadap ketentuan mengenai\npenggunaan kredit industri padat karya, uang muka,\nsektor usaha yang dapat dibiayai, persyaratan tenaga\nkerja, dan refinancing;\nc. bahwa berdasarkan pertimbangan sebagaimana\ndimaksud dalam huruf a dan huruf b serta untuk\nmelaksanakan tugas Menteri Koordinator Bidang\nPerekonomian selaku Ketua Komite Kebijakan\nPembiayaan bagi Usaha Mikro, Kecil, dan Menengah, perlu\nmenetapkan Peraturan Menteri Koordinator Bidang\nPerekonomian tentang Perubahan atas Peraturan Menteri\nKoordinator Bidang Perekonomian Nomor 4 Tahun 2025\ntentang Pedoman Pelaksanaan Kredit Industri Padat\nKarya;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008, Undang-Undang Nomor 3 Tahun 2014, Peraturan Presiden Nomor 143 Tahun 2024, Peraturan Menteri Koordinator Bidang Perekonomian\nNomor 15 Tahun 2024, Peraturan Menteri Koordinator Bidang Perekonomian\nNomor 4 Tahun 2025 dan Peraturan Menteri Koordinator Bidang Perekonomian\nNomor 1 Tahun 2026\nPeraturan ini mengubah beberapa ketentuan dalam Peraturan Menteri Koordinator\nBidang Perekonomian Nomor 4 Tahun 2025 tentang Pedoman Pelaksanaan Kredit Industri Padat Karya yaitu tentang ketentuan umum, Kredit Industri Padat Karya, Calon Penerima Kredit Industri Padat Karya, Restrukturisasi dan Pembinaan dan pengawasan pelaksanaan Kredit Industri Padat Karya dilakukan oleh Komite Kebijakan\nPembiayaan bagi Usaha Mikro, Kecil, dan Menengah",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian ini mulai berlaku pada tanggal 05 Oktober 2026.\nPeraturan Menteri Koordinator Bidang Perekonomian Nomor 4 Tahun 2025 tentang Pedoman\nPelaksanaan Kredit Industri Padat Karya diubah sebagian",
+ "citations": [
+  "UU-2008-39",
+  "UU-2014-3",
+  "PERPRES-2024-143",
+  "PERMENKOEKON-2024-15",
+  "PERMENKOEKON-2025-4",
+  "PERMENKOEKON-2026-1"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/425614/2026PermenkoEkon010.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:06:32Z"
+}

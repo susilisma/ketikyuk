@@ -1,0 +1,40 @@
+{
+ "id": "KEPPRES-2024-17",
+ "source": "bpk",
+ "bpk_id": 283179,
+ "url": "https://peraturan.bpk.go.id/Details/283179/keppres-no-17-tahun-2024-tim-nasional-persiapan-dan-percepatan-keanggotaan-indon",
+ "form": "KEPPRES",
+ "form_long": "Keputusan Presiden (Keppres)",
+ "number": "17",
+ "number_raw": "17",
+ "year": 2024,
+ "title": "Keputusan Presiden (Keppres) Nomor 17 Tahun 2024 tentang Tim Nasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development)",
+ "about": "Tim Nasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development)",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2024-04-22",
+ "date_promulgated": null,
+ "date_effective": "2024-04-22",
+ "gazette": "jdih.setneg.go.id: 8 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 335008,
+   "label": "Keppres No. 30 Tahun 2025",
+   "about": "Perubahan atas Keputusan Presiden Nomor 17 Tahun 2024 tentang Tim\r\nNasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development)"
+  }
+ ],
+ "abstract": "Dalam rangka penyiapan Indonesia melakukan aksesi terhadap Convention on the Organisation for Economic Co-operation and Development (Konvensi OECD) perlu dibentuk tim nasional untuk melakukan pengkajian, persiapan, dan percepatan keanggotaan Indonesia dalam Organisation for Economic Co-operation and Development/OECD.\nDasar hukum Keppres ini adalah Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU Nomor 37 Tahun 1999; dan UU Nomor 24 Tahun 2000.\nKeppres ini menetapkan mengenai Tim Nasional Persiapan dan Percepatan Keanggotaan Indonesia dalam Organisasi Kerja Sama Ekonomi dan Pembangunan (Organisation for Economic Co-operation and Development/OECD). Tim Nasional OECD terdiri atas pengarah, pelaksana, dan sekretariat.",
+ "note": "Keputusan Presiden (Keppres) ini mulai berlaku pada tanggal 22 April 2024.\nSegala biaya yang diperlukan untuk pelaksanaan tugas Tim Nasional OECD bersumber dari: 1) Anggaran Pendapatan dan Belanja Negara masing-masing kementerian/lembaga; dan 2) sumber pembiayaan lain yang sah, sesuai dengan ketentuan peraturan perundang-undangan.\nLampiran file: 8 hlm.",
+ "citations": [
+  "UU-1999-37",
+  "UU-2000-24"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/342150/Keppres%20Nomor%2017%20Tahun%202024.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:43Z"
+}

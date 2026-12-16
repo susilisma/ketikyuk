@@ -1,0 +1,37 @@
+{
+ "id": "PERMENLHK-2022-13",
+ "source": "bpk",
+ "bpk_id": 268401,
+ "url": "https://peraturan.bpk.go.id/Details/268401/permen-lhk-no-13-tahun-2022",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "13",
+ "number_raw": "13",
+ "year": 2022,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 13 Tahun 2022 tentang Organisasi dan Tata Kerja Balai Pengamanan dan Penegakan Hukum Lingkungan Hidup dan Kehutanan",
+ "about": "Organisasi dan Tata Kerja Balai Pengamanan dan Penegakan Hukum Lingkungan Hidup dan Kehutanan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2022-07-26",
+ "date_promulgated": "2022-07-29",
+ "date_effective": "2022-07-29",
+ "gazette": "BN 2022 (719) : 8 hlm.; jdih.menlhk.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 322378,
+   "label": "Permenhut No. 8 Tahun 2025",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Direktorat Jenderal Penegakan Hukum Kehutanan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 29 Juli 2022.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/325753/Permen%20LHK%20Nomor%2013%20Tahun%202022.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:05:42Z"
+}

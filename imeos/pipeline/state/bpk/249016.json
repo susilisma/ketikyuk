@@ -1,0 +1,41 @@
+{
+ "id": "PERMENKOEKON-2023-3",
+ "source": "bpk",
+ "bpk_id": 249016,
+ "url": "https://peraturan.bpk.go.id/Details/249016/permenko-perekonomian-no-3-tahun-2023",
+ "form": "PERMENKOEKON",
+ "form_long": "Peraturan Menteri Koordinator Bidang Perekonomian",
+ "number": "3",
+ "number_raw": "3",
+ "year": 2023,
+ "title": "Peraturan Menteri Koordinator Bidang Perekonomian Nomor 3 Tahun 2023 tentang Pedoman Pelaksanaan Kredit Usaha Alat dan Mesin Pertanian",
+ "about": "Pedoman Pelaksanaan Kredit Usaha Alat dan Mesin Pertanian",
+ "issuer": "Kementerian Koordinator Bidang Perekonomian",
+ "subject": "PERBANKAN, LEMBAGA KEUANGAN - PANGAN, PERTANIAN DAN PETERNAKAN - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2023-01-25",
+ "date_promulgated": "2023-01-27",
+ "date_effective": "2023-01-27",
+ "gazette": "BN 2023 (107) : 11 hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": null,
+   "target_bpk_id": 323396,
+   "label": "Permenko Perekonomian No. 6 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Koordinator Bidang Perekonomian Republik Indonesia Nomor 3 Tahun 2023 tentang Pedoman Pelaksanaan Kredit Usaha Alat dan Mesin Pertanian"
+  }
+ ],
+ "abstract": "a. bahwa untuk meningkatkan kapasitas daya saing usaha mikro dan kecil pada sektor pertanian dan menjaga ketahanan pangan nasional serta penyerapan tenaga kerja, maka diperlukan perluasan akses pembiayaan utamanya bagi petani;\nb. bahwa pemerintah sesuai dengan kewenangannya berkewajiban memberikan insentif kepada petani yang mampu mempertahankan lahan budi daya pertanian yang salah satunya berupa penyediaan sarana budi daya pertanian dan prasarana budi daya pertanian serta penyediaan bantuan modal atau kredit usaha;\nc. bahwa berdasarkan rapat koorfinasi Komite Kebijakan Pembiayaan bagi Usaha Mikro Kecil dan Menengah pada tanggal 28 November 2022, perlu dibentuk skema kredit/pembiayaan bersubsidi baru untuk pengadaan alat dan mesin pertanian demi meningkatkan produktivitas dan kesejahteraan petani;\nd. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c perlu menetapkan Peraturan Menteri Koordinator Bidang Perekonomian selaku Ketua Komite Kebijakan Pembiayaan bagi usaha Mikro, Kecil dan Menengah tentang Pedoman Pelaksanaan Kredit Usaha Alat dan Mesin Pertanian;\nPasal 17 ayat (3) UUD 1945, UU Nomor 39 Tahun 2008. UU Nomor 22 Tahun 2019, Perpres Nomor 37 Tahun 2020, Permenko Perekonomian Nomor 8 Tahun 2021 dan Permenko Perekonomian Nomor 1 Tahun 2022.\nPeraturan Menteri ini mengatur tentang ketentuan umum, pelaksanaan kredit alsintan, penyaluran kredit alsintan, pelaporan, pembinaan dan pengawasan, forum pengawasan kredit alsintan dan ketentuan penutup",
+ "note": "Peraturan Menteri Koordinator Bidang Perekonomian (Permenko Perekonomian) ini mulai berlaku pada tanggal 27 Januari 2023.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2019-22",
+  "PERPRES-2020-37"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/305391/Permenko%203%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-16T00:07:00Z"
+}
