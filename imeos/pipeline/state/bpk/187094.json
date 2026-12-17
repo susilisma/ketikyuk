@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2020-77",
+ "source": "bpk",
+ "bpk_id": 187094,
+ "url": "https://peraturan.bpk.go.id/Details/187094/permen-kkp-no-77permen-kp2020-tahun-2020",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "77",
+ "number_raw": "77/PERMEN-KP/2020",
+ "year": 2020,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 77/PERMEN-KP/2020 Tahun 2020 tentang Organisasi Dan Tata Kerja Balai Riset Budidaya Ikan Hias",
+ "about": "Organisasi Dan Tata Kerja Balai Riset Budidaya Ikan Hias",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STATUTA ORGANISASI / LEMBAGA",
+ "field": "Alias",
+ "date_enacted": "2020-12-28",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN. 2020/No. 1698, jdih.kkp.go.id; 10 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361583,
+   "label": "Permen KKP No. 11 Tahun 2026",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Pelatihan Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158861,
+   "label": "Permen KKP No. 14/PERMEN-KP/2017 Tahun 2017",
+   "about": "Organisasi dan Tata Kerja Balai Riset Budidaya Ikan Hias"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/180671/77%20PERMEN-KP%202020.%20%20%20%20%20%20Organisasi%20dan%20Tata%20Kerja%20Balai%20Riset%20Budidaya%20Ikan%20Hias.pdf"
+ ],
+ "fetched_at": "2026-12-17T18:03:23Z"
+}

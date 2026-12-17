@@ -1,0 +1,44 @@
+{
+ "id": "PERMENKKP-2020-83",
+ "source": "bpk",
+ "bpk_id": 187714,
+ "url": "https://peraturan.bpk.go.id/Details/187714/permen-kkp-no-83permen-kp2020-tahun-2020",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "83",
+ "number_raw": "83/PERMEN-KP/2020",
+ "year": 2020,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 83/PERMEN-KP/2020 Tahun 2020 tentang Organisasi Dan Tata Kerja Loka Riset Perikanan Tuna",
+ "about": "Organisasi Dan Tata Kerja Loka Riset Perikanan Tuna",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "Alias",
+ "date_enacted": "2020-12-28",
+ "date_promulgated": "2020-12-30",
+ "date_effective": "2020-12-30",
+ "gazette": "BN. 2020/No. 1704, jdih.kkp.go.id; 10 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361583,
+   "label": "Permen KKP No. 11 Tahun 2026",
+   "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Pelatihan Kelautan dan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 158865,
+   "label": "Permen KKP No. 16/PERMEN-KP/2017 Tahun 2017",
+   "about": "Oraganisasi dan Tata Kerja Loka Riset Perikanan Tuna"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 30 Desember 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/181307/83%20PERMEN-KP%202020.%20%20%20%20%20%20Organisasi%20dan%20Tata%20Kerja%20Loka%20Riset%20Perikanan%20Tuna.pdf"
+ ],
+ "fetched_at": "2026-12-17T18:03:19Z"
+}

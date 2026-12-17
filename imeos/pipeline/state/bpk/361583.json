@@ -1,0 +1,92 @@
+{
+ "id": "PERMENKKP-2026-11",
+ "source": "bpk",
+ "bpk_id": 361583,
+ "url": "https://peraturan.bpk.go.id/Details/361583/permen-kkp-no-11-tahun-2026-organisasi-dan-tata-kerja-unit-pelaksana-teknis-pela",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "11",
+ "number_raw": "11",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 11 Tahun 2026 tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Pelatihan Kelautan dan Perikanan",
+ "about": "Organisasi dan Tata Kerja Unit Pelaksana Teknis Pelatihan Kelautan dan Perikanan",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "STRUKTUR ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-10",
+ "date_promulgated": "2026-09-14",
+ "date_effective": "2026-09-14",
+ "gazette": "BN.2026 (633)/20 hlm; peraturan.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187723,
+   "label": "Permen KKP No. 87/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Pelatihan Dan Penyuluhan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187719,
+   "label": "Permen KKP No. 86/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Pendidikan Dan Pelatihan Aparatur"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187714,
+   "label": "Permen KKP No. 83/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Loka Riset Perikanan Tuna"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187121,
+   "label": "Permen KKP No. 80/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Riset Pemulihan Sumber Daya Ikan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187117,
+   "label": "Permen KKP No. 79/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Riset Pemuliaan Ikan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187094,
+   "label": "Permen KKP No. 77/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Riset Budidaya Ikan Hias"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 187085,
+   "label": "Permen KKP No. 75/PERMEN-KP/2020 Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja Balai Riset Perikanan Budidaya Air Payau Dan Penyuluhan Perikanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 167227,
+   "label": "Permen KKP No.  70/PERMEN-KP/2020  Tahun 2020",
+   "about": "Organisasi Dan Tata Kerja  Balai Besar Riset Budidaya Laut Dan Penyuluhan Perikanan"
+  }
+ ],
+ "abstract": "untuk mewujudkan organisasi dan tata kerja yang\nefektif dan efisien guna meningkatkan kinerja\npelaksanaan tugas dan fungsi unit pelaksana teknis pada\nBadan Penyuluhan dan Pengembangan Sumber Daya\nManusia Kelautan dan Perikanan, perlu melakukan\npenataan organisasi dan tata kerja Unit Pelaksana Teknis\nPelatihan Kelautan dan Perikanan\nDasar hukum peraturan ini adalah Pasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 39 Tahun 2008 tentang\nKementerian Negara sebagaimana\ntelah diubah dengan Undang-Undang Nomor 61 Tahun\n2024 tentang Perubahan atas Undang-Undang Nomor 39\nTahun 2008 tentang Kementerian Negara, Peraturan Presiden Nomor 193 Tahun 2024 tentang\nKementerian Kelautan dan Perikanan sebagaimana\ntelah diubah dengan Peraturan Presiden Nomor 112 Tahun\n2025 tentang Perubahan atas Peraturan Presiden Nomor\n193 Tahun 2024 tentang Kementerian Kelautan dan\nPerikanan, Peraturan Menteri Kelautan dan Perikanan Nomor 2\nTahun 2025 tentang Organisasi dan Tata Kerja\nKementerian Kelautan dan Perikanan.\nPeraturan ini mengatur tentang Organisasi dan Tata Kerja pada Unit Pelaksana Teknis Pelatihan Kelautan dan Perikanan",
+ "note": "Peraturan Menteri Kelautan dan Perikanan ini mulai berlaku pada tanggal 14 September 2026.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-193",
+  "PERPRES-2025-112",
+  "PERATURANMENTERI-2025-2"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427476/permenkkp-no-11-tahun-2026.pdf"
+ ],
+ "fetched_at": "2026-12-17T18:03:15Z"
+}
