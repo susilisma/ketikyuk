@@ -1,0 +1,39 @@
+{
+ "id": "PERMENDAG-2026-37",
+ "source": "portal",
+ "portal": "setneg",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permendag-no-37-tahun-2026",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "37",
+ "number_raw": "37",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 37 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 16 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Kelapa Sawit",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 16 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Kelapa Sawit",
+ "issuer": "Peraturan Menteri Perdagangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-15",
+ "date_promulgated": "2026-12-16",
+ "date_effective": null,
+ "date_listed": "2026-12-16",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2026-16",
+   "label": "PERMENDAG 16/2026",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permendag-no-37-tahun-2026.pdf"
+ ],
+ "first_seen": "2026-12-17",
+ "fetched_at": "2026-12-17T11:09:13"
+}

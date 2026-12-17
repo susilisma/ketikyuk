@@ -1,0 +1,39 @@
+{
+ "id": "PERMENDAG-2026-36",
+ "source": "portal",
+ "portal": "setneg",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permendag-no-36-tahun-2026",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "36",
+ "number_raw": "36",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 36 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 15 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Batubara",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 15 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Batubara",
+ "issuer": "Peraturan Menteri Perdagangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-15",
+ "date_promulgated": "2026-12-16",
+ "date_effective": null,
+ "date_listed": "2026-12-16",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2026-15",
+   "label": "PERMENDAG 15/2026",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permendag-no-36-tahun-2026.pdf"
+ ],
+ "first_seen": "2026-12-17",
+ "fetched_at": "2026-12-17T11:09:13"
+}

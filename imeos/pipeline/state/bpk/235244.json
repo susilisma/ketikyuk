@@ -1,0 +1,44 @@
+{
+ "id": "PERMENLHK-2021-7",
+ "source": "bpk",
+ "bpk_id": 235244,
+ "url": "https://peraturan.bpk.go.id/Details/235244/permen-lhk-no-7-tahun-2021",
+ "form": "PERMENLHK",
+ "form_long": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan",
+ "number": "7",
+ "number_raw": "7",
+ "year": 2021,
+ "title": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan Nomor 7 Tahun 2021 tentang Perencanaan Kehutanan, Perubahan Peruntukan Dan Fungsi Kawasan Hutan, Serta Penggunaan Kawasan Hutan",
+ "about": "Perencanaan Kehutanan, Perubahan Peruntukan Dan Fungsi Kawasan Hutan, Serta Penggunaan Kawasan Hutan",
+ "issuer": "Kementerian Lingkungan Hidup dan Kehutanan",
+ "subject": "KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP",
+ "field": "Alias",
+ "date_enacted": "2021-04-01",
+ "date_promulgated": "2021-04-01",
+ "date_effective": "2021-04-01",
+ "gazette": "BN 2021/NO 322; PERATURAN.GO.ID: 526 HLM",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah sebagian dengan",
+   "target": null,
+   "target_bpk_id": 333226,
+   "label": "Permenhut No. 20 Tahun 2025",
+   "about": "Perubahan atas Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 7 Tahun 2021 tentang Perencanaan Kehutanan, Perubahan Peruntukan dan Perubahan Fungsi Kawasan Hutan, serta Penggunaan Kawasan Hutan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 163451,
+   "label": "Permen LHK No. 24 Tahun 2020",
+   "about": "Penyediaan Kawasan Hutan untuk Pembangunan Food Estate"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Lingkungan Hidup Dan Kehutanan ini mulai berlaku pada tanggal 01 April 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/288166/Permen%20LHK%20Nomor%207%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-17T04:05:58Z"
+}

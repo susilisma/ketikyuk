@@ -887,3 +887,15 @@
 {"id": "PERMENUMKM-2026-2", "kind": "portal_on_bpk", "portal": "umkm", "seen": "2026-12-16"}
 {"id": "PERMENUMKM-2026-3", "kind": "portal_on_bpk", "portal": "umkm", "seen": "2026-12-16"}
 {"id": "PERMENUMKM-2026-4", "kind": "portal_on_bpk", "portal": "umkm", "seen": "2026-12-16"}
+{"kind": "status_changed", "id": "PERMENPERIN-2023-2", "bpk_id": 244737, "from": "Berlaku", "to": "Berlaku", "seen": "2026-12-17"}
+{"kind": "new", "id": "PERMENIMIPAS-2026-18", "bpk_id": 361532, "seen": "2026-12-17"}
+{"kind": "new", "id": "PERMENIMIPAS-2026-19", "bpk_id": 361533, "seen": "2026-12-17"}
+{"kind": "new", "id": "PERMENIMIPAS-2026-15", "bpk_id": 361507, "seen": "2026-12-17"}
+{"kind": "new", "id": "PERMENIMIPAS-2026-17", "bpk_id": 361508, "seen": "2026-12-17"}
+{"kind": "new", "id": "PERMENKUMHAM-2011-MHH01IN0403", "bpk_id": 134435, "seen": "2026-12-17"}
+{"kind": "new", "id": "PERMENLHK-2021-7", "bpk_id": 235244, "seen": "2026-12-17"}
+{"id": "PERMENDAG-2026-37", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Menteri Perdagangan Nomor 37 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 16 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Kelapa Sawit", "seen": "2026-12-17"}
+{"id": "PERMENDAG-2026-38", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Menteri Perdagangan Nomor 38 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 17 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Paduan Besi", "seen": "2026-12-17"}
+{"id": "PERMENDAG-2026-36", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Menteri Perdagangan Nomor 36 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 15 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Batubara", "seen": "2026-12-17"}
+{"id": "PERMENDAG-2026-35", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Menteri Perdagangan Nomor 35 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal", "seen": "2026-12-17"}
+{"id": "PERMENIMIPAS-2026-15", "kind": "portal_on_bpk", "portal": "imipas", "seen": "2026-12-17"}

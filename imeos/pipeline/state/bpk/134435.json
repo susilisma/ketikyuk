@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2011-MHH01IN0403",
+ "source": "bpk",
+ "bpk_id": 134435,
+ "url": "https://peraturan.bpk.go.id/Details/134435/permenkumham-no-mhh-01in0403-tahun-2011",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "MHH01IN0403",
+ "number_raw": "M.HH-01.IN.04.03",
+ "year": 2011,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor M.HH-01.IN.04.03 Tahun 2011 tentang Pengelolaan dan Pelayanan Informasi dan Dokumentasi pada Direktorat Jenderal Pemasyarakatan, Kantor Wilayah Kementerian Hukum dan Hak Asasi Manusia, dan Unit Pelaksana Teknis Pemasyarakatan",
+ "about": "Pengelolaan dan Pelayanan Informasi dan Dokumentasi pada Direktorat Jenderal Pemasyarakatan, Kantor Wilayah Kementerian Hukum dan Hak Asasi Manusia, dan Unit Pelaksana Teknis Pemasyarakatan",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "ARSIP - PERS, POS, DAN PERIKLANAN - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2011-10-05",
+ "date_promulgated": "2011-10-05",
+ "date_effective": "2011-10-05",
+ "gazette": "BN.2011/No.616, peraturan.go.id: 19 Hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut sebagian dengan",
+   "target": null,
+   "target_bpk_id": 361508,
+   "label": "Permen Imipas No. 17 Tahun 2026",
+   "about": "Pengelolaan dan Pelayanan Informasi Publik di Kementerian Imigrasi dan Pemasyarakatan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 05 Oktober 2011.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/125222/bn616-2011.pdf"
+ ],
+ "fetched_at": "2026-12-17T04:02:14Z"
+}

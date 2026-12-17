@@ -27,6 +27,13 @@
    "about": "Perubahan Kedua atas Peraturan Menteri Perindustrian Nomor 2 Tahun 2023 tentang Pedoman Pelaksanaan Pemanfaatan Bahan Baku dengan Tarif Bea Masuk Melalui User Specific Duty Free Scheme Dalam Rangka Persetujuan Antara Republik Indonesia dan Jepang Mengenai Suatu Kemitraan Ekonomi (Agreement Between The Republik Of Indonesia And Japan For An Economic Partnership)"
   },
   {
+   "type": "Diubah dengan",
+   "target": "PERMENPERIN-2026-13",
+   "target_bpk_id": 360155,
+   "label": "Permenperin No. 13 Tahun 2026",
+   "about": "Perubahan atas Peraturan Menteri Perindustrian Nomor 2 Tahun 2023 tentang Pedoman Pelaksanaan Pemanfaatan Bahan Baku dengan Tarif Bea Masuk Melalui User Specific Duty Free Scheme dalam Rangka Persetujuan antara Republik Indonesia dan Jepang Mengenai Suatu Kemitraan Ekonomi (Agreement Between The Republic Of Indonesia And Japan For An Economic Partnership)"
+  },
+  {
    "type": "Mencabut",
    "target": "PERMENPERIN-2020-23",
    "target_bpk_id": 167003,
@@ -40,5 +47,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/300648/2023pmperin02.pdf"
  ],
- "fetched_at": "2026-11-16T04:19:31Z"
+ "fetched_at": "2026-12-17T04:00:48Z"
 }

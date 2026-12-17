@@ -1,0 +1,39 @@
+{
+ "id": "PERMENDAG-2026-35",
+ "source": "portal",
+ "portal": "setneg",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permendag-no-35-tahun-2026",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "35",
+ "number_raw": "35",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 35 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal",
+ "issuer": "Peraturan Menteri Perdagangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-14",
+ "date_promulgated": "2026-12-16",
+ "date_effective": null,
+ "date_listed": "2026-12-16",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2025-33",
+   "label": "PERMENDAG 33/2025",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permendag-no-35-tahun-2026.pdf"
+ ],
+ "first_seen": "2026-12-17",
+ "fetched_at": "2026-12-17T11:09:13"
+}
