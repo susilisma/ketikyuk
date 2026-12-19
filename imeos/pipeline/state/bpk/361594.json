@@ -1,0 +1,44 @@
+{
+ "id": "PMK-2026-87",
+ "source": "bpk",
+ "bpk_id": 361594,
+ "url": "https://peraturan.bpk.go.id/Details/361594/pmk-no-87-tahun-2026-mekanisme-pelaksanaan-anggaran-atas-pekerjaan-yang-belum-di",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "87",
+ "number_raw": "87",
+ "year": 2026,
+ "title": "Peraturan Menteri Keuangan Nomor 87 Tahun 2026 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan Yang Belum Diselesaikan pada Akhir Tahun Anggaran",
+ "about": "Mekanisme Pelaksanaan Anggaran atas Pekerjaan Yang Belum Diselesaikan pada Akhir Tahun Anggaran",
+ "issuer": "Kementerian Keuangan",
+ "subject": "PENGELOLAAN KEUANGAN NEGARA / DAERAH",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-12-04",
+ "date_promulgated": "2026-12-11",
+ "date_effective": "2026-12-11",
+ "gazette": "BN.2026 (914/57 hlm)",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PMK-2025-84",
+   "target_bpk_id": 334053,
+   "label": "PMK No. 84 Tahun 2025",
+   "about": "Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran Melalui Rekening Penampungan"
+  }
+ ],
+ "abstract": "a. bahwa berdasarkan ketentuan Pasal 7 ayat (2) huruf a dan\nhuruf d Undang-Undang Nomor 1 Tahun 2004 tentang\nPerbendaharaan Negara, Menteri Keuangan selaku\nBendahara Umum Negara berwenang menetapkan\nkebijakan dan pedoman pelaksanaan anggaran serta\nmenetapkan sistem penerimaan dan pengeluaran kas\nnegara;\nb. bahwa untuk percepatan pencapaian output, efisiensi,\nefektivitas, dan akuntabilitas pelaksanaan anggaran pada\nakhir tahun anggaran, perlu mengatur kembali ketentuan\ndalam Peraturan Menteri Keuangan Nomor 84 Tahun 2025\ntentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan\nyang Belum Diselesaikan pada Akhir Tahun Anggaran\nMelalui Rekening Penampungan sebagaimana telah\ndiubah dengan Peraturan Menteri Keuangan Nomor 116\nTahun 2025 tentang Perubahan atas Peraturan Menteri\nKeuangan Nomor 84 Tahun 2025 tentang Mekanisme\nPelaksanaan Anggaran atas Pekerjaan yang Belum\nDiselesaikan pada Akhir Tahun Anggaran Melalui\nRekening Penampungan;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud\ndalam huruf a dan huruf b, perlu menetapkan Peraturan\nMenteri Keuangan tentang Mekanisme Pelaksanaan\nAnggaran atas Pekerjaan yang Belum Diselesaikan pada\nAkhir Tahun Anggaran;\nPasal 17 ayat (3) Undang-Undang Dasar Negara Republik\nIndonesia Tahun 1945, Undang-Undang Nomor 1 Tahun 2004, Undang-Undang Nomor 39 Tahun 2008, Peraturan Presiden Nomor 158 Tahun 2024 dan Peraturan Menteri Keuangan Nomor 124 Tahun 2024\nPeraturan ini mengatur tentang ketentuan umum, pelaksanaan anggaran sampai dengan akhir tahun anggaran, penyelesaian retur surat perintah pencairan dana pembayaran, penyelesaian pekerjaan melewati akhir tahun anggaran yang bersumber dari penerimaan negara bukan pajak badan layanan umum, akuntansi dan pelaporan, monitoring dan evaluasi, pembuatan, penyampaian dan pengujian surat permintaan pembayaran, surat perintah membayar dan surat perintah pencairan dana, ketentuan peralihan dan ketentuan penutup",
+ "note": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 11 Desember 2026.\nPeraturan ini mencabut dan menyatakan tidak berlaku atas Peraturan\nMenteri Keuangan Nomor 84 Tahun 2025 tentang Mekanisme\nPelaksanaan Anggaran atas Pekerjaan yang Belum\nDiselesaikan pada Akhir Tahun Anggaran Melalui Rekening\nPenampungan sebagaimana telah diubah dengan Peraturan\nMenteri Keuangan Nomor 116 Tahun 2025 tentang Perubahan\natas Peraturan Menteri Keuangan Nomor 84 Tahun 2025\ntentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang\nBelum Diselesaikan pada Akhir Tahun Anggaran Melalui\nRekening Penampungan",
+ "citations": [
+  "UU-2004-1",
+  "PMK-2025-84",
+  "PMK-2025-116",
+  "UU-2008-39",
+  "PERPRES-2024-158",
+  "PMK-2024-124"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427488/2026pmkeuangan085.pdf"
+ ],
+ "fetched_at": "2026-12-19T00:01:10Z"
+}

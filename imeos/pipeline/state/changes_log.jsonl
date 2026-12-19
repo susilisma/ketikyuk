@@ -912,3 +912,10 @@
 {"id": "KEPMENAKER-2026-344", "kind": "portal_new", "portal": "kemnaker", "title": "Keputusan Menteri Ketenagakerjaan Nomor 344 Tahun 2026 tentang Penetapan Standar Kompetensi Kerja Nasional Indonesia Kategori Aktivitas Keuangan dan Asuransi Golongan Pokok Asuransi, Penjaminan, Reasuransi, dan Dana Pensiun, Kecuali Jaminan Sosial Wajib Bidang Penjaminan", "seen": "2026-12-18"}
 {"id": "PERMENDAG-2026-32", "kind": "portal_new", "portal": "kemendag", "title": "Peraturan Menteri Perdagangan Nomor 32 Tahun 2026 tentang Ketentuan Asal Barang dan Ketentuan Pembuatan Deklarasi Asal Barang untuk Barang Ekspor Asal Indonesia Berdasarkan Persetujuan Kemitraan Ekonomi Komprehensif Pemerintah Republik Indonesia Pemerintah Kanada The Government Of The Republic Of Indonesia The Government Of Canada Comprehensive Economic Partnership Agreement", "seen": "2026-12-18"}
 {"id": "PERMENESDM-2026-12", "kind": "portal_on_bpk", "portal": "esdm", "seen": "2026-12-18"}
+{"kind": "new", "id": "PMK-2026-85", "bpk_id": 361593, "seen": "2026-12-19"}
+{"kind": "new", "id": "PMK-2026-87", "bpk_id": 361594, "seen": "2026-12-19"}
+{"kind": "new", "id": "PMK-2026-88", "bpk_id": 361595, "seen": "2026-12-19"}
+{"kind": "new", "id": "PMK-2026-89", "bpk_id": 361597, "seen": "2026-12-19"}
+{"id": "PMK-2026-85", "kind": "portal_on_bpk", "portal": "kemenkeu", "seen": "2026-12-19"}
+{"id": "PMK-2026-88", "kind": "portal_on_bpk", "portal": "kemenkeu", "seen": "2026-12-19"}
+{"id": "PMK-2026-89", "kind": "portal_on_bpk", "portal": "kemenkeu", "seen": "2026-12-19"}
