@@ -1,23 +1,23 @@
 {
  "id": "PERMENDAG-2026-35",
  "source": "portal",
- "portal": "setneg",
- "portal_name": "peraturan.go.id",
- "url": "https://peraturan.go.id/id/permendag-no-35-tahun-2026",
+ "portal": "kemendag",
+ "portal_name": "JDIH Kemendag",
+ "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-35-tahun-2026-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal",
  "form": "PERMENDAG",
  "form_long": "Peraturan Menteri Perdagangan",
  "number": "35",
  "number_raw": "35",
  "year": 2026,
- "title": "Peraturan Menteri Perdagangan Nomor 35 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal",
- "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal",
- "issuer": "Peraturan Menteri Perdagangan",
+ "title": "Peraturan Menteri Perdagangan Nomor 35 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha Danatau Standar Produkjasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 33 Tahun 2025 tentang Standar Kegiatan Usaha Danatau Standar Produkjasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Perdagangan dan Metrologi Legal",
+ "issuer": "Kementerian Perdagangan",
  "subject": "",
  "field": "",
  "date_enacted": "2026-12-14",
- "date_promulgated": "2026-12-16",
+ "date_promulgated": null,
  "date_effective": null,
- "date_listed": "2026-12-16",
+ "date_listed": "2026-12-14",
  "gazette": null,
  "status_bpk": null,
  "relations": [
@@ -34,6 +34,7 @@
  "pdf": [
   "https://peraturan.go.id/files/permendag-no-35-tahun-2026.pdf"
  ],
+ "detail_read": false,
  "first_seen": "2026-12-17",
- "fetched_at": "2026-12-17T11:09:13"
+ "fetched_at": "2026-12-20T13:08:12"
 }
