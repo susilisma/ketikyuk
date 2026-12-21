@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Indonesia Market Entry OS · 印尼落地操作系统">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/imeos/assets/os.css?v=20261214h">
+<link rel="stylesheet" href="/imeos/assets/os.css?v=20261221a">
 <style>
 .wiz{display:grid;grid-template-columns:380px 1fr;gap:24px;align-items:start}
 .wiz .form{position:sticky;top:70px}
@@ -67,7 +67,7 @@
   </div>
   <p class="disclaimer"><span data-t="p.disc"></span> <span id="kbv"></span></p>
 </main>
-<script src="/imeos/assets/i18n.js?v=20261214h"></script>
+<script src="/imeos/assets/i18n.js?v=20261221a"></script>
 <script>
 addI18N({
   "p.title": ["落地方案生成 · Indonesia Market Entry OS", "Entry Plan · Indonesia Market Entry OS", "Rencana Masuk · Indonesia Market Entry OS"],
@@ -83,13 +83,13 @@ addI18N({
   "f.province": ["所在省/市", "Province / city", "Provinsi / kota"], "f.land": ["场地", "Premises", "Lokasi"], "f.rent": ["租赁", "Lease", "Sewa"], "f.buy": ["购置土地/厂房", "Buy land/plant", "Beli tanah/pabrik"],
   "f.staff": ["本地员工数", "Local staff", "Pekerja lokal"], "f.expats": ["常驻外籍人员", "Resident expats", "TKA menetap"], "f.start": ["启动日期", "Start date", "Tanggal mulai"], "f.pace": ["节奏", "Pace", "Kecepatan"], "f.normal": ["正常", "Normal", "Normal"], "f.fast": ["加急（按最短周期）", "Fast (shortest durations)", "Cepat (durasi tersingkat)"],
   "f.go": ["生成方案", "Generate plan", "Buat rencana"], "f.demo": ["载入示例（电子烟）", "Load example (e-cigarettes)", "Muat contoh (rokok elektrik)"], "f.privacy": ["输入仅保存在本机浏览器，不上传。", "Inputs stay in your browser; nothing is uploaded.", "Data hanya tersimpan di peramban Anda; tidak diunggah."],
-  "p.empty": ["填写左侧表单后点击“生成方案”。", "Fill in the form and click “Generate plan”.", "Isi formulir lalu klik “Buat rencana”."],
+  "p.empty": ["填写表单后点击“生成方案”。", "Fill in the form and click “Generate plan”.", "Isi formulir lalu klik “Buat rencana”."],
   "p.disc": ["本工具基于公开法规与市场经验整理，用于前期规划与沟通，不构成法律、税务意见。执行前请以 OSS、INSW、各部委官方公告及专业顾问意见为准。知识库版本", "Built from public regulations and market experience for planning and discussion; not legal or tax advice. Rely on OSS, INSW, official ministry notices and professional advisers before acting. Knowledge base version", "Disusun dari peraturan publik dan pengalaman pasar untuk perencanaan dan diskusi; bukan nasihat hukum atau pajak. Berpeganglah pada OSS, INSW, pengumuman resmi, dan konsultan profesional. Versi basis pengetahuan"],
   "r.report": ["Indonesia Market Entry Report", "Indonesia Market Entry Report", "Laporan Masuk Pasar Indonesia"], "r.plan": ["印尼落地方案", "Indonesia entry plan", "Rencana masuk Indonesia"], "r.untitled": ["未命名项目", "Untitled project", "Proyek tanpa nama"],
   "r.inv": ["投资 Rp{z} 亿", "Investment Rp{n}bn", "Investasi Rp{n} miliar"], "r.staff": ["员工 {s} / 外籍 {e}", "Staff {s} / expats {e}", "Pekerja {s} / TKA {e}"],
   "r.weeks": ["{w} 周", "{w} weeks", "{w} minggu"], "r.weeksL": ["预计可运营周期", "Time to operational", "Waktu hingga beroperasi"], "r.oneOffL": ["一次性落地费用（不含资本金）", "One-off set-up cost (excl. capital)", "Biaya pendirian sekali (di luar modal)"], "r.certsL": ["产品认证/注册项", "Product certifications", "Sertifikasi produk"], "r.riskL": ["风险项", "Risks", "Risiko"], "r.riskHM": ["{h} 高 / {m} 中", "{h} high / {m} medium", "{h} tinggi / {m} sedang"],
   "r.tl": ["时间表", "Timeline", "Jadwal"], "r.rk": ["风险", "Risks", "Risiko"], "r.bg": ["预算（指导价）", "Budget (indicative)", "Anggaran (indikatif)"], "r.cl": ["Checklist", "Checklist", "Daftar periksa"],
-  "r.print": ["打印 / PDF", "Print / PDF", "Cetak / PDF"], "r.json": ["导出 JSON", "Export JSON", "Ekspor JSON"], "r.basis": ["依据：", "Basis: ", "Dasar: "],
+  "r.print": ["打印 / PDF", "Print / PDF", "Cetak / PDF"], "r.toc": ["↑ 目录", "↑ Contents", "↑ Daftar isi"], "r.json": ["导出 JSON", "Export JSON", "Ekspor JSON"], "r.basis": ["依据：", "Basis: ", "Dasar: "],
   "r.critical": ["红色为关键路径。启动 {s} → 预计可运营 <b>{g}</b>（约 {w} 周）。", "Red = critical path. Start {s} → operational by <b>{g}</b> (~{w} weeks).", "Merah = jalur kritis. Mulai {s} → beroperasi <b>{g}</b> (±{w} minggu)."],
   "r.high": ["高", "High", "Tinggi"], "r.medium": ["中", "Medium", "Sedang"], "r.low": ["低", "Low", "Rendah"],
   "r.item": ["项目", "Item", "Pos"], "r.type": ["类型", "Type", "Jenis"], "r.lo": ["低", "Low", "Rendah"], "r.hi": ["高", "High", "Tinggi"], "r.setup": ["一次性", "One-off", "Sekali"], "r.annual": ["每年", "Annual", "Tahunan"], "r.perExpat": ["一次性/年", "One-off/year", "Sekali/tahun"],
@@ -99,10 +99,10 @@ addI18N({
   "tag.ok": ["满足", "Met", "Terpenuhi"], "tag.bad": ["阻碍", "Blocker", "Hambatan"], "tag.warn": ["注意", "Note", "Perhatian"],
 });
 </script>
-<script src="/imeos/assets/common.js?v=20261214h"></script>
-<script src="/imeos/assets/kb.js?v=20261214h"></script>
-<script src="/imeos/assets/calc.js?v=20261214h"></script>
-<script src="/imeos/assets/engine.js?v=20261214h"></script>
+<script src="/imeos/assets/common.js?v=20261221a"></script>
+<script src="/imeos/assets/kb.js?v=20261221a"></script>
+<script src="/imeos/assets/calc.js?v=20261221a"></script>
+<script src="/imeos/assets/engine.js?v=20261221a"></script>
 <script>
 $("#kbv").textContent = KB.version;
 $("#sector").innerHTML = KB.sectors.map((s) => `<option value="${s.id}">${esc(L(s.zh))}</option>`).join("");
@@ -140,15 +140,21 @@ function render(R) {
     <h2 id="tl"><span class="n">${n + 1}</span>${T("r.tl")}</h2>${gantt(R.timeline)}
     <h2 id="rk"><span class="n">${n + 2}</span>${T("r.rk")}</h2>${R.risks.map((r) => `<div class="risk ${r.level}"><div class="lv"></div><div><b>${esc(r.zh)}</b> <span class="chip ${{ high: "bad", medium: "warn", low: "info" }[r.level]}">${T("r." + r.level)}</span><div>${esc(r.detail)}</div></div></div>`).join("")}
     <h2 id="bg"><span class="n">${n + 3}</span>${T("r.bg")}</h2><p class="mute">${T("fx.note")}</p>
-    <div class="tbl-wrap"><table><thead><tr><th>${T("r.item")}</th><th>${T("r.type")}</th><th class="num">${T("r.lo")}</th><th class="num">${T("r.hi")}</th></tr></thead><tbody>${B.rows.map((r) => `<tr><td>${esc(L(r.zh))}${r.mult > 1 ? ` × ${r.mult}` : ""}</td><td>${T("r." + r.phase)}</td><td class="num">${idr(r.lo)}</td><td class="num">${idr(r.hi)}</td></tr>`).join("")}</tbody>
+    <div class="tbl-wrap"><table class="budget"><thead><tr><th>${T("r.item")}</th><th>${T("r.type")}</th><th class="num">${T("r.lo")}</th><th class="num">${T("r.hi")}</th></tr></thead><tbody>${B.rows.map((r) => `<tr><td>${esc(L(r.zh))}${r.mult > 1 ? ` × ${r.mult}` : ""}</td><td>${T("r." + r.phase)}</td><td class="num">${idr(r.lo)}</td><td class="num">${idr(r.hi)}</td></tr>`).join("")}</tbody>
     <tfoot><tr><td colspan="2">${T("r.oneOffSum")}</td><td class="num">${idr(B.oneOff.lo)}<br><small>¥${num(toCNY(B.oneOff.lo))} / $${num(toUSD(B.oneOff.lo))}</small></td><td class="num">${idr(B.oneOff.hi)}<br><small>¥${num(toCNY(B.oneOff.hi))} / $${num(toUSD(B.oneOff.hi))}</small></td></tr><tr><td colspan="2">${T("r.annualSum")}</td><td class="num">${idr(B.annual.lo)}<br><small>¥${num(toCNY(B.annual.lo))}</small></td><td class="num">${idr(B.annual.hi)}<br><small>¥${num(toCNY(B.annual.hi))}</small></td></tr></tfoot></table></div>
     ${i.mode === "pma" ? `<p class="note">${T("r.capitalNote", { c: num(toCNY(2.5e9)) })}</p>` : ""}
     <h2 id="cl"><span class="n">${n + 4}</span>${T("r.cl")}</h2><div id="cl-list">${Object.entries(R.checklist.reduce((m, c) => ((m[c.group] = m[c.group] || []).push(c), m), {})).map(([g, items]) => `<h3 style="margin-top:14px">${esc(g)}</h3>${items.map((c) => `<label class="cl-item"><input type="checkbox" data-k="${esc(g + "|" + c.text)}"><span><span class="cl-t">${esc(c.text)}</span>${c.meta ? ` <span class="cl-m">${esc(c.meta)}</span>` : ""}</span></label>`).join("")}`).join("")}</div>
-    <p class="disclaimer">${T("r.generated", { d: new Date(R.generated).toLocaleString(locale), v: KB.version })}</p></div>`;
+    <p class="disclaimer">${T("r.generated", { d: new Date(R.generated).toLocaleString(locale), v: KB.version })}</p>
+    <a class="btn sm to-toc" href="#report">${T("r.toc")}</a></div>`;
   const done = store.get("cl", {});
   $$("#cl-list input").forEach((c) => { c.checked = !!done[c.dataset.k]; c.closest(".cl-item").classList.toggle("done", c.checked); c.onchange = () => { done[c.dataset.k] = c.checked; store.set("cl", done); c.closest(".cl-item").classList.toggle("done", c.checked); }; });
   window.__R = R;
 }
+// On a phone the report runs to some 20 screens: once its chapter list has scrolled away, offer a way back.
+addEventListener("scroll", () => {
+  const r = $("#report"), b = r && $(".to-toc", r), toc = r && $(".sec-nav", r);
+  if (b && toc) b.classList.toggle("show", toc.getBoundingClientRect().bottom < 0 && r.getBoundingClientRect().bottom > innerHeight / 2);
+}, { passive: true });
 window.exportJSON = () => download(`imeos-${(__R.input.company || "report").replace(/\s+/g, "_")}.json`, JSON.stringify(__R, null, 1), "application/json");
 $("#go").onclick = () => { const i = readInput(); store.set("input", i); render(ENGINE.build(i)); location.hash = "#report"; };
 $("#demo").onclick = () => { writeInput(DEMO); $("#go").click(); };

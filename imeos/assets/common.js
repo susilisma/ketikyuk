@@ -20,8 +20,17 @@
   document.body.insertAdjacentHTML("afterbegin", `<header class="top"><div class="in">
     <a class="logo" href="/imeos/"><i></i>Indonesia Market Entry OS <span>· ketikyuk</span></a>
     <nav class="nav">${nav}</nav><div class="lang">${sw}</div></div></header>`);
+  // Phones show the nav as one scrolling row: bring the current page's link into view, and fade the
+  // right edge (.more) while links are still hidden past it.
+  const navEl = document.querySelector(".top .nav"), onA = navEl.querySelector("a.on");
+  if (onA && navEl.scrollWidth > navEl.clientWidth)
+    navEl.scrollLeft += onA.getBoundingClientRect().left - navEl.getBoundingClientRect().left - (navEl.clientWidth - onA.offsetWidth) / 2;
+  const navFade = () => navEl.classList.toggle("more", navEl.scrollWidth - navEl.clientWidth - navEl.scrollLeft > 4);
+  navFade(); navEl.addEventListener("scroll", navFade, { passive: true }); addEventListener("resize", navFade);
 
   const W = window;
+  // Output that appears below a form on a phone would go unseen: scroll to it there (desktop shows it alongside).
+  W.revealOnPhone = (el) => { if (el && innerWidth <= 900) el.scrollIntoView({ behavior: "smooth", block: "start" }); };
   W.$ = (s, r = document) => r.querySelector(s);
   W.$$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   W.esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

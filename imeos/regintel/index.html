@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Indonesia Market Entry OS · 印尼落地操作系统">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/imeos/assets/os.css?v=20261214h">
+<link rel="stylesheet" href="/imeos/assets/os.css?v=20261221a">
 <style>
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:8px;margin-bottom:12px}
 @media (max-width:900px){.filters{grid-template-columns:1fr 1fr}}
@@ -51,7 +51,7 @@
   <section class="pane" id="p-src"><div class="card" id="src"></div></section>
   <p class="disclaimer" data-t="p.disc"></p>
 </main>
-<script src="/imeos/assets/i18n.js?v=20261214h"></script>
+<script src="/imeos/assets/i18n.js?v=20261221a"></script>
 <script>
 addI18N({
   "p.title": ["印尼法规情报库 · RegIntel", "RegIntel · Indonesia Regulatory Intelligence", "RegIntel · Intelijen Regulasi Indonesia"], "p.h1": ["印尼法规情报库", "Indonesia Regulatory Intelligence", "Intelijen Regulasi Indonesia"], "loading": ["加载中…", "Loading…", "Memuat…"],
@@ -74,7 +74,7 @@ addI18N({
   "p.disc": ["数据来自 peraturan.bpk.go.id（BPK JDIH）与各部委 JDIH，自动解析与 Diff 存在误差，法律效力以官方文本为准。", "Data from peraturan.bpk.go.id (BPK JDIH) and ministry JDIH portals; automated parsing and diffs may contain errors — official texts prevail.", "Data dari peraturan.bpk.go.id (JDIH BPK) dan JDIH kementerian; parsing dan diff otomatis dapat keliru — teks resmi yang berlaku."],
 });
 </script>
-<script src="/imeos/assets/common.js?v=20261214h"></script><script src="/imeos/assets/kb.js?v=20261214h"></script>
+<script src="/imeos/assets/common.js?v=20261221a"></script><script src="/imeos/assets/kb.js?v=20261221a"></script>
 <script>
 applyI18N();
 const D = "/imeos/data/regintel/";
@@ -103,9 +103,14 @@ const diffHtml = (d) => d.map(([op, t]) => op === "=" ? esc(t) : op === "-" ? `<
 // Kemenkes-style "HK.01.07/MENKES/963/2026" lists as 963/2026; the record page keeps the full number.
 const fnum = (r) => { const k = /^[A-Z]{2}\.[\d.]+\/[^/]+\/(\d+)\/((?:19|20)\d\d)$/i.exec(r.n); return esc(r.f) + " " + esc(k ? k[1] + "/" + k[2] : /\/(19|20)\d\d$/.test(r.n) ? r.n : r.n + "/" + r.y); };
 const relLabel = (t) => t === "Mengubah" ? T("doc.amendedIn") : t === "Mencabut" ? T("doc.revokedIn") : t;
+// the same link named from the other end: "Dicabut sebagian dengan 38/2026" on 23/2023 is "Mencabut sebagian 23/2023" on 38/2026
+const INV_REL = { "Mengubah": "Diubah dengan", "Mengubah sebagian": "Diubah sebagian dengan", "Mencabut": "Dicabut dengan", "Mencabut sebagian": "Dicabut sebagian dengan",
+  "Diubah dengan": "Mengubah", "Diubah sebagian dengan": "Mengubah sebagian", "Dicabut dengan": "Mencabut", "Dicabut sebagian dengan": "Mencabut sebagian" };
 
 async function openDoc(id) {
   tab("doc"); history.replaceState(null, "", "?id=" + encodeURIComponent(id));
+  // the card starts as the "pick a regulation" placeholder; without this the whole detail came out centred and grey
+  $("#doc").classList.remove("empty");
   const r = byId[id]; if (!r) {
     const k = KB.regs[id], q = encodeURIComponent((k ? k.t : id).replace(/-/g, " "));
     $("#doc").innerHTML = `<div class="empty">${k ? `<h3>${esc(k.t)}</h3><p>${esc(L(k.zh))}</p>` : ""}<p>${T("doc.missing", { id: esc(k ? k.t : id) })}</p><a class="btn sm ghost" href="https://peraturan.bpk.go.id/Search?keywords=${q}" target="_blank" rel="noopener">${T("doc.searchBpk")}</a></div>`;
@@ -115,7 +120,10 @@ async function openDoc(id) {
   const [doc, diff, sum] = await Promise.all([r.tx ? j(D + "docs/" + id + ".json").catch(() => null) : null, r.df ? j(D + "diffs/" + id + ".json").catch(() => null) : null, r.sm ? j(D + "summaries/" + id + ".json").catch(() => null) : null]);
   const kb = KB.regs[id];
   const rels = r.rel.map(([t, tgt, lbl]) => `<span class="mute">${esc(t)}</span><span>${byId[tgt] ? `<a href="?id=${tgt}" onclick="openDoc('${tgt}');return false">${esc(lbl)}</a>` : esc(lbl)} ${byId[tgt] ? chip(byId[tgt].st) : ""}</span>`).join("");
-  const inbound = INDEX.filter((x) => x.rel.some((z) => z[1] === id)).map((x) => `<span class="mute">${esc(relLabel(x.rel.find((z) => z[1] === id)[0]))}</span><span><a href="?id=${x.id}" onclick="openDoc('${x.id}');return false">${fnum(x)}</a> ${chip(x.st)}</span>`).join("");
+  // links other records state about this one, read from this side; most repeat a link this record states itself
+  // (BPK records both ends), so those are left out
+  const inbound = INDEX.map((x) => [x, x.rel.find((z) => z[1] === id)]).filter(([x, z]) => z && !r.rel.some((o) => o[1] === x.id && o[0] === (INV_REL[z[0]] || z[0])))
+    .map(([x, z]) => `<span class="mute">${esc(z[0] === "Mengubah" || z[0] === "Mencabut" ? relLabel(z[0]) : INV_REL[z[0]] || z[0])}</span><span><a href="?id=${x.id}" onclick="openDoc('${x.id}');return false">${fnum(x)}</a> ${chip(x.st)}</span>`).join("");
   let h = `<div class="row"><span class="chip dark">${esc(r.f)}</span>${chip(r.st)}${r.tp.map((t) => `<span class="chip">${esc(topic(t))}</span>`).join("")}<span class="spacer"></span><a class="btn sm ghost" href="${r.u}" target="_blank" rel="noopener">${r.src ? T("doc.src", { s: r.src }) : T("doc.bpk")}</a>${r.pdf ? `<a class="btn sm ghost" href="${r.pdf}" target="_blank" rel="noopener">${T("doc.pdf")}</a>` : ""}</div>
     <h1 style="margin-top:10px;font-size:22px">${esc(r.t)}</h1><p class="mute">${esc(r.f)} No. ${esc(r.n)} Tahun ${r.y}${kb ? " · " + esc(L(kb.zh)) : ""} · ${esc(agency(r.ag))}</p>${r.src ? `<p class="note">${T("doc.portal", { s: esc(r.src) })}</p>` : ""}
     <div class="grid g4" style="margin:10px 0"><div class="stat"><b>${r.de || "–"}</b><span>${T("l.enacted")}</span></div><div class="stat"><b>${r.dp || "–"}</b><span>${T("doc.promulgated")}</span></div><div class="stat"><b>${r.dv || "–"}</b><span>${T("l.effective")}</span></div><div class="stat"><b>${r.rv}</b><span>${T("doc.relevance")}</span></div></div>
@@ -168,7 +176,7 @@ async function init() {
   applyFilter();
   const alerts = await j(D + "alerts.json").catch(() => []);
   $("#alerts").innerHTML = alerts.map((a) => `<div class="it"><div><a class="id" href="?id=${a.id}" onclick="openDoc('${a.id}');return false">${esc(a.id)}</a><div class="m">${a.date}</div></div><div><div class="t">${esc(a.title)}</div><div class="m">${T("k." + a.kind)}${a.src ? " · " + esc(a.src) + (a.seen ? " " + T("al.seen") : "") : ""}${a.effective ? " · " + T("l.effective") + " " + a.effective : ""}${a.diff_headline ? " · " + T("al.diff", { m: a.diff_headline.modified, a: a.diff_headline.added, d: a.diff_headline.deleted }) + (a.diff_headline.annex_rows_changed ? " · " + T("al.annex", { n: a.diff_headline.annex_rows_changed }) : "") : ""}${a.summary ? "<br>" + esc(L(a.summary)) : ""}</div></div><div>${chip(a.status)}<div class="m" style="text-align:right">${T("l.rel", { r: a.relevance })}</div></div></div>`).join("") || `<div class='empty'>${T("al.none")}</div>`;
-  $("#src").innerHTML = `<h2>${T("s.h")}</h2><div class="tbl-wrap"><table><thead><tr><th>${T("s.src")}</th><th>${T("s.url")}</th><th>${T("s.status")}</th></tr></thead><tbody>${META.sources.map((s) => `<tr><td>${esc(s.name)}</td><td><a href="${s.url}" target="_blank" rel="noopener">${esc(s.url)}</a></td><td><span class="chip ${{ live: "ok", portal: "ok", bpk: "info", todo: "", na: "" }[s.adapter]}">${T("s." + s.adapter)}</span></td></tr>`).join("")}</tbody></table></div><h3 style="margin-top:16px">${T("s.pipe")}</h3><p class="mute">${T("s.pipeP")}</p><h3>${T("s.types")}</h3><p class="mute">${META.bpk_jenis_crawled.join(" · ")}</p>`;
+  $("#src").innerHTML = `<h2>${T("s.h")}</h2><div class="tbl-wrap"><table class="cards"><thead><tr><th>${T("s.src")}</th><th>${T("s.url")}</th><th>${T("s.status")}</th></tr></thead><tbody>${META.sources.map((s) => `<tr><td>${esc(s.name)}</td><td><a href="${s.url}" target="_blank" rel="noopener">${esc(s.url)}</a></td><td><span class="chip ${{ live: "ok", portal: "ok", bpk: "info", todo: "", na: "" }[s.adapter]}">${T("s." + s.adapter)}</span></td></tr>`).join("")}</tbody></table></div><h3 style="margin-top:16px">${T("s.pipe")}</h3><p class="mute">${T("s.pipeP")}</p><h3>${T("s.types")}</h3><p class="mute">${META.bpk_jenis_crawled.join(" · ")}</p>`;
   const u = new URL(location.href);
   if (u.searchParams.get("id")) openDoc(u.searchParams.get("id")); else if (u.searchParams.get("tab")) tab(u.searchParams.get("tab"));
 }
