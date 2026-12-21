@@ -31,6 +31,8 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 - `curated/watchlist.json` — 必抓必解析的核心法规。
 - `curated/summaries/<ID>.json` — 人工审核过的中文摘要，字段同 `summarize.SCHEMA`，会覆盖 AI 版本。
 - `curated/relations.json` — 人工核对原文后补的修订/废止关系（BPK 与门户都没写成数据的，如 PP 废止机构条例）：`source` 对 `target` 是 `Mencabut` / `Mencabut sebagian` / `Mengubah`，`why` 写条款出处。
+- `curated/records.json` — BPK 和门户都没收的法规（如 JDIH Kemenkeu 只在档案页有、feed 里没有的 PMK），字段同 `state/portal/*.json`，`source` 写 `curated`，`why` 写在哪一页核对的。BPK 或门户收录后以它们的记录为准，到时可删掉这一条。
+- `curated/overrides.json` — 来源写错的字段（如 BPK 把签署日当成 Tanggal Berlaku）：`id`、`set`（要改的字段，如 `date_effective`、`date_promulgated`、`status_bpk`）、`why`（条款或 JDIH 页面出处）。在 `compute_status` 之前生效，所以改生效日或状态会直接影响“现行 / 未生效”。
 - `classify.py` — 主题正则与行业权重；`PROFILES` 可加新的客户画像。
 - `build_site.py` 只为相关度 ≥ 55 的法规（和核心清单、被修订的旧法规）下载全文；分数降到 55 以下的法规，本机已解析过的全文照样用上，从全文读出的废止关系和 Diff 不会因为改评分规则而丢失。废止条款里“某某事项 sebagaimana diatur dalam 某法规”算部分废止。索引里同一类型、同一目标的关系只留一条。
 - `state/` 进入 git（元数据小），`state/text/` 与 `cache/` 不进 git（只在跑流水线的电脑上）。

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "PMK-2025-51",
+  "set": {"date_effective": "2025-08-01"},
+  "why": "PMK 51/2025 Pasal 15: 'mulai berlaku pada tanggal 1 Agustus 2025'. BPK lists Tanggal Berlaku as 2025-07-25, the signing date."
+ },
+ {
+  "id": "PMK-2026-50",
+  "set": {"date_effective": "2026-07-28"},
+  "why": "JDIH Kemenkeu (jdih.kemenkeu.go.id/dok/pmk-50-tahun-2026): Penetapan 15 Jul 2026, Pengundangan 21 Jul 2026, Tanggal Berlaku 28 Jul 2026, Status Berlaku. BPK lists Tanggal Berlaku as 2026-07-15, the signing date."
+ },
+ {
+  "id": "PMK-2026-68",
+  "set": {"date_promulgated": "2026-10-02", "date_effective": "2026-10-09", "status_bpk": "Berlaku"},
+  "why": "JDIH Kemenkeu (jdih.kemenkeu.go.id/dok/pmk-68-tahun-2026): Penetapan 28 Sep 2026, Pengundangan 02 Okt 2026, Tanggal Berlaku 09 Okt 2026, Status Berlaku; Pasal II: berlaku 7 hari sejak diundangkan. Not on BPK yet; the portal record has no dates or status."
+ }
+]

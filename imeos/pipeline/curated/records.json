@@ -1,0 +1,36 @@
+[
+ {
+  "id": "PMK-2025-62",
+  "source": "curated",
+  "portal": "kemenkeu",
+  "portal_name": "JDIH Kemenkeu",
+  "url": "https://jdih.kemenkeu.go.id/dok/pmk-62-tahun-2025",
+  "form": "PMK",
+  "form_long": "Peraturan Menteri Keuangan",
+  "number": "62",
+  "number_raw": "62",
+  "year": 2025,
+  "title": "Peraturan Menteri Keuangan Nomor 62 Tahun 2025 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 26/PMK.010/2022 tentang Penetapan Sistem Klasifikasi Barang dan Pembebanan Tarif Bea Masuk atas Barang Impor",
+  "about": "Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 26/PMK.010/2022 tentang Penetapan Sistem Klasifikasi Barang dan Pembebanan Tarif Bea Masuk atas Barang Impor",
+  "issuer": "Kementerian Keuangan",
+  "subject": "",
+  "field": "",
+  "date_enacted": "2025-08-27",
+  "date_promulgated": "2025-09-08",
+  "date_effective": "2025-09-15",
+  "date_listed": "2025-09-08",
+  "gazette": "BN 2025 (677)",
+  "status_bpk": "Berlaku",
+  "relations": [
+   {"type": "Mengubah", "target": "PMK-2022-26", "label": "PMK 26/PMK.010/2022", "source": "curated"}
+  ],
+  "abstract": "",
+  "note": "",
+  "citations": [],
+  "pdf": [],
+  "detail_read": true,
+  "first_seen": "2026-12-21",
+  "fetched_at": "2026-12-21T00:00:00",
+  "why": "Not on BPK and not in the JDIH Kemenkeu feed the portal crawler reads. Checked on jdih.kemenkeu.go.id/dok/pmk-62-tahun-2025 on 2026-12-21: Judul 'Perubahan Kedua atas PMK 26/PMK.010/2022', Penetapan 27 Agu 2025, Pengundangan 08 Sep 2025, Tanggal Berlaku 15 Sep 2025, Status Berlaku, BN 2025 (677), 263 hlm. PMK 68/2026 Pasal I names it as the second amendment. pdf left empty on purpose: the 26 MB tariff book would take the text budget for little gain; the JDIH page links the full text."
+ }
+]

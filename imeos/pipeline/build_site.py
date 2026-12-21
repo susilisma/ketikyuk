@@ -86,6 +86,20 @@ def sort_date(r):
     return seen if seen[:4] == str(r["year"]) else f"{r['year']}-01-01"
 
 
+def apply_curated_records(recs):
+    """Person-checked against the signed text or the issuer's own JDIH page.
+    curated/records.json: regulations no crawler has (a source's own record wins once it appears);
+    curated/overrides.json: fields a source states wrongly, e.g. BPK's Tanggal Berlaku set to the signing date."""
+    path = CURATED / "records.json"
+    for c in json.loads(path.read_text("utf8")) if path.exists() else []:
+        if c["id"] not in recs:
+            recs[c["id"]] = {k: v for k, v in c.items() if k != "why"}
+    path = CURATED / "overrides.json"
+    for c in json.loads(path.read_text("utf8")) if path.exists() else []:
+        if c["id"] in recs:
+            recs[c["id"]].update(c["set"])
+
+
 def apply_curated_relations(recs):
     """Relations a person read in the text that no source states as data, e.g. a PP revoking an agency
     regulation (text_revocations only links documents of the same form). See curated/relations.json."""
@@ -93,8 +107,9 @@ def apply_curated_relations(recs):
     for c in json.loads(path.read_text("utf8")) if path.exists() else []:
         src, tgt = recs.get(c["source"]), recs.get(c["target"])
         if src and tgt and not any(x.get("target") == c["target"] for x in src["relations"]):
-            src["relations"].append({"type": c["type"], "target": c["target"], "source": "curated",
-                                     "label": f"{tgt['form']} {tgt['number_raw']}/{tgt['year']}"})
+            num = tgt["number_raw"]  # "26/PMK.010/2022" already carries its year
+            label = f"{tgt['form']} {num}" if num.endswith(f"/{tgt['year']}") else f"{tgt['form']} {num}/{tgt['year']}"
+            src["relations"].append({"type": c["type"], "target": c["target"], "source": "curated", "label": label})
 
 
 def compute_status(recs):
@@ -223,6 +238,7 @@ def write(path, data):
 
 def build(max_text=40, min_relevance=55, summarize_docs=True):
     recs = load_records()
+    apply_curated_records(recs)
     apply_curated_relations(recs)
     compute_status(recs)
     seeds = set(json.loads((CURATED / "watchlist.json").read_text("utf8"))["ids"])
