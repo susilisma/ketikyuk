@@ -1,0 +1,37 @@
+{
+ "id": "PMK-2022-190",
+ "source": "bpk",
+ "bpk_id": 234015,
+ "url": "https://peraturan.bpk.go.id/Details/234015/pmk-no-190pmk042022",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "190",
+ "number_raw": "190/PMK.04/2022",
+ "year": 2022,
+ "title": "Peraturan Menteri Keuangan Nomor 190/PMK.04/2022 Tahun 2022 tentang Pengeluaran Barang Impor untuk Dipakai",
+ "about": "Pengeluaran Barang Impor untuk Dipakai",
+ "issuer": "Kementerian Keuangan",
+ "subject": "BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN",
+ "field": "Alias",
+ "date_enacted": "2022-12-14",
+ "date_promulgated": "2022-12-15",
+ "date_effective": "2023-01-14",
+ "gazette": "BN.2022/NO. 1272; https:jdih.kemenkeu.go.id : 27 Hlm",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PMK-2015-228",
+   "target_bpk_id": 147127,
+   "label": "PMK No. 228/PMK.04/2015",
+   "about": "Pengeluaran Barang Impor untuk Dipakai"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Keuangan (PMK) ini mulai berlaku pada tanggal 14 Januari 2023.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/286005/190_PMK.04_2022.pdf"
+ ],
+ "fetched_at": "2026-12-22T00:08:05Z"
+}

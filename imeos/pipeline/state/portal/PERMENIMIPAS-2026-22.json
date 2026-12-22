@@ -1,0 +1,33 @@
+{
+ "id": "PERMENIMIPAS-2026-22",
+ "source": "portal",
+ "portal": "imipas",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permenimipas-no-22-tahun-2026",
+ "form": "PERMENIMIPAS",
+ "form_long": "Peraturan Menteri Imigrasi dan Pemasyarakatan",
+ "number": "22",
+ "number_raw": "22",
+ "year": 2026,
+ "title": "Peraturan Menteri Imigrasi dan Pemasyarakatan Nomor 22 Tahun 2026 tentang Layanan di Bidang Pengamanan, Pengamatan, dan Intelijen Pemasyarakatan",
+ "about": "Layanan di Bidang Pengamanan, Pengamatan, dan Intelijen Pemasyarakatan",
+ "issuer": "Kementerian Imigrasi dan Pemasyarakatan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-01",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/Permenpkp2-no-22-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-22",
+ "fetched_at": "2026-12-22T07:09:16"
+}

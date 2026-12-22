@@ -1,0 +1,44 @@
+{
+ "id": "PMK-2015-228",
+ "source": "bpk",
+ "bpk_id": 147127,
+ "url": "https://peraturan.bpk.go.id/Details/147127/x",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "228",
+ "number_raw": "228/PMK.04/2015",
+ "year": 2015,
+ "title": "Peraturan Menteri Keuangan Nomor 228/PMK.04/2015 Tahun 2015 tentang Pengeluaran Barang Impor untuk Dipakai",
+ "about": "Pengeluaran Barang Impor untuk Dipakai",
+ "issuer": "Kementerian Keuangan",
+ "subject": "BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN",
+ "field": "Alias",
+ "date_enacted": "2015-12-16",
+ "date_promulgated": "2015-12-17",
+ "date_effective": "2016-01-16",
+ "gazette": "BN 2015/ NO 1898; JDIH.ESDM.GO.ID : 13 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PMK-2022-190",
+   "target_bpk_id": 234015,
+   "label": "PMK No. 190/PMK.04/2022",
+   "about": "Pengeluaran Barang Impor untuk Dipakai"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PMK-2007-144",
+   "target_bpk_id": 147130,
+   "label": "PMK No. 144/PMK.04/2007",
+   "about": "Pengeluaran Barang Impor untuk Dipakai"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Keuangan (PMK) ini mulai berlaku pada tanggal 16 Januari 2016.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/139007/228_PMK.04_2015.pdf"
+ ],
+ "fetched_at": "2026-12-22T00:08:09Z"
+}

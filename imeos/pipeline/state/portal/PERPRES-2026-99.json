@@ -1,0 +1,32 @@
+{
+ "id": "PERPRES-2026-99",
+ "source": "portal",
+ "portal": "setneg",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/perpres-no-99-tahun-2026",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden",
+ "number": "99",
+ "number_raw": "99",
+ "year": 2026,
+ "title": "Peraturan Presiden Nomor 99 Tahun 2026 tentang Kementerian Koordinator Bidang Hilirisasi dan Energi",
+ "about": "Kementerian Koordinator Bidang Hilirisasi dan Energi",
+ "issuer": "Peraturan Presiden",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-09-30",
+ "date_promulgated": "2026-09-30",
+ "date_effective": null,
+ "date_listed": "2026-09-30",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/perpres-no-99-tahun-2026.pdf"
+ ],
+ "first_seen": "2026-12-22",
+ "fetched_at": "2026-12-22T07:09:28"
+}
