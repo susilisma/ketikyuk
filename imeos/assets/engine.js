@@ -69,7 +69,7 @@ addI18N({
   "e.noStaff": ["暂无本地雇员", "No local employees yet", "Belum ada pekerja lokal"],
   "e.noStaffBody": ["分销商员工不得受你方直接指挥，否则有劳动关系与 PE 风险。", "Do not direct the distributor's staff, or employment and PE risks arise.", "Jangan mengarahkan pekerja distributor secara langsung, agar tidak timbul risiko hubungan kerja dan BUT."],
   "e.expats": ["外籍人员 {n} 名：办理路径", "{n} expatriates: process", "{n} TKA: alur"], "e.expatStep": ["{a}：{b}（约 {w1}–{w2} 周）", "{a}: {b} (~{w1}–{w2} weeks)", "{a}: {b} (±{w1}–{w2} minggu)"],
-  "e.notes": ["注意事项", "Notes", "Catatan"], "e.tkaV": ["新《劳工保护法》UU 27/2026 已生效，含外籍劳工专章，细则以法律文本和后续条例为准", "The new labour law UU 27/2026 is in force and has a foreign-worker chapter; check the text and implementing rules", "UU 27/2026 sudah berlaku dan memuat bab TKA; periksa teks UU dan peraturan pelaksananya"],
+  "e.notes": ["注意事项", "Notes", "Catatan"], "e.tkaV": ["新《劳动保护法》UU 27/2026 已生效，含外籍劳工专章，细则以法律文本和后续条例为准", "The new labour law UU 27/2026 is in force and has a foreign-worker chapter; check the text and implementing rules", "UU 27/2026 sudah berlaku dan memuat bab TKA; periksa teks UU dan peraturan pelaksananya"],
   "e.fees": ["费用", "Fees", "Biaya"], "e.kitasFee": ["工作 KITAS 每人约 {a}–{b}，另 DKP-TKA USD {d}/人/年", "Work KITAS ≈ {a}–{b} per person, plus DKP-TKA USD {d} per person per year", "KITAS kerja ≈ {a}–{b} per orang, ditambah DKP-TKA USD {d}/orang/tahun"],
   "e.expatTax": ["外籍人员薪酬缴 PPh 21（税务居民）并加入 BPJS（居留 ≥ 6 个月）。", "Expat pay is subject to PPh 21 (residents) and BPJS (stay ≥ 6 months).", "Gaji TKA dikenai PPh 21 (SPDN) dan BPJS (tinggal ≥ 6 bulan)."],
   "e.noExpat": ["无常驻外籍人员", "No resident expatriates", "Tanpa TKA menetap"],
