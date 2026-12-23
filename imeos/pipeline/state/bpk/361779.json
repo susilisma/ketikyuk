@@ -1,0 +1,44 @@
+{
+ "id": "PP-2026-34",
+ "source": "bpk",
+ "bpk_id": 361779,
+ "url": "https://peraturan.bpk.go.id/Details/361779/pp-no-34-tahun-2026-penyelenggaraan-penataan-ruang",
+ "form": "PP",
+ "form_long": "Peraturan Pemerintah (PP)",
+ "number": "34",
+ "number_raw": "34",
+ "year": 2026,
+ "title": "Peraturan Pemerintah (PP) Nomor 34 Tahun 2026 tentang Penyelenggaraan Penataan Ruang",
+ "about": "Penyelenggaraan Penataan Ruang",
+ "issuer": "Pemerintah Pusat",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-07-28",
+ "date_promulgated": "2026-07-28",
+ "date_effective": "2026-07-28",
+ "gazette": "LN 2026 (93), TLN (7191) : 166 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PP-2021-21",
+   "target_bpk_id": 161851,
+   "label": "PP No. 21 Tahun 2021",
+   "about": "Penyelenggaraan Penataan Ruang"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 13 ayat (4), Pasal 16 ayat (4), Pasal 38 ayat (6), Pasal 40, dan Pasal 64 Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang serta Pasal 17 angka 3, angka 4, angka 7, angka 9, angka 10, angka 20, dan angka 21, Pasal 18 angka 3 dan angka 22, serta Pasal 19 angka 4, angka 6, angka 7, dan angka 10 Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, perlu menetapkan Peraturan Pemerintah tentang Penyelenggaraan Penataan Ruang.\nDasar hukum PP ini adalah Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 26 Tahun 2006 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; UU No. 27 Tahun 2007 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; UU No. 32 Tahun 2004 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; dan UU No. 6 Tahun 2023.\nPP ini mengatur mengenai penyelenggaraan penataan ruang yang merupakan kegiatan yang meliputi pengaturan, pembinaan, pelaksanaan, dan pengawasan Penataan Ruang. Pengaturan Penataan Ruang dilakukan melalui penyusunan dan penetapan pedoman yang memuat norma, standar, prosedur, dan kriteria bidang Penataan Ruang. PP ini mengatur penyelenggaraan Penataan Ruang yang meliputi: 1) Perencanaan Tata Ruang; 2) Pemanfaatan\nRuang; 3) Pengendalian Pemanfaatan Ruang; 4) Pengawasan Penataan Ruang; 5) sengketa Penataan Ruang; 6) Pembinaan Penataan Ruang; dan 7) kelembagaan Penataan Ruang.",
+ "note": "Peraturan Pemerintah (PP) ini mulai berlaku pada tanggal 28 Juli 2026.\nPada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 21 Tahun 2021 tentang Penyelenggaraan Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 6633), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 269 hlm (batang tubuh hlm 1 sd 166; penjelasan hlm 167 sd 269)",
+ "citations": [
+  "UU-2007-26",
+  "UU-2023-6",
+  "PERPPU-2022-2",
+  "UU-2006-26",
+  "UU-2007-27",
+  "UU-2004-32"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427687/PP%20Nomor%2034%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-23T00:00:25Z"
+}

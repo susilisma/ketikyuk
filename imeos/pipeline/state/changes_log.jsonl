@@ -940,3 +940,13 @@
 {"id": "PERPRES-2026-99", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Presiden Nomor 99 Tahun 2026 tentang Kementerian Koordinator Bidang Hilirisasi dan Energi", "seen": "2026-12-22"}
 {"id": "PERPRES-2026-98", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Presiden Nomor 98 Tahun 2026 tentang Kementerian Koordinator Bidang Perekonomian", "seen": "2026-12-22"}
 {"id": "PERPRES-2026-100", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Presiden Nomor 100 Tahun 2026 tentang Badan Reforma Agraria Nasional", "seen": "2026-12-22"}
+{"kind": "new", "id": "UU-2026-26", "bpk_id": 361777, "seen": "2026-12-23"}
+{"kind": "new", "id": "PP-2026-34", "bpk_id": 361779, "seen": "2026-12-23"}
+{"kind": "new", "id": "PP-2021-21", "bpk_id": 161851, "seen": "2026-12-23"}
+{"kind": "new", "id": "PP-2026-40", "bpk_id": 361782, "seen": "2026-12-23"}
+{"kind": "status_changed", "id": "PP-2024-42", "bpk_id": 304896, "from": "Berlaku", "to": "Berlaku", "seen": "2026-12-23"}
+{"kind": "new", "id": "PP-2026-41", "bpk_id": 361786, "seen": "2026-12-23"}
+{"id": "PERMENLH-2026-16", "kind": "portal_new", "portal": "klh", "title": "Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 16 Tahun 2026 tentang Daftar Usaha dan/atau Kegiatan yang Wajib Memiliki Analisis Mengenai Dampak Lingkungan Hidup, Upaya Pengelolaan Lingkungan Hidup dan Upaya Pemantauan Lingkungan Hidup, Atau Surat Pernyataan Kesanggupan Pengelolaan dan Pemantauan Lingkungan Hidup", "seen": "2026-12-23"}
+{"id": "PERMENATRBPN-2026-11", "kind": "portal_new", "portal": "atrbpn", "title": "Peraturan Menteri Agraria dan Tata Ruang/Badan Pertanahan Nasional Nomor 11 Tahun 2026 tentang Penilai Pertanahan", "seen": "2026-12-23"}
+{"id": "PERMENTAN-2026-22", "kind": "portal_new", "portal": "kementan", "title": "Peraturan Menteri Pertanian Nomor 22 Tahun 2026 tentang Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 Tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara Atau Zona dalam Suatu Negara Asal Pemasukan", "seen": "2026-12-23"}
+{"id": "PP-2026-40", "kind": "portal_on_bpk", "portal": "bpjph", "seen": "2026-12-23"}

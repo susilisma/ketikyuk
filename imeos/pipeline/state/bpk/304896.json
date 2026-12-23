@@ -20,6 +20,13 @@
  "status_bpk": "Berlaku",
  "relations": [
   {
+   "type": "Diubah dengan",
+   "target": "PP-2026-40",
+   "target_bpk_id": 361782,
+   "label": "PP No. 40 Tahun 2026",
+   "about": "Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal"
+  },
+  {
    "type": "Mencabut",
    "target": "PP-2021-39",
    "target_bpk_id": 161927,
@@ -37,5 +44,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/365010/PP%20Nomor%2042%20Tahun%202024.pdf"
  ],
- "fetched_at": "2026-09-14T05:29:52Z"
+ "fetched_at": "2026-12-23T00:00:28Z"
 }

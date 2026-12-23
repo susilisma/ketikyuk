@@ -1,0 +1,40 @@
+{
+ "id": "PERMENTAN-2026-22",
+ "source": "portal",
+ "portal": "kementan",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permentan-no-22-tahun-2026",
+ "form": "PERMENTAN",
+ "form_long": "Peraturan Menteri Pertanian",
+ "number": "22",
+ "number_raw": "22",
+ "year": 2026,
+ "title": "Peraturan Menteri Pertanian Nomor 22 Tahun 2026 tentang Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 Tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara Atau Zona dalam Suatu Negara Asal Pemasukan",
+ "about": "Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 Tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara Atau Zona dalam Suatu Negara Asal Pemasukan",
+ "issuer": "Kementerian Pertanian",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-09",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENTAN-2025-19",
+   "label": "PERMENTAN 19/2025",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permentan-no-22-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-23",
+ "fetched_at": "2026-12-23T07:08:48"
+}

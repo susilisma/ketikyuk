@@ -1,0 +1,41 @@
+{
+ "id": "PP-2026-40",
+ "source": "bpk",
+ "bpk_id": 361782,
+ "url": "https://peraturan.bpk.go.id/Details/361782/pp-no-40-tahun-2026-perubahan-atas-peraturan-pemerintah-nomor-42-tahun-2024-tent",
+ "form": "PP",
+ "form_long": "Peraturan Pemerintah (PP)",
+ "number": "40",
+ "number_raw": "40",
+ "year": 2026,
+ "title": "Peraturan Pemerintah (PP) Nomor 40 Tahun 2026 tentang Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal",
+ "about": "Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal",
+ "issuer": "Pemerintah Pusat",
+ "subject": "KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - PERLINDUNGAN KONSUMEN",
+ "field": "HUKUM UMUM",
+ "date_enacted": "2026-10-14",
+ "date_promulgated": "2026-10-14",
+ "date_effective": "2026-10-14",
+ "gazette": "LN 2026 (156), TLN (7202) : 5 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PP-2024-42",
+   "target_bpk_id": 304896,
+   "label": "PP No. 42 Tahun 2024",
+   "about": "Penyelenggaraan Bidang Jaminan Produk Halal"
+  }
+ ],
+ "abstract": "Dalam perkembangannya, implementasi PP Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal masih memerlukan penyempurnaan guna mengakomodasi kebutuhan penyelenggaraan Jaminan Produk Halal, memperkuat efektivitas tata kelola, serta memberikan kepastian hukum bagi masyarakat dan pelaku usaha, sehingga perlu menetapkan PP tentang Perubahan atas PP Nomor 42 Tahun 2024.\nDasar hukum PP ini adalah Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 33 Tahun 2014 sebagaimana telah beberapa kali diubah terakhir dengan UU No. 6 Tahun 2023; dan PP No. 42 Tahun 2024.\nPP ini mengatur mengenai Perubahan atas PP No. 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal. Pasal yang diubah yaitu ketentuan dalam Pasal 160 dan Pasal 161. Ketentuan mengenai pemastian kesesuaian produk halal luar negeri yang diatur dalam peraturan perundang-undangan mengenai pemastian kesesuaian produk halal luar negeri yang masuk ke wilayah Indonesia dicabut dan dinyatakan tidak berlaku.",
+ "note": "Peraturan Pemerintah (PP) ini mulai berlaku pada tanggal 14 Oktober 2026.\nPP ini mengubah PP No. 42 Tahun 2024.\nLampiran file: 7 hlm (batang tubuh hlm 1 sd 5; penjelasan hlm 6 sd 7)",
+ "citations": [
+  "PP-2024-42",
+  "UU-2014-33",
+  "UU-2023-6"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427689/PP%20Nomor%2040%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-23T00:00:27Z"
+}

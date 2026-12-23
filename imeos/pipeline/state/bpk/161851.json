@@ -1,0 +1,63 @@
+{
+ "id": "PP-2021-21",
+ "source": "bpk",
+ "bpk_id": 161851,
+ "url": "https://peraturan.bpk.go.id/Details/161851/pp-no-21-tahun-2021",
+ "form": "PP",
+ "form_long": "Peraturan Pemerintah (PP)",
+ "number": "21",
+ "number_raw": "21",
+ "year": 2021,
+ "title": "Peraturan Pemerintah (PP) Nomor 21 Tahun 2021 tentang Penyelenggaraan Penataan Ruang",
+ "about": "Penyelenggaraan Penataan Ruang",
+ "issuer": "Pemerintah Pusat",
+ "subject": "KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - CIPTA KERJA",
+ "field": "Alias",
+ "date_enacted": "2021-02-02",
+ "date_promulgated": "2021-02-02",
+ "date_effective": "2021-02-02",
+ "gazette": "LN.2021/No.31, TLN No.6633, jdih.setkab.go.id : 172 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PP-2026-34",
+   "target_bpk_id": 361779,
+   "label": "PP No. 34 Tahun 2026",
+   "about": "Penyelenggaraan Penataan Ruang"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PP-2013-8",
+   "target_bpk_id": 5340,
+   "label": "PP No. 8 Tahun 2013",
+   "about": "Ketelitian Peta Rencana Tata Ruang"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PP-2010-15",
+   "target_bpk_id": 5023,
+   "label": "PP No. 15 Tahun 2010",
+   "about": "Penyelenggaraan Penataan Ruang"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PP-2010-62",
+   "target_bpk_id": 5085,
+   "label": "PP No. 62 Tahun 2010",
+   "about": "Pemanfaatan Pulau  Pulau Kecil Terluar"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 17 angka 3, angka 4, angka 7, angka 9, angka 10, angka 20, angka 21, Pasal 18 angka 3, angka 21, Pasal 19 angka 4, angka 6, angka 10, dan Pasal 185 huruf b Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Penyelenggaraan Penataan Ruang.\nDasar hukum PP ini adalah Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia; UU Nomor 26 Tahun 2007; UU Nomor 27 Tahun 2007; UU Nomor 32 Tahun 2014; dan UU Nomor 11 Tahun 2020.\nPP ini mengatur mengenai perencanaan Tata Ruang; Pemanfaatan Ruang; Pengendalian Pemanfaatan Ruang; Pengawasan Penataan Ruang; Pembinaan Penataan Ruang; dan kelembagaan Penataan Ruang. Untuk mewujudkan pengaturan mengenai Penyelenggaraan Penataan Ruang yang lebih komprehensif serta dapat diterapkan secara efektif dan efisien, PP ini memuat antara lain: 1) Perencanaan Tata Ruang yang mengatur ketentuan inengenai penyusunan dan penetapan rencana umum tata ruang dan rencana rinci tata ruang; 2) Pemanfaatan Ruang yang mengatur ketentuan Kesesuaian Kegiatan Pemanfaatan Ruang dan sinkronisasi program Pemanfaatan Ruang; 3) Pengendalian Pemanfaatan Ruang, yang mengatur penilaian pelaksanaan Kesesuaian Kegiatan Pemanfaatan Ruang, penilaian perwujudan RTR, pemberian insentif dan disinsentif, pengenaan sanksi, dan penyelesaian sengketa Penataan Ruang; dan lain-lain.",
+ "note": "Peraturan Pemerintah (PP) ini mulai berlaku pada tanggal 02 Februari 2021.\nPP ini mencabut PP Nomor 15 Tahun 2010 dan PP Nomor 8 Tahun 2013, serta Pasal 4 PP Nomor 62 Tahun 2010.\nPenjelasan 103 hlm.",
+ "citations": [
+  "UU-2020-11",
+  "UU-2007-26",
+  "UU-2007-27",
+  "UU-2014-32"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/154525/PP%20Nomor%2021%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-23T00:00:26Z"
+}
