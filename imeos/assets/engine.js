@@ -191,7 +191,7 @@ window.ENGINE = (() => {
 
     const tk = [];
     if (input.expats > 0) {
-      tk.push({ title: T("e.expats", { n: input.expats }), body: K().tka.steps.map((s) => T("e.expatStep", { a: L(s[0]), b: L(s[1]), w1: s[2][0], w2: s[2][1] })), refs: ["PP-2021-34", "PERMENAKER-2021-8", "UU-2011-6"] });
+      tk.push({ title: T("e.expats", { n: input.expats }), body: K().tka.steps.map((s) => T("e.expatStep", { a: L(s[0]), b: L(s[1]), w1: s[2][0], w2: s[2][1] })), refs: ["UU-2026-27", "PP-2021-34", "PERMENAKER-2021-8", "UU-2011-6"] });
       tk.push({ title: T("e.notes"), body: Ls(K().tka.notes), refs: ["KEPMENAKER-2019-349", "PERMENKUMHAM-2023-22"], v: T("e.tkaV") });
       tk.push({ title: T("e.fees"), body: [T("e.kitasFee", { a: idr(K().tka.cost.kitasWork[0], { short: true }), b: idr(K().tka.cost.kitasWork[1], { short: true }), d: K().tka.cost.dkptkaUsdPerYear }), T("e.expatTax")], refs: [] });
     } else tk.push({ title: T("e.noExpat"), body: [T("e.noExpatBody")], refs: ["UU-2011-6"] });

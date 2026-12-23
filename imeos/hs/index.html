@@ -38,7 +38,7 @@ addI18N({
   "p.disc": ["进口管制清单变动频繁（Permendag 16/2025 及其修订、PMK 关税调整、反倾销公告），本表用于初筛。", "Import control lists change often (Permendag 16/2025 and amendments, PMK tariff changes, anti-dumping notices); use this table for screening only.", "Daftar kendali impor sering berubah (Permendag 16/2025 dan perubahannya, tarif PMK, pengumuman BMAD); tabel ini hanya untuk penyaringan awal."],
 });
 </script>
-<script src="/imeos/assets/common.js?v=20261221a"></script><script src="/imeos/assets/kb.js?v=20261224a"></script><script src="/imeos/assets/calc.js?v=20261221a"></script><script src="/imeos/assets/engine.js?v=20261224a"></script>
+<script src="/imeos/assets/common.js?v=20261221a"></script><script src="/imeos/assets/kb.js?v=20261224b"></script><script src="/imeos/assets/calc.js?v=20261221a"></script><script src="/imeos/assets/engine.js?v=20261224b"></script>
 <script>
 applyI18N(); $("#v").textContent = KB.version + ")";
 const lt = (ids) => ids.map((l) => KB.lartas[l] ? `<span class="chip warn" title="${esc(L(KB.lartas[l].zh))}">${esc(L(KB.lartas[l].zh).split(/[:：(（]/)[0])}</span>` : "").join(" ") || `<span class="chip ok">${T("none")}</span>`;
