@@ -54,10 +54,12 @@ def run(follow=True, log=print):
         else:
             log(f"seed {rid}: NOT FOUND on BPK")
     if follow:
+        pages = {r["bpk_id"] for r in have.values()}  # by page number: BPK's label may use a name we do not read
         for rid in watch:
             for rel in (have.get(rid) or {}).get("relations", []):
                 tid = rel.get("target_bpk_id")
-                if rel.get("target") and rel["target"] not in have and tid:
+                if tid and tid not in pages:
+                    pages.add(tid)
                     rec = c.fetch_detail(tid, "x")
                     if rec:
                         c.save(rec)

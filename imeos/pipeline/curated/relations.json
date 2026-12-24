@@ -16,5 +16,47 @@
   "type": "Mengubah",
   "target": "PMK-2022-26",
   "why": "Judul PMK 50/2026: 'Perubahan Ketiga atas Peraturan Menteri Keuangan Nomor 26/PMK.010/2022' (BPK and JDIH Kemenkeu); BPK records no relation for it. PMK 68/2026 Pasal I lists it as the third amendment."
+ },
+ {
+  "source": "PERMENDAG-2025-33",
+  "type": "Mencabut",
+  "target": "PERMENDAG-2021-26",
+  "why": "Permendag 33/2025 Pasal 17 c revokes Permendag 26/2021 except its provisions on the SIR rubber producer mark, and Permendag 1/2026 Pasal 37 revokes those, so nothing of it is left."
+ },
+ {
+  "source": "PERMENDAG-2025-26",
+  "type": "none",
+  "target": "PERMENDAG-2017-36",
+  "why": "Permendag 26/2025 Pasal 1 a revokes Nomor 36/M-DAG/PER/9/2007 (trading licence, SIUP); BPK linked No. 36 of 2017 (export benchmark prices), which Permendag 42/2017 had revoked."
+ },
+ {
+  "source": "POJK-2024-16",
+  "type": "none",
+  "target": "POJK-2020-46",
+  "why": "POJK 16/2024 Pasal 106: POJK 46/2020 'dinyatakan tidak berlaku bagi Perusahaan', an exemption for the one company it is about, not a revocation."
+ },
+ {
+  "source": "PMK-2025-11",
+  "type": "Mengubah",
+  "target": "PMK-2022-63",
+  "why": "PMK 11/2025 Pasal 9 changes Pasal 4 of PMK 63/2022 (VAT on tobacco products); BPK records no relation between the two."
+ },
+ {
+  "source": "PMK-2025-11",
+  "type": "Mengubah",
+  "target": "PMK-2024-79",
+  "why": "PMK 11/2025 Pasal 11 changes Pasal 6(3) of PMK 79/2024 (tax treatment of joint operations); BPK records no relation between the two."
+ },
+ {
+  "source": "PMK-2025-11",
+  "type": "Mengubah",
+  "target": "PMK-2023-48",
+  "why": "PMK 11/2025 Pasal 19 changes several articles of PMK 48/2023 (tax on gold jewellery and bullion); BPK records no relation between the two."
+ },
+ {
+  "source": "PMK-2025-11",
+  "type": "Mengubah",
+  "target": "PMK-2024-81",
+  "why": "PMK 11/2025 Pasal 20 changes Pasal 313, 324, 343 and 354 of PMK 81/2024 (Coretax); BPK records no relation between the two."
  }
 ]

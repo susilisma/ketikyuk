@@ -72,6 +72,15 @@ def _pkey(no):
     return (int(m.group(1)), m.group(2)) if m else (9999, no)
 
 
+# "Bagian Kedua ..." and "Paragraf 1 ..." head the article after them; the text has them at the end of the one before.
+HEADING = re.compile(r"(?:(?<=[.;:)])\s+|\n\s*)(?:Bagian\s+(?:Ke\w+|Pertama)|Paragraf\s+\d+)\s+[A-Z][^.;:]{3,400}$")
+
+
+def body(text):
+    m = HEADING.search(text)
+    return text[:m.start()] if m else text
+
+
 # ------------------------------------------------------------------ amendment
 
 def apply_amendment(base_articles, amend):
@@ -79,28 +88,28 @@ def apply_amendment(base_articles, amend):
     arts = {a["no"]: dict(a) for a in base_articles}
     changes = []
     for op in amend["ops"]:
-        if op["op"] == "modify":
+        if op["op"] in ("modify", "insert"):
             for new in op["articles"] or []:
+                # "Di antara ayat (1) dan ayat (2) Pasal 7 disisipkan ..." changes an article that is there
                 old = arts.get(new["no"])
+                was = old["text"] if old else ""
+                if body(new["text"]) == new["text"]:
+                    was = body(was)
                 changes.append({"kind": "modified" if old else "added", "pasal": new["no"],
-                                "instruction": op["instruction"],
-                                "old": old["text"] if old else "", "new": new["text"],
-                                "diff": word_diff(old["text"] if old else "", new["text"]),
-                                "similarity": round(similarity(old["text"], new["text"]), 3) if old else 0})
-                arts[new["no"]] = {"no": new["no"], "chapter": (old or {}).get("chapter"), "text": new["text"]}
+                                "instruction": op["instruction"], "old": was, "new": new["text"],
+                                "diff": word_diff(was, new["text"]) if old else [["+", new["text"]]]})
+                if old:
+                    changes[-1]["similarity"] = round(similarity(was, new["text"]), 3)
+                arts[new["no"]] = {"no": new["no"], "chapter": (old or {}).get("chapter"),
+                                   "text": new["text"] + (old["text"][len(was):] if old else "")}
             if not op["articles"]:
-                changes.append({"kind": "unparsed", "pasal": op["pasal"][0], "instruction": op["instruction"]})
-        elif op["op"] == "insert":
-            for new in op["articles"]:
-                changes.append({"kind": "added", "pasal": new["no"], "instruction": op["instruction"],
-                                "old": "", "new": new["text"], "diff": [["+", new["text"]]]})
-                arts[new["no"]] = {"no": new["no"], "chapter": None, "text": new["text"]}
+                changes.append({"kind": "unparsed", "pasal": ", ".join(op["pasal"]) or "-", "instruction": op["instruction"]})
         elif op["op"] == "delete":
             for no in op["pasal"]:
                 old = arts.pop(no, None)
-                changes.append({"kind": "deleted", "pasal": no, "instruction": op["instruction"],
-                                "old": old["text"] if old else "", "new": "",
-                                "diff": [["-", old["text"]]] if old else []})
+                was = body(old["text"]) if old else ""
+                changes.append({"kind": "deleted", "pasal": no, "instruction": op["instruction"], "old": was, "new": "",
+                                "diff": [["-", was]] if old else []})
         else:
             changes.append({"kind": op["op"], "pasal": ", ".join(op["pasal"]) or "-",
                             "instruction": op["instruction"]})
@@ -110,6 +119,7 @@ def apply_amendment(base_articles, amend):
 # ---------------------------------------------------------------- replacement
 
 def diff_replacement(old_articles, new_articles, threshold=0.45):
+    old_articles, new_articles = ([{**a, "text": body(a["text"])} for a in x] for x in (old_articles, new_articles))
     changes, used = [], set()
     for new in new_articles:
         best, score = None, 0
@@ -203,6 +213,97 @@ def effective_dates(text):
     return out
 
 
+UNITS = {"satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, "enam": 6, "tujuh": 7, "delapan": 8, "sembilan": 9,
+         "sepuluh": 10, "sebelas": 11, "seratus": 100}
+
+
+def number_words(w):
+    """"dua belas" -> 12, "empat puluh lima" -> 45, "seratus delapan puluh" -> 180; None when unreadable."""
+    n = 0
+    for t in re.sub(r"\s+", " ", w.lower()).strip().split(" "):
+        if t in UNITS:
+            n += UNITS[t]
+        elif t == "belas" and 0 < n < 10:
+            n += 10
+        elif t == "puluh" and 0 < n % 100 < 10:
+            n = n - n % 100 + n % 100 * 10
+        else:
+            return None
+    return n or None
+
+
+def _day(d, month, y):
+    mon = MONTHS.get(month.lower())
+    return f"{y}-{mon:02d}-{int(d):02d}" if mon and 1 <= int(d) <= 31 else None
+
+
+def promulgated_on(text):
+    """"Diundangkan di Jakarta pada tanggal 23 Juli 2025" from the signature block, or None when it was not readable."""
+    m = re.search(r"Diundangkan\s+di\s+[A-Za-z]+\s+pada\s+tanggal\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b", text, re.I)
+    return _day(*m.groups()) if m else None
+
+
+def enacted_on(text):
+    """The signing date, from the block right above "Diundangkan di ..." (an annex may hold forms with a block of their own)."""
+    m = re.search(r"(?:Ditetapkan|Disahkan)\s+di\s+[A-Za-z]+\s+pada\s+tanggal\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b"
+                  r"(?=.{0,400}?Diundangkan\s+di\b)", text, re.I | re.S)
+    return _day(*m.groups()) if m else None
+
+
+def stamp_day(stamp):
+    """ISO date of a stamp "18 Mei 2026"; None for "" and for a month that is no month."""
+    return _day(*stamp.split(" ")) if stamp and stamp.count(" ") == 2 else None
+
+
+def dictums(text):
+    """A Keputusan has dictums (KESATU, KEDUA, ...) in place of articles: all between MEMUTUSKAN and the signature."""
+    m = re.search(r"\bMEMUTUSKAN\b(.+?)\bDitetapkan\s+di\b", text, re.S)
+    return [{"no": "", "text": m.group(1)}] if m else []
+
+
+def own_start(articles, decree=False):
+    """When the whole rule starts, as its last "... ini mulai berlaku ..." clause says: ("date", "2027-01-01"),
+    ("after", 6, "bulan") counted from promulgation, ("after enacted", 6, "bulan"), ("promulgated",), ("enacted",),
+    or None when it is not clear.
+
+    The last clause, because an amendment first restates articles of the amended rule, start date included
+    ("Peraturan Menteri ini mulai berlaku sejak tanggal 20 Mei 2026"), and gives its own in Pasal II. `decree`
+    says the rule is a Keputusan or the like: in a Peraturan such a clause comes from a form in its annex."""
+    text = re.sub(r"\s+", " ", " ".join(a["text"] for a in articles[-2:]))
+    split = r"\b" + r"\s?".join("mulai") + r"\s+" + r"\s?".join("berlaku") + r"\b"  # "m ulai berlaku" in scans
+    text = re.sub(split, "mulai berlaku", text, flags=re.I)
+    for word in ("tanggal", "diundangkan", "ditetapkan", "terhitung"):  # "pada tangga l diundangkan"
+        text = re.sub(r"\b" + r"\s?".join(word) + r"\b", word, text)
+    if re.search(r"\bberlaku\s+surut\b|\blaku\s+surut\b", text, re.I):
+        return None  # retroactive: sources differ on which date to show
+    kind = r"(?:Keputusan|Instruksi|Surat\s+Edaran)" if decree else r"(?:Undang-Undang|Peraturan)"
+    for m in reversed(list(re.finditer(r"\bmulai\s+berlaku\s+(?=(?P<rest>[^.;]{3,200}))", text, re.I))):
+        lead = re.split(r"[.;:]\s|\bPasal\s+[IVX]+\s", text[:m.start()])[-1].strip()
+        lead = re.sub(r"^(?:(?:\d+\.|\(\d+\)|[a-z]\.)\s+)+", "", lead)
+        if re.search(r"\b(?:Pasal|ayat|huruf|ketentuan|kecuali|dikecualikan|Lampiran|saat|sejak|sebelum|sebelumnya)\b", lead, re.I):
+            continue  # part of the rule, or "Pada saat Peraturan Menteri ini mulai berlaku, ..."
+        if not decree and re.match(r"(?:Kedua\s+|Ketiga\s+)?(?:Keputusan|Instruksi|Surat)\b", lead, re.I):
+            continue  # a form in the annex
+        if not re.search(kind + r"\b[^.;:]{0,90}\s(?:ini|in\s?i|inl|lni|m1)$", lead, re.I):
+            return None
+        rest = m.group("rest")
+        d = re.match(r"(?:terhitung\s+)?(?:(?:pada|sejak|mulai)\s+)?tanggal\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b", rest, re.I)
+        if d:
+            day = _day(*d.groups())
+            return ("date", day) if day else None
+        d = re.match(r"(?:efektif\s+)?(?:setelah\s+)?(\d{1,3})\s*\(([a-z ]+)\)\s*(hari|bulan|tahun)(\s+kerja)?(?:\s+kalender)?\s*"
+                     r"(?:terhitung\s+)?(?:sejak|setelah)\s+(?:tanggal\s+)?(?:diundangkan|pengundangan|(ditetapkan|penetapan))", rest, re.I)
+        # digits and words must agree, which catches most misread scans; working days need a holiday calendar
+        if d and not d.group(4) and number_words(d.group(2)) == int(d.group(1)):
+            return ("after enacted" if d.group(5) else "after", int(d.group(1)), d.group(3).lower())
+        if re.match(r"(?:terhitung\s+)?(?:pada|sejak|mulai)\s+(?:tanggal|saat)\s+(?:diundangkan|pengundangan)", rest, re.I):
+            return ("promulgated",)
+        if re.match(r"(?:terhitung\s+)?(?:pada|sejak|mulai)\s+tanggal\s+ditetapkan", rest, re.I):
+            return ("enacted",)
+        return None
+    return None
+
+
 def diff_amendment_texts(prior_consolidated_articles, prior_text, amend_text):
     amend = parse_amendment(amend_text)
     if not amend:
@@ -213,3 +314,41 @@ def diff_amendment_texts(prior_consolidated_articles, prior_text, amend_text):
     return {"type": "amendment", "target_text": amend["target_text"], "changes": changes, "annex": annex,
             "effective": effective_dates(amend_text), "consolidated": new_articles,
             "confidence": "high" if parsed_ok else "medium"}
+
+
+if __name__ == "__main__":
+    art = lambda *t: [{"no": str(i + 1), "chapter": None, "text": x} for i, x in enumerate(t)]
+    assert number_words("dua belas") == 12 and number_words("empat puluh lima") == 45
+    assert number_words("seratus delapan puluh") == 180 and number_words("en am") is None
+    assert own_start(art("x", "Peraturan Menteri ini mulai berlaku setelah 6 (enam) bulan terhitung sejak tanggal diundangkan.")) == ("after", 6, "bulan")
+    assert own_start(art("x", "Peraturan Menteri ini mulai berlaku pada tanggal 1 Januari 2027.")) == ("date", "2027-01-01")
+    assert own_start(art("x", "Peraturan Menteri ini m ulai berlaku setelah 3 (tiga) bulan terhitung sejak tanggal diundangkan.")) == ("after", 3, "bulan")
+    assert own_start(art("x", "Peraturan Menteri ini mulai berlaku pada tangga l diundangkan.")) == ("promulgated",)
+    assert own_start(art("x", "Peraturan Menteri ini mulai berlaku pada saat diundangkan.")) == ("promulgated",)
+    block = "Ditetapkan di Jakarta\npada tanggal 11 Mei 2026\nMENTERI,\nDiundangkan di Jakarta\npada tanggal \u0414\nDIREKTUR"
+    assert enacted_on(block) == "2026-05-11" and promulgated_on(block) is None and enacted_on("Ditetapkan di Jakarta pada tanggal 11 Mei 2026") is None
+    assert stamp_day("18 Mei 2026") == "2026-05-18" and stamp_day("") is None and stamp_day("18 Mai 2026") is None
+    # an amendment restating the amended rule's start date, then its own in Pasal II, with and without a full stop
+    assert own_start(art("Peraturan Menteri ini mulai berlaku sejak tanggal 20 Mei 2026. Pasal II Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.")) == ("promulgated",)
+    assert own_start(art("Peraturan Menteri ini mulai berlaku pada tanggal 20 Mei 2026 Pasal II Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.")) == ("promulgated",)
+    assert own_start(art("Peraturan Menteri ini mulai berlaku pada tanggal diundangkan, kecuali Pasal 5 mulai berlaku pada tanggal 1 Januari 2027.")) == ("promulgated",)
+    assert own_start(art("Pada saat Peraturan Menteri ini mulai berlaku, PMK 1/2020 dicabut. Peraturan Menteri ini mulai berlaku sejak tanggal 1 Januari 2025.")) == ("date", "2025-01-01")
+    # digits and words disagree (misread scan); a form in the annex; a retroactive start
+    assert own_start(art("Peraturan Menteri ini mulai berlaku setelah 60 (enam) hari terhitung sejak tanggal diundangkan.")) is None
+    assert own_start(art("Keputusan Menteri Keuangan ini mulai berlaku pada tanggal ditetapkan.")) is None
+    assert own_start(art("Peraturan Badan ini mulai berlaku pada tanggal diundangkan dan berlaku surut sejak 1 Januari 2026.")) is None
+    decree = "MEMUTUSKAN:\nKESATU : Menetapkan SOP.\nKEDUA : Keputusan ini mulai berlaku {}.\nDitetapkan di Jakarta\nLAMPIRAN\nKeputusan ini mulai berlaku pada tanggal 1 Mei 2020."
+    said = lambda s: own_start(dictums(decree.format(s)), True)
+    assert said("tanggal 18 Oktober 2026") == ("date", "2026-10-18") and said("pada tanggal ditetapkan") == ("enacted",)
+    assert said("efektif 3 (tiga) bulan setelah tanggal ditetapkan") == ("after enacted", 3, "bulan")
+    assert said("setelah 3 (tiga) hari kerja terhitung sejak tanggal ditetapkan") is None  # needs a holiday calendar
+    amend = {"ops": [{"op": "insert", "pasal": ["7"], "instruction": "x", "articles": [{"no": "7", "text": "(1) a (1a) b"}]},
+                     {"op": "insert", "pasal": ["7A"], "instruction": "x", "articles": [{"no": "7A", "text": "c"}]}]}
+    assert [c["kind"] for c in apply_amendment([{"no": "7", "text": "(1) a"}], amend)[1]] == ["modified", "added"]
+    # the heading of the next section is no part of the article, but stays in the merged text
+    amend = {"ops": [{"op": "modify", "pasal": ["2"], "instruction": "x", "articles": [{"no": "2", "text": "(1) b."}]}]}
+    merged, ch = apply_amendment(art("x", "(1) a. Bagian Kedua Izin Usaha Paragraf 1 Umum"), amend)
+    assert ch[0]["old"] == "(1) a." and merged[1]["text"] == "(1) b. Bagian Kedua Izin Usaha Paragraf 1 Umum"
+    assert body("a. sesuai dengan Bagian Kedua Undang-Undang ini.") == "a. sesuai dengan Bagian Kedua Undang-Undang ini."
+    assert promulgated_on("Diundangkan di Jakarta\npada tanggal 23 Juli 2025") == "2025-07-23"
+    print("diff ok")

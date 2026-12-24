@@ -17,8 +17,16 @@
  "date_promulgated": "2026-08-03",
  "date_effective": "2026-08-03",
  "gazette": "BN 2026 (542): 4 hlm.; peraturan.go.id",
- "status_bpk": "Berlaku",
- "relations": [],
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361451,
+   "label": "Permenkum No. 27 Tahun 2026",
+   "about": "Pengelolaan Penerimaan Negara Bukan Pajak pada Direktorat Jenderal Administrasi Hukum Umum"
+  }
+ ],
  "abstract": "Untuk melaksanakan ketentuan Pasal 6 ayat (3) Peraturan Pemerintah Nomor 30 Tahun 2026 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum, perlu menetapkan Peraturan Menteri Hukum tentang Besaran, Persyaratan, dan Tata Cara Pengenaan Tarif Sampai Dengan Rp0,00 (Nol Rupiah) atau 0% (Nol Persen) atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum.\nDasar hukum Peraturan ini adalah Pasal 17 ayat (3) UUD 1945; UU No. 39 Tahun 2008; PP No. 30 Tahun 2026; Perpres No. 155 Tahun 2024; dan Permenkum No. 1 Tahun 2024.\nPeraturan ini mengatur mengenai Besaran, Persyaratan, dan Tata Cara Pengenaan Tarif Sampai Dengan Rp0,00 (Nol Rupiah) atau 0% (Nol Persen) atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum. Peraturan Menteri ini disusun bertujuan untuk: a. meningkatkan kepatuhan terhadap pelayanan jasa hukum; dan b. memberikan kepastian hukum atas pengenaan tarif sampai dengan Rp0,00 (nol rupiah) atau 0% (nol persen) pada pelayanan jasa hukum.",
  "note": "Peraturan Menteri Hukum ini mulai berlaku pada tanggal 03 Agustus 2026.",
  "citations": [
@@ -29,5 +37,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/421212/Permenkum%20No%2013%20Tahun%202026.pdf"
  ],
- "fetched_at": "2026-11-09T04:38:56Z"
+ "fetched_at": "2026-12-24T06:34:12Z"
 }

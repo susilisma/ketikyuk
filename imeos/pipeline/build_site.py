@@ -11,6 +11,7 @@ Outputs (imeos/data/regintel/):
   diffs/<ID>.json       old-vs-new for amending regulations
 """
 import argparse
+import calendar
 import datetime as dt
 import hashlib
 import json
@@ -22,7 +23,7 @@ import articles as A
 import classify as C
 import diff as D
 import parse_pdf as P
-from normalize import extract_citations
+from normalize import citations, extract_citations, mend
 from sources import AGENCIES, BPK_JENIS, MINISTRY_SOURCES
 
 HERE = Path(__file__).parent
@@ -56,11 +57,12 @@ def agency_of(issuer, form):
 
 
 def load_records():
-    recs = {}
+    recs, page = {}, {}
     for f in (STATE / "bpk").glob("*.json"):
         r = json.loads(f.read_text("utf8"))
         if not r.get("year"):
             continue
+        page[r["bpk_id"]] = r["id"]
         prev = recs.get(r["id"])
         if prev is None or r["fetched_at"] > prev["fetched_at"]:
             recs[r["id"]] = r
@@ -69,7 +71,19 @@ def load_records():
         r = json.loads(f.read_text("utf8"))
         if r["id"] not in recs:
             recs[r["id"]] = r
+    # BPK links each relation to a page, and that number is exact; its label often has a short name the citation
+    # reader does not know ("Permenkum No. 14 Tahun 2026", "Permen ATR/Kepala BPN No. 3 Tahun 2025")
+    for r in recs.values():
+        for x in r.get("relations", []):
+            x["target"] = page.get(x.get("target_bpk_id")) or x.get("target")
+        r["relations"] = [x for x in r.get("relations", []) if not backwards(r, x, recs)]
     return recs
+
+
+def backwards(r, x, recs):
+    """A link that has a rule amended or revoked by one of an earlier year: BPK lists a few both ways round."""
+    t = recs.get(x["target"])
+    return bool(t) and (t["year"] < r["year"] if x["type"].endswith("dengan") else t["year"] > r["year"])
 
 
 def first_date(r):
@@ -97,19 +111,101 @@ def apply_curated_records(recs):
     path = CURATED / "overrides.json"
     for c in json.loads(path.read_text("utf8")) if path.exists() else []:
         if c["id"] in recs:
-            recs[c["id"]].update(c["set"])
+            recs[c["id"]].update(c["set"], checked=list(c["set"]))
+
+
+OTHER_SIDE = {"Mengubah": "Diubah dengan", "Mengubah sebagian": "Diubah sebagian dengan",
+              "Mencabut": "Dicabut dengan", "Mencabut sebagian": "Dicabut sebagian dengan"}
+
+
+def link(recs, source, kind, target, by):
+    """State a link on both rules, in place of what a source says about the two."""
+    for a, b, type_ in ((source, target, kind), (target, source, OTHER_SIDE[kind])):
+        r = recs[b]
+        num = r["number_raw"]  # "26/PMK.010/2022" already carries its year
+        label = f"{r['form']} {num}" if num.endswith(f"/{r['year']}") else f"{r['form']} {num}/{r['year']}"
+        recs[a]["relations"] = [x for x in recs[a]["relations"] if x.get("target") != b] + [
+            {"type": type_, "target": b, "source": by, "label": label}]
 
 
 def apply_curated_relations(recs):
-    """Relations a person read in the text that no source states as data, e.g. a PP revoking an agency
-    regulation (text_revocations only links documents of the same form). See curated/relations.json."""
+    """Relations a person read in the text that a source leaves out or states wrongly, e.g. a PP revoking an agency
+    regulation it does not number; the type "none" takes a wrong link away. See curated/relations.json."""
     path = CURATED / "relations.json"
     for c in json.loads(path.read_text("utf8")) if path.exists() else []:
-        src, tgt = recs.get(c["source"]), recs.get(c["target"])
-        if src and tgt and not any(x.get("target") == c["target"] for x in src["relations"]):
-            num = tgt["number_raw"]  # "26/PMK.010/2022" already carries its year
-            label = f"{tgt['form']} {num}" if num.endswith(f"/{tgt['year']}") else f"{tgt['form']} {num}/{tgt['year']}"
-            src["relations"].append({"type": c["type"], "target": c["target"], "source": "curated", "label": label})
+        a, b = c["source"], c["target"]
+        if a not in recs or b not in recs:
+            continue
+        if c["type"] == "none":
+            for x, y in ((a, b), (b, a)):
+                recs[x]["relations"] = [r for r in recs[x]["relations"] if r.get("target") != y]
+        else:
+            link(recs, a, c["type"], b, "curated")
+
+
+def unrevoke(recs, i):
+    """BPK's "Tidak Berlaku" no longer holds once the revocation it rests on turned out to be an amendment or partial."""
+    r = recs[i]
+    if r.get("status_bpk") == "Tidak Berlaku" and "status_bpk" not in r.get("checked", ()) and not any(
+            x["type"] == "Dicabut dengan" for x in r["relations"]) and not any(
+            x["type"] == "Mencabut" and x.get("target") == i for o in recs.values() for x in o["relations"]):
+        r["status_bpk"] = "Berlaku"
+
+
+def settle_partials(recs):
+    """Where the newer rule's page says "Mencabut sebagian", BPK's page of the older one lists it twice, as partly and as
+    wholly revoked, and gives the status "Tidak Berlaku" (Permenaker 8/2020 lost three provisions to Permenaker 11/2026)."""
+    for i, r in recs.items():
+        for j in {x["target"] for x in r["relations"] if x["type"] == "Dicabut sebagian dengan" and x.get("target") in recs}:
+            says = {x["type"] for x in recs[j]["relations"] if x.get("target") == i}
+            whole = [x for x in r["relations"] if x["type"] == "Dicabut dengan" and x.get("target") == j]
+            if whole and "Mencabut sebagian" in says and "Mencabut" not in says:
+                r["relations"] = [x for x in r["relations"] if x not in whole]
+                unrevoke(recs, i)
+
+
+def titled_base(rec, recs):
+    """The rule that a title "Perubahan Kedua atas <rule>" names, when we hold it."""
+    m = re.search(r"\bPerubahan\s+(?:(?:Ke\w+|Pertama)\s+(?:Belas\s+)?)?atas\s+", rec.get("title") or "", re.I)
+    # after another rule's number the amendment is that rule's: "Pencabutan Permenperin 15/2016 ... Perubahan atas ..."
+    if not m or any(i.split("-", 1)[1] != rec["id"].split("-", 1)[1] for i, _ in citations(rec["title"][:m.start()])):
+        return None
+    cites = citations(rec["title"][m.end():])
+    if not cites or cites[0][1] > 12:  # "atas Lampiran Peraturan ..." still names it; a later one is part of its title
+        return None
+    form, year, num = cites[0][0].split("-")
+    if form == "PBI":  # filed as PERATURANBI; "20/4/PBI/2018" is No. 4 of the 20th year, so the whole number decides
+        raw = re.search(r"\d+/\d+/PBI/\d{4}", rec["title"][m.end():])
+        return next((i for i, r in recs.items() if r["form"] == "PERATURANBI" and r["year"] == int(year) and
+                     (r["number_raw"] == raw[0] if raw else r["number_raw"] == num)), None)
+    return cites[0][0] if cites[0][0] in recs and cites[0][0] != rec["id"] else None
+
+
+def settle_amendments(recs):
+    """A rule titled "Perubahan atas X" amends X. BPK leaves some of these links out and files others as revocations,
+    which had PMK 157/2023 revoked by its own first amendment. Returns {amending rule: rule amended}."""
+    bases = {i: b for i, r in recs.items() if (b := titled_base(r, recs))}
+    for i, b in bases.items():
+        r, base = recs[i], recs[b]
+        says = {x["type"] for x in r["relations"] if x.get("target") == b}
+        said = {x["type"] for x in base["relations"] if x.get("target") == i}
+        if "Mencabut" in says or "Dicabut dengan" in said:
+            link(recs, i, "Mengubah", b, "title")
+            unrevoke(recs, b)
+        elif not any(t.startswith("Mengubah") for t in says) and not any(t.startswith("Diubah") for t in said):
+            link(recs, i, "Mengubah", b, "title")
+    return bases
+
+
+def fall_with_base(recs, bases):
+    """An amendment ends with the rule it amended: "Permendag 16/2025 sebagaimana telah diubah dengan Permendag 37/2025
+    dicabut" ends both, and BPK often marks only the first."""
+    for i, b in bases.items():
+        r, base = recs[i], recs[b]
+        for v in base["revoked_by"]:
+            if (v in recs and v != i and v not in r["revoked_by"]
+                    and (recs[v].get("date_enacted") or "") > (r.get("date_enacted") or "9999")):
+                link(recs, v, "Mencabut", i, "base")
 
 
 def compute_status(recs):
@@ -119,24 +215,128 @@ def compute_status(recs):
         for rel in r.get("relations", []):
             if rel.get("target"):
                 inbound[rel["target"]].append((rel["type"], r["id"]))
+    def started(i):
+        return ((recs.get(i) or {}).get("date_effective") or "") <= TODAY
+
     for rid, r in recs.items():
-        types = {t for t, _ in inbound.get(rid, [])} | {x["type"] for x in r.get("relations", [])}
-        amended_by = sorted({x["target"] for x in r["relations"] if x["type"] == "Diubah dengan" and x.get("target")}
-                            | {src for t, src in inbound.get(rid, []) if t == "Mengubah"})
-        revoked_by = sorted({x["target"] for x in r["relations"] if x["type"] == "Dicabut dengan" and x.get("target")}
-                            | {src for t, src in inbound.get(rid, []) if t == "Mencabut"})
-        partial = "Dicabut sebagian dengan" in types or any(t == "Mencabut sebagian" for t, _ in inbound.get(rid, []))
-        if revoked_by or r.get("status_bpk") == "Tidak Berlaku":
+        # links as this record states them, and as the other side states them; a target we do not hold is None
+        own, back = [(x["type"], x.get("target")) for x in r["relations"]], inbound.get(rid, [])
+        amended_by = sorted({i for t, i in own if i and t in ("Diubah dengan", "Diubah sebagian dengan")}
+                            | {i for t, i in back if t in ("Mengubah", "Mengubah sebagian")})
+        revokers = {i for t, i in own if t == "Dicabut dengan"} | {i for t, i in back if t == "Mencabut"}
+        revoked_by = sorted(i for i in revokers if i)
+        # it stays in force until the rule that revokes it starts, though BPK writes "Tidak Berlaku" at once
+        still = bool(revokers) and not any(started(i) for i in revokers)
+        # its own "Dicabut sebagian dengan" only: one pointing here says this rule partly revoked that one
+        partial = any(started(i) for t, i in own if t == "Dicabut sebagian dengan") or any(
+            started(i) for t, i in back if t == "Mencabut sebagian")
+        if not still and (revokers or r.get("status_bpk") == "Tidak Berlaku"):
             status = "revoked"
         elif r.get("date_effective") and r["date_effective"] > TODAY:
             status = "not_yet_effective"
         elif partial:
             status = "partially_revoked"
-        elif amended_by:
-            status = "amended"
+        elif amended_by or any(t in ("Diubah dengan", "Diubah sebagian dengan") for t, _ in own):
+            status = "amended"  # also by a rule that is not in the library
         else:
-            status = "in_force" if r.get("status_bpk") == "Berlaku" else "unknown"
+            status = "in_force" if still or r.get("status_bpk") == "Berlaku" else "unknown"
         r["status"], r["amended_by"], r["revoked_by"] = status, amended_by, revoked_by
+
+
+def add_period(day, n, unit):
+    d = dt.date.fromisoformat(day)
+    if unit == "hari":
+        return (d + dt.timedelta(days=n)).isoformat()
+    months = d.month - 1 + n * (12 if unit == "tahun" else 1)
+    y, m = d.year + months // 12, months % 12 + 1
+    return dt.date(y, m, min(d.day, calendar.monthrange(y, m)[1])).isoformat()
+
+
+DECREE_FORMS = ("KMK", "KEP", "KEPPRES", "INPRES", "SE")
+
+
+def days_between(a, b):
+    return (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
+
+
+def correct_signing(recs, texts):
+    """Signing and promulgation date from the signature page: BPK's, typed by hand, are at times a month or a year off,
+    or the one stands for the other, and a start "30 days after promulgation" is then wrong as well. The Ministry of
+    Law's stamp or the printed date decides; a scan's digit may be misread, so it only fills a blank."""
+    changed = []
+    for rid, t in texts.items():
+        r = recs[rid]
+        checked = r.get("checked", ())
+        annexed = ratifies_perppu(r)  # the text also holds the Perppu, signed on another day
+        printed = {k: None if annexed or t.get("ocr_pages") and r.get(k) else read(t["text"])
+                   for k, read in (("date_enacted", D.enacted_on), ("date_promulgated", D.promulgated_on))}
+        new = printed["date_enacted"]
+        if new and "date_enacted" not in checked and new != r.get("date_enacted") and abs(int(new[:4]) - r["year"]) <= 1:
+            r["date_enacted_bpk"], r["date_enacted"] = r.get("date_enacted"), new
+            changed.append(rid)
+        new = D.stamp_day(t.get("stamped")) or printed["date_promulgated"]
+        if not new or r.get("date_enacted") and not 0 <= days_between(r["date_enacted"], new) <= 120:
+            continue
+        if "date_promulgated" not in checked and new != r.get("date_promulgated"):
+            r["date_promulgated_bpk"], r["date_promulgated"] = r.get("date_promulgated"), new
+            changed.append(rid)
+        r["promulgation_read"] = r["date_promulgated"] == new
+    return changed
+
+
+def stated_start(rec, t):
+    """(start date the rule itself states, kind of clause), or (None, None) when it does not say, or when the
+    promulgation date the sum needs is not sound."""
+    decree = rec["form"].startswith(DECREE_FORMS)
+    s = D.own_start(t["articles"], decree)
+    if not s and (decree or not t["articles"]):  # an amendment that only replaces an annex has no numbered article
+        s = D.own_start(D.dictums(t["text"]), decree)
+    de, dp = rec.get("date_enacted"), rec.get("date_promulgated")
+    if not s:
+        return None, None
+    if s[0] == "date":
+        ok = not de or -2 <= int(s[1][:4]) - int(de[:4]) <= 5
+        return (s[1], s[0]) if ok else (None, None)
+    if s[0] == "enacted":
+        return de, s[0]
+    if s[0] == "after enacted":
+        return (add_period(de, s[1], s[2]), s[0]) if de else (None, None)
+    if not dp or not rec.get("promulgation_read") and (not de or not 0 <= days_between(de, dp) <= 60):
+        return None, None
+    return (dp, s[0]) if s[0] == "promulgated" else (add_period(dp, s[1], s[2]), s[0])
+
+
+def correct_starts(recs, texts):
+    """BPK types Tanggal Berlaku by hand: often blank, the signing date, or a month or year off. The rule's own last
+    clause decides."""
+    changed = []
+    for rid, t in texts.items():
+        r = recs[rid]
+        if "date_effective" in r.get("checked", ()):
+            continue  # a person settled it in curated/overrides.json
+        new, kind = stated_start(r, t)
+        old = r.get("date_effective")
+        if not new or new == old:
+            continue
+        # "setelah 7 hari terhitung sejak tanggal diundangkan" is the promulgation date + 7: JDIH Kemenkeu dates PMK
+        # 50/2026, 68/2026, 98/2025 and the like so; BPK's own count is often a day or two short
+        if kind == "promulgated" and old and old not in (r.get("date_enacted"), r.get("date_enacted_bpk")) and not r.get("promulgation_read"):
+            continue  # start and promulgation disagree, and nothing shows which of BPK's two fields is the typo
+        r["date_effective"], r["date_effective_bpk"] = new, old
+        changed.append(rid)
+    return changed
+
+
+def ratifies_perppu(rec):
+    return re.search(r"Penetapan\s+Peraturan\s+Pemerintah\s+Pengganti\s+Undang", rec.get("title") or "", re.I)
+
+
+def parsed(rec, text):
+    split = A.split_articles(text)
+    if ratifies_perppu(rec):
+        split["articles"] += A.annex_law(text)
+    return {"text": text, "articles": split["articles"], "preamble": split["preamble"][:6000],
+            "amendment": A.parse_amendment(text), "parse_v": A.PARSE_VERSION}
 
 
 def text_for(rec, budget):
@@ -147,47 +347,63 @@ def text_for(rec, budget):
     # BPK sometimes lists the annex as an archive first (PP 22/2021: "... - Lampiran.7z", then the PDF).
     url = next((u for u in rec["pdf"] if not re.search(r"\.(7z|zip|rar)$", u.split("?")[0], re.I)), rec["pdf"][0])
     key = hashlib.sha1(url.encode()).hexdigest()
+    turn = False
     if cache.exists():
         c = json.loads(cache.read_text("utf8"))
         if c.get("pdf_key") == key:
+            if "stamped" not in c and P.ocr_available() and P.cached(url).exists():
+                c["stamped"] = P.stamped_date(P.cached(url)) if rec["year"] >= 2023 else ""
+                cache.write_text(json.dumps(c, ensure_ascii=False), "utf8")
+            if c.get("parse_v") != A.PARSE_VERSION:
+                c.update(parsed(rec, A.unglue(c["text"])))
+                cache.write_text(json.dumps(c, ensure_ascii=False), "utf8")
             # A scan cached before OCR was set up, or read by an older OCR, is read once more.
-            redo_ocr = ((c.get("needs_ocr") or c.get("ocr_pages")) and c.get("ocr") != P.OCR_VERSION
-                        and P.ocr_available())
-            if not redo_ocr or budget <= 0:
+            # curated/overrides.json can ask for one text to be read again ("reread": a date) after the reader improved.
+            redo_ocr = (((c.get("needs_ocr") or c.get("ocr_pages")) and c.get("ocr") != P.OCR_VERSION
+                         or rec.get("reread") and c.get("reread") != rec["reread"]) and P.ocr_available())
+            # A text that an older reader left running backwards is put in order from the PDF on disk.
+            turn = (c.get("reader") != P.READER_VERSION and P.cached(url).exists() and P.ocr_available()
+                    and P.runs_backwards(c["text"]))
+            if not turn and (not redo_ocr or budget <= 0):
                 return c, False
-    if budget <= 0:
+    if budget <= 0 and not turn:
         return None, False
     try:
-        ex = P.extract(P.download(url))
+        path = P.download(url)
+        ex = P.extract(path)
     except Exception as e:  # network / corrupt PDF: skip, retry next run
         print(f"  pdf fail {rec['id']}: {e}")
         return None, True
-    split = A.split_articles(ex["text"])
     payload = {"id": rec["id"], "pdf_key": key, "sha1": ex["sha1"], "pages": ex["pages"],
-               "ocr_pages": ex["ocr_pages"], "ocr_skipped": ex["ocr_skipped"], "ocr": ex["ocr"],
-               "needs_ocr": ex["needs_ocr"], "text": ex["text"],
-               "articles": split["articles"], "preamble": split["preamble"][:6000],
-               "amendment": A.parse_amendment(ex["text"])}
+               "ocr_pages": ex["ocr_pages"], "ocr_skipped": ex["ocr_skipped"], "ocr": ex["ocr"], "reader": ex["reader"],
+               "needs_ocr": ex["needs_ocr"], "reread": rec.get("reread"), **parsed(rec, ex["text"])}
+    if P.ocr_available():
+        payload["stamped"] = P.stamped_date(path) if rec["year"] >= 2023 else ""  # stamps began in 2024
     cache.parent.mkdir(parents=True, exist_ok=True)
     cache.write_text(json.dumps(payload, ensure_ascii=False), "utf8")
-    return payload, True
+    return payload, not turn
 
 
 def amendment_target(texts_rec, rec):
+    """The rule whose articles this one changes, or None when there is no single one to merge its text into."""
+    m = re.search(r"Perubahan\s+(?:\w+\s+)?atas\s+(.+)", rec.get("title", ""), re.I)
+    title = next(iter(extract_citations(m.group(1))), None) if m else None
+    listed = [x["target"] for x in rec.get("relations", []) if x["type"].startswith("Mengubah") and x.get("target")]
+
+    def held(i):  # the id we hold it under: a title's "Peraturan Bank Indonesia" reads as PBI, BPK files PERATURANBI
+        return next((x for x in listed if x.split("-", 1)[1] == i.split("-", 1)[1]), i)
     am = texts_rec.get("amendment") if texts_rec else None
     if am:
-        cites = extract_citations(am["target_text"])
-        if cites:
-            return cites[0]
-    for rel in rec.get("relations", []):
-        if rel["type"] == "Mengubah" and rel.get("target"):
-            return rel["target"]
-    m = re.search(r"Perubahan\s+(?:\w+\s+)?atas\s+(.+)", rec.get("title", ""), re.I)
-    if m:
-        cites = extract_citations(m.group(1))
-        if cites:
-            return cites[0]
-    return None
+        if am.get("omnibus"):
+            return None  # its articles belong to several rules: merged into one of them they would mix laws
+        head = A.named_rule(am["target_text"])
+        # year and number decide: a title's misspelt form ("Menteri Hukum dan dan Hak ...") is still the same rule
+        if head and (title or listed) and all(head.split("-", 1)[1] != x.split("-", 1)[1] for x in [title, *listed] if x):
+            return None  # BPK filed another rule's PDF under this record (PMK 9/2026 carries PMK 8/2026's)
+        if head:
+            return held(head)
+    # the title before BPK's list, which also names earlier amendments of the same rule
+    return held(title) if title else next(iter(listed), None)
 
 
 def text_revocations(t):
@@ -197,37 +413,51 @@ def text_revocations(t):
     list item is the target (later ones are its amendments), and an item that opens with "Pasal 30",
     "ketentuan mengenai ..." or similar revokes just that part, so the regulation stays in force; so
     does a list of subjects followed by "sebagaimana diatur dalam <the regulation>" (PP 30/2026 revokes
-    only the Ministry of Law's fee lines of PP 45/2024).
+    only the Ministry of Law's fee lines of PP 45/2024), a list that ends "sepanjang mengatur ..." and an
+    item with an exception (PP 28/2024 revokes PP 61/2014 "kecuali Pasal 31").
+    "dinyatakan tidak berlaku bagi ..." only exempts someone (POJK 16/2024 on one state company).
     """
-    body = "\n".join(a["text"] for a in t.get("articles", []))
     whole, partial = set(), set()
-    for m in re.finditer(r"dicabut\s+dan\s+dinyatakan\s+tidak\s+berlaku", body, re.I):
-        seg = body[max(0, m.start() - 2500):m.start()]
-        k = seg.rfind("Pada saat")
-        if k < 0:
-            continue
-        seg = seg[k:]
-        head = re.search(r"mulai\s+berlaku\s*,?", seg, re.I)
-        seg = seg[head.end():] if head else seg
-        for item in re.split(r"(?:^|\s)[a-z]\.\s+", seg):
-            cites = extract_citations(item)
-            if not cites:
-                continue
-            start = re.search(r"(?:Undang|Peraturan|Keputusan)\S*\s+\S+\s+\S*\s*(?:Nomor|No\.)", item)
-            prefix = item[:start.start()] if start else item
-            (partial if re.search(r"Pasal|ketentuan|kebijakan|sebagian|mengenai|Lampiran|Bab\b|"
-                                 r"(?:sebagaimana|yang)\s+(?:diatur|dimaksud)\s+dalam", prefix, re.I) else whole).add(cites[0])
+    for a in t.get("articles") or D.dictums(t["text"]):
+        body, start = mend(a["text"]), 0
+        for m in re.finditer(r"dicabut\s+dan\s+(?:(?:di)?nyatakan\s+)?tidak\s+berlaku|"
+                             r"dinyatakan\s+tidak\s+berlaku(?:\s+lagi)?(?=\s*(?:[.;]|$))", body, re.I):
+            opening = list(re.finditer(r"(?:Pada\s+saat|(?:Dengan|Sejak|Terhitung\s+sejak)\s+(?:mulai\s+)?(?:berlaku|diundangkan)nya)"
+                                       r"[^.;:]{0,120}?ini\b(?:\s+mulai\s+berlaku)?\s*[,:;]?", body[start:m.start()], re.I))
+            if not opening or re.search(r"\b(?:tidak|belum)\s+$", body[:m.start()], re.I):
+                continue  # "tetap berlaku sepanjang tidak dicabut dan dinyatakan tidak berlaku" revokes nothing
+            seg, start = body[start + opening[-1].end():m.start()], m.end()
+            items = [x for x in re.split(r"(?:^|\s)(?:[a-z]{1,2}|\d{1,2})[.)]\s+(?=\S)|"
+                                         r";\s+(?:dan\s+)?(?=(?:Peraturan|Undang-Undang|Keputusan)\s)", seg) if citations(x)]
+            # "a. X; b. Y, sepanjang mengatur ..., dicabut" limits the whole list; if items say it one by one, only those
+            says = [bool(re.search(r"\bsepanjang\b", x, re.I)) for x in items]
+            limited = sum(says) == 1 and says[-1]
+            for item in items:
+                target, at = citations(item)[0]
+                if re.search(r"\bpelaksana(?:an)?\b", item[:at], re.I):
+                    continue  # "peraturan pelaksanaan dari UU 13/2003": rules under it, not the act
+                (partial if limited or re.search(r"\b(?:sepanjang|kecuali)\b", item, re.I) or re.search(
+                    r"Pasal|ketentuan|kebijakan|sebagian|mengenai|Lampiran|Bab\b|(?:sebagaimana|yang)\s+(?:diatur|dimaksud)\s+dalam",
+                    item[:at], re.I) else whole).add(target)
     return whole, partial
+
+
+def rank(form):
+    """Level of a kind of rule: one can only be revoked by its own level or a higher one."""
+    return (3 if form in ("UU", "UUDRT", "PERPPU") else 2 if form == "PP" else 1 if form in ("PERPRES", "KEPPRES", "INPRES")
+            else -1 if form.startswith(("KEP", "KMK", "SE", "PERDIRJEN")) else 0)
 
 
 def rel_rows(relations):
     """Index rows, once per type and target: BPK repeats some links, and a revocation read from the
-    text repeats BPK's own under another label ("PP 30/2026" next to "PP No. 30 Tahun 2026")."""
+    text repeats BPK's own under another label ("PP 30/2026" next to "PP No. 30 Tahun 2026"). A rule we do
+    not hold and cannot name an id for is listed by BPK's label alone."""
     seen, rows = set(), []
     for x in relations:
-        if x.get("target") and (x["type"], x["target"]) not in seen:
-            seen.add((x["type"], x["target"]))
-            rows.append([x["type"], x["target"], x["label"]])
+        key = (x["type"], x.get("target") or x["label"])
+        if key not in seen:
+            seen.add(key)
+            rows.append([x["type"], x.get("target"), x["label"]])
     return rows
 
 
@@ -239,6 +469,8 @@ def write(path, data):
 def build(max_text=40, min_relevance=55, summarize_docs=True):
     recs = load_records()
     apply_curated_records(recs)
+    bases = settle_amendments(recs)
+    settle_partials(recs)
     apply_curated_relations(recs)
     compute_status(recs)
     seeds = set(json.loads((CURATED / "watchlist.json").read_text("utf8"))["ids"])
@@ -273,23 +505,35 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
             if t:
                 texts[tgt] = t
 
-    # ---- revocations stated in the text itself (same form only: a Permen cannot revoke a PP)
+    print(f"signing or promulgation dates read from the signature page: {len(set(correct_signing(recs, texts)))}")
+    print(f"start dates read from the text: {len(correct_starts(recs, texts))}")
+    compute_status(recs)
+
+    # ---- revocations stated in the text itself (a Permen cannot revoke a PP; a PP can revoke a Permen, and one
+    # ministry another's rule after a split: Permenkum 24/2026 revokes Permenkumham 13/2020)
     for rid, t in texts.items():
         whole, partial = text_revocations(t)
-        for tgt, is_whole in [(x, True) for x in whole] + [(x, False) for x in partial - whole]:
+        for tgt, is_whole in [(x, True) for x in sorted(whole)] + [(x, False) for x in sorted(partial - whole)]:
+            tgt = tgt if tgt in recs else tgt.replace("PERBPOM", "PERKABPOM")  # BPK files some under the older name
             r, g = recs[rid], recs.get(tgt)
-            if not g or tgt == rid or g["form"] != r["form"] or rid in g["revoked_by"]:
+            if not g or tgt == rid or rank(r["form"]) < rank(g["form"]):
                 continue
-            if is_whole:
-                g["revoked_by"] = sorted(set(g["revoked_by"]) | {rid})
-                g["status"] = "revoked"
-            elif g["status"] in ("in_force", "amended"):
-                g["status"] = "partially_revoked"
+            if rid in g["revoked_by"]:
+                # the signed text limits what BPK files as a full revocation: "ketentuan mengenai Persetujuan Penggunaan
+                # Air Tanah ... dalam Permen ESDM 14/2024 dicabut" leaves the rest of that rule in force
+                if not is_whole and not t.get("ocr_pages") and not any(
+                        x.get("source") == "curated" and x.get("target") == rid for x in g["relations"]):
+                    link(recs, rid, "Mencabut sebagian", tgt, "text")
+                    unrevoke(recs, tgt)
+                continue
             g["relations"].append({"type": "Dicabut dengan" if is_whole else "Dicabut sebagian dengan", "target": rid,
                                    "label": f"{r['form']} {r['number_raw']}/{r['year']}", "source": "text"})
             if not any(x.get("target") == tgt for x in r["relations"]):
                 r["relations"].append({"type": "Mencabut" if is_whole else "Mencabut sebagian", "target": tgt,
                                        "label": f"{g['form']} {g['number_raw']}/{g['year']}", "source": "text"})
+    compute_status(recs)
+    fall_with_base(recs, bases)
+    compute_status(recs)
 
     # ---- diffs along amendment chains
     chains = defaultdict(list)
@@ -323,17 +567,24 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
               {"id": base, "as_of": prior_id, "articles": cur_articles})
         recs[base]["consolidated_as_of"] = prior_id
 
-    # Without the parsed-text cache (e.g. on CI) keep what earlier runs already published.
+    # Without the parsed-text cache (e.g. on CI) keep what earlier runs already published, unless the amending text is
+    # here and is now known to amend another rule, or several.
+    def misread(aid, base):
+        return aid in texts and amendment_target(texts[aid], recs[aid]) != base
     published_docs = {f.stem for f in (OUT / "docs").glob("*.json") if not f.stem.endswith(".consolidated")}
     for f in (OUT / "diffs").glob("*.json"):
         if f.stem not in diffs and f.stem in recs:
             d = json.loads(f.read_text("utf8"))
+            if misread(f.stem, d.get("base")):
+                continue
             diffs[f.stem] = d
             recs[f.stem].setdefault("amends", d.get("base"))
     for f in (OUT / "docs").glob("*.consolidated.json"):
         base = f.name[:-len(".consolidated.json")]
         if base in recs and not recs[base].get("consolidated_as_of"):
-            recs[base]["consolidated_as_of"] = json.loads(f.read_text("utf8")).get("as_of")
+            as_of = json.loads(f.read_text("utf8")).get("as_of")
+            if not misread(as_of, base):
+                recs[base]["consolidated_as_of"] = as_of
     has_text = set(texts) | (published_docs & set(recs))
 
     for rid, t in texts.items():
@@ -377,6 +628,9 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
             "tx": r["id"] in has_text, "df": r["id"] in diffs, "sm": r["id"] in summaries,
             "ca": r.get("consolidated_as_of"),
         }
+        # corrected from the rule's own text or signature page; keep what BPK shows
+        row.update({k: r[f] for k, f in (("dvb", "date_effective_bpk"), ("dpb", "date_promulgated_bpk"),
+                                         ("deb", "date_enacted_bpk")) if f in r})
         if r.get("source") == "portal":  # not on BPK yet: name the portal, keep the day we first saw it
             row.update(src=r["portal_name"], fs=r.get("first_seen"), dl=r.get("date_listed"))
         index.append(row)

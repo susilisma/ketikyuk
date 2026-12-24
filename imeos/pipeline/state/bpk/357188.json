@@ -17,8 +17,15 @@
  "date_promulgated": "2026-08-20",
  "date_effective": "2026-08-20",
  "gazette": "BN 2026 (583): 9 hlm.; peraturan.go.id",
- "status_bpk": "Berlaku",
+ "status_bpk": "Tidak Berlaku",
  "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 361438,
+   "label": "Permenkum No. 25 Tahun 2026",
+   "about": "Penyelenggaraan Berita Negara Republik Indonesia dan Tambahan Berita Negara Republik Indonesia selain Peraturan Perundang-undangan"
+  },
   {
    "type": "Mencabut",
    "target": null,
@@ -45,5 +52,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/421214/Permenkum%20No%2014%20Tahun%202026.pdf"
  ],
- "fetched_at": "2026-11-09T04:38:58Z"
+ "fetched_at": "2026-12-24T06:34:00Z"
 }
