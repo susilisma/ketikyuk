@@ -950,3 +950,21 @@
 {"id": "PERMENATRBPN-2026-11", "kind": "portal_new", "portal": "atrbpn", "title": "Peraturan Menteri Agraria dan Tata Ruang/Badan Pertanahan Nasional Nomor 11 Tahun 2026 tentang Penilai Pertanahan", "seen": "2026-12-23"}
 {"id": "PERMENTAN-2026-22", "kind": "portal_new", "portal": "kementan", "title": "Peraturan Menteri Pertanian Nomor 22 Tahun 2026 tentang Perubahan Kedua Atas Peraturan Menteri Pertanian Nomor 19 Tahun 2025 Tentang Persyaratan Pemasukan Produk Hewan dalam Hal Tertentu yang Berasal dari Negara Atau Zona dalam Suatu Negara Asal Pemasukan", "seen": "2026-12-23"}
 {"id": "PP-2026-40", "kind": "portal_on_bpk", "portal": "bpjph", "seen": "2026-12-23"}
+{"kind": "new", "id": "PERPRES-2026-97", "bpk_id": 361915, "seen": "2026-12-24"}
+{"kind": "new", "id": "PERPRES-2025-103", "bpk_id": 361917, "seen": "2026-12-24"}
+{"kind": "new", "id": "PERPRES-2026-98", "bpk_id": 361921, "seen": "2026-12-24"}
+{"kind": "new", "id": "PERPRES-2025-104", "bpk_id": 361919, "seen": "2026-12-24"}
+{"kind": "status_changed", "id": "PERPRES-2024-143", "bpk_id": 306481, "from": "Berlaku", "to": "Tidak Berlaku", "seen": "2026-12-24"}
+{"kind": "new", "id": "PERPRES-2026-99", "bpk_id": 361922, "seen": "2026-12-24"}
+{"kind": "new", "id": "PERPRES-2026-100", "bpk_id": 361923, "seen": "2026-12-24"}
+{"kind": "new", "id": "PERPRES-2023-62", "bpk_id": 265755, "seen": "2026-12-24"}
+{"id": "PERBPOM-2026-27", "kind": "portal_new", "portal": "bpom", "title": "Peraturan Badan Pengawas Obat dan Makanan Nomor 27 Tahun 2026 tentang Perubahan atas Peraturan Badan Pengawas Obat dan Makanan Nomor 23 Tahun 2023 tentang Registrasi Pangan Olahan", "seen": "2026-12-24"}
+{"id": "PERMENDAG-2026-40", "kind": "portal_new", "portal": "kemendag", "title": "Peraturan Menteri Perdagangan Nomor 40 Tahun 2026 tentang Penataan dan Pembinaan Gudang", "seen": "2026-12-24"}
+{"id": "PERMENKES-2026-18", "kind": "portal_new", "portal": "kemenkes", "title": "Peraturan Menteri Kesehatan Nomor 18 Tahun 2026 tentang Perubahan Penggolongan Prekursor", "seen": "2026-12-24"}
+{"id": "KEPMENKES-2026-1495", "kind": "portal_new", "portal": "kemenkes", "title": "Keputusan Menteri Kesehatan Nomor HK.01.07/Menkes/1495/2026 tentang Nilai Klaim Harga Obat Program Rujuk Balik, Obat Penyakit Kronis di Fasilitas Pelayanan Kesehatan Tingkat Lanjut, Obat Kemoterapi, dan Obat Alteplase", "seen": "2026-12-24"}
+{"id": "PMK-2026-90", "kind": "portal_new", "portal": "kemenkeu", "title": "Peraturan Menteri Keuangan Nomor 90 Tahun 2026 tentang Pengenaan Bea Masuk Antidumping atas Impor Produk Canai Lantaian dari Besi atau Baja Bukan Paduan dari Wuhan Iron and Steel, Co., Ltd., Republik Rakyat Tiongkok", "seen": "2026-12-24"}
+{"id": "PMK-2026-86", "kind": "portal_new", "portal": "kemenkeu", "title": "Peraturan Menteri Keuangan Nomor 86 Tahun 2026 tentang Pajak Pertambahan Nilai atasPenyerahan Barang Kena Pajak Tertentu dalam Rangka Pembangunan Jembatan oleh Satuan Tugas Jembatan Tentara Nasional Indonesia Angkatan Darat yang Ditanggung Pemerintah Tahun Anggaran 2026", "seen": "2026-12-24"}
+{"id": "PERPRES-2026-100", "kind": "portal_on_bpk", "portal": "setneg", "seen": "2026-12-24"}
+{"id": "PERPRES-2026-97", "kind": "portal_on_bpk", "portal": "setneg", "seen": "2026-12-24"}
+{"id": "PERPRES-2026-98", "kind": "portal_on_bpk", "portal": "setneg", "seen": "2026-12-24"}
+{"id": "PERPRES-2026-99", "kind": "portal_on_bpk", "portal": "setneg", "seen": "2026-12-24"}

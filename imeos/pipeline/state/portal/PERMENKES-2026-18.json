@@ -1,0 +1,33 @@
+{
+ "id": "PERMENKES-2026-18",
+ "source": "portal",
+ "portal": "kemenkes",
+ "portal_name": "JDIH Kemenkes",
+ "url": "https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-18-tahun-2026",
+ "form": "PERMENKES",
+ "form_long": "Peraturan Menteri Kesehatan",
+ "number": "18",
+ "number_raw": "18",
+ "year": 2026,
+ "title": "Peraturan Menteri Kesehatan Nomor 18 Tahun 2026 tentang Perubahan Penggolongan Prekursor",
+ "about": "Perubahan Penggolongan Prekursor",
+ "issuer": "Kementerian Kesehatan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-15",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-12-15",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemkes.go.id/storage/documents/pdfs/2026permenkes018.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2026-12-24",
+ "fetched_at": "2026-12-24T07:07:54"
+}

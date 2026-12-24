@@ -17,8 +17,22 @@
  "date_promulgated": "2024-11-05",
  "date_effective": "2024-11-05",
  "gazette": "LN 2024 (339) : 25 hlm.; jdih.setneg.go.id",
- "status_bpk": "Berlaku",
+ "status_bpk": "Tidak Berlaku",
  "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2026-98",
+   "target_bpk_id": 361921,
+   "label": "Perpres No. 98 Tahun 2026",
+   "about": "Kementerian Koordinator Bidang Perekonomian"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2025-104",
+   "target_bpk_id": 361919,
+   "label": "Perpres No. 104 Tahun 2025",
+   "about": "Perubahan atas Peraturan Presiden Nomor 143 Tahun 2024 tentang Kementerian Koordinator Bidang Perekonomian"
+  },
   {
    "type": "Mencabut",
    "target": "PERPRES-2020-37",
@@ -38,5 +52,5 @@
  "pdf": [
   "https://peraturan.bpk.go.id/Download/366724/Perpres%20Nomor%20143%20Tahun%202024.pdf"
  ],
- "fetched_at": "2026-09-14T06:28:39Z"
+ "fetched_at": "2026-12-24T00:00:49Z"
 }

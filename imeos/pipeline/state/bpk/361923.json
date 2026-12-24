@@ -1,0 +1,39 @@
+{
+ "id": "PERPRES-2026-100",
+ "source": "bpk",
+ "bpk_id": 361923,
+ "url": "https://peraturan.bpk.go.id/Details/361923/perpres-no-100-tahun-2026-badan-reforma-agraria-nasional",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "100",
+ "number_raw": "100",
+ "year": 2026,
+ "title": "Peraturan Presiden (Perpres) Nomor 100 Tahun 2026 tentang Badan Reforma Agraria Nasional",
+ "about": "Badan Reforma Agraria Nasional",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2026-09-30",
+ "date_promulgated": "2026-09-30",
+ "date_effective": "2026-09-30",
+ "gazette": "LN 2026 (149): 22 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2023-62",
+   "target_bpk_id": 265755,
+   "label": "PERPRES No. 62 Tahun 2023",
+   "about": "Percepatan Pelaksanaan Reforma Agraria"
+  }
+ ],
+ "abstract": "Untuk melaksanakan ketentuan Pasal 14 dan Pasal 15 ayat (2) Undang-Undang Nomor 10 Tahun 2026 tentang Pengaturan Reforma Agraria, perlu menetapkan Peraturan Presiden tentang Badan Reforma Agraria Nasional.\nDasar hukum Perpres ini adalah Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan UU No. 10 Tahun 2026.\nPerpres ini mengatur mengenai pembentukan Badan Reforma Agraria Nasional (BRAN) yang merupakan lembaga nonstruktural yang berada di bawah dan bertanggung jawab kepada Presiden. BRAN mempunyai tugas melakukan perencanaan, pelaksanaan, serta monitoring dan evaluasi Penyelenggaraan Reforma Agraria.",
+ "note": "Peraturan Presiden (Perpres) ini mulai berlaku pada tanggal 30 September 2026.\nPada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 62 Tahun 2023 tentang Percepatan Pelaksanaan Reforma Agraria (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 126), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 22 hlm.",
+ "citations": [
+  "UU-2026-10"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427841/Perpres%20Nomor%20100%20Tahun%202026.pdf"
+ ],
+ "fetched_at": "2026-12-24T00:00:52Z"
+}

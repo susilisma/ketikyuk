@@ -1,0 +1,52 @@
+{
+ "id": "PERPRES-2025-104",
+ "source": "bpk",
+ "bpk_id": 361919,
+ "url": "https://peraturan.bpk.go.id/Details/361919/perpres-no-104-tahun-2025-perubahan-atas-peraturan-presiden-nomor-143-tahun-2024",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "104",
+ "number_raw": "104",
+ "year": 2025,
+ "title": "Peraturan Presiden (Perpres) Nomor 104 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 143 Tahun 2024 tentang Kementerian Koordinator Bidang Perekonomian",
+ "about": "Perubahan atas Peraturan Presiden Nomor 143 Tahun 2024 tentang Kementerian Koordinator Bidang Perekonomian",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-10-07",
+ "date_promulgated": "2025-10-07",
+ "date_effective": "2025-10-07",
+ "gazette": "LN 2025 (166): 4 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2026-98",
+   "target_bpk_id": 361921,
+   "label": "Perpres No. 98 Tahun 2026",
+   "about": "Kementerian Koordinator Bidang Perekonomian"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2024-143",
+   "target_bpk_id": 306481,
+   "label": "Perpres No. 143 Tahun 2024",
+   "about": "Kementerian Koordinator Bidang Perekonomian"
+  }
+ ],
+ "abstract": "Dengan berlakunya Undang-Undang Nomor 16 Tahun 2025 tentang Perubahan Keempat atas Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara, Kementerian Badan Usaha Milik Negara telah ditransformasi menjadi Badan Pengaturan Badan Usaha Milik Negara. Seiring dengan transformasi kelembagaan dimaksud, perlu dilakukan penyesuaian terhadap susunan kementerian/lembaga yang berada di bawah koordinasi Kementerian Koordinator Bidang Perekonomian.\nDasar hukum Perpres ini adalah Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; Perpres No. 140 Tahun 2024 sebagaimana telah beberapa kali diubah terakhir dengan Perpres No. 103 Tahun 2025; dan Perpres No. 143 Tahun 2024.\nPerpres ini mengubah ketentuan dalam Pasal 8 Perpres No. 143 Tahun 2024.",
+ "note": "Peraturan Presiden (Perpres) ini mulai berlaku pada tanggal 07 Oktober 2025.\nPerpres ini mengubah Perpres No. 143 Tahun 2025.\nLampiran file: 4 hlm.",
+ "citations": [
+  "UU-2025-16",
+  "UU-2003-19",
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-140",
+  "PERPRES-2025-103",
+  "PERPRES-2024-143"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427837/Perpres%20Nomor%20104%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-24T00:00:48Z"
+}

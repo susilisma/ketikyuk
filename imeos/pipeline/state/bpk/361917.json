@@ -1,0 +1,56 @@
+{
+ "id": "PERPRES-2025-103",
+ "source": "bpk",
+ "bpk_id": 361917,
+ "url": "https://peraturan.bpk.go.id/Details/361917/perpres-no-103-tahun-2025-perubahan-kedua-atas-peraturan-presiden-nomor-140-tahu",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "103",
+ "number_raw": "103",
+ "year": 2025,
+ "title": "Peraturan Presiden (Perpres) Nomor 103 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara",
+ "about": "Perubahan Kedua atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI",
+ "field": "HUKUM ADMINISTRASI NEGARA",
+ "date_enacted": "2025-10-07",
+ "date_promulgated": "2025-10-07",
+ "date_effective": "2025-10-07",
+ "gazette": "LN 2025 (165): 6 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2026-97",
+   "target_bpk_id": 361915,
+   "label": "Perpres No. 97 Tahun 2026",
+   "about": "Perubahan Ketiga atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2025-90",
+   "target_bpk_id": 331563,
+   "label": "Perpres No. 90 Tahun 2025",
+   "about": "Perubahan atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2024-140",
+   "target_bpk_id": 305099,
+   "label": "Perpres No. 140 Tahun 2024",
+   "about": "Organisasi Kementerian Negara"
+  }
+ ],
+ "abstract": "Dalam rangka transformasi kelembagaan yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara, dipandang perlu mengubah susunan Kabinet Merah Putih Periode Tahun 2024-2029.\nDasar hukum Perpres ini adalah Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; UU No. 39 Tahun 2008 sebagaimana telah diubah dengan UU No. 61 Tahun 2024; dan Perpres No. 140 Tahun 2024 sebagaimana telah diubah dengan Perpres No. 90 Tahun 2025.\nPerpres ini mengubah beberapa ketentuan dalam Perpres No. 140 Tahun 2024 sebagaimana telah diubah dengan Perpres No. 90 Tahun 2025.",
+ "note": "Peraturan Presiden (Perpres) ini mulai berlaku pada tanggal 07 Oktober 2025.\nPerpres ini mengubah Perpres No. 140 Tahun 2024.\nLampiran file: 6 hlm.",
+ "citations": [
+  "UU-2008-39",
+  "UU-2024-61",
+  "PERPRES-2024-140",
+  "PERPRES-2025-90"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/427835/Perpres%20Nomor%20103%20Tahun%202025.pdf"
+ ],
+ "fetched_at": "2026-12-24T00:00:46Z"
+}

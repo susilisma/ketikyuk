@@ -1,0 +1,51 @@
+{
+ "id": "PERPRES-2023-62",
+ "source": "bpk",
+ "bpk_id": 265755,
+ "url": "https://peraturan.bpk.go.id/Details/265755/perpres-no-62-tahun-2023",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "62",
+ "number_raw": "62",
+ "year": 2023,
+ "title": "Peraturan Presiden (Perpres) Nomor 62 Tahun 2023 tentang Percepatan Pelaksanaan Reforma Agraria",
+ "about": "Percepatan Pelaksanaan Reforma Agraria",
+ "issuer": "Pemerintah Pusat",
+ "subject": "AGRARIA, PERTANAHAN, TATA RUANG",
+ "field": "HUKUM AGRARIA",
+ "date_enacted": "2023-10-03",
+ "date_promulgated": "2023-10-03",
+ "date_effective": "2023-10-03",
+ "gazette": "LN 2023 (126) : 52 hlm.; jdih.setneg.go.id",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2026-100",
+   "target_bpk_id": 361923,
+   "label": "Perpres No. 100 Tahun 2026",
+   "about": "Badan Reforma Agraria Nasional"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2018-86",
+   "target_bpk_id": 94721,
+   "label": "PERPRES No. 86 Tahun 2018",
+   "about": "Reforma Agraria"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2017-88",
+   "target_bpk_id": 73169,
+   "label": "PERPRES No. 88 Tahun 2017",
+   "about": "Penyelesaian Penguasaan Tanah Dalam Kawasan Hutan"
+  }
+ ],
+ "abstract": "Dalam rangka percepatan pemenuhan target penyediaan tanah objek reforma agraria dan pelaksanaan redistribusi tanah, legalisasi aset tanah transmigrasi, penyelesaian konflik agraria, serta pemberdayaan ekonomi subjek reforma agraria, diperlukan strategi pelaksanaan reforma agraria yang berkeadilan, berkelanjutan, partisipatif, transparan, dan akuntabel.\nDasar hukum Perpres ini adalah Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\nPerpres ini mengatur tentang percepatan pelaksanaan reforma agraria dengan menetapkan batasan istilah yang digunakan dalam pengaturannya. Percepatan pelaksanaan Reforma Agraria dilaksanakan melalui strategi: 1) Legalisasi Aset; 2) Redistribusi Tanah; 3) pemberdayaan ekonomi Subjek Reforma Agraria; 4) kelembagaan Reforma Agraria; dan 5) partisipasi masyarakat.",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 03 Oktober 2023.\nPada saat Peraturan Presiden ini mulai berlaku: 1) Peraturan Presiden Nomor 88 Tahun 2017 tentang Penyelesaian Penguasaan Tanah Dalam Kawasan Hutan (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 196); dan 2) Peraturan Presiden Nomor 86 Tahun 2018 tentang Reforma Agraria (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 172), dicabut dan dinyatakan tidak berlaku.\nLampiran file: 81 hlm.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/322938/Perpres%20Nomor%2062%20Tahun%202023.pdf"
+ ],
+ "fetched_at": "2026-12-24T00:00:53Z"
+}
