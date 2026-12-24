@@ -44,7 +44,8 @@ window.CALC = (() => {
   function excise({ type, year = 2026, volume, hje, units = 1 }) {
     const y = K().excise.years[year], t = y[type];
     const [rate, minHje] = t;
-    const perUnitVolume = volume; // ml or g per retail unit; for cartridge products, minHje is per cartridge
+    // PMK 193/2021 Art. 4(1a), added by PMK 192/2022: solid grams and closed-system millilitres are rounded up to the next 0.1
+    const perUnitVolume = type === "padat" || type === "tertutup" ? Math.ceil(+(volume * 10).toFixed(6)) / 10 : volume; // ml or g per retail unit; for cartridge products, minHje is per cartridge
     const hjeUsed = Math.max(hje || 0, type === "tertutup" ? minHje : minHje * perUnitVolume);
     const cukai = rate * perUnitVolume;
     const ppn = K().excise.ppnRate * hjeUsed;
@@ -57,7 +58,7 @@ window.CALC = (() => {
   function landed({ cif, dutyRate, addRate = 0, vat = 0.11, pph22 = 0.025, luxury = 0 }) {
     const duty = cif * dutyRate, add = cif * addRate;
     const base = cif + duty + add;
-    const ppn = base * vat, ppnbm = base * luxury, pph = base * pph22;
+    const ppn = base * (luxury > 0 ? 0.12 : vat), ppnbm = base * luxury, pph = base * pph22; // luxury goods: 12% on the full value (PMK 131/2024 Art. 2)
     return { duty, add, ppn, ppnbm, pph, total: base + ppn + ppnbm + pph, cashOut: duty + add + ppn + ppnbm + pph, creditable: ppn + pph };
   }
 
