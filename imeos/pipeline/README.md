@@ -5,8 +5,8 @@ crawl_bpk.py   peraturan.bpk.go.id 列表 → 详情元数据（编号/日期/�
 seeds.py       curated/watchlist.json 里的核心法规（FORM-YEAR-NUMBER）按编号解析并抓取，顺带抓一跳修订/废止关系
 crawl_portals.py 每日读 21 个来源：10 个部委/机构 JDIH 列表、财政部 JDIH 的 JSON Feed（含海关、税务司长令）、peraturan.go.id 按发文部委的 10 个列表、两个全国汇总 → BPK 还没有的法规存为 state/portal/<ID>.json（站上标“BPK 未收录”），BPK 收录后自动删除
 parse_pdf.py   下载 PDF → pypdf 文本层；扫描页走 Tesseract(ind) OCR（倒置/横置页先用 OSD 转正；每份最多 150 页扫描页）；自带文本层但读不通的扫描页也重新识别；文字层从页尾往上存的扫描件（条号倒着走）按页面坐标重排；清洗页眉页脚与 OCR 伪影
-articles.py    BAB/Pasal 拆分，按前后条号纠正误读的条号（“2OA”→20A）；改了读法就把 `PARSE_VERSION` 加 1，缓存里的旧文本会在下次构建时重新拆分；解析 "Perubahan atas ..." 的 Pasal I 修订指令（modify/insert/delete/annex）
-diff.py        把修订指令应用到旧版条文 → 合并版本；词级 Diff；附件（Lampiran）数值表对比；从条文最后的“mulai berlaku”条款读生效日期（与 BPK 不一致时以条文为准，BPK 原值留在 `dvb`）
+articles.py    BAB/Pasal 拆分，按前后条号纠正误读的条号（“2OA”→20A）；改了读法就把 `PARSE_VERSION` 加 1，缓存里的旧文本会在下次构建时重新拆分；解析 "Perubahan atas ..." 的 Pasal I 修订指令（modify/insert/delete/annex），只有指令点名的条文才换新文字，拆开或误读的条号（“Pasal 1 1”“Pasa1 208”）按下面的条文标题还原
+diff.py        把修订指令应用到旧版条文 → 合并版本；词级 Diff；附件（Lampiran）数值表对比（只读带 Rp 或 % 的数字；两张表的数字个数或单位对不上就不比，读到的数字都没变时页面也不列表）；指令点名、却读不到新文字的条文记为 `unparsed`；从条文最后的“mulai berlaku”条款读生效日期（与 BPK 不一致时以条文为准，BPK 原值留在 `dvb`）
 classify.py    主题分类（规则）+ 相关度评分：取“中资电子烟/HPTL 企业”与“一般中资 PMA”两种画像中较高的一个
 summarize.py   Claude 生成中文摘要/影响/行动项（需 ANTHROPIC_API_KEY；curated/summaries/ 里的人工版本优先）
 build_site.py  汇总为静态 JSON → ../data/regintel/{index,meta,alerts}.json, docs/, diffs/, summaries/
@@ -46,4 +46,4 @@ python build_site.py --max-text 60       # 每次最多下载解析 60 份新 PD
 - 一次完整运行约 3 小时：BPK 抓取 45 分钟，其余是扫描版 PDF 的 OCR（每次最多 40 份、每份最多 150 页；同分先做新的）。2026-12-14 已在本机清完积压（273 份）。`classify.LOW_VALUE` 把机关内部行政（公文格式、档案、职位、公务员、战略规划、政府补助发放、各机关的法规文献网 JDIH、评奖，以及财政部为各机关定的实验室检测、培训、数据查询等“浮动”收费表）压到 20 分，这些不进提醒，也不占 OCR 名额；加词时用词边界，防止误伤（"anggaran" 曾匹配到 "pelanggaran"，把消费税和清真的处罚规定压到 20）。主题正则同理："faktur" 在 "manufaktur" 里、"visa" 在 "devisa" 里、"angkutan" 在 "bersangkutan" 里，银行、保险、基金规定里的 "industri jasa keuangan"、"tingkat kesehatan"（稳健性）也不是工业或卫生；改正则后用整库模拟对比分数和提醒的变化再提交。一般 PMA 画像里清真权重为 4：BPJPH 的规定多为机构令，权重 2 时连“必须取得清真认证的产品清单”也只有 39 分。
 - BPK 汇聚有滞后，部委门户只补“新出的”；门户条目的日期、状态以原页为准。海关的 jdih.beacukai.go.id 已停用，海关法规改从财政部 JDIH 的 feed.json 读；移民部 JDIH 有工作量证明拦截、环境部新 JDIH（jdih.kemenlh.go.id）靠脚本加载，两者改读 peraturan.go.id。jdih.setneg.go.id 只有内部接口，不接入：PP、Perpres 以 BPK 为准（2026-12 实测 BPK 比 peraturan.go.id 和 JDIHN 都新）。移民总局司长级规定（签证、KITAS 通函）没有公开的现行来源。
 - 扫描件 OCR 质量影响条文拆分与 Diff；`needs_ocr` 会标记。以前读反的全文，升级后第一次运行时用 `cache/` 里的 PDF 重读一次（不联网，不占每次的份数）；重排的办法再改进时把 `parse_pdf.READER_VERSION` 加 1。
-- 修订链若缺中间版本，`diff.confidence` 降为 low 并在页面提示。
+- 修订链若缺中间版本，`diff.confidence` 降为 low 并在页面提示。合并版顶部写明没有合并进去的修正法规（`not_merged`）和点了名却没能换上新文字的条文（`not_applied`）；一部改多部的综合法（UU 11/2020、UU 6/2023、UU 4/2023、POJK 46/2024 等）不参与合并，既不并进别的法规，自己也不出合并版。页序错乱的扫描件（如 Perpres 89/2025）不做对比。

@@ -82,8 +82,8 @@ def load_records():
 
 def backwards(r, x, recs):
     """A link that has a rule amended or revoked by one of an earlier year: BPK lists a few both ways round."""
-    t = recs.get(x["target"])
-    return bool(t) and (t["year"] < r["year"] if x["type"].endswith("dengan") else t["year"] > r["year"])
+    m = re.search(r"-(\d{4})-", x.get("target") or "")
+    return bool(m) and (int(m[1]) < r["year"] if x["type"].endswith("dengan") else int(m[1]) > r["year"])
 
 
 def first_date(r):
@@ -197,6 +197,41 @@ def settle_amendments(recs):
     return bases
 
 
+def made(name):
+    """(year, number) of a rule by its id or by BPK's label ("Permentan No. 34 Tahun 2023", "POJK 7/POJK.04/2015")."""
+    m = re.search(r"-(?P<y>\d{4})-(?P<n>\d+)|(?P<n2>\d+)(?:/\S*?/|\D+?)(?P<y2>\d{4})\b", name)
+    return (int(m["y"] or m["y2"]), int(m["n"] or m["n2"])) if m else (0, 0)
+
+
+def amendments_of(r):
+    """Every rule that amended r: its id, or BPK's label where we have no id for it."""
+    return r["amended_by"] + [x["label"] for x in r["relations"] if x["type"].startswith("Diubah") and not x.get("target")]
+
+
+def older(recs, name, rid):
+    """Whether `name` (an id or a label) was made before the rule rid."""
+    a, b = recs.get(name, {}).get("date_enacted"), recs[rid].get("date_enacted")
+    return a < b if a and b else made(name) < made(rid)
+
+
+def add_named_amendments(recs, texts):
+    """An amendment names the ones before it. BPK leaves some out: for PMK 96/2023 it lists PMK 4/2025, whose text also
+    names PMK 111/2023."""
+    for rid, t in texts.items():
+        base = recs.get(amendment_target(t, recs[rid])) if t.get("amendment") else None
+        if not base:
+            continue
+        known = {made(x) for x in amendments_of(base)}
+        for i in A.earlier_amendments(t["amendment"]["target_text"]):
+            form, year, num = i.split("-")
+            if i == base["id"] or made(i) in known or rank(form) != rank(base["form"]):
+                continue  # another level: a law named inside the title of the amended rule
+            if i in recs:
+                link(recs, i, "Mengubah", base["id"], "text")
+            else:
+                base["relations"].append({"type": "Diubah dengan", "target": i, "label": f"{form} {num}/{year}", "source": "text"})
+
+
 def fall_with_base(recs, bases):
     """An amendment ends with the rule it amended: "Permendag 16/2025 sebagaimana telah diubah dengan Permendag 37/2025
     dicabut" ends both, and BPK often marks only the first."""
@@ -262,7 +297,8 @@ def days_between(a, b):
 def correct_signing(recs, texts):
     """Signing and promulgation date from the signature page: BPK's, typed by hand, are at times a month or a year off,
     or the one stands for the other, and a start "30 days after promulgation" is then wrong as well. The Ministry of
-    Law's stamp or the printed date decides; a scan's digit may be misread, so it only fills a blank."""
+    Law's stamp or the printed date decides; a scan's digit may be misread, so it only fills a blank. A rule is numbered
+    in the year it is signed, so a page that prints another year is itself wrong (Permentan 36/2016: "4 Agustus 2015")."""
     changed = []
     for rid, t in texts.items():
         r = recs[rid]
@@ -271,7 +307,7 @@ def correct_signing(recs, texts):
         printed = {k: None if annexed or t.get("ocr_pages") and r.get(k) else read(t["text"])
                    for k, read in (("date_enacted", D.enacted_on), ("date_promulgated", D.promulgated_on))}
         new = printed["date_enacted"]
-        if new and "date_enacted" not in checked and new != r.get("date_enacted") and abs(int(new[:4]) - r["year"]) <= 1:
+        if new and "date_enacted" not in checked and new != r.get("date_enacted") and int(new[:4]) == r["year"]:
             r["date_enacted_bpk"], r["date_enacted"] = r.get("date_enacted"), new
             changed.append(rid)
         new = D.stamp_day(t.get("stamped")) or printed["date_promulgated"]
@@ -508,6 +544,7 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
     print(f"signing or promulgation dates read from the signature page: {len(set(correct_signing(recs, texts)))}")
     print(f"start dates read from the text: {len(correct_starts(recs, texts))}")
     compute_status(recs)
+    add_named_amendments(recs, texts)
 
     # ---- revocations stated in the text itself (a Permen cannot revoke a PP; a PP can revoke a Permen, and one
     # ministry another's rule after a split: Permenkum 24/2026 revokes Permenkumham 13/2020)
@@ -539,7 +576,8 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
     chains = defaultdict(list)
     for rid, t in texts.items():
         tgt = amendment_target(t, recs[rid])
-        if t.get("amendment") and tgt:
+        # an omnibus holds articles of the rules it amends: a number does not tell whose article is meant (UU 4/2026 on UU 4/2023)
+        if tgt and t.get("amendment") and not ((texts.get(tgt) or {}).get("amendment") or {}).get("omnibus"):
             chains[tgt].append(rid)
             recs[rid]["amends"] = tgt
     diffs = {}
@@ -548,34 +586,43 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
             continue
         amends.sort(key=lambda i: recs[i].get("date_enacted") or "")
         cur_articles, prior_text, prior_id = texts[base]["articles"], texts[base]["text"], base
+        compared, merged, left = [], [], {}  # an amendment of the annex alone is compared, but leaves the articles as they are
         for aid in amends:
             d = D.diff_amendment_texts(cur_articles, prior_text, texts[aid]["text"])
-            if not d:
-                continue
+            if not d or not d["changes"] and not d["annex"]:
+                continue  # nothing of it could be read
             consolidated = d.pop("consolidated")
             d.update({"id": aid, "base": base, "prior_version": prior_id,
                       "base_title": recs[base]["title"], "title": recs[aid]["title"],
-                      "missing_prior_amendments": [x for x in recs[base].get("amended_by", [])
-                                                   if x not in amends and
-                                                   (recs.get(x, {}).get("date_enacted") or "") < (recs[aid].get("date_enacted") or "")]})
+                      "missing_prior_amendments": [x for x in amendments_of(recs[base])
+                                                   if x not in compared and x != aid and older(recs, x, aid)]})
             if d["missing_prior_amendments"]:
                 d["confidence"] = "low"
             diffs[aid] = d
             write(OUT / "diffs" / f"{aid}.json", d)
-            cur_articles, prior_text, prior_id = consolidated, texts[aid]["text"], aid
-        write(OUT / "docs" / f"{base}.consolidated.json",
-              {"id": base, "as_of": prior_id, "articles": cur_articles})
-        recs[base]["consolidated_as_of"] = prior_id
+            prior_text, prior_id = texts[aid]["text"], aid
+            compared.append(aid)
+            if d["changes"]:
+                cur_articles = consolidated
+                merged.append(aid)
+            if nos := D.not_applied(d["changes"]):
+                left[aid] = nos
+        if merged:
+            recs[base]["consolidated_as_of"] = merged[-1]
+            write(OUT / "docs" / f"{base}.consolidated.json",
+                  {"id": base, "as_of": merged[-1], "not_merged": sorted((x for x in amendments_of(recs[base]) if x not in merged), key=made),
+                   "not_applied": left, "articles": cur_articles})
 
     # Without the parsed-text cache (e.g. on CI) keep what earlier runs already published, unless the amending text is
-    # here and is now known to amend another rule, or several.
+    # here and is now known to amend another rule, or several, or both texts are here and are no longer merged.
     def misread(aid, base):
-        return aid in texts and amendment_target(texts[aid], recs[aid]) != base
+        return aid in texts and (base in texts or amendment_target(texts[aid], recs[aid]) != base)
     published_docs = {f.stem for f in (OUT / "docs").glob("*.json") if not f.stem.endswith(".consolidated")}
     for f in (OUT / "diffs").glob("*.json"):
         if f.stem not in diffs and f.stem in recs:
             d = json.loads(f.read_text("utf8"))
             if misread(f.stem, d.get("base")):
+                f.unlink()
                 continue
             diffs[f.stem] = d
             recs[f.stem].setdefault("amends", d.get("base"))
@@ -583,7 +630,9 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
         base = f.name[:-len(".consolidated.json")]
         if base in recs and not recs[base].get("consolidated_as_of"):
             as_of = json.loads(f.read_text("utf8")).get("as_of")
-            if not misread(as_of, base):
+            if misread(as_of, base):
+                f.unlink()
+            else:
                 recs[base]["consolidated_as_of"] = as_of
     has_text = set(texts) | (published_docs & set(recs))
 

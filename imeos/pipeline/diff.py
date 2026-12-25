@@ -68,8 +68,8 @@ def similarity(a, b):
 
 
 def _pkey(no):
-    m = re.match(r"(\d+)([A-Z]?)", no)
-    return (int(m.group(1)), m.group(2)) if m else (9999, no)
+    m = re.match(r"(\d+)([A-Z]*)", no)
+    return (int(m[1]), len(m[2]), m[2]) if m else (9999, 0, no)  # 3Z before 3AA
 
 
 # "Bagian Kedua ..." and "Paragraf 1 ..." head the article after them; the text has them at the end of the one before.
@@ -102,8 +102,8 @@ def apply_amendment(base_articles, amend):
                     changes[-1]["similarity"] = round(similarity(was, new["text"]), 3)
                 arts[new["no"]] = {"no": new["no"], "chapter": (old or {}).get("chapter"),
                                    "text": new["text"] + (old["text"][len(was):] if old else "")}
-            if not op["articles"]:
-                changes.append({"kind": "unparsed", "pasal": ", ".join(op["pasal"]) or "-", "instruction": op["instruction"]})
+            if lost := [n for n in op["pasal"] if all(n != a["no"] for a in op["articles"])]:
+                changes.append({"kind": "unparsed", "pasal": ", ".join(lost), "instruction": op["instruction"]})
         elif op["op"] == "delete":
             for no in op["pasal"]:
                 old = arts.pop(no, None)
@@ -111,9 +111,13 @@ def apply_amendment(base_articles, amend):
                 changes.append({"kind": "deleted", "pasal": no, "instruction": op["instruction"], "old": was, "new": "",
                                 "diff": [["-", was]] if old else []})
         else:
-            changes.append({"kind": op["op"], "pasal": ", ".join(op["pasal"]) or "-",
-                            "instruction": op["instruction"]})
+            changes.append({"kind": op["op"], "pasal": ", ".join(op["pasal"]) or "-", "instruction": op["instruction"]})
     return sorted(arts.values(), key=lambda a: _pkey(a["no"])), changes
+
+
+def not_applied(changes):
+    """Articles an amendment changes that the merged text still shows as they were."""
+    return sorted({n for c in changes if c["kind"] == "unparsed" for n in c["pasal"].split(", ")}, key=_pkey)
 
 
 # ---------------------------------------------------------------- replacement
@@ -190,13 +194,13 @@ def diff_annex(old_text, new_text, row_labels=None):
     same_shape = len(of) == len(nf) and all(
         not x["unit"] or not y["unit"] or x["unit"] == y["unit"] for x, y in zip(of, nf))
     rows = []
-    for k in range(min(len(of), len(nf))):
+    for k in range(len(of) if same_shape else 0):  # otherwise the k-th figure of one table is another item in the other
         a, b = of[k]["value"], nf[k]["value"]
         rows.append({"idx": k, "label": (row_labels or {}).get(k, _row_label(nf[k]["context"])), "unit": nf[k]["unit"] or of[k]["unit"],
                      "old": a, "new": b, "change_pct": round((b - a) / a * 100, 2) if a else None})
     return {"old_table": o["title"], "new_table": n["title"], "rows": rows,
             "confidence": "high" if same_shape else "low",
-            "note": "" if same_shape else "表格结构不一致（常见于扫描件 OCR），需人工核对原文。"}
+            "note": "" if same_shape else "新旧附件的数字对不齐，没有逐行对比，请看原文。"}
 
 
 # --------------------------------------------------------------- dates / meta
@@ -310,10 +314,9 @@ def diff_amendment_texts(prior_consolidated_articles, prior_text, amend_text):
         return None
     new_articles, changes = apply_amendment(prior_consolidated_articles, amend)
     annex = diff_annex(prior_text, amend_text)
-    parsed_ok = all(c["kind"] != "unparsed" for c in changes)
     return {"type": "amendment", "target_text": amend["target_text"], "changes": changes, "annex": annex,
             "effective": effective_dates(amend_text), "consolidated": new_articles,
-            "confidence": "high" if parsed_ok else "medium"}
+            "confidence": "medium" if not_applied(changes) else "high"}
 
 
 if __name__ == "__main__":
@@ -349,6 +352,15 @@ if __name__ == "__main__":
     amend = {"ops": [{"op": "modify", "pasal": ["2"], "instruction": "x", "articles": [{"no": "2", "text": "(1) b."}]}]}
     merged, ch = apply_amendment(art("x", "(1) a. Bagian Kedua Izin Usaha Paragraf 1 Umum"), amend)
     assert ch[0]["old"] == "(1) a." and merged[1]["text"] == "(1) b. Bagian Kedua Izin Usaha Paragraf 1 Umum"
+    # figures of two annexes are compared only where the tables have the same shape
+    annex = lambda *f: "\nLAMPIRAN\n" + "\n".join(f)
+    same, other = diff_annex(annex("A 5%", "B Rp1.000,00"), annex("A 6%", "B Rp1.000,00")), diff_annex(annex("A 5%", "B 7%"), annex("B 7%"))
+    assert [(r["old"], r["new"]) for r in same["rows"]] == [(5, 6), (1000, 1000)] and same["confidence"] == "high"
+    assert other["rows"] == [] and other["confidence"] == "low"
+    # an article whose new text could not be read keeps the old one, and is named
+    op = lambda kind, no, *texts: {"op": kind, "pasal": [no], "articles": [{"no": no, "text": x} for x in texts], "instruction": f"Pasal {no}"}
+    merged, ch = apply_amendment(art("a", "b", "c"), {"ops": [op("modify", "1", "A"), op("modify", "2"), op("delete", "3"), op("insert", "1AA", "d"), op("insert", "1Z", "e")]})
+    assert [(a["no"], a["text"]) for a in merged] == [("1", "A"), ("1Z", "e"), ("1AA", "d"), ("2", "b")] and not_applied(ch) == ["2"]
     assert body("a. sesuai dengan Bagian Kedua Undang-Undang ini.") == "a. sesuai dengan Bagian Kedua Undang-Undang ini."
     assert promulgated_on("Diundangkan di Jakarta\npada tanggal 23 Juli 2025") == "2025-07-23"
     print("diff ok")

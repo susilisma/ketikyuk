@@ -20,7 +20,7 @@ STOP = re.compile(r"^(PENJELASAN\s*$|PENJELASAN\s+ATAS|MEMORI\s+PENJELASAN\b|LAM
 
 # Bump when the parsing below changes: texts cached by an older parser are then parsed again from their
 # stored text (no download, no OCR).
-PARSE_VERSION = 2
+PARSE_VERSION = 3
 
 # Texts cached before parse_pdf stopped it: the hyphen of a page number took the heading below it for the rest of
 # a word, and "-4-", "Pasal 6" became "-4Pasal 6".
@@ -45,6 +45,9 @@ def _rank(suffix):  # "" 0, "A" 1, "Z" 26, "AA" 27
     for c in suffix:
         n = n * 26 + ord(c) - 64
     return n
+
+
+_SUFFIXES = [c for c in map(chr, range(65, 91))] + ["A" + chr(c) for c in range(65, 91)]
 
 
 def _readings(token):
@@ -306,25 +309,56 @@ def reflow(t):
 # ---------------------------------------------------------------- amendments
 
 # The amended rule is named after the last "ketentuan dalam" before "diubah sebagai berikut:". An earlier one, in the
-# considerations or an article, belongs to another sentence and must not start the match.
+# considerations or an article, belongs to another sentence and must not start the match. Text layers split words
+# ("Beberapa k etentuan"), and some openings leave these out ("Pasal I  Peraturan ... diubah sebagai berikut:").
+def _loose(words):
+    return r"\s+".join(r"[\s.]?".join(w) for w in words.split())
+
+
+_IN, _CHANGED = _loose("ketentuan da") + r"\s?[li1]\s?a\s?m", _loose("diubah")
+_FOLLOWS = _loose("sebagai") + r"\s*[bh]\s?[ec]\s?r\s?[il1]\s?k\s?\S{1,3}\s?t"  # also "sebagaiberikut", "sebagai herikut", "berikr.rt"
 AMEND_HEAD = re.compile(
-    r"(?:Beberapa\s+)?ketentuan\s+dalam\s+(?P<target>(?:(?!ketentuan\s+dalam\s).)+?)\s+"
-    r"(?:diubah|diubah\s+dan\s+ditambah)\s+sebagai\s+berikut\s*:",
-    re.I | re.S)
+    rf"(?:(?:Beberapa\s+)?{_IN}\s+(?P<target>(?:(?!{_IN}\s|MEMUTUSKAN).)+?)"
+    rf"|\n\s*Pasal\s*[I1l]\s*\n\s*(?P<rule>(?:Undang|Peraturan|Keputusan)(?:(?!\n\s*Pasal\s*(?:II|\d)).){{20,6000}}?))"
+    rf",?\s*{_CHANGED}(?:\s+dan\s+ditambah)?\s+{_FOLLOWS}\s*:", re.I | re.S)
+# One article only: "Pasal I  Ketentuan Pasal 18A dalam Peraturan Pemerintah Nomor 36 Tahun 2023 ... diubah sehingga ..."
+AMEND_ONE = re.compile(
+    rf"\n\s*Pasal\s*[I1l]\s*\n\s*(?P<ins>(?:{_loose('Ketentuan')}|Di\s*antara)\b(?!\s+dalam\s+Lampiran)[^.;:]{{0,160}}?\bPasal\s*\d"
+    rf"(?:(?!\n\s*Pasal\s*(?:II\b|\d+[A-Z]?\s*\n)).){{10,6000}}?{_FOLLOWS}\s*:)", re.I | re.S)
 # An omnibus opens one such head per rule it amends ("Pasal 3  Beberapa ketentuan dalam Undang-Undang Nomor 7 ...").
-OPENING = re.compile(r"\bbeberapa\s+ketentuan\s+dalam\s+(?=(?:Lampiran\b[^.;]{0,80}?\s)?(?:Undang-Undang|Peraturan|Keputusan)\b)", re.I)
+OPENING = re.compile(rf"\bbeberapa\s+{_IN}\s+" r"(?=(?:Lampiran\b[^.;]{0,80}?\s)?(?:Undang-Undang|Peraturan|Keputusan)\b)", re.I)
 OCR_DIGITS = str.maketrans("OoIl", "0011")
+
+
+def digits(text):
+    """OCR prints zeros and ones as letters ("Nomor 29 Tahun 2O2l")."""
+    return re.sub(r"\b(Nomor|Tahun)(\s+)([0-9][0-9OoIl]*)(?=[\s/,.;)]|$)",
+                  lambda m: m.group(1) + m.group(2) + m.group(3).translate(OCR_DIGITS), text, flags=re.I)
 
 
 def named_rule(text):
     """Id of the rule named first in `text`, or None when its number is unreadable: the next number would be another
-    rule's. OCR prints zeros and ones as letters ("Nomor 29 Tahun 2O2l")."""
-    t = re.sub(r"\b(Nomor|Tahun)(\s+)([0-9][0-9OoIl]*)(?=[\s/,.;)]|$)",
-               lambda m: m.group(1) + m.group(2) + m.group(3).translate(OCR_DIGITS), text[:400], flags=re.I)
+    rule's."""
+    t = digits(text[:400])
     m = CITE.search(t)
     if not m or re.search(r"\bnomor\b", t[:m.start()], re.I):
         return None
     return next(iter(extract_citations(m.group(0))), None)
+
+
+def earlier_amendments(target_text):
+    """Ids of the amendments that the opening of an amending rule says came before it: "... sebagaimana telah beberapa
+    kali diubah dengan Peraturan ...: a. Nomor 15 Tahun 2019 tentang Perubahan ...; b. Nomor 27 Tahun 2020 ..."."""
+    m = re.search(r"\btelah\s+(?:\w+\s+){0,3}?(?:diubah|mengalami\s+perubahan)\b.*?\bdengan\s+(.+)", digits(target_text), re.I | re.S)
+    if not m:
+        return []
+    t = re.sub(r"\([^()]*\)?", " ", m.group(1))  # "(Berita Negara ... Tahun 2019 Nomor 779)"
+    form = re.sub(r"\s*:\s*(?:a|1)\.\s*$", "", re.split(r"\bNomor\b", t, maxsplit=1, flags=re.I)[0])
+    number = r"\bNomor\s+(?:PER-?\s?)?(\d+)\s?(?:/[^\s,;()]*?/(\d{4})\b|(?:/[^\s,;()]+)?\s+Tahun\s+(\d{4})\b)"
+    found = [re.search(number, re.split(r"\btentang\b", part, maxsplit=1, flags=re.I)[0], re.I) for part in t.split(";")]
+    found += re.finditer(number + r"\s+tentang\s+Perubahan", t, re.I)
+    ids = [next(iter(extract_citations(f"{form} Nomor {x[1]} Tahun {x[2] or x[3]}")), None) for x in found if x]
+    return list(dict.fromkeys(i for i in ids if i))
 
 
 def amended_rules(text):
@@ -341,22 +375,53 @@ def amended_rules(text):
     return out
 
 
-ITEM = re.compile(r"(?:^|\n)[\dlIO]{1,3}\.\s+(?=(?:Ketentuan|Di\s+antara|Pasal|BAB|Lampiran|Penjelasan|Judul|Diantara|Setelah|Ketentuan))"
-                  # an instruction whose number the scan lost (PP 40/2026's second one), after a finished sentence or a page header
-                  r"|(?<=[.:;])\s*(?:\n(?-i:[^a-z\n])*)*\n(?=Ketentuan\s[^.:]{0,160}?\bPasal\s+\S+[^.:]{0,160}?\b(?:diubah|dihapus|ditambah\w*|disisipkan)\b"
-                  r"|Pasal\s+\S+\s+dihapus\.?\s*\n)|\n(?=(?-i:Di)\s*antara\s+(?:Pasal|ayat|huruf|angka|Bab|Bagian|Paragraf)\s[^.:]{0,120}?\bdisisipkan\b)", re.I)
-OP_MODIFY = re.compile(r"Ketentuan\b.*?Pasal\s+(\d+[A-Z]?)\b.*?diubah", re.I | re.S)
-OP_MODIFY_TARGET = re.compile(r"sehingga\s+Pasal\s+(\d+[A-Z]?)\s+berbunyi", re.I)
-OP_INSERT = re.compile(r"(?:Di\s*antara|Setelah)\s+Pasal\s+(\d+[A-Z]?)(?:\s+dan\s+Pasal\s+(\d+[A-Z]?))?\s+disisipkan\s+(?:\d+\s*\([a-z ]+\)\s*)?pasal,?\s+yak(?:ni|itu)\s+(.+?)\s+sehingga", re.I | re.S)
-OP_DELETE = re.compile(r"^(?:Ketentuan\s+)?((?:Pasal\s+\d+[A-Z]*(?:\s*,\s*|\s+)(?:dan\s+)?)+)dihapus", re.I)
+# "2024, No.28 -44. Ketentuan" is page 4, then item 4; "1 1.", "1.0.", "2t." and "l3T." are 11, 10, 21 and 137.
+_NO = r"(?:(?:\d{4}, ?No\.? ?\d+ ?)?- ?[\dt]\d{1,4}|[\dlLIO](?:[ .]?[\dlIOrtTS]){0,2})"
+_ET = r"\s?e\s?t(?!er)\S[\w€ ]{3,7}(?:\b|(?<=n)(?=ayat|huruf|angka|Pasal))"  # "K etentuan", "Ket€ntuan", "Ketenhran", "Ketentuanayat"
+_KET = rf"(?-i:K){_ET}"  # "Pasal 25 diubah dan / ketentuan Pasal 25 ayat (4) dihapus" is one instruction
+# what is done to an article: "Pasal16dihapus", "Pasul 39 dihapu a"; not "Pasal 26C Verifikasi ... dilakukan"
+_DONE = r"(?:\b|(?<=[\dIVX]))(?:d\s?i\s?(?:hap|h\w{2,6}\s*\.|ubah|sisip|tambah|ganti)|tetap\b)"
+ITEM = re.compile(rf"(?:^|\n){_NO}\s?\.\s*(?=K{_ET}|D\s?[il][.\s]*antara|Pas\w{{1,2}}(?=(?:\s*\S+)?\s*\.\s?\.|\s*\S[^.:;]{{0,200}}?{_DONE})"
+                  rf"|BAB|(?:B[ae]gian|Paragraf|Dalam\s+Ba\w+)[^.:;]{{0,80}}?{_DONE}|(?:Me(?:ngubah|nambah\w*|ngganti|nghapus)\s+)?Lampiran|Penjelasan|Judul|Setelah)"
+                  # no number: a sentence that says which article it changes and that the new wording follows
+                  rf"|\n(?-i:[^a-z\n]){{0,12}}?(?=(?:{_KET}|(?-i:S)etelah)\s(?:[^.:]|berikut\s*:){{0,200}}?\bPas\S{{0,2}}\s?\S+(?:[^.:]|berikut\s*:){{0,300}}?"
+                  r"\b(?:diubah|dihapus|ditambah\w*|disisipkan)\b[^.:]{0,300}?\bberbunyi\b)"
+                  # or one that needs no new wording, after a finished sentence or a page header
+                  rf"|(?<=[.:;])\s*(?:\n(?-i:[^a-z\n])*)*\n(?={_KET}\s[^.:]{{0,160}}?\bPasal\s+\S+[^.:]{{0,160}}?\b(?:diubah|dihapus|ditambah\w*|disisipkan)\b"
+                  r"|Pasal\s+\S+\s+dihapus\.?\s*\n|Penjelasan\s+Pasal\s[^.:]{0,160}?\bdiubah\b|Judul\s+(?:BAB|Bagian|Paragraf)\s[^.:]{0,100}?\bdiubah\b|Dalam\s+Bagian\s[^.:]{0,100}?\bditambahkan\b)"
+                  r"|\n(?:\d{1,3}\s+)?(?=(?-i:Di)\s*antara\s+(?:Pasal|ayat|huruf|angka|Bab|Bagian|Paragra\w)\s?[^.:]{0,120}?\bdi(?:sisip|tambah)kan\b)", re.I)
+# instructions before the opening or after the closing article: the text layer holds the pages out of order (Perpres 89/2025)
+STRAY = re.compile(rf"\n\s*{_NO}\s?\.\s*(?:K{_ET}|D\s?[il][.\s]*antara|Pasal\s*\d)[^.:;]{{0,260}}?\b(?:diubah|disisipkan|dihapus|berbunyi)", re.I)
+# an instruction ends with "berikut:" or a full stop and can wrap across lines; "ayat (1) dihapus, ayat (2) diubah ..." goes on
+INSTRUCTION = re.compile(rf"(.+?(?:{_FOLLOWS}\s*:|berbunyi\s*:|berbunyi\s+sebagai(?=\s*\n\s*Pasa)"
+                         r"|dihapus\b(?!\s*,|\s*(?:sehingga|dan|serta|di\s*antara|ketentuan)\b)\.?"
+                         r"|bagian\s+tidak\s+terpisahkan\s+dari\s+Peraturan[^.]*\.))\s*(.*)$", re.S | re.I)
+# where new articles go: "di antara Pasal 97 dan Pasal 98 disisipkan", "setelah Pasal 35 ditambahkan"
+BETWEEN = re.compile(r"(?:di\s?antar\w|setelah)\s+(?:ketentuan\s+)?Pasal\s*(\d+[A-Z]{0,2})\b(?!\s*(?:ayat|huruf|angka))"
+                     r"(?:\s*(?:,|dan|dengan)\s*(?:Pasal\s*)?\d+[A-Z]{0,2}\b)?", re.I)
+OP_DELETE = re.compile(r"^(?:Ketentuan\s+)?((?:Pasal\s*\d+[A-Z]*(?:\s*,\s*|\s+)(?:dan\s+)?)+)dih\w{3,8}\b", re.I)
+REF = re.compile(r"\bPasal\s*(\d+[A-Z]{0,2})\b")
+KEPT = re.compile(r"^Penjelasan|substansi\s+tetap|\btetap\s+dengan\s+peruba", re.I)  # only the elucidation changes
 # "Ketentuan . . ." at the foot of a page announces the next instruction; the page header follows it
+_AGAIN = re.compile(r"\n[ \t]*(?:[\dlIO]{1,3}\s?\.?\s*)?(Ket.ntuan|Di\s*antara|Setelah|Judul|Penjelasan|Pasal\s+\w+)[ \t]?(?:[.,…][ \t]?){2,}(?![^\n]*\bdi\s?(?:hapus|ubah|sisip))[^\n]{0,30}\n"
+                    r"(?:(?![^\n]*\bdi\s?(?:hapus|ubah|sisip))[^\n]{0,40}\n){0,6}?[^\n]{0,8}?(?=\1\b)", re.I)
 CATCHWORD = re.compile(r"(?:Ketentuan|Di\s*antara|Penjelasan|Setelah|Pasal(?:\s+\S+)?)?[\s.,…]*(?:\n(?-i:[^a-z\n])*)*", re.I)
-VERB = re.compile(r"di\s*ubah|\bdi\s*h\w+|di\s*sisip|di\s*tambah|di\s*ganti|berbunyi|berikut|\btetap\b", re.I)
+VERB = re.compile(r"di\s*ubah|(?:\b|(?<=\d))di\s*h\w+|di\s*sisip|di\s*tambah|di\s*ganti|berbunyi|berikut|\btetap\b", re.I)
 OP_ANNEX = re.compile(r"Lampiran", re.I)
 
 
 def clean_refs(instruction):
     """The article numbers an instruction names, as digits: "Pasal 2O" is 20, but 69O after 69N stays."""
+    instruction = re.sub(r"^D\s?[il][.\s]*antar(?=a)", "Di antar", instruction, flags=re.I)
+    # "Pasa1 37", "PasaL24", "Pasd 124", "Pasa-l 86", "Pa sal 63", "Pasal, 74", "sehinggaPasa19berbunyi", "PasalT2"
+    instruction = re.sub(r"(?:(?<![a-z])|(?<=sehingga)|(?<=\bdan))P\s?a\s?s\s?(?:a\s?(?:-?[lIit!)]|1|d)|ul|d)[-,]?\s?(?=[\dlITOg]{1,3}(?:[A-Z]{0,2}\b|\b|[^\w\s]|berbunyi|di[a-z]))",
+                         " Pasal ", instruction, flags=re.I)
+    instruction = re.sub(r"(\bPasal \d+[A-Z]{0,2})(?=berbunyi|di[a-z]{4})", r"\1 ", re.sub(r"\s+", " ", instruction)).strip()
+    for spoilt, right in ((r"(\bPasal \d{0,2})g(?=[\dA-Z])", r"\g<1>8"), (r"(\bPasal \d+)\s?/\\", r"\1A"), (r"(\bPasal [\dlI]+)E!", r"\1B"),
+                          (r"(\bPasal \d+[A-Z])\.([A-Z])\b", r"\1\2"), (r"\b(antar\w Pasal )[IlL](?= dan\b)", r"\g<1>1")):
+        instruction = re.sub(spoilt, right, instruction)  # "6gD" 68D, "35/\" 35A, "73E!" 73B, "3A.J" 3AJ, "antara Pasal I dan Pasal 2"
+    for _ in range(3):  # "Pasal 5 B", "Pasal 1 1", "Pasal lT IA"
+        instruction = re.sub(r"\bPasal\s+([\dlI][\dlIT]{0,2})\s(\d{1,2}[A-Z]?|[lI]?[A-Z]|[lI])\b(?!\s*\()", r"Pasal \1\2", instruction)
     last = (0, "")
 
     def fix(m):
@@ -368,23 +433,116 @@ def clean_refs(instruction):
     return re.sub(r"\bPasal\s+(?![IVXL]+\b)([\dOoQUlIiLtrTSs]{1,4}(?:A?[A-Z]?|E[}lIt]))(?=[\s,.;:)^]|$)", fix, instruction)
 
 
+_ALIKE = str.maketrans("OoQDUIlLiJjt!|ZTASsGbBE", "00000111111111274556688")  # characters a scan mistakes for one another
+
+
+def alike(a, b):
+    return a.translate(_ALIKE) == b.translate(_ALIKE)
+
+
+def lettered(after, names, seen=()):
+    """Articles put in after 112 are 112A, 112B, ..., after 3L 3M, 3N, ...: a scan prints "1121", "1728" or "30" for some.
+    `seen` are the headings below the instruction: one of the row that the instruction lost is put back."""
+    number, suffix = re.match(r"(\d+)([A-Z]*)", after).groups()
+    with_letter = [re.match(r"\d+", n)[0] for n in names if n[-1].isalpha()]
+    base = max(set(with_letter), key=with_letter.count) if with_letter else number
+    row = [base + s for s in _SUFFIXES if _rank(s) > (_rank(suffix) if number == base else 0)]
+    out, at = [], 0
+    for n in names:
+        fits = [i for i in range(at, len(row)) if row[i] == n] or [i for i in range(at, min(len(row), at + 3)) if alike(row[i], n)]
+        if not fits and n.isdigit() and at < len(row) and (n.startswith(base) or with_letter):
+            fits = [at]
+        if fits:
+            n, at = row[fits[0]], fits[0] + 1
+        out.append(n)
+    return [n for n in row[:at] if n in out or n in seen] + [n for n in out if n not in row[:at]]
+
+
+def named_articles(block, names, inserted=False):
+    """The new text of the articles an instruction names: only these, however the scan prints their headings ("Pasal 1 1",
+    "PasaL24", "Pasal 110" for 11O). Any other number at the start of a line is a cross-reference."""
+    parsed = split_articles(block)["articles"]
+    if [a["no"] for a in parsed] == names:
+        return parsed
+    found, todo = [], list(names)
+    for line in block.split("\n"):
+        c = re.sub(r"[^A-Za-z0-9!|]", "", re.sub(r",\{\s*$|/\\\s*$", "A", re.sub(r"E\s?[!}]\s*$", "B", line)))  # "68,{" 68A, "11E!" 11B
+        k = next((i for i, n in enumerate(todo) if len(line.strip()) <= 16 and not re.search(r"\.\s?\.", line)
+                  and re.fullmatch(r"[PpF][aeoqA][sSe5](?:[aeo]\w|d)", c[:-len(n)]) and c[-len(n):].translate(_ALIKE) == n.translate(_ALIKE)), None)
+        if k is not None:
+            found.append({"no": todo[k], "chapter": None, "text": []})
+            todo = todo[k + 1:]
+        elif found:
+            found[-1]["text"].append(line)
+    if inserted and len(parsed) == len(names) > len(found):  # in the order named: "Pasal 1121" is 112A
+        return [{**a, "no": n} for a, n in zip(parsed, names)]
+    if sum(a["no"] in names for a in parsed) > len(found):
+        return [a for a in parsed if a["no"] in names]
+    return [{**a, "text": reflow("\n".join(a["text"]))} for a in found]
+
+
+def read_op(instruction, block):
+    """One instruction and the new text below it."""
+    def op(kind, pasal, articles, **more):
+        return {"op": kind, "pasal": pasal, "articles": articles, "instruction": instruction, **more}
+    if KEPT.search(instruction):
+        return op("other", [], [], raw=block[:3000])
+    if gone := OP_DELETE.match(instruction):
+        return op("delete", re.findall(r"\d+[A-Z]*", gone[1]), [])
+    here = [a["no"] for a in split_articles(block)["articles"]]
+    # without the place of insertion, and up to "sehingga ..." or the name of the amended rule, which can hold articles too
+    place, rest = BETWEEN.search(instruction), BETWEEN.sub(" ", instruction)
+    parts = re.split(r"\bsehing\w+|\bUndang-Undang\b|\bPeraturan\b", rest)
+    names = list(dict.fromkeys(REF.findall(parts[0])))
+    if OP_ANNEX.search(instruction[:40]) or OP_ANNEX.search(parts[0]) and not names:
+        return op("annex", [], [], raw=block[:3000])
+    names = names or REF.findall(rest)[:1]
+    if re.match(r"di\s?antar", instruction, re.I) and any(n[-1].isalpha() for n in names):  # "di antara Pasc=\\121 dan Pasal 22"
+        names = [n for n in names if n[-1].isalpha() or n in here]
+    adds = BETWEEN.match(instruction) or re.match(r"(?:Di\s*antara|Setelah)\s+(?:Bab|Bagian|Paragraf)\b", instruction, re.I)
+    if adds and place and names:
+        names = lettered(place[1], names, here)
+    elif not adds and len(parts) > 1:  # "... huruf c Pasal 2C diubah, sehingga Pasal 26 berbunyi": what follows below decides
+        target = REF.findall(re.split(r"\bberbunyi\b", parts[-1])[0])
+        if len(target) == 1 and target != names and not any(n in here for n in names if n != target[0] and alike(n, target[0])):
+            if target[0] in here or not any(n in here for n in names):
+                names = target + [n for n in names if n != target[0] and n in here]
+    if names:
+        return op("insert" if adds else "modify", names, named_articles(block, names, bool(adds)))
+    parsed = split_articles(block)["articles"]
+    if parsed and re.search(r"disisipkan|ditambah|\bberbunyi\b", instruction, re.I):  # a new chapter, or a target the scan spoiled
+        nos = [a["no"] for a in parsed]
+        if adds and any(n[-1].isalpha() for n in nos):
+            nos = lettered("0", nos)
+        return op("insert" if adds else "modify", nos, [{**a, "no": n} for a, n in zip(parsed, nos)])
+    return op("other", [], [], raw=block[:3000])
+
+
 def parse_amendment(text):
     """Parse "Pasal I" of an amending regulation into operations.
 
-    Returns {"target_text": str, "omnibus": bool, "ops": [{"op": modify|insert|delete|other, "pasal": [..],
-    "new_text": str, "instruction": str}]}
+    Returns {"target_text": str, "omnibus": bool, "ops": [{"op": modify|insert|delete|annex|other, "pasal": [..],
+    "articles": [..], "instruction": str}]}
     """
     m = AMEND_HEAD.search(text)
-    if not m:
+    one = None if m else AMEND_ONE.search(text)
+    if not m and not one:
         return None
-    body = text[m.end():]
+    body, target_text, omnibus = text[(m or one).end():], m and re.sub(r"\s+", " ", m["target"] or m["rule"]), len(amended_rules(text)) > 1
     # the closing formula too: where a scan spoils "Pasal II", the elucidation would be read as new text
     end = re.search(r"\n\s*(?:Pasal\s+II\s*\n|Agar\s+setiap\s+orang\s+mengetahui|Ditetapkan\s+di\s)", body)
+    if m and end and not omnibus and (STRAY.search(text, 0, m.start()) or STRAY.search(body, end.start())):
+        return {"target_text": target_text, "omnibus": False, "ops": []}
     if end:
         body = body[:end.start()]
-    target_text = re.sub(r"\s+", " ", m.group("target"))
+    if one:
+        ins = re.sub(r"\s+", " ", one["ins"])
+        rule = re.search(r"\b(?:Undang|Peraturan|Keputusan)", ins)
+        return {"target_text": ins[rule.start():], "omnibus": omnibus, "ops": [read_op(clean_refs(ins), body.strip())]} if rule else None
 
-    body = ":\n" + body
+    # "7. Ketentuan . . ." at the foot of a page, the header of the next one, then the instruction itself
+    body = _AGAIN.sub(lambda c: "\n" if c[1].lower().startswith("pasal") and not re.match(r"Pasal\s+\w+\s+dihapus", c.string[c.end():])
+                      else "\n1. ", ":\n" + body)
 
     def listed(at):  # "1. Pasal 69 ayat (1);" belongs to a list in the new text of an article: nothing is done to it
         head = body[at:at + 600]
@@ -397,38 +555,46 @@ def parse_amendment(text):
     for ch in chunks:
         if CATCHWORD.fullmatch(ch):
             continue
-        instr, _, rest = ch.partition("\n")
-        # instruction sentences can wrap across lines; they end with "berikut:" or a full stop
-        ins_m = re.match(r"(.+?(?:sebagai\s+berikut\s*:|dihapus\b(?!\s*,?\s*(?:sehingga|dan|serta|di\s*antara|ketentuan)\b)\.?|bagian\s+tidak\s+terpisahkan\s+dari\s+Peraturan[^.]*\.))\s*(.*)$", ch, re.S | re.I)
-        instruction = clean_refs(re.sub(r"\s+", " ", ins_m.group(1)) if ins_m else re.sub(r"\s+", " ", instr))
-        new_block = ins_m.group(2) if ins_m else rest
-        parsed = split_articles(new_block)["articles"] if new_block else []
-        if OP_DELETE.match(instruction):
-            ops.append({"op": "delete", "pasal": re.findall(r"\d+[A-Z]*", OP_DELETE.match(instruction).group(1)), "instruction": instruction})
-        elif (mi := OP_INSERT.search(instruction)):
-            names = re.findall(r"Pasal\s+(\d+[A-Z]?)", mi.group(3))
-            ops.append({"op": "insert", "after": mi.group(1), "pasal": names or [a["no"] for a in parsed],
-                        "articles": parsed, "instruction": instruction})
-        elif (mm2 := OP_MODIFY.search(instruction)):
-            tgt = OP_MODIFY_TARGET.search(instruction)
-            ops.append({"op": "modify", "pasal": [tgt.group(1) if tgt else mm2.group(1)], "articles": parsed,
-                        "instruction": instruction})
-        elif parsed and re.search(r"disisipkan|ditambahkan", instruction, re.I):
-            ops.append({"op": "insert", "after": None, "pasal": [x["no"] for x in parsed], "articles": parsed,
-                        "instruction": instruction})
-        elif parsed and re.search(r"\bberbunyi\b", instruction, re.I):  # "d iubah", "cliubah": the new text is there
-            ops.append({"op": "modify", "pasal": [x["no"] for x in parsed], "articles": parsed, "instruction": instruction})
-        else:
-            kind = "annex" if OP_ANNEX.search(instruction[:40]) else "other"
-            ops.append({"op": kind, "pasal": [a["no"] for a in parsed], "articles": parsed,
-                        "instruction": instruction, "raw": new_block[:3000]})
-    return {"target_text": target_text, "omnibus": len(amended_rules(text)) > 1, "ops": ops}
+        ins = INSTRUCTION.match(ch)
+        instruction, block = (ins[1], ins[2]) if ins else ch.partition("\n")[::2]
+        ops.append(read_op(clean_refs(re.sub(r"\s+", " ", instruction)), block))
+    return {"target_text": target_text, "omnibus": omnibus, "ops": ops}
 
 
 if __name__ == "__main__":
     assert named_rule("Peraturan Pemerintah Nomor 29 Tahun 2O2l tentang Penyelenggaraan Bidang Perdagangan") == "PP-2021-29"
     # the first number is unreadable: the next one is an earlier amendment, not the amended rule
     assert named_rule("Undang-Undang Nomor T Tahun 1983 sebagaimana telah diubah dengan Undang-Undang Nomor 36 Tahun 2008") is None
+    assert earlier_amendments("Peraturan Kepala Badan Pengawas Obat dan Makanan Nomor 24 Tahun 2017 tentang Obat (Berita Negara Tahun 2017 Nomor 1692) "
+                              "sebagaimana telah beberapa kali diubah dengan Peraturan Badan Pengawas Obat dan Makanan: a. Nomor 15 Tahun 2O19 "
+                              "tentang Perubahan atas Peraturan Kepala Badan Pengawas Obat dan Makanan Nomor 24 Tahun 2017 (Berita Negara Tahun "
+                              "2019 Nomor 779); dan b. Nomor 27 Tahun 2020 tentang Perubahan Kedua") == ["PERBPOM-2019-15", "PERBPOM-2020-27"]
+    assert earlier_amendments("Peraturan Otoritas Jasa Keuangan Nomor 71/POJK.05/2016 sebagaimana telah diubah dengan Peraturan Otoritas Jasa "
+                              "Keuangan Nomor 27/POJK.05/2018 tentang Perubahan atas Nomor 71/POJK.05/2016") == ["POJK-2018-27"]
+    assert earlier_amendments("Peraturan Menteri Keuangan Nomor 96 Tahun 2023 tentang Barang Kiriman") == []
+
+    def ops(text, rule="Beberapa ketentuan dalam Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan diubah sebagai berikut:"):
+        return [(o["op"], o["pasal"], {a["no"]: a["text"] for a in o["articles"]})
+                for o in parse_amendment(f"\nPasal I\n{rule}\n{text}\nPasal II\nPeraturan ini mulai berlaku.")["ops"]]
+    # one instruction on two lines (PP 51/2023); a full stop is all that ends a deletion
+    assert ops("1. Ketentuan ayat (1) Pasal 25 diubah dan\nketentuan Pasal 25 ayat (4) dihapus, sehingga\nPasal 25 berbunyi sebagai berikut:\nPasal 25\n"
+               "Upah minimum.\n2. Pasal16dihapus.") == [("modify", ["25"], {"25": "Upah minimum."}), ("delete", ["16"], {})]
+    # split and misread numbers, a misread "yakni": the heading below the instruction decides
+    assert ops("4. Ketentuan Pasal 1 1 diubah sehingga berbunyi sebagai berikut:\nPasal 1 1\nA.\n2t. Ketentuan huruf a Pasa1 208 diubah, sehingga Pasal 20B\n"
+               "berbunyi sebagai berikut:\nPasal 208\nB.\n6. Di antara Pasal 91 dan Pasal 92 disisipkan 2 (dua) pasal, yalni Pasal 91A dan\nPasal 918 sehingga berbunyi "
+               "sebagai berikut:\nPasal 91A\nC.\nPasal 918\nD.") == [("modify", ["11"], {"11": "A."}), ("modify", ["208"], {"208": "B."}), ("insert", ["91A", "91B"], {"91A": "C.", "91B": "D."})]
+    # new text without a readable heading is not taken for the article (it is reported as not applied)
+    assert ops("1. Ketentuan Pasal 35 diubah sehingga berbunyi sebagai berikut:\nPaHIl135\n(1) Bcrda sarkan hasil.") == [("modify", ["35"], {})]
+    # the foot of a page announces 86 before 85 is done; nothing is lost between the two
+    assert [o[1] for o in ops("84. Pasal 51 dihapus.\n86. Pasal 53 . . .\n85. Pasal 52 dihapus.\nREPUBLIK INDONESIA\n86. Pasal 53 dihapus.")] == [["51"], ["52"], ["53"]]
+    # an article in the title of the amended rule is not the one that changes
+    assert ops("1. Ketentuan huruf A dalam tabel Lampiran Peraturan Menteri Keuangan Nomor 10 Tahun 2025 tentang Pajak Penghasilan Pasal 21\ndiubah sehingga berbunyi "
+               "sebagai berikut:\nA. Kode")[0][:2] == ("annex", [])
+    assert ops("5. Pasal 8 dihapus.\n6. Mengubah Lampiran menjadi sebagaimana tercantum dalam Lampiran\nyang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.")[1][:2] == ("annex", [])
+    assert ops("sehingga berbunyi sebagai berikut:\nPasal 18A\nBaru.", "Ketentuan Pasal 18A dalam Peraturan Pemerintah Nomor 36 Tahun 2023 diubah") == [("modify", ["18A"], {"18A": "Baru."})]
+    assert ops("1. Pasal 5 dihapus.\nPasal II\nBerlaku.\n2. Pasal 6 dihapus.") == []  # pages out of order
+    assert lettered("3L", ["3M", "3N", "30", "3P"]) == ["3M", "3N", "3O", "3P"] and lettered("112", ["1121"]) == ["112A"]
+    assert lettered("68", ["68A", "68B", "68E"], ["68A", "68B", "68C", "68D", "68E"]) == ["68A", "68B", "68C", "68D", "68E"]
     one = "Menimbang: ketentuan dalam Undang-Undang Nomor 6 Tahun 2023; Pasal I Beberapa ketentuan dalam Peraturan " \
           "Pemerintah Nomor 41 Tahun 2021 tentang Kawasan diubah sebagai berikut: 1. Pasal 5 dihapus."
     assert named_rule(parse_amendment(one)["target_text"]) == "PP-2021-41" and not parse_amendment(one)["omnibus"]
