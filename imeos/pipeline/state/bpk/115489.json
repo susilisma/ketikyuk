@@ -1,0 +1,58 @@
+{
+ "id": "PMK-2015-102",
+ "source": "bpk",
+ "bpk_id": 115489,
+ "url": "https://peraturan.bpk.go.id/Details/115489/x",
+ "form": "PMK",
+ "form_long": "Peraturan Menteri Keuangan",
+ "number": "102",
+ "number_raw": "102/PMK .07/2015",
+ "year": 2015,
+ "title": "Peraturan Menteri Keuangan Nomor 102/PMK .07/2015 Tahun 2015 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 115/PMK.07/2013 tentang Tata Cara Pemungutan dan Penyetoran Pajak Rokok",
+ "about": "Perubahan atas Peraturan Menteri Keuangan Nomor 115/PMK.07/2013 tentang Tata Cara Pemungutan dan Penyetoran Pajak Rokok",
+ "issuer": "Kementerian Keuangan",
+ "subject": "PERPAJAKAN",
+ "field": "Alias",
+ "date_enacted": "2015-05-25",
+ "date_promulgated": "2015-05-26",
+ "date_effective": "2015-05-26",
+ "gazette": "BN.2015/NO.791, jdih.kemenkeu.go.id : 12 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PMK-2023-143",
+   "target_bpk_id": 283728,
+   "label": "PMK No. 143 Tahun 2023",
+   "about": "Tata Cara Pemungutan Pemotongan Dan Penyetoran Pajak Rokok"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PMK-2017-11",
+   "target_bpk_id": 112590,
+   "label": "PMK No. 11/PMK.07/2017",
+   "about": "Perubahan Ketiga atas Peraturan Menteri Keuangan Nomor 115/PMK.07 /2013 tentang Tata Cara Pemungutan dan Penyetoran Pajak Rokok"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PMK-2016-41",
+   "target_bpk_id": 122176,
+   "label": "PMK No. 41/PMK.07/2016",
+   "about": "Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 115/PMK.07 /2013 tentang Tata Cara Pemungutan dan Penyetoran Pajak Rokok"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PMK-2013-115",
+   "target_bpk_id": 122175,
+   "label": "PMK No. 115/PMK.07/2013",
+   "about": "Tata Cara Pemungutan dan Penyetoran Pajak Rokok"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Keuangan (PMK) ini mulai berlaku pada tanggal 26 Mei 2015.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/106425/102~PMK.07~2015Per.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:26Z"
+}

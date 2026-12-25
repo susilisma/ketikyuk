@@ -1,0 +1,121 @@
+{
+ "id": "PERPRES-2010-54",
+ "source": "bpk",
+ "bpk_id": 41063,
+ "url": "https://peraturan.bpk.go.id/Details/41063/x",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "54",
+ "number_raw": "54",
+ "year": 2010,
+ "title": "Peraturan Presiden (Perpres) Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah",
+ "about": "Pengadaan Barang/Jasa Pemerintah",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PENGADAAN BARANG / JASA",
+ "field": "Alias",
+ "date_enacted": "2010-08-06",
+ "date_promulgated": null,
+ "date_effective": "2010-08-06",
+ "gazette": "LL SETKAB : 139 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2018-16",
+   "target_bpk_id": 73586,
+   "label": "PERPRES No. 16 Tahun 2018",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2015-4",
+   "target_bpk_id": 41722,
+   "label": "PERPRES No. 4 Tahun 2015",
+   "about": "Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2014-172",
+   "target_bpk_id": 41690,
+   "label": "PERPRES No. 172 Tahun 2014",
+   "about": "Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2012-70",
+   "target_bpk_id": 41314,
+   "label": "PERPRES No. 70 Tahun 2012",
+   "about": "Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2011-35",
+   "target_bpk_id": 41159,
+   "label": "PERPRES No. 35 Tahun 2011",
+   "about": "Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2007-95",
+   "target_bpk_id": 42145,
+   "label": "PERPRES No. 95 Tahun 2007",
+   "about": "Perubahan Ketujuh Atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2006-85",
+   "target_bpk_id": 42019,
+   "label": "PERPRES No. 85 Tahun 2006",
+   "about": "Perubahan Keenam atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2006-8",
+   "target_bpk_id": 41947,
+   "label": "PERPRES No. 8 Tahun 2006",
+   "about": "Perubahan Keempat atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2006-79",
+   "target_bpk_id": 42013,
+   "label": "PERPRES No. 79 Tahun 2006",
+   "about": "Perubahan Kelima atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2005-70",
+   "target_bpk_id": 42597,
+   "label": "PERPRES No. 70 Tahun 2005",
+   "about": "Perubahan Ketiga atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": "PERPRES-2005-32",
+   "target_bpk_id": 42566,
+   "label": "PERPRES No. 32 Tahun 2005",
+   "about": "Perubahan Kedua atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 55733,
+   "label": "KEPPRES No. 61 Tahun 2004",
+   "about": "Perubahan Atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 56334,
+   "label": "KEPPRES No. 80 Tahun 2003",
+   "about": "Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 06 Agustus 2010.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/69855/Perpres%20No.54%20Tahun%202010.zip"
+ ],
+ "fetched_at": "2026-12-25T00:07:15Z"
+}

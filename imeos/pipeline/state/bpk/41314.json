@@ -1,0 +1,65 @@
+{
+ "id": "PERPRES-2012-70",
+ "source": "bpk",
+ "bpk_id": 41314,
+ "url": "https://peraturan.bpk.go.id/Details/41314/x",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "70",
+ "number_raw": "70",
+ "year": 2012,
+ "title": "Peraturan Presiden (Perpres) Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/jasa Pemerintah",
+ "about": "Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/jasa Pemerintah",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PENGADAAN BARANG / JASA",
+ "field": "Alias",
+ "date_enacted": "2012-07-31",
+ "date_promulgated": "2012-08-01",
+ "date_effective": "2012-08-01",
+ "gazette": "LN. 2012/No.155, TLN No. 5334, LL SETKAB : 126 HLM.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2018-16",
+   "target_bpk_id": 73586,
+   "label": "PERPRES No. 16 Tahun 2018",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2015-4",
+   "target_bpk_id": 41722,
+   "label": "PERPRES No. 4 Tahun 2015",
+   "about": "Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2014-172",
+   "target_bpk_id": 41690,
+   "label": "PERPRES No. 172 Tahun 2014",
+   "about": "Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2011-35",
+   "target_bpk_id": 41159,
+   "label": "PERPRES No. 35 Tahun 2011",
+   "about": "Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2010-54",
+   "target_bpk_id": 41063,
+   "label": "PERPRES No. 54 Tahun 2010",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 01 Agustus 2012.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/69206/Peraturan%20Presiden%20No%2070%20Tahun%202012.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:12Z"
+}

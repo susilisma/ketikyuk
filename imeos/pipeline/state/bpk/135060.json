@@ -1,0 +1,142 @@
+{
+ "id": "PERPPU-2020-1",
+ "source": "bpk",
+ "bpk_id": 135060,
+ "url": "https://peraturan.bpk.go.id/Details/135060/x",
+ "form": "PERPPU",
+ "form_long": "Peraturan Pemerintah Pengganti Undang-Undang (Perpu)",
+ "number": "1",
+ "number_raw": "1",
+ "year": 2020,
+ "title": "Peraturan Pemerintah Pengganti Undang-Undang (Perpu) Nomor 1 Tahun 2020 tentang Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi Corona Virus Disease 2019 (COVID-19) dan/atau dalam Rangka Menghadapi Ancaman yang Membahayakan Perekonomian Nasional dan/atau Stabilitas Sistem Keuangan",
+ "about": "Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi Corona Virus Disease 2019 (COVID-19) dan/atau dalam Rangka Menghadapi Ancaman yang Membahayakan Perekonomian Nasional dan/atau Stabilitas Sistem Keuangan",
+ "issuer": "Pemerintah Pusat",
+ "subject": "APBD - APBN - KESEHATAN - PENGELOLAAN KEUANGAN NEGARA / DAERAH - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA - PERPAJAKAN - COVID-19 / CORONA",
+ "field": "Alias",
+ "date_enacted": "2020-03-31",
+ "date_promulgated": "2020-03-31",
+ "date_effective": "2020-03-31",
+ "gazette": "LN.2020/NO.87, TLN NO.6485, JDIH.SETNEG.GO.ID : 31 HLM.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Ditetapkan dengan",
+   "target": "UU-2020-2",
+   "target_bpk_id": 137323,
+   "label": "UU No. 2 Tahun 2020",
+   "about": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2020 tentang Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi Corona Virus Disease 2019 (Covid-19) dan/atau Dalam Rangka Menghadapi Ancaman yang Membahayakan Perekonomian Nasional dan/atau Stabilitas Sistem Keuangan Menjadi Undang-Undang"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "UU-2021-7",
+   "target_bpk_id": 185162,
+   "label": "UU No. 7 Tahun 2021",
+   "about": "Harmonisasi Peraturan Perpajakan"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2019-20",
+   "target_bpk_id": 122744,
+   "label": "UU No. 20 Tahun 2019",
+   "about": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2020"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2016-9",
+   "target_bpk_id": 37298,
+   "label": "UU No. 9 Tahun 2016",
+   "about": "Pencegahan dan Penanganan Krisis Sistem Keuangan"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2014-6",
+   "target_bpk_id": 38582,
+   "label": "UU No. 6 Tahun 2014",
+   "about": "Desa"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2014-23",
+   "target_bpk_id": 38685,
+   "label": "UU No. 23 Tahun 2014",
+   "about": "Pemerintahan Daerah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2014-17",
+   "target_bpk_id": 38643,
+   "label": "UU No. 17 Tahun 2014",
+   "about": "Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2009-6",
+   "target_bpk_id": 38588,
+   "label": "UU No. 6 Tahun 2009",
+   "about": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2008 Tentang Perubahan Kedua Atas Undang Undang Nomor 23 Tahun 1999 tentang Bank Indonesia menjadi Undang-Undang"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2009-36",
+   "target_bpk_id": 38778,
+   "label": "UU No. 36 Tahun 2009",
+   "about": "Kesehatan"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2009-16",
+   "target_bpk_id": 38624,
+   "label": "UU No. 16 Tahun 2009",
+   "about": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 5 Tahun 2008 Tentang Perubahan Keempat Atas Undang-Undang Nomor 6 Tahun 1983 Tentang Ketentuan Umum dan Tata Cara Perpajakan Menjadi Undang-Undang"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2004-33",
+   "target_bpk_id": 40770,
+   "label": "UU No. 33 Tahun 2004",
+   "about": "Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2004-24",
+   "target_bpk_id": 40598,
+   "label": "UU No. 24 Tahun 2004",
+   "about": "Lembaga Penjamin Simpanan"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2004-1",
+   "target_bpk_id": 40446,
+   "label": "UU No. 1 Tahun 2004",
+   "about": "Perbendaharaan Negara"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-2003-17",
+   "target_bpk_id": 43017,
+   "label": "UU No. 17 Tahun 2003",
+   "about": "Keuangan Negara"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-1999-23",
+   "target_bpk_id": 45332,
+   "label": "UU No. 23 Tahun 1999",
+   "about": "Bank Indonesia"
+  },
+  {
+   "type": "Mengubah",
+   "target": "UU-1983-6",
+   "target_bpk_id": 46986,
+   "label": "UU No. 6 Tahun 1983",
+   "about": "Ketentuan Umum dan Tata Cara Perpajakan"
+  }
+ ],
+ "abstract": "Penyebaran Corona Virus Disease 2019 (COVID-19) yang dinyatakan oleh Organisasi Kesehatan Dunia (World Health Organization) sebagai pandemi pada sebagian besar negara-negara di seluruh dunia, termasuk di Indonesia, menunjukkan peningkatan dari waktu ke waktu dan telah menimbulkan korban jiwa, dan kerugian material yang semakin besar, sehingga berimplikasi pada aspek sosial, ekonomi, dan\nkesej ahteraan masyarakat. Dengan implikasi yang besar tersebut, sehingga diperlukan berbagai upaya Pemerintah untuk melakukan penyelamatan kesehatan dan perekonomian nasional, dengan fokus pada belanja untuk kesehatan, jaring pengaman sosial (social safety net), serta pemulihan perekonomian termasuk untuk dunia usaha dan masyarakat yang terdampak. Selain itu, implikasi pandemi COVID- 19 telah berdampak pula terhadap memburuknya sistem keuangan yang ditunjukkan dengan penurunan berbagai aktivitas ekonomi domestik sehingga perlu dimitigasi bersama oleh Pemerintah dan Komite Stabilitas Sistem Keuangan (KSSK) untuk melakukan tindakan antisipasi (forward looking) dalam rangka menjaga stabilitas sektor keuangan.\nDasar hukum Peraturan Pemerintah Pengganti Undang-undang (Perpu) ini adalah Pasal 22 ayat (1) UUD 1945.\nPerpu ini mengatur mengenai kebijakan keuangan negara dan kebijakan stabilitas sistem keuangan dalam rangka: (1) penanganan COVID-19 dan/atau (2) menghadapi ancaman yang membahayakan perekonomian nasional dan/atau stabilitas sistem keuangan. Kebijakan keuangan negara tersebut meliputi kebijakan pendapatan negara termasuk kebijakan di bidang perpajakan, kebijakan belanja negara termasuk kebijakan di bidang keuangan daerah, dan kebijakan pembiayaan. Sedangkan kebijakan stabilitas sistem keuangan meliputi kebijakan untuk penanganan permasalahan lembaga keuangan yang membahayakan perekonomian nasional dan/atau stabilitas sistem keuangan. Dalam Perpu ini juga mengatur mengenai adanya sanksi kepada perorangan ataupun korporasi yang dengan sengaja mengabaikan, tidak memenuhi, tidak melaksanakan atau menghambat pelaksanaan kewenangan Lembaga yang telah ditunjuk oleh pemerintah sebagaimana diatur dalam Perpu ini.",
+ "note": "Peraturan Pemerintah Pengganti Undang-Undang (Perpu) ini mulai berlaku pada tanggal 31 Maret 2020.\nBeberapa Pasal dalam 12 Undang-undang dicabut dan dinyatakan tidak berlaku sepanjang berkaitan dengan kebijakan keuangan negara untuk penanganan penyebaran COVID-19 dan/atau dalam rangka menghadapi ancaman yang membahayakan perekonomian nasional dan/atau stabilitas sistem keuangan berdasarkan Perpu ini.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/125897/Perpu%20Nomor%201%20Tahun%202020.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:08Z"
+}

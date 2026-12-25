@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKOMINFO-2021-10",
+ "source": "bpk",
+ "bpk_id": 203121,
+ "url": "https://peraturan.bpk.go.id/Details/203121/x",
+ "form": "PERMENKOMINFO",
+ "form_long": "Peraturan Menteri Komunikasi dan Informatika",
+ "number": "10",
+ "number_raw": "10",
+ "year": 2021,
+ "title": "Peraturan Menteri Komunikasi dan Informatika Nomor 10 Tahun 2021 tentang Perubahan atas Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat",
+ "about": "Perubahan atas Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat",
+ "issuer": "Kementerian Komunikasi dan Informatika",
+ "subject": "TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - PERIZINAN, PELAYANAN PUBLIK",
+ "field": "Alias",
+ "date_enacted": "2021-05-21",
+ "date_promulgated": "2021-05-21",
+ "date_effective": "2021-05-21",
+ "gazette": "BN.2021/No.554, peraturan.go.id: 4 hlm.",
+ "status_bpk": "Berlaku",
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 203049,
+   "label": "Permenkominfo No. 5 Tahun 2020",
+   "about": "Penyelenggara Sistem Elektronik Lingkup Privat"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Komunikasi dan Informatika ini mulai berlaku pada tanggal 21 Mei 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/197090/Nomor%2010%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:22Z"
+}

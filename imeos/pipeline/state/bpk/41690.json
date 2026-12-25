@@ -1,0 +1,65 @@
+{
+ "id": "PERPRES-2014-172",
+ "source": "bpk",
+ "bpk_id": 41690,
+ "url": "https://peraturan.bpk.go.id/Details/41690/x",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "172",
+ "number_raw": "172",
+ "year": 2014,
+ "title": "Peraturan Presiden (Perpres) Nomor 172 Tahun 2014 tentang Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah",
+ "about": "Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PENGADAAN BARANG / JASA",
+ "field": "Alias",
+ "date_enacted": "2014-11-28",
+ "date_promulgated": "2014-12-01",
+ "date_effective": "2014-12-01",
+ "gazette": "LN. 2014/No. 368, TLN No. 5642, LL SETKAB : 7 HLM.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2018-16",
+   "target_bpk_id": 73586,
+   "label": "PERPRES No. 16 Tahun 2018",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Diubah dengan",
+   "target": "PERPRES-2015-4",
+   "target_bpk_id": 41722,
+   "label": "PERPRES No. 4 Tahun 2015",
+   "about": "Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2012-70",
+   "target_bpk_id": 41314,
+   "label": "PERPRES No. 70 Tahun 2012",
+   "about": "Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2011-35",
+   "target_bpk_id": 41159,
+   "label": "PERPRES No. 35 Tahun 2011",
+   "about": "Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2010-54",
+   "target_bpk_id": 41063,
+   "label": "PERPRES No. 54 Tahun 2010",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 01 Desember 2014.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/67374/Perpres%20Nomor%20172%20Tahun%202014.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:11Z"
+}

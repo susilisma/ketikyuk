@@ -1,0 +1,69 @@
+{
+ "id": "PERPRES-2015-4",
+ "source": "bpk",
+ "bpk_id": 41722,
+ "url": "https://peraturan.bpk.go.id/Details/41722/x",
+ "form": "PERPRES",
+ "form_long": "Peraturan Presiden (Perpres)",
+ "number": "4",
+ "number_raw": "4",
+ "year": 2015,
+ "title": "Peraturan Presiden (Perpres) Nomor 4 Tahun 2015 tentang Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah",
+ "about": "Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah",
+ "issuer": "Pemerintah Pusat",
+ "subject": "PENGADAAN BARANG / JASA - PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PENGELOLAAN KEUANGAN NEGARA / DAERAH",
+ "field": "Alias",
+ "date_enacted": "2015-01-16",
+ "date_promulgated": "2015-01-16",
+ "date_effective": "2015-01-16",
+ "gazette": "LN. 2015 No. 5, TLN No. 5655",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": "PERPRES-2018-16",
+   "target_bpk_id": 73586,
+   "label": "PERPRES No. 16 Tahun 2018",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2014-172",
+   "target_bpk_id": 41690,
+   "label": "PERPRES No. 172 Tahun 2014",
+   "about": "Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2012-70",
+   "target_bpk_id": 41314,
+   "label": "PERPRES No. 70 Tahun 2012",
+   "about": "Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2011-35",
+   "target_bpk_id": 41159,
+   "label": "PERPRES No. 35 Tahun 2011",
+   "about": "Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah"
+  },
+  {
+   "type": "Mengubah",
+   "target": "PERPRES-2010-54",
+   "target_bpk_id": 41063,
+   "label": "PERPRES No. 54 Tahun 2010",
+   "about": "Pengadaan Barang/Jasa Pemerintah"
+  }
+ ],
+ "abstract": "Dalam rangka percepatan pelaksanaan belanja Negara guna percepatan pelaksanaan pembangunan, perlu inovasi terhadap pelaksanaan Pengadaan Barang/Jasa Pemerintah yang dilakukan dengan pemanfaatan teknologi informasi.\nDasar hukum dalam Perpres ini adalah Pasal 4 ayat (1) UUD 1945; UU No. 1 Tahun 2004; PP No. 29 Tahun 2000; dan PP No. 54 Tahun 2010.\nMateri pokok dalam Perpres ini mengatur mengenai tata cara pengadaan barang dan jasa pemerintah secara elektronik, termasuk penggunaan sistem katalog elektronik dan E- Purcasing yang memuat informasi teknis dan harga yang harus dipatuhi oleh Kementrian, Lembaga Daerah, dan Instansi. serta mengatur pelaksanaan pengadaan kerja sama antara pemerintah dan badan usaha swasta serta pengadaan yang didanai oleh APBN dan APBD serta menguatkan peran Lembaga Kebijakan Pengadaan Barang/ Jasa Pemrintah dalam pengembangan sistem pengadaan elektronik nasional.",
+ "note": "Peraturan Presiden (PERPRES) ini mulai berlaku pada tanggal 16 Januari 2015.\nPerpres ini merupakan perubahan keempat atas Perpres No. 54 Tahun 2010\nLampiran file: 36 hlm",
+ "citations": [
+  "UU-2004-1",
+  "PP-2000-29",
+  "PP-2010-54"
+ ],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/63400/Perpres_04_2015.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:10Z"
+}

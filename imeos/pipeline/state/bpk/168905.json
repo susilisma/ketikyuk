@@ -1,0 +1,44 @@
+{
+ "id": "PERBKPM-2019-5",
+ "source": "bpk",
+ "bpk_id": 168905,
+ "url": "https://peraturan.bpk.go.id/Details/168905/x",
+ "form": "PERBKPM",
+ "form_long": "Peraturan Badan Koordinasi Penanaman Modal",
+ "number": "5",
+ "number_raw": "5",
+ "year": 2019,
+ "title": "Peraturan Badan Koordinasi Penanaman Modal Nomor 5 Tahun 2019 tentang Perubahan Atas Peraturan Badan Koordinasi Penanaman Modal Nomor 6 Tahun 2018 Tentang Pedoman Dan Tata Cara Perizinan Dan Fasilitas Penanaman Modal",
+ "about": "Perubahan Atas Peraturan Badan Koordinasi Penanaman Modal Nomor 6 Tahun 2018 Tentang Pedoman Dan Tata Cara Perizinan Dan Fasilitas Penanaman Modal",
+ "issuer": "Badan Koordinasi Penanaman Modal",
+ "subject": "PENANAMAN MODAL DAN INVESTASI - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2019-07-22",
+ "date_promulgated": "2019-07-29",
+ "date_effective": "2019-07-29",
+ "gazette": "BN 2021/ NO 821; http://sipatola.padanglawasutarakab.go.id/: 21 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 168903,
+   "label": "Peraturan BKPM No. 4 Tahun 2021",
+   "about": "Pedoman dan Tata Cara Pelayanan Perizinan Berusaha Berbasis Risiko dan Fasilitas Penanaman Modal"
+  },
+  {
+   "type": "Mengubah",
+   "target": null,
+   "target_bpk_id": 168904,
+   "label": "Peraturan BKPM No. 6 Tahun 2018",
+   "about": "Pedoman dan Tata Cara Perizinan dan Fasilitas Penanaman Modal"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Badan Koordinasi Penanaman Modal ini mulai berlaku pada tanggal 29 Juli 2019.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/161981/PerBKPM%20Nomor%205%20Tahun%202019%20(perubahan%20perban%206_2018).pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:16Z"
+}

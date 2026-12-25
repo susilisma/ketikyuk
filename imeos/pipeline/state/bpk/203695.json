@@ -1,0 +1,135 @@
+{
+ "id": "PERMENKUMHAM-2021-29",
+ "source": "bpk",
+ "bpk_id": 203695,
+ "url": "https://peraturan.bpk.go.id/Details/203695/x",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "29",
+ "number_raw": "29",
+ "year": 2021,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 29 Tahun 2021 tentang Visa dan Izin Tinggal",
+ "about": "Visa dan Izin Tinggal",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "KEWARGANEGARAAN DAN IMIGRASI",
+ "field": "Alias",
+ "date_enacted": "2021-08-16",
+ "date_promulgated": "2021-08-24",
+ "date_effective": "2021-08-24",
+ "gazette": "BN.2021/No.960, peraturan.go.id: 146 hlm.",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 272044,
+   "label": "Permenkumham No. 22 Tahun 2023",
+   "about": "Visa dan Izin Tinggal"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133161,
+   "label": "Permenkumham No. 21 Tahun 2018",
+   "about": "Perubahan atas Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 27 Tahun 2014 tentang Prosedur Teknis Pemberian, Perpanjangan, Penolakan, Pembatalan dan Berakhirnya Izin Tinggal Kunjungan, Izin Tinggal Terbatas, dan Izin Tinggal Tetap Serta Pengecualian dari Kewajiban Memiliki Izin Tinggal"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133275,
+   "label": "Permenkumham No. 51 Tahun 2016",
+   "about": "Perubahan atas Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 24 Tahun 2016 tentang Prosedur Teknis Permohonan dan Pemberian Visa Kunjungan dan Visa Tinggal Terbatas"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133264,
+   "label": "Permenkumham No. 41 Tahun 2016",
+   "about": "Tata Cara Pendaftaran Permohonan, Penyampaian Persetujuan Visa Tinggal Terbatas, dan Pendaftaran Permohonan Izin Tinggal Terbatas Secara Elektronik, Serta Pemberian Izin Tinggal Terbatas Elektronik"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133257,
+   "label": "Permenkumham No. 33 Tahun 2016",
+   "about": "Prosedur Teknis Perpanjangan Izin Tinggal Kunjungan Bagi Orang Asing Eks Warga Negara Indonesia dan Keluarganya Pemegang Visa Kunjungan Beberapa Kali Perjalanan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133248,
+   "label": "Permenkumham No. 24 Tahun 2016",
+   "about": "Prosedur Teknis Permohonan dan Pemberian Visa Kunjungan dan Visa Tinggal Terbatas"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133241,
+   "label": "Permenkumham No. 17 Tahun 2016",
+   "about": "Tempat Pemeriksaan Imigrasi Tertentu, Syarat, dan Tujuan Kedatangan bagi Orang Asing yang Mendapatkan Bebas Visa Kunjungan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133322,
+   "label": "Permenkumham No. 43 Tahun 2015",
+   "about": "Prosedur Teknis Alih Status Izin Tinggal Kunjungan Menjadi Izin Tinggal Terbatas dan Alih Status Izin Tinggal Terbatas Menjadi Izin Tinggal Tetap"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133318,
+   "label": "Permenkumham No. 39 Tahun 2015",
+   "about": "Perubahan Kesembilan Atas Peraturan Menteri Hukum Dan Hak Asasi Manusia Nomor M.HH-01.Gr.01.06 Tahun 2010 Tentang Visa Kunjungan Saat Kedatangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133292,
+   "label": "Permenkumham No. 3 Tahun 2015",
+   "about": "Perubahan Keenam Atas Peraturan Menteri Hukum Dan Hak Asasi Manusia Nomor M.HH-01.GR.01.06 Tahun 2010 Tentang Visa Kunjungan Saat Kedatangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 133351,
+   "label": "Permenkumham No. 27 Tahun 2014",
+   "about": "Prosedur Teknis Pemberian, Perpanjangan, Penolakan, Pembatalan dan Berakhirnya Izin Tinggal Kunjungan, Izin Tinggal Terbatas, dan Izin Tinggal Tetap Serta Pengecualian dari Kewajiban Memiliki Izin Tinggal"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 134411,
+   "label": "Permenkumham No. 19 Tahun 2012",
+   "about": "Perubahan Keempat atas Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor M.HH-01.GR.01.06 Tahun 2010 Tentang Visa Kunjungan Saat Kedatangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 134454,
+   "label": "Permenkumham No. M.HH-04.GR.01.06 Tahun 2010",
+   "about": "Perubahan Kedua atas Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor M.HH-01.GR.01.06 Tahun 2010 tentang Visa Kunjungan Saat Kedatangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 134453,
+   "label": "Permenkumham No. M.HH-03.GR.01.06 Tahun 2010",
+   "about": "Perubahan atas Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor M.HH-01.GR.01.06 Tahun 2010 tentang Visa Kunjungan Saat Kedatangan"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 134447,
+   "label": "Permenkumham No. M.HH-01-GR.01.06 Tahun 2010",
+   "about": "Visa Kunjungan Saat Kedatangan"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 24 Agustus 2021.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/197671/29%20Tahun%202021.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:18Z"
+}

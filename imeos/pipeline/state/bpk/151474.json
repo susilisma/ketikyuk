@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKOMINFO-2014-36",
+ "source": "bpk",
+ "bpk_id": 151474,
+ "url": "https://peraturan.bpk.go.id/Details/151474/x",
+ "form": "PERMENKOMINFO",
+ "form_long": "Peraturan Menteri Komunikasi dan Informatika",
+ "number": "36",
+ "number_raw": "36",
+ "year": 2014,
+ "title": "Peraturan Menteri Komunikasi dan Informatika Nomor 36 Tahun 2014 tentang Tata Cara Pendaftaran Penyelenggara Sistem Elektronik",
+ "about": "Tata Cara Pendaftaran Penyelenggara Sistem Elektronik",
+ "issuer": "Kementerian Komunikasi dan Informatika",
+ "subject": "PERS, POS, DAN PERIKLANAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET",
+ "field": "Alias",
+ "date_enacted": "2014-09-29",
+ "date_promulgated": "2014-09-30",
+ "date_effective": "2014-09-30",
+ "gazette": "BN 2014/NO 1432; KOMINFO.GO.ID; 11 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 203049,
+   "label": "Permenkominfo No. 5 Tahun 2020",
+   "about": "Penyelenggara Sistem Elektronik Lingkup Privat"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Komunikasi dan Informatika ini mulai berlaku pada tanggal 30 September 2014.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/143719/Permen%20Kominfo%20Nomor%2036%20Tahun%202014.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:23Z"
+}

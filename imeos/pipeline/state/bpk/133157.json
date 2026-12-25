@@ -1,0 +1,37 @@
+{
+ "id": "PERMENKUMHAM-2018-16",
+ "source": "bpk",
+ "bpk_id": 133157,
+ "url": "https://peraturan.bpk.go.id/Details/133157/x",
+ "form": "PERMENKUMHAM",
+ "form_long": "Peraturan Menteri Hukum dan HAM",
+ "number": "16",
+ "number_raw": "16",
+ "year": 2018,
+ "title": "Peraturan Menteri Hukum dan HAM Nomor 16 Tahun 2018 tentang Tata Cara Pemberian Visa dan Izin Tinggal Bagi Tenaga Kerja Asing",
+ "about": "Tata Cara Pemberian Visa dan Izin Tinggal Bagi Tenaga Kerja Asing",
+ "issuer": "Kementerian Hukum dan HAM",
+ "subject": "KETENAGAKERJAAN - KEWARGANEGARAAN DAN IMIGRASI",
+ "field": "Alias",
+ "date_enacted": "2018-06-29",
+ "date_promulgated": "2018-07-27",
+ "date_effective": "2018-07-27",
+ "gazette": "BN.2018/NO.988, peraturan.go.id : 18 Hlm",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 272044,
+   "label": "Permenkumham No. 22 Tahun 2023",
+   "about": "Visa dan Izin Tinggal"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Menteri Hukum dan HAM ini mulai berlaku pada tanggal 27 Juli 2018.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/123945/Permenkumham%20Nomor%2016%20Tahun%202018.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:20Z"
+}

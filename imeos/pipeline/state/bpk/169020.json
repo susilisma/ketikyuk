@@ -1,0 +1,45 @@
+{
+ "id": "PERBKPM-2020-6",
+ "source": "bpk",
+ "bpk_id": 169020,
+ "url": "https://peraturan.bpk.go.id/Details/169020/x",
+ "form": "PERBKPM",
+ "form_long": "Peraturan Badan Koordinasi Penanaman Modal",
+ "number": "6",
+ "number_raw": "6",
+ "year": 2020,
+ "title": "Peraturan Badan Koordinasi Penanaman Modal Nomor 6 Tahun 2020 tentang Pedoman dan Tata Cara Pengendalian Pelaksanaan Penanaman Modal",
+ "about": "Pedoman dan Tata Cara Pengendalian Pelaksanaan Penanaman Modal",
+ "issuer": "Badan Koordinasi Penanaman Modal",
+ "subject": "PENANAMAN MODAL DAN INVESTASI - STANDAR / PEDOMAN",
+ "field": "Alias",
+ "date_enacted": "2020-11-06",
+ "date_promulgated": "2020-11-13",
+ "date_effective": "2020-11-13",
+ "gazette": "BN 2021/ NO 1330; https://jdih.bkpm.go.id/ : 69 HLM",
+ "status_bpk": "Tidak Berlaku",
+ "relations": [
+  {
+   "type": "Dicabut dengan",
+   "target": null,
+   "target_bpk_id": 169019,
+   "label": "Peraturan BKPM No. 5 Tahun 2021",
+   "about": "Pedoman dan Tata Cara Pengawasan Perizinan Berusaha Berbasis Risiko"
+  },
+  {
+   "type": "Mencabut",
+   "target": null,
+   "target_bpk_id": 169022,
+   "label": "Peraturan BKPM No. 7 Tahun 2018",
+   "about": "Pedoman dan Tata Cara Pengendalian Pelaksanaan Penanaman Modal"
+  }
+ ],
+ "abstract": "",
+ "note": "Peraturan Badan Koordinasi Penanaman Modal ini mulai berlaku pada tanggal 13 November 2020.",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.bpk.go.id/Download/162100/6._2020_Peraturan_BKPM_.pdf",
+  "https://peraturan.bpk.go.id/Download/162101/6._2020_Peraturan_BKPM_Lampiran_.pdf"
+ ],
+ "fetched_at": "2026-12-25T00:07:21Z"
+}
