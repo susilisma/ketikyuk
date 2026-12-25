@@ -59,7 +59,8 @@ addI18N({
   "e.tobTaxBody": ["定价倒算：HJE ≥ 最低零售价；消费税 + 9.9%×HJE 增值税 + 10%×消费税烟草税（电子烟适用，HPTL 不适用）。用“计算器 → HPTL 消费税”测算。", "Price backwards: HJE ≥ minimum; excise + VAT 9.9%×HJE + cigarette tax 10%×excise (e-cigarettes, not HPTL). Use Calculators → HPTL excise.", "Hitung mundur: HJE ≥ minimum; cukai + PPN 9,9%×HJE + Pajak Rokok 10%×cukai (rokok elektrik, bukan HPTL). Gunakan Kalkulator → Cukai HPTL."],
   "e.minWage": ["最低工资：{r} {v}/月（{y}）", "Minimum wage: {r} {v}/month ({y})", "Upah minimum: {r} {v}/bulan ({y})"],
   "e.laborCost": ["按 {n} 名员工、平均工资 1.5 倍最低工资估算，年人力成本（含雇主 BPJS、THR）约 {v}", "For {n} staff at 1.5× minimum wage, annual labour cost (incl. employer BPJS, THR) ≈ {v}", "Untuk {n} pekerja dengan 1,5× upah minimum, biaya tenaga kerja tahunan (termasuk BPJS pemberi kerja, THR) ≈ {v}"],
-  "e.umpV": ["2027 年最低工资已由各省长公布；这里的数值按新闻报道核对，定薪前请核对省长令原文", "2027 minimum wages have been announced by the governors; the figures here were checked against press reports, so read the governor's decree before setting pay", "Upah minimum 2027 sudah diumumkan gubernur; angka di sini dicek dengan pemberitaan, baca keputusan gubernur sebelum menetapkan upah"],
+  "e.umpSrc": ["官方依据：{s}", "Official source: {s}", "Sumber resmi: {s}"],
+  "e.umpV": ["2027 年最低工资已由各省长公布；这里的数值已与省长决定或省、市政府官网核对。定薪前请再看决定原文，并确认所在行业有没有更高的行业最低工资（UMSP/UMSK）", "The governors have set the 2027 minimum wages; the figures here were checked against their decrees or official provincial and city sites. Read the decree before setting pay, and check whether your sector has a higher sectoral minimum (UMSP/UMSK)", "Upah minimum 2027 sudah ditetapkan gubernur; angka di sini dicocokkan dengan keputusan gubernur atau situs resmi pemerintah provinsi/kota. Baca keputusannya sebelum menetapkan upah, dan periksa apakah sektor Anda memiliki upah minimum sektoral (UMSP/UMSK) yang lebih tinggi"],
   "e.contracts": ["合同与工时", "Contracts & working hours", "Kontrak & waktu kerja"],
   "e.bpjs": ["社保 BPJS（雇主负担约工资的 10–12%）", "BPJS (employer share ≈ 10–12% of wages)", "BPJS (beban pemberi kerja ≈ 10–12% upah)"],
   "e.bpjsTk": ["劳动保障：JKK {j}（按风险等级）+ JKM 0.30% + JHT 3.7% + JP 2%（基数上限 {c}）", "Employment: JKK {j} (by risk class) + JKM 0.30% + JHT 3.7% + JP 2% (cap {c})", "Ketenagakerjaan: JKK {j} (per kelas risiko) + JKM 0,30% + JHT 3,7% + JP 2% (batas {c})"],
@@ -74,7 +75,7 @@ addI18N({
   "e.expatTax": ["外籍人员薪酬缴 PPh 21（税务居民）并加入 BPJS（在印尼工作超过 6 个月；不足 6 个月须投保商业保险）。", "Expat pay is subject to PPh 21 (residents) and BPJS (working more than 6 months; private insurance is compulsory if shorter).", "Gaji TKA dikenai PPh 21 (SPDN) dan BPJS (bekerja lebih dari 6 bulan; kurang dari itu wajib program asuransi)."],
   "e.noExpat": ["无常驻外籍人员", "No resident expatriates", "Tanpa TKA menetap"],
   "e.noExpatBody": ["短期考察使用商务签证不得从事有偿工作；安装设备、售后等技术工作，或在分公司审计、质检超过 1 个月的，应办理临时工作 RPTKA（最长 6 个月，不可延期）+ 工作签证。", "Business visas do not allow paid work; installing machinery, after-sales work, or audit and quality control at a branch for more than 1 month need a temporary-work RPTKA (max 6 months, not extendable) + work visa.", "Visa bisnis tidak mengizinkan bekerja; pemasangan mesin, layanan purnajual, atau audit dan kendali mutu di cabang lebih dari 1 bulan perlu RPTKA pekerjaan sementara (maks. 6 bulan, tidak dapat diperpanjang) + visa kerja."],
-  "e.envLevel": ["环境文件等级（预估）：{l}。以法定清单的活动规模和选址为准；在已有园区 AMDAL 的工业园内改用 RKL-RPL 细化文件", "Environmental document (estimate): {l}. The statutory list (type and scale) and the site decide; inside an estate with its own AMDAL a detailed RKL-RPL applies", "Dokumen lingkungan (perkiraan): {l}. Ditentukan daftar jenis dan skala kegiatan serta lokasi; di kawasan industri yang ber-Amdal berlaku RKL-RPL rinci"],
+  "e.envLevel": ["环境文件等级（按行业和投资额粗估）：{l}。以法定清单的活动规模和选址为准；在已有园区 AMDAL 的工业园内改用 RKL-RPL 细化文件", "Environmental document (rough estimate from sector and investment): {l}. The statutory list (type and scale) and the site decide; inside an estate with its own AMDAL a detailed RKL-RPL applies", "Dokumen lingkungan (perkiraan kasar dari sektor dan nilai investasi): {l}. Ditentukan daftar jenis dan skala kegiatan serta lokasi; di kawasan industri yang ber-Amdal berlaku RKL-RPL rinci"],
   "e.landBld": ["土地与厂房", "Land & buildings", "Tanah & bangunan"],
   "e.officeSite": ["办公/仓储场地", "Office / warehouse premises", "Kantor / gudang"],
   "e.officeBody1": ["租赁写字楼或仓库即可；注意租金预提税（PPh 4(2) 10%）与增值税。", "Lease an office or warehouse; note rent withholding (PPh 4(2) 10%) and VAT.", "Sewa kantor atau gudang; perhatikan PPh 4(2) 10% atas sewa dan PPN."],
@@ -174,18 +175,18 @@ window.ENGINE = (() => {
       { title: T("e.tp"), body: [L(X.tp), T("e.tpBody")], refs: ["PMK-2023-172"] },
       { title: T("e.filing"), body: Ls(X.compliance), refs: [] },
     ];
-    if (input.mode === "pma" && input.investment >= 100) tax.push({ title: T("e.incent"), body: Ls(X.incentives), refs: ["PMK-2020-130", "PMK-2024-136"], v: T("e.incentV") });
+    if (input.mode === "pma" && input.investment >= 100) tax.push({ title: T("e.incent"), body: Ls(X.incentives), refs: ["PMK-2020-130", "PMK-2024-81", "PMK-2024-136"], v: T("e.incentV") });
     if (S.excise) tax.push({ title: T("e.tobTax"), body: [L(K().excise.note), T("e.tobTaxBody")], refs: ["PMK-2024-96", "PMK-2022-63", "PMK-2025-11", "PMK-2026-26"] });
     push("tax", tax);
 
     const Lb = K().labor, lab = [];
     if (input.staff > 0) {
       const ump = Lb.ump.find((u) => u[0] === input.province) || Lb.ump[0];
-      lab.push({ title: T("e.minWage", { r: ump[0], v: idr(ump[1]), y: ump[2] }), body: [L(Lb.minWage), L(Lb.umpNote), T("e.laborCost", { n: input.staff, v: idr(input.staff * ump[1] * 1.5 * 14.3, { short: true }) })], refs: ["UU-2026-27", "PP-2021-36", "PP-2025-49"], v: T("e.umpV") });
+      lab.push({ title: T("e.minWage", { r: ump[0], v: idr(ump[1]), y: ump[2] }), body: [T("e.umpSrc", { s: ump[3] }), L(Lb.minWage), L(Lb.umpNote), T("e.laborCost", { n: input.staff, v: idr(input.staff * ump[1] * 1.5 * 14.3, { short: true }) })], refs: ["UU-2026-27", "PP-2021-36", "PP-2025-49"], v: T("e.umpV") });
       lab.push({ title: T("e.contracts"), body: Ls([Lb.pkwt, Lb.pkwtt, Lb.hours, Lb.thr]), refs: ["UU-2026-27", "PP-2021-35", "PERMENAKER-2016-6"] });
       lab.push({ title: T("e.bpjs"), body: [T("e.bpjsTk", { j: K().bpjs.tk.jkk.map((j) => (j[1] * 100).toFixed(2) + "%").join("/"), c: idr(K().bpjs.tk.jpCap) }), T("e.bpjsKes", { c: idr(K().bpjs.kes.cap) }), L(K().bpjs.tk.jkp)], refs: [], v: T("e.jpV") });
       lab.push({ title: T("e.sever"), body: Ls(Lb.severance), refs: ["UU-2026-27", "PP-2021-35"] });
-      lab.push({ title: T("e.oblig"), body: Ls(Lb.obligations), refs: ["UU-2026-27"] });
+      lab.push({ title: T("e.oblig"), body: Ls(Lb.obligations), refs: ["UU-2026-27", "PERBKPM-2025-5"] });
     } else lab.push({ title: T("e.noStaff"), body: [T("e.noStaffBody")], refs: [] });
     push("labor", lab);
 
@@ -199,7 +200,7 @@ window.ENGINE = (() => {
 
     const site = [];
     if (acts.includes("manufacture") || input.land === "buy") {
-      site.push({ title: T("e.envLevel", { l: envLevel }), body: K().site.env.map((e) => `${e[0]}: ${L(e[1])} — ${L(e[2])}`), refs: ["PP-2021-22"] });
+      site.push({ title: T("e.envLevel", { l: envLevel }), body: K().site.env.map((e) => `${e[0]}: ${L(e[1])} — ${L(e[2])}`), refs: ["PERMENLH-2026-16", "PP-2021-22", "PP-2025-28"] });
       site.push({ title: T("e.landBld"), body: Ls(K().site.land).concat(Ls(K().site.building)), refs: [] });
     } else site.push({ title: T("e.officeSite"), body: [T("e.officeBody1"), T("e.officeBody2")], refs: [] });
     push("site", site);
