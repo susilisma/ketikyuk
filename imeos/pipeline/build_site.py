@@ -22,6 +22,7 @@ from pathlib import Path
 import articles as A
 import classify as C
 import diff as D
+import figures as F
 import parse_pdf as P
 from normalize import citations, extract_citations, mend
 from sources import AGENCIES, BPK_JENIS, MINISTRY_SOURCES
@@ -103,7 +104,8 @@ def sort_date(r):
 def apply_curated_records(recs):
     """Person-checked against the signed text or the issuer's own JDIH page.
     curated/records.json: regulations no crawler has (a source's own record wins once it appears);
-    curated/overrides.json: fields a source states wrongly, e.g. BPK's Tanggal Berlaku set to the signing date."""
+    curated/overrides.json: fields a source states wrongly, e.g. BPK's Tanggal Berlaku set to the signing date;
+    curated/by_image.json: scans whose text layer reads worse than their page images."""
     path = CURATED / "records.json"
     for c in json.loads(path.read_text("utf8")) if path.exists() else []:
         if c["id"] not in recs:
@@ -112,6 +114,10 @@ def apply_curated_records(recs):
     for c in json.loads(path.read_text("utf8")) if path.exists() else []:
         if c["id"] in recs:
             recs[c["id"]].update(c["set"], checked=list(c["set"]))
+    path = CURATED / "by_image.json"
+    for i in json.loads(path.read_text("utf8")) if path.exists() else []:
+        if i in recs:
+            recs[i]["by_image"] = True
 
 
 OTHER_SIDE = {"Mengubah": "Diubah dengan", "Mengubah sebagian": "Diubah sebagian dengan",
@@ -294,6 +300,11 @@ def days_between(a, b):
     return (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
 
 
+def from_scan(t):
+    """Read by OCR because the PDF has no usable text layer. A text read from the page images by choice is the better one."""
+    return bool(t.get("ocr_pages")) and not t.get("by_image")
+
+
 def correct_signing(recs, texts):
     """Signing and promulgation date from the signature page: BPK's, typed by hand, are at times a month or a year off,
     or the one stands for the other, and a start "30 days after promulgation" is then wrong as well. The Ministry of
@@ -304,7 +315,7 @@ def correct_signing(recs, texts):
         r = recs[rid]
         checked = r.get("checked", ())
         annexed = ratifies_perppu(r)  # the text also holds the Perppu, signed on another day
-        printed = {k: None if annexed or t.get("ocr_pages") and r.get(k) else read(t["text"])
+        printed = {k: None if annexed or from_scan(t) and r.get(k) else read(t["text"])
                    for k, read in (("date_enacted", D.enacted_on), ("date_promulgated", D.promulgated_on))}
         new = printed["date_enacted"]
         if new and "date_enacted" not in checked and new != r.get("date_enacted") and int(new[:4]) == r["year"]:
@@ -363,16 +374,28 @@ def correct_starts(recs, texts):
     return changed
 
 
+# figures without words behind them that both the scan's readings leave wrong, seen on the page image: wrong, right, where
+READINGS = json.loads((CURATED / "readings.json").read_text(encoding="utf8"))
+
+
 def ratifies_perppu(rec):
     return re.search(r"Penetapan\s+Peraturan\s+Pemerintah\s+Pengganti\s+Undang", rec.get("title") or "", re.I)
 
 
 def parsed(rec, text):
-    split = A.split_articles(text)
+    text = F.paragraphs(F.numbers(F.repair(A.digits(F.capital_i(P.SHEET.sub("", text))))))
+    for wrong, right, _ in READINGS.get(rec.get("id"), ()):
+        text = text.replace(wrong, right)
+    split, amendment = A.split_articles(text), A.parse_amendment(text)
     if ratifies_perppu(rec):
         split["articles"] += A.annex_law(text)
+    # headings that stay inside an article ("Ketentuan Pasal 5O diubah ... Pasal 5O"): the order of the articles is no guide there
+    names, mentioned = F.article_names(text), F.cited_articles(text)
+    for part in [*split["articles"], *(o for o in amendment["ops"] if "raw" in o), *(x for o in amendment["ops"] for x in o["articles"])] if amendment else split["articles"]:
+        key = "raw" if "raw" in part else "text"
+        part[key] = F.numbers(part[key], names, mentioned, headings=True)
     return {"text": text, "articles": split["articles"], "preamble": split["preamble"][:6000],
-            "amendment": A.parse_amendment(text), "parse_v": A.PARSE_VERSION}
+            "amendment": amendment, "parse_v": A.PARSE_VERSION}
 
 
 def text_for(rec, budget):
@@ -383,10 +406,11 @@ def text_for(rec, budget):
     # BPK sometimes lists the annex as an archive first (PP 22/2021: "... - Lampiran.7z", then the PDF).
     url = next((u for u in rec["pdf"] if not re.search(r"\.(7z|zip|rar)$", u.split("?")[0], re.I)), rec["pdf"][0])
     key = hashlib.sha1(url.encode()).hexdigest()
-    turn = False
+    held, turn = None, False
     if cache.exists():
         c = json.loads(cache.read_text("utf8"))
         if c.get("pdf_key") == key:
+            held = c
             if "stamped" not in c and P.ocr_available() and P.cached(url).exists():
                 c["stamped"] = P.stamped_date(P.cached(url)) if rec["year"] >= 2023 else ""
                 cache.write_text(json.dumps(c, ensure_ascii=False), "utf8")
@@ -394,25 +418,28 @@ def text_for(rec, budget):
                 c.update(parsed(rec, A.unglue(c["text"])))
                 cache.write_text(json.dumps(c, ensure_ascii=False), "utf8")
             # A scan cached before OCR was set up, or read by an older OCR, is read once more.
-            # curated/overrides.json can ask for one text to be read again ("reread": a date) after the reader improved.
-            redo_ocr = (((c.get("needs_ocr") or c.get("ocr_pages")) and c.get("ocr") != P.OCR_VERSION
+            # curated/overrides.json can ask for one text to be read again ("reread": a date) after the reader improved,
+            # curated/by_image.json for its page images instead of its text layer.
+            by_image = bool(rec.get("by_image")) != bool(c.get("by_image"))
+            redo_ocr = (((c.get("needs_ocr") or c.get("ocr_pages")) and c.get("ocr") != P.OCR_VERSION or by_image
                          or rec.get("reread") and c.get("reread") != rec["reread"]) and P.ocr_available())
-            # A text that an older reader left running backwards is put in order from the PDF on disk.
-            turn = (c.get("reader") != P.READER_VERSION and P.cached(url).exists() and P.ocr_available()
-                    and P.runs_backwards(c["text"]))
+            # From the PDF on disk, so without a download: these, and a text that an older reader left running backwards.
+            turn = P.cached(url).exists() and P.ocr_available() and (
+                by_image or c.get("reader") != P.READER_VERSION and P.runs_backwards(c["text"]))
             if not turn and (not redo_ocr or budget <= 0):
                 return c, False
     if budget <= 0 and not turn:
         return None, False
     try:
         path = P.download(url)
-        ex = P.extract(path)
+        ex = P.extract(path, by_image=bool(rec.get("by_image")))
     except Exception as e:  # network / corrupt PDF: skip, retry next run
         print(f"  pdf fail {rec['id']}: {e}")
-        return None, True
+        return held, True
     payload = {"id": rec["id"], "pdf_key": key, "sha1": ex["sha1"], "pages": ex["pages"],
                "ocr_pages": ex["ocr_pages"], "ocr_skipped": ex["ocr_skipped"], "ocr": ex["ocr"], "reader": ex["reader"],
-               "needs_ocr": ex["needs_ocr"], "reread": rec.get("reread"), **parsed(rec, ex["text"])}
+               "needs_ocr": ex["needs_ocr"], "reread": rec.get("reread"),
+               "by_image": bool(rec.get("by_image")), **parsed(rec, ex["text"])}
     if P.ocr_available():
         payload["stamped"] = P.stamped_date(path) if rec["year"] >= 2023 else ""  # stamps began in 2024
     cache.parent.mkdir(parents=True, exist_ok=True)
@@ -558,7 +585,7 @@ def build(max_text=40, min_relevance=55, summarize_docs=True):
             if rid in g["revoked_by"]:
                 # the signed text limits what BPK files as a full revocation: "ketentuan mengenai Persetujuan Penggunaan
                 # Air Tanah ... dalam Permen ESDM 14/2024 dicabut" leaves the rest of that rule in force
-                if not is_whole and not t.get("ocr_pages") and not any(
+                if not is_whole and not from_scan(t) and not any(
                         x.get("source") == "curated" and x.get("target") == rid for x in g["relations"]):
                     link(recs, rid, "Mencabut sebagian", tgt, "text")
                     unrevoke(recs, tgt)

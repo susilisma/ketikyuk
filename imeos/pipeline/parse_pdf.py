@@ -11,17 +11,22 @@ import math
 import os
 import re
 import shutil
+import statistics
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
 from pypdf import PdfReader
 
+from figures import far_apart, settle
+
 HERE = Path(__file__).parent
 CACHE = HERE / "cache" / "pdf"
 logging.getLogger("pypdf").setLevel(logging.ERROR)  # a warning per odd font fills the log and slows the run
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"
 
+# the State Secretariat's sheet number, "SK No 257768 A", also misread and with the catchword of the next page behind it
+SHEET = re.compile(r"(?m)^[^\w\n]{0,3}SK ?N[oOeGcl0]{1,2}\.? ?[\dlIOMNSAtsroiEZ.,'?]{3,8}(?: ?[\dlIOtMN]{1,4}){0,2} ?[A-CSG]{0,2}[.*]?(?: \S.{0,40}?(?:\. ?){2,})?$\n?")
 NOISE = [
     re.compile(r"^\s*-\s*\d+\s*-\s*$"),                      # "- 3 -"
     re.compile(r"^\s*\d+\s*/\s*\d+\s*$"),                    # "3 / 60"
@@ -134,18 +139,50 @@ def _failed_layer(page, text):
         return False
 
 
-def _ocr_image(img):
+def _rows(words):
+    """Lines of text from words and where they stand, (line, left, top, width, height, text). Pieces that Tesseract keeps
+    apart because of a wide gap in a justified line, or as a column of paragraph numbers, are joined again."""
+    pieces = {}
+    for line, *word in words:
+        pieces.setdefault(line, []).append(word)
+    if not pieces:
+        return ""
+    high = statistics.median(w[3] for ws in pieces.values() for w in ws)
+    middle = lambda ws: statistics.median(top + height / 2 for _, top, _, height, _ in ws)
+    rows = []
+    for ws in sorted((sorted(ws) for ws in pieces.values()), key=lambda ws: ws[0][0]):
+        near = [r for r in rows if r[-1][0] + r[-1][2] <= ws[0][0] + high / 2 and abs(middle(r[-3:]) - middle(ws[:3])) < 0.8 * high]
+        if not near:
+            rows.append(ws)
+            continue
+        row = min(near, key=lambda r: abs(middle(r[-3:]) - middle(ws[:3])))
+        left, top, width, height, text = row[-1]
+        if ws[0][0] - left - width < high / 4:  # the cut went through a word: "pembangun" "an"
+            row[-1] = (left, top, ws[0][0] + ws[0][2] - left, height, text + ws.pop(0)[-1])
+        row += ws
+    rows.sort(key=lambda ws: middle(ws[:3]))
+    return "\n".join(" ".join(w[-1] for w in ws) for ws in rows)
+
+
+def _ocr_image(img, by_place=False):
     tess = _tesseract()
     if not tess or img is None:
         return None
+
+    def read(img):
+        if not by_place:
+            return tess.image_to_string(img, lang="ind")
+        d = tess.image_to_data(img, lang="ind", config="--psm 4", output_type=tess.Output.DICT)
+        return _rows([((d["block_num"][i], d["par_num"][i], d["line_num"][i]), d["left"][i], d["top"][i], d["width"][i], d["height"][i], w)
+                      for i, w in enumerate(d["text"]) if w.strip()])
     try:
-        out = tess.image_to_string(img, lang="ind")
+        out = read(img)
         if _reads_as_text(out):
             return out
         # Sideways or upside-down scans come out as gibberish: let Tesseract find the orientation.
         rot = int(re.search(r"Rotate:\s*(\d+)", tess.image_to_osd(img, config="--psm 0")).group(1))
         for angle in dict.fromkeys([-rot, rot]) if rot else []:
-            again = tess.image_to_string(img.rotate(angle, expand=True), lang="ind")
+            again = read(img.rotate(angle, expand=True))
             if len(COMMON.findall(again)) > len(COMMON.findall(out)):
                 out = again
         return out
@@ -204,7 +241,47 @@ def _by_position(page):
     return "\n".join(out)
 
 
-def extract(pdf_path):
+def _letters(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def _letterhead(lines):
+    """How many lines at the top of a page are its letterhead: what OCR makes of the crest, "PRESIDEN", "REPUBLIK
+    INDONESIA" ("RERUDLIK INDONCSIA") and the page number under them ("- 14 -", ".7-", "s 14")."""
+    above = ""
+    for i, line in enumerate(l.strip() for l in lines[:26]):
+        if len(line) > 25:
+            return 0
+        if (re.fullmatch(r"\W*R\w{0,2}P[\w.]{3,9}\s+INDONES\w{1,3}\W*", line)
+                or far_apart(_letters(above), "presiden") <= 3 and far_apart(_letters(line), "republikindonesia") <= 7):
+            below = next((k for k in range(i + 1, len(lines)) if lines[k].strip()), i)
+            number = lines[below].strip()
+            is_number = (len(number) <= 7 and (re.search(r"\d|[-\u2013\u2014_]", number) or len(_letters(number)) <= 2)
+                         and not re.match(r"[A-Za-z]{3}|\(?\w{1,3}[.)](?:\s+\w|$)|[IVXLC]+$", number))  # "Pasal 8", "(2)", "a."
+            return below + 1 if below > i and is_number else i + 1
+        above = line or above
+    return 0
+
+
+def _page_body(text, following):
+    """A page read from its image, without its letterhead and without the catchword at its foot that the page after it
+    repeats ("14. Di antara . . .")."""
+    lines = text.split("\n")
+    lines = lines[_letterhead(lines):]
+    last = next((i for i in range(len(lines) - 1, -1, -1) if lines[i].strip() and not SHEET.match(lines[i])), None)
+    if last is not None and len(lines[last]) <= 45 and re.search(r"(?:\.\s?){2,}$|\u2026\s*$", lines[last].strip()):
+        word, after = _letters(lines[last]), _letters(following[:400])
+        near = min((after[:len(word) + k] for k in (-1, 0, 1)), key=lambda head: far_apart(word, head))
+        # "Pasal 323 ..." before a page that opens with "Pasal 222" stays: fill_gaps reads the number from it
+        if len(word) >= 2 and far_apart(word, near) <= len(word) // 4 and not (
+                re.match(r"p\w{3,4}?\d", word) and re.sub(r"\D", "", word) != re.sub(r"\D", "", near)):
+            lines = lines[:last]
+    return "\n".join(lines)
+
+
+def extract(pdf_path, by_image=False):
+    """`by_image`: every page is read from its picture, line by line, for a scan whose text layer is out of order or badly
+    misread (curated/by_image.json). The paragraph numbers in the margin then stay with their text."""
     reader = PdfReader(str(pdf_path))
     pages = [page.extract_text() or "" for page in reader.pages]
     stored = clean("\n".join(pages))
@@ -215,10 +292,11 @@ def extract(pdf_path):
         # words that run together ("(1)Barangimpor") would hide the numbers, not put them in order
         if back <= was / 2 and kept >= 0.8 * steps and len(COMMON.findall(text)) >= 0.99 * len(COMMON.findall(stored)):
             pages = turned
-    failed_layer = {i for i, t in enumerate(pages) if len(t.strip()) >= 80 and _failed_layer(reader.pages[i], t)}
-    scanned = [i for i, t in enumerate(pages) if len(t.strip()) < 80 or i in failed_layer]
-    todo, skipped = scanned[:OCR_MAX_PAGES], len(scanned[OCR_MAX_PAGES:])
-    ocr_pages = 0
+    failed_layer = {i for i, t in enumerate(pages) if not by_image and len(t.strip()) >= 80 and _failed_layer(reader.pages[i], t)}
+    scanned = [i for i, t in enumerate(pages) if by_image or len(t.strip()) < 80 or i in failed_layer]
+    most = len(pages) if by_image else OCR_MAX_PAGES  # the few rules on that list are read whole, once
+    todo, skipped = scanned[:most], len(scanned[most:])
+    ocr_pages, fresh, stored_pages = 0, 0, list(pages)
     if todo and ocr_available():
         # Each OCR call runs tesseract.exe in its own process, so threads give real parallelism.
         # Images are decoded here in small batches: pypdf shares one file stream, and a whole
@@ -229,13 +307,20 @@ def extract(pdf_path):
             for k in range(0, len(todo), workers):
                 batch = todo[k:k + workers]
                 imgs = [_page_image(pdf_path, reader.pages[i], i) for i in batch]
-                for i, o in zip(batch, pool.map(_ocr_image, imgs)):
+                for i, o in zip(batch, pool.map(lambda img: _ocr_image(img, by_image), imgs)):
                     better = (i not in failed_layer or len(COMMON.findall(o or "")) > len(COMMON.findall(pages[i]))
                               or _stray(o) < _stray(pages[i]))
                     if o and len(o.strip()) >= 80 and better:
+                        fresh += len(pages[i].strip()) < 80
                         pages[i], ocr_pages = o, ocr_pages + 1
-    failed = len(todo) - ocr_pages
+    if by_image:
+        for i in range(len(pages) - 1, -1, -1):  # from the last page: each needs the start of the next one
+            pages[i] = _page_body(pages[i], pages[i + 1] if i + 1 < len(pages) else "")
+    # a page without a picture keeps its text layer: only one with next to no text is missing
+    failed = sum(len(t.strip()) < 80 for t in stored_pages) - fresh if by_image else len(todo) - ocr_pages
     text = clean("\n".join(pages))
+    if by_image:
+        text = settle(text, clean("\n".join(stored_pages)))
     return {
         "text": text,
         "pages": len(pages),
@@ -332,4 +417,13 @@ if __name__ == "__main__":  # self-check
     assert runs_backwards("MEMUTUSKAN:\n" + "".join(reversed(art)))
     # articles named one under the other in the elucidation do not count
     assert countdowns("MEMUTUSKAN:\n" + "".join(art) + "x " * 1000 + "\nPENJELASAN\n" + "".join(reversed(art)))[0] == 0
+    word = lambda line, left, top, text: (line, left, top, 22 * len(text), 30, text)
+    assert _rows([word(1, 100, 10, "(1)"), word(2, 200, 12, "Rencana"), word(2, 380, 11, "nasional"), word(3, 700, 14, "dilakukan"), word(4, 200, 70, "memperhati"),
+                  word(5, 422, 81, "kan"), word(5, 700, 82, "dengan"), word(6, 450, 130, "Pasal"), word(6, 580, 131, "8")]) == "(1) Rencana nasional dilakukan\nmemperhatikan dengan\nPasal 8"
+    crest = "PS\n\nb -G\nPRESIDEN\nREPUSLIK INDONESIA\n-.4-\n\n"
+    assert _page_body(crest + "Pasal 5\nisi.\n\n14. Diantara...\nSK No 257768 A\n", "14. Di antara Pasal 5 dan") == "\nPasal 5\nisi.\n"
+    assert _page_body("PRESIDEN\nREPUBLIK |6NDONESIA\nPasal 8\nisi", "") == "Pasal 8\nisi" == _page_body("~ &\nPRESMDEN\nREPUBLUIK INDOONLSIA\n.3.-\nPasal 8\nisi", "")
+    assert _page_body("PRESIDEN\nREPUBLIK INDONESIA\n(2)\nisi", "") == "(2)\nisi" and _page_body("PRESIDEN REPUBLIK INDONESIA,\nMenimbang", "").startswith("PRESIDEN")
+    assert _page_body("Pasal 5\na. x;\nb. dan lain-lain ...", "Pasal 6") == "Pasal 5\na. x;\nb. dan lain-lain ..."
+    assert _page_body("isi.\nPasal 323...", "Pasal 222\n(1) x") == "isi.\nPasal 323..." and _page_body("isi.\nPasal 323...", "Pasal 323\n(1) x") == "isi."
     print("self-check ok")

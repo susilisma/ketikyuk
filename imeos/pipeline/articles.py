@@ -3,6 +3,7 @@ amendment instructions of "Perubahan atas ..." regulations.
 """
 import re
 
+from figures import far_apart
 from normalize import CITE, extract_citations
 
 # digits as scans misread them: "Pasal 1O2", "Pasal l8", "Pasal T4", and "26E}" for 26B
@@ -61,7 +62,7 @@ def _readings(token):
     return out
 
 
-def article_no(token, last, ahead=()):
+def article_no(token, last, ahead=(), heading=True):
     """(number, suffix) a heading stands for, or None when it cannot be told.
 
     `last` is the article before it, `ahead` the numbers of the next clean headings. "1O" is 10 after article 9, but
@@ -83,6 +84,8 @@ def article_no(token, last, ahead=()):
     m = CLEAN_NO.fullmatch(token)
     if token == f"{last[0]}8" and last[1] == "A":
         return last[0], "B"  # "388" after 38A
+    if heading and m and m.group(2) in ("O", "I") and int(m.group(1)) == last[0] + 1 >= 10:
+        return last[0] + 1, ""  # "110O" after 109: a stray mark, for 110-O would need 110-N before it
     if m and m.group(2).endswith("O"):
         return readings[0]
     if m and not m.group(2) and any(n < int(token) for n in ahead):  # the numbers after it are lower: a letter misread?
@@ -118,6 +121,8 @@ def loose_no(line, last, ahead, stray=False):
         return None
     end = re.sub(r"[^A-Za-z0-9]", "", line.split()[-1])  # "Pasal ?" has no number, whatever its l looks like
     due = next((n for n in ahead if n > last[0]), None)  # the next heading that can be read
+    if c[-1] in "OIl" and re.fullmatch(rf"[A-Za-z]{{3,6}}{last[0] + 1}", c[:-1]) and (due is None or due > last[0] + 1):
+        return last[0] + 1, ""  # "Pasa!l 331I" after 330
     after = [(last[0], chr(ord(last[1]) + 1))] if len(last[1]) == 1 and last[1] < "Z" else []
     for n, suffix in after + [(last[0] + k, "") for k in (1, 2, 3)]:
         tail = f"{n}{suffix}"
@@ -192,6 +197,82 @@ def _reversed_page(pre, following):
     return out
 
 
+_LOOKS = str.maketrans("OoQUDlIi|!jJLtrZzSs$GTBg", "000001111111111225556789")
+_NOT_PASAL = re.compile(r"(?i)pada|para|pasar|pajak|pusat|pasca|papan|perda|paket|pukul|pidana")
+
+
+def heading_token(line):
+    """What stands for the number in a line that looks like the heading of an article, however the scan spoiled it:
+    "l13" in "Pasal l13 |", "331I" in "Pasa!l 331I", "105" in "BPasal 105". None for any other line."""
+    line = line.strip()
+    if len(line) > 18 or re.search(r"\. ?\.|…", line) or PASAL_ROMAN.match(line):  # "Pasal 9 ..." at the foot of a page
+        return None
+    for s in (re.sub(r"\s+[^\w\s]$|(?<=\w)[^\w\s.,;:$!|]$", "", line), line):
+        m = (re.fullmatch(r"\W{0,3}(\S{4,7}|\S{2,5} \S{1,3})\s+([^\s.,;:]{1,6}(?:\s\w{1,2})?)", s)
+             or re.fullmatch(r"(Pasa[lIi1J!|])(\d{1,4}[A-Z]?)", s))
+        word = re.sub(r"^\w{0,2}(?=[PF])", "", re.sub(r"[^A-Za-z0-9]", "", m[1])) if m else ""
+        if (word[:1] in tuple("PpF") and far_apart(word, "Pasal") <= 2 and not _NOT_PASAL.fullmatch(word)
+                or re.fullmatch(r"a[s5]a[lIi1]", word) and not line[0].isalnum()):  # "” asal 68"
+            return m[2].replace(" ", "")
+    return None
+
+
+def fill_gaps(lines):
+    """Between "Pasal 125" and "Pasal 127" the one other line that looks like a heading is Pasal 126, whatever the scan
+    made of its number: "Pasal 129", "Pasal 1Z6", "Pasal l26 |". So too for up to six in a row. Changes `lines`."""
+    # a law that amends others puts their articles between its own, in no order that can be relied on
+    restates = any(re.search(r"sehingga\s+(?:menjadi\s+)?berbunyi", l) for l in lines)
+
+    def stands_alone(i):  # not a reference that the end of a line cut off
+        before = next((l.strip() for l in reversed(lines[max(0, i - 4):i]) if l.strip()), "")
+        below = next((l.strip() for l in lines[i + 1:i + 4] if l.strip()), "")
+        return not _MID_SENTENCE.search(before) and re.match(r"[(A-Z0-9\[{]", below)
+
+    def stands_for(i, token, number, n, gap):
+        if token[-1] in ".,:;":
+            return token[:-1] == str(n)
+        if re.fullmatch(rf"\W*P\w{{3,5}}\s*{n}\s*(?:\. ?\.|\u2026).*", next((l.strip() for l in reversed(lines[max(0, i - 3):i]) if l.strip()), "")):
+            return True  # the foot of the page before announces it: "Pasal 323 ..."
+        if restates and number is not None and number != n:
+            return False
+        inserted = re.fullmatch(r"([\dOolIi|]+)[A-Z]{1,2}", token)  # "12A" between 11 and 13 is an article of its own
+        if inserted and abs(int(inserted[1].translate(_LOOKS)) - n) <= gap:
+            return False
+        far = min(far_apart(token, str(n)), far_apart(token.translate(_LOOKS), str(n)))
+        return far <= 1 or gap == 1 and number is None and far <= 2 <= len(str(n))
+
+    for stops in (False, True):  # "Pasal 101." is as a rule the end of a sentence: counted only where 101 is still missing
+        heads = []  # line, number where it can be read, what stands for the number
+        for i, raw in enumerate(lines):
+            m = re.fullmatch(r"\s*Pasal\s+(\d+)\s*([.,:;]?)\s*", raw)
+            token = m[1] + m[2] if m else heading_token(raw)
+            if token and (stops or token[-1] not in ".,:;"):
+                heads.append((i, int(m[1]) if m and not m[2] else None, token))
+
+        def follows(k, n, way):  # one of the next headings in that direction carries on from n
+            near = heads[k + 1:k + 4] if way > 0 else heads[max(0, k - 3):k]
+            return any(x == n + way for _, x, _ in near)
+        for k in range(len(heads)):
+            a = heads[k][1]
+            for gap in range(1, 7) if a is not None else ():
+                q = k + gap + 1
+                if q >= len(heads) or heads[q][1] != a + gap + 1 or not (a == 1 or follows(k, a, -1) or follows(q, a + gap + 1, 1)):
+                    continue
+                due = [(i, token, number, a + 1 + j) for j, (i, number, token) in enumerate(heads[k + 1:q])]
+                held = [token.translate(_LOOKS) for _, token, _, _ in due]
+                if any(h != str(n) and h.isdigit() and a < int(h) <= a + gap and held[int(h) - a - 1] != h for h, (*_, n) in zip(held, due)):
+                    break  # 89, 87, 88 between 86 and 90: pages in the wrong order, every number is right
+                if held[0] == str(a) and len(re.sub(r"[^a-z]", "", " ".join(lines[heads[k][0] + 1:due[0][0]]))) < 40:
+                    break  # the heading at the foot of a page and again on the next
+                if any(token[-1] in ".,:;" and any(x == n for _, x, _ in heads[q:q + 4]) for _, token, _, n in due):
+                    break  # "Pasal 16." announces the next page, whose layer holds "Pasal 17" before "Pasal 16"
+                if all(stands_alone(i) and stands_for(i, token, number, n, gap) for i, token, number, n in due):
+                    for j, (i, _, _, n) in enumerate(due):
+                        lines[i], heads[k + 1 + j] = f"Pasal {n}", (i, n, str(n))
+                break
+    return lines
+
+
 def split_articles(text):
     """Return {"preamble": str, "articles": [{"no", "chapter", "text"}], "closing": str}."""
     lines = text.split("\n")
@@ -206,6 +287,7 @@ def split_articles(text):
     last = (0, "")
     first = next((i for i, l in enumerate(lines) if PASAL.match(l.strip())), 0)
     stop = next((i for i, l in enumerate(lines) if i > first and STOP.match(l.strip())), len(lines))
+    lines[:stop] = fill_gaps(lines[:stop])
     clean = [(i, int(m.group(1))) for i, l in enumerate(lines[:stop]) if (m := re.match(r"\s*Pasal\s+(\d+)\s*$", l))]
     if clean and (early := _reversed_page(pre, clean[0][1])):
         articles, last = early, (len(early), "")
@@ -291,6 +373,10 @@ def annex_law(text):
     return [{**a, "chapter": "LAMPIRAN" + (f" · {a['chapter']}" if a["chapter"] else "")} for a in arts]
 
 
+# "sebagaimana dimaksud pada ayat" at the end of a line: the "(1)" below it is no new paragraph
+_REFERS = re.compile(r"\bayat(?:\s\(\S{1,3}\),?\s(?:dan|atau|dan/atau|sampai\sdengan))?$", re.I)
+
+
 def reflow(t):
     """Join PDF line wraps but keep ayat "(1)", list "a." and "1." items on their own lines."""
     out = []
@@ -298,7 +384,8 @@ def reflow(t):
         line = line.strip()
         if not line:
             continue
-        starts_item = re.match(r"^(\(\d+[a-z]?\)|[a-z]\.|\d+\.|[a-z]\)|\d+\))\s", line)
+        starts_item = re.match(r"^(\(\d+[a-z]?\)|[a-z]\.|\d+\.|[a-z]\)|\d+\))\s", line) and not (
+            out and line[0] == "(" and _REFERS.search(out[-1][-60:]))
         if out and not starts_item and not out[-1].endswith((":", ";")):
             out[-1] += " " + line
         else:
@@ -316,7 +403,7 @@ def _loose(words):
 
 
 _IN, _CHANGED = _loose("ketentuan da") + r"\s?[li1]\s?a\s?m", _loose("diubah")
-_FOLLOWS = _loose("sebagai") + r"\s*[bh]\s?[ec]\s?r\s?[il1]\s?k\s?\S{1,3}\s?t"  # also "sebagaiberikut", "sebagai herikut", "berikr.rt"
+_FOLLOWS = _loose("sebaga") + r"\s?[a-z]\s*[bh]\s?[ec]\s?r\s?[il1]\s?k\s?\S{1,3}\s?t"  # also "sebagaiberikut", "sebagar herikut", "berikr.rt"
 AMEND_HEAD = re.compile(
     rf"(?:(?:Beberapa\s+)?{_IN}\s+(?P<target>(?:(?!{_IN}\s|MEMUTUSKAN).)+?)"
     rf"|\n\s*Pasal\s*[I1l]\s*\n\s*(?P<rule>(?:Undang|Peraturan|Keputusan)(?:(?!\n\s*Pasal\s*(?:II|\d)).){{20,6000}}?))"
@@ -381,15 +468,16 @@ _ET = r"\s?e\s?t(?!er)\S[\w€ ]{3,7}(?:\b|(?<=n)(?=ayat|huruf|angka|Pasal))"  #
 _KET = rf"(?-i:K){_ET}"  # "Pasal 25 diubah dan / ketentuan Pasal 25 ayat (4) dihapus" is one instruction
 # what is done to an article: "Pasal16dihapus", "Pasul 39 dihapu a"; not "Pasal 26C Verifikasi ... dilakukan"
 _DONE = r"(?:\b|(?<=[\dIVX]))(?:d\s?i\s?(?:hap|h\w{2,6}\s*\.|ubah|sisip|tambah|ganti)|tetap\b)"
-ITEM = re.compile(rf"(?:^|\n){_NO}\s?\.\s*(?=K{_ET}|D\s?[il][.\s]*antara|Pas\w{{1,2}}(?=(?:\s*\S+)?\s*\.\s?\.|\s*\S[^.:;]{{0,200}}?{_DONE})"
+ITEM = re.compile(rf"(?:^|\n){_NO}(?:\s?\.\s*|- (?=K|Di))(?=K{_ET}|D\s?[il][.\s]*antara|Pas\w{{1,2}}(?=(?:\s*\S+)?\s*\.\s?\.|\s*\S[^.:;]{{0,200}}?{_DONE})"
                   rf"|BAB|(?:B[ae]gian|Paragraf|Dalam\s+Ba\w+)[^.:;]{{0,80}}?{_DONE}|(?:Me(?:ngubah|nambah\w*|ngganti|nghapus)\s+)?Lampiran|Penjelasan|Judul|Setelah)"
                   # no number: a sentence that says which article it changes and that the new wording follows
                   rf"|\n(?-i:[^a-z\n]){{0,12}}?(?=(?:{_KET}|(?-i:S)etelah)\s(?:[^.:]|berikut\s*:){{0,200}}?\bPas\S{{0,2}}\s?\S+(?:[^.:]|berikut\s*:){{0,300}}?"
-                  r"\b(?:diubah|dihapus|ditambah\w*|disisipkan)\b[^.:]{0,300}?\bberbunyi\b)"
+                  r"\b(?:di\s?ubah|dihapus|ditambah\w*|disisipkan)\b[^.:]{0,300}?\bberbunyi\b)"
                   # or one that needs no new wording, after a finished sentence or a page header
                   rf"|(?<=[.:;])\s*(?:\n(?-i:[^a-z\n])*)*\n(?={_KET}\s[^.:]{{0,160}}?\bPasal\s+\S+[^.:]{{0,160}}?\b(?:diubah|dihapus|ditambah\w*|disisipkan)\b"
                   r"|Pasal\s+\S+\s+dihapus\.?\s*\n|Penjelasan\s+Pasal\s[^.:]{0,160}?\bdiubah\b|Judul\s+(?:BAB|Bagian|Paragraf)\s[^.:]{0,100}?\bdiubah\b|Dalam\s+Bagian\s[^.:]{0,100}?\bditambahkan\b)"
-                  r"|\n(?:\d{1,3}\s+)?(?=(?-i:Di)\s*antara\s+(?:Pasal|ayat|huruf|angka|Bab|Bagian|Paragra\w)\s?[^.:]{0,120}?\bdi(?:sisip|tambah)kan\b)", re.I)
+                  r"|\n\d{1,3}\s+(?=Pasal\s+\S+\s+dihapus\.?\s*\n)"
+                  r"|\n(?:\d{1,3}\s+|\$\d\.\s*|-\s*)?(?=(?-i:Di)\s*antara\s+(?:Pasal|ayat|huruf|angka|Bab|Bagian|Paragra\w)\s?[^.:]{0,120}?\bdi(?:sisip|tambah)kan\b)", re.I)
 # instructions before the opening or after the closing article: the text layer holds the pages out of order (Perpres 89/2025)
 STRAY = re.compile(rf"\n\s*{_NO}\s?\.\s*(?:K{_ET}|D\s?[il][.\s]*antara|Pasal\s*\d)[^.:;]{{0,260}}?\b(?:diubah|disisipkan|dihapus|berbunyi)", re.I)
 # an instruction ends with "berikut:" or a full stop and can wrap across lines; "ayat (1) dihapus, ayat (2) diubah ..." goes on
@@ -404,7 +492,7 @@ REF = re.compile(r"\bPasal\s*(\d+[A-Z]{0,2})\b")
 KEPT = re.compile(r"^Penjelasan|substansi\s+tetap|\btetap\s+dengan\s+peruba", re.I)  # only the elucidation changes
 # "Ketentuan . . ." at the foot of a page announces the next instruction; the page header follows it
 _AGAIN = re.compile(r"\n[ \t]*(?:[\dlIO]{1,3}\s?\.?\s*)?(Ket.ntuan|Di\s*antara|Setelah|Judul|Penjelasan|Pasal\s+\w+)[ \t]?(?:[.,…][ \t]?){2,}(?![^\n]*\bdi\s?(?:hapus|ubah|sisip))[^\n]{0,30}\n"
-                    r"(?:(?![^\n]*\bdi\s?(?:hapus|ubah|sisip))[^\n]{0,40}\n){0,6}?[^\n]{0,8}?(?=\1\b)", re.I)
+                    r"(?:(?![^\n]*\bdi\s?(?:hapus|ubah|sisip))[^\n]{0,40}\n){0,16}?[^\n]{0,8}?(?=\1\b)", re.I)
 CATCHWORD = re.compile(r"(?:Ketentuan|Di\s*antara|Penjelasan|Setelah|Pasal(?:\s+\S+)?)?[\s.,…]*(?:\n(?-i:[^a-z\n])*)*", re.I)
 VERB = re.compile(r"di\s*ubah|(?:\b|(?<=\d))di\s*h\w+|di\s*sisip|di\s*tambah|di\s*ganti|berbunyi|berikut|\btetap\b", re.I)
 OP_ANNEX = re.compile(r"Lampiran", re.I)
@@ -417,7 +505,7 @@ def clean_refs(instruction):
     instruction = re.sub(r"(?:(?<![a-z])|(?<=sehingga)|(?<=\bdan))P\s?a\s?s\s?(?:a\s?(?:-?[lIit!)]|1|d)|ul|d)[-,]?\s?(?=[\dlITOg]{1,3}(?:[A-Z]{0,2}\b|\b|[^\w\s]|berbunyi|di[a-z]))",
                          " Pasal ", instruction, flags=re.I)
     instruction = re.sub(r"(\bPasal \d+[A-Z]{0,2})(?=berbunyi|di[a-z]{4})", r"\1 ", re.sub(r"\s+", " ", instruction)).strip()
-    for spoilt, right in ((r"(\bPasal \d{0,2})g(?=[\dA-Z])", r"\g<1>8"), (r"(\bPasal \d+)\s?/\\", r"\1A"), (r"(\bPasal [\dlI]+)E!", r"\1B"),
+    for spoilt, right in ((r"^(Ketentuan Pasal )[Il](?= (?:angka|ayat|huruf|di))", r"\g<1>1"), (r"(\bPasal \d{0,2})g(?=[\dA-Z])", r"\g<1>8"), (r"(\bPasal \d+)\s?/\\", r"\1A"), (r"(\bPasal [\dlI]+)E!", r"\1B"),
                           (r"(\bPasal \d+[A-Z])\.([A-Z])\b", r"\1\2"), (r"\b(antar\w Pasal )[IlL](?= dan\b)", r"\g<1>1")):
         instruction = re.sub(spoilt, right, instruction)  # "6gD" 68D, "35/\" 35A, "73E!" 73B, "3A.J" 3AJ, "antara Pasal I dan Pasal 2"
     for _ in range(3):  # "Pasal 5 B", "Pasal 1 1", "Pasal lT IA"
@@ -427,7 +515,7 @@ def clean_refs(instruction):
     def fix(m):
         nonlocal last
         token = m.group(1)  # "278A, 2788, 278C": no law has article 2788
-        no = article_no(token, last, (last[0] + 1,) if len(token) == 4 and last[1] else ()) or next(iter(_readings(token)), None)
+        no = article_no(token, last, (last[0] + 1,) if len(token) == 4 and last[1] else (), heading=False) or next(iter(_readings(token)), None)
         last = no or last
         return f"Pasal {no[0]}{no[1]}" if no else m.group(0)
     return re.sub(r"\bPasal\s+(?![IVXL]+\b)([\dOoQUlIiLtrTSs]{1,4}(?:A?[A-Z]?|E[}lIt]))(?=[\s,.;:)^]|$)", fix, instruction)
@@ -466,9 +554,10 @@ def named_articles(block, names, inserted=False):
         return parsed
     found, todo = [], list(names)
     for line in block.split("\n"):
-        c = re.sub(r"[^A-Za-z0-9!|]", "", re.sub(r",\{\s*$|/\\\s*$", "A", re.sub(r"E\s?[!}]\s*$", "B", line)))  # "68,{" 68A, "11E!" 11B
+        c = re.sub(r"(?<=\d)\)\s*$", "1", re.sub(r",\{\s*$|/\\\s*$", "A", re.sub(r"E\s?[!}]\s*$", "B", line)))  # "4)" 41, "68,{" 68A, "11E!" 11B
+        c = re.sub(r"[^A-Za-z0-9!|]", "", c)
         k = next((i for i, n in enumerate(todo) if len(line.strip()) <= 16 and not re.search(r"\.\s?\.", line)
-                  and re.fullmatch(r"[PpF][aeoqA][sSe5](?:[aeo]\w|d)", c[:-len(n)]) and c[-len(n):].translate(_ALIKE) == n.translate(_ALIKE)), None)
+                  and re.fullmatch(r"[PpF][aeoqA][sSe5](?:[aeou]\w{1,2}|d)", c[:-len(n)]) and c[-len(n):].translate(_ALIKE) == n.translate(_ALIKE)), None)
         if k is not None:
             found.append({"no": todo[k], "chapter": None, "text": []})
             todo = todo[k + 1:]
@@ -544,9 +633,10 @@ def parse_amendment(text):
     body = _AGAIN.sub(lambda c: "\n" if c[1].lower().startswith("pasal") and not re.match(r"Pasal\s+\w+\s+dihapus", c.string[c.end():])
                       else "\n1. ", ":\n" + body)
 
-    def listed(at):  # "1. Pasal 69 ayat (1);" belongs to a list in the new text of an article: nothing is done to it
+    def listed(at):  # "1. Pasal 69 ayat (1);", "141. Ketahanan Pangan adalah ..." belong to a list in the new text of an article: nothing is done to them
         head = body[at:at + 600]
-        return ((head[:1].islower() or re.match(r"Pasal|Lampiran|Setelah", head, re.I)) and not re.match(r"Pasal(?:\s+\S+)?\s*\.\s*\.", head, re.I)
+        return ((head[:1].islower() or re.match(r"Pasal|Lampiran|Setelah|K(?!\s?e\s?t\s?[ec€]\s?n(?!aga|tera))", head, re.I))
+                and not re.match(r"Pasal(?:\s+\S+)?\s*\.\s*\.", head, re.I)
                 and not VERB.search(re.split(r";|[.:]\s", head, maxsplit=1)[0]))
 
     items = [mm for mm in ITEM.finditer(body) if not listed(mm.end())]
@@ -562,6 +652,22 @@ def parse_amendment(text):
 
 
 if __name__ == "__main__":
+    def headings(*names):
+        text = "MEMUTUSKAN:\n" + "".join(f"{n}\nSetiap orang wajib melapor kepada Menteri.\n" for n in names)
+        return [a["no"] for a in split_articles(text)["articles"]]
+    assert headings("Pasal 1", "Pasal 2", "Pasal 9", "Pasal 4", "Pasal 5") == ["1", "2", "3", "4", "5"]
+    assert headings("Pasal 1", "Pasal 2", "Pasal 3 l", "Pasal 4", "Pasal S |", "Pasai $", "Pasal 7") == ["1", "2", "3", "4", "5", "6", "7"]
+    assert headings("Pasal 1", "Pasal 2", "Pasal 2A", "Pasal 4", "Pasal 5") == ["1", "2", "2A", "4", "5"]  # 3 is left out
+    assert headings("Pasal 11", "Pasal 12", "Pasal l13 |", "Pasal 14", "Pasa!l 1S", "BPasal 16", "Pasal 17") == [str(n) for n in range(11, 18)]
+    assert headings("Pasal 108", "Pasal 109", "Pasal 110O") == ["108", "109", "110"]
+    assert headings("Pasal 14", "Pasal 15", "Pasal 16.", "Pasal 17", "Pasal 16", "Pasal 18", "Pasal 19") == ["14", "15", "17", "16", "18", "19"]
+    assert headings("Pasal 66", "Pasal 67", "\u201d asal 68", "Pasal 69", "Pasal 70.", "Pasal 71") == ["66", "67", "68", "69", "70", "71"]
+    assert fill_gaps(["Pasal 3", "A", "Pasal 5", "A", "Pasal 4", "A", "Pasal 6"])[2] == "Pasal 5"
+    assert fill_gaps(["Pasal 10", "A", "Pasal 11", "A", "Pasal 1lA", "A", "Pasal 13", "A", "Pasal 14"])[4] == "Pasal 1lA"
+    assert fill_gaps(["Pasal 345", "A", "Pasal 346", "A", "Pasal 3547", "Sesuai", "Pasal 292,", "Pasal 348", "A"])[4] == "Pasal 347"
+    assert [heading_token(l) for l in ("Paragraf 2", "Pasal 45.", "Pada 12", "Pasal 1 13", "Pasal 27 .")] == [None, None, None, "113", "27"]
+    assert reflow("(2) Sanksi sebagaimana dimaksud pada ayat\n(1) berupa:\na. denda, ayat (1) atau\n(2) huruf c;\nb. ayat (3),\nc. izin\n(3) Tiga.") == (
+        "(2) Sanksi sebagaimana dimaksud pada ayat (1) berupa:\na. denda, ayat (1) atau (2) huruf c;\nb. ayat (3),\nc. izin\n(3) Tiga.")
     assert named_rule("Peraturan Pemerintah Nomor 29 Tahun 2O2l tentang Penyelenggaraan Bidang Perdagangan") == "PP-2021-29"
     # the first number is unreadable: the next one is an earlier amendment, not the amended rule
     assert named_rule("Undang-Undang Nomor T Tahun 1983 sebagaimana telah diubah dengan Undang-Undang Nomor 36 Tahun 2008") is None
@@ -633,6 +739,7 @@ if __name__ == "__main__":
     assert clean_refs("yakni Pasal 69M, Pasal 69N, dan Pasal 69O; Pasal I angka 2") == "yakni Pasal 69M, Pasal 69N, dan Pasal 69O; Pasal I angka 2"
     assert clean_refs("yakni Pasal 278A, Pasal 2788, Pasal 278N, Pasal 2780") == "yakni Pasal 278A, Pasal 278B, Pasal 278N, Pasal 278O"
     assert clean_refs("Pasal 5 dan Pasal 58") == "Pasal 5 dan Pasal 58"
+    assert clean_refs("Ketentuan ayat (1) Pasal 1O diubah") == "Ketentuan ayat (1) Pasal 10 diubah"
     lost = "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 42 Tahun 2024 diubah sebagai berikut:\nKetentuan Pasal 160 diubah sehingga " \
            "berbunyi sebagai berikut:\nPasal 160\n(4) Dihapus.\nKetentuan Pasal 161 diubah sehingga berbunyi sebagai\nberikut:\nPasal 161\n(1) x"
     assert [(o["op"], o["pasal"]) for o in parse_amendment(lost)["ops"]] == [("modify", ["160"]), ("modify", ["161"])]
