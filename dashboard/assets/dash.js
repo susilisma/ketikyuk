@@ -186,6 +186,26 @@ function donutStatus(real) {
   const segs = ST_ORDER.map(st => { const v = real.filter(p => p.status === st).length; return { st, v, color: ST_COLOR[st], title: `${stName(st)} ${v}` }; }).filter(s => s.v);
   return `<div class="donut-wrap">${svgDonut(segs, [fmtFull(real.length), '条'])}<div class="dlist">${segs.map(s => `<div><span data-go="posts?status=${s.st}" style="cursor:pointer">${pill(s.st)}</span><span class="num">${s.v} <small>${Math.round(s.v / total * 100)}%</small></span></div>`).join('')}</div></div>`;
 }
+function attention(real, stats) {
+  const chips = [];
+  const due = real.filter(p => p.due).length;
+  if (due) chips.push({ t: `${due} 条到时间·待确认`, go: 'posts?due=1', cls: 'warn', title: '定时时间已过、表里还没改成已发' });
+  const WIN = { wechat_article: 6, wechat_image: 6, toutiao_article: 7, xhs: 14, rednote: 14, zhihu: 2 };
+  const over = real.filter(p => p.status === 'scheduled' && WIN[p.platform] && p.date > addDays(TODAY, WIN[p.platform]));
+  if (over.length) chips.push({ t: `${over.length} 条写着已定时但超出平台定时窗口`, go: 'posts?status=scheduled', cls: 'bad', title: '平台不允许提前这么久定时，多半是表写错了：' + over.slice(0, 6).map(p => `${p.pl.short} ${p.code || p.title.slice(0, 12)} ${md(p.date)}`).join('；') });
+  const zd = {}; real.filter(p => p.platform === 'zhihu' && p.date >= TODAY && PENDING.has(p.status)).forEach(p => { zd[p.date] = (zd[p.date] || 0) + 1; });
+  const zover = Object.entries(zd).filter(([, n]) => n > 4);
+  if (zover.length) chips.push({ t: `知乎 ${zover.length} 天排了超过 4 篇`, go: 'calendar', cls: 'bad', title: '知乎 24 小时最多 4 篇：' + zover.map(([d, n]) => `${md(d)} ${n} 篇`).join('，') });
+  const qr = real.filter(p => p.pl.needs_qr && p.status === 'draft' && !p.due && p.date && p.date <= addDays(TODAY, 6)).length;
+  if (qr) chips.push({ t: `公众号 ${qr} 篇草稿等扫码`, go: 'ops', cls: 'warn', title: '6 天内要发、还没定时的公众号草稿' });
+  const stale = GROUPS.filter(g => { const s = snapsFor(g); return s.length && daysBetween(s[s.length - 1].asof.slice(0, 10), TODAY) >= 7; });
+  if (stale.length) chips.push({ t: `${stale.length} 个账号的快照超过 7 天`, go: 'analytics', cls: 'muted', title: stale.map(g => PLIST.find(p => p.group === g).short).join('、') });
+  const silent = ACTIVE.filter(pl => stats[pl.id].days != null && stats[pl.id].days >= 7);
+  if (silent.length) chips.push({ t: `${silent.map(pl => pl.short).join('、')} 7 天以上没发`, go: 'ops', cls: 'warn' });
+  const paused = real.filter(p => p.status === 'paused').length;
+  if (paused) chips.push({ t: `${paused} 条暂停中`, go: 'posts?status=paused', cls: 'muted', title: '排期表写了「停」' });
+  return chips.length ? `<div class="attn"><span class="attn-l">需要注意</span>${chips.map(c => `<span class="attn-chip a-${c.cls}" data-go="${c.go}" role="link" tabindex="0" title="${esc(c.title || '')}">${esc(c.t)}</span>`).join('')}</div>` : '';
+}
 function viewOverview() {
   const real = P.filter(p => !p.pl.task);
   const cnt = st => real.filter(p => p.status === st).length;
@@ -224,7 +244,7 @@ function viewOverview() {
       </div></div>`;
   });
   const inactive = PLIST.filter(pl => !pl.task && !ACTIVE.includes(pl)).map(pl => `<div class="pcard" style="--c:${pl.color};opacity:.8"><div class="pcard-h"><div><div class="pcard-n">${esc(pl.name)}</div><div class="pcard-a">${esc(pl.account)}</div></div><span class="health h-none">${esc(pl.window)}</span></div><div class="pcard-f" style="margin-top:10px"><span style="white-space:normal">${esc(pl.limits)}</span></div></div>`);
-  return `<section class="sec"><div class="kpis">${tiles.map(tile).join('')}</div><div class="summary">${summary}</div></section>
+  return `<section class="sec"><div class="kpis">${tiles.map(tile).join('')}</div>${attention(real, stats)}<div class="summary">${summary}</div></section>
   <section class="sec"><div class="sec-h"><h2>各平台状态</h2><span class="sub">点卡片看该平台明细 · 粉丝数来自复盘快照，不是实时</span></div><div class="pcards">${cards.join('')}${inactive.join('')}</div></section>
   <section class="sec grid2"><div class="card"><h3>每周发布节奏</h3><div class="mut" style="font-size:12.5px;margin-bottom:6px">按周（周一起）数每个平台的条数；红虚线是本周，浅色是未来的排期</div>${cadence()}<div class="legend">${ACTIVE.map(pl => `<span><i style="background:${pl.color}"></i>${esc(pl.short)}</span>`).join('')}</div></div>
   <div class="card"><h3>全部条目状态 <small>不含头条合集任务</small></h3>${donutStatus(real)}</div></section>`;
@@ -325,16 +345,27 @@ function viewAnalytics() {
   const agg = key => { const o = {}; P.filter(p => p.metrics && p.metrics.views != null && p[key]).forEach(p => { const e = o[p[key]] || (o[p[key]] = { n: 0, v: 0 }); e.n++; e.v += p.metrics.views; }); return o; };
   const svRows = Object.entries(agg('series')).map(([sid, e]) => ({ label: esc(SERIES[sid] ? (SERIES[sid].short || SERIES[sid].name) : sid), v: Math.round(e.v / e.n), sub: `${e.n} 篇` })).sort((a, b) => b.v - a.v);
   const pvRows = Object.entries(agg('platform')).map(([pid, e]) => ({ label: ppill(pid), v: Math.round(e.v / e.n), sub: `${e.n} 篇`, color: PL[pid].color })).sort((a, b) => b.v - a.v);
+  const MKEYS = [['followers', '粉丝'], ['exposure', '曝光'], ['views', '阅读'], ['ctr', '点击率'], ['likes', '点赞'], ['wow', '在看'], ['favorites', '收藏'], ['comments', '评论'], ['shares', '分享'], ['fans_from_post', '涨粉'], ['dm', '私信']];
+  const avail = Object.fromEntries(GROUPS.map(g => [g, new Set()]));
+  D.snapshots.account.forEach(s => { if (avail[s.platform]) MKEYS.forEach(([k]) => { if (s[k] != null) avail[s.platform].add(k); }); });
+  D.snapshots.posts.forEach(s => { const g = PL[s.platform] && PL[s.platform].group; if (g && avail[g]) MKEYS.forEach(([k]) => { if (s[k] != null) avail[g].add(k); }); });
+  const availTbl = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>平台</th>${MKEYS.map(([, l]) => `<th style="text-align:center">${l}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><td style="white-space:nowrap">${ppill(r.pls[0].id)}</td>${MKEYS.map(([k]) => `<td style="text-align:center">${avail[r.g].has(k) ? '<span style="color:var(--ok);font-weight:700">✓</span>' : '<span class="mut">—</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const fresh = rows.map(r => `<div><span>${ppill(r.pls[0].id)}</span>${r.latest ? `<span class="num">${daysBetween(r.latest.asof.slice(0, 10), TODAY)} 天前 <small>${md(r.latest.asof)}</small></span>` : '<span class="mut">没有快照</span>'}</div>`).join('');
   return `<section class="sec"><div class="sec-h"><h2>账号总览</h2><span class="sub">数字来自复盘底表的账号快照（人工从各后台抄的），不是实时</span></div><div class="card" style="padding:0">${tbl}</div></section>
   <section class="sec"><div class="card"><div class="sec-h" style="margin:0 0 8px"><h3 style="margin:0">走势 · ${METRICS[fm]}</h3><div class="seg">${Object.entries(METRICS).map(([k, v]) => `<button type="button" data-fm="${k}" class="${k === fm ? 'on' : ''}">${v}</button>`).join('')}</div></div>${lines.length ? svgLines(lines, xs) + `<div class="legend">${lines.map(l => `<span><i style="background:${l.color}"></i>${esc(l.name)}</span>`).join('')}</div>` : '<div class="empty">这项还没有数据</div>'}<div class="mut" style="font-size:12.5px;margin-top:6px">目前只有 ${xs.length} 次快照（${xs.map(md).join('、')}）。每次复盘往复盘底表加一行，这里就多一个点。</div></div></section>
   <section class="sec"><div class="sec-h"><h2>漏斗 · 曝光 → 阅读 → 互动 → 涨粉</h2><span class="sub">按最新一次账号快照</span></div><div class="grid3">${funnels.join('') || '<div class="empty">没有带曝光或阅读的快照</div>'}</div></section>
   <section class="sec"><div class="card"><div class="sec-h" style="margin:0 0 8px"><h3 style="margin:0">内容排行 <small>${withM.length} 篇有数据</small></h3><div class="seg">${Object.entries(MK).map(([k, v]) => `<button type="button" data-metric="${k}" class="${k === mk ? 'on' : ''}">${v}</button>`).join('')}</div></div>${topHtml}</div></section>
-  <section class="sec grid3"><div class="card"><h3>各系列篇均阅读</h3>${svRows.length ? hbars(svRows) : '<div class="empty">没有数据</div>'}</div><div class="card"><h3>各平台篇均阅读</h3>${pvRows.length ? hbars(pvRows) : '<div class="empty">没有数据</div>'}</div><div class="card"><h3>快照新鲜度</h3><div class="dlist">${fresh}</div><div class="mut" style="font-size:12.5px;margin-top:10px">补数据：往 <code>dashboard/pipeline/metrics_manual.csv</code> 加一行（日期、平台、粉丝总数、阅读…），重跑脚本即可。</div></div></section>`;
+  <section class="sec grid3"><div class="card"><h3>各系列篇均阅读</h3>${svRows.length ? hbars(svRows) : '<div class="empty">没有数据</div>'}</div><div class="card"><h3>各平台篇均阅读</h3>${pvRows.length ? hbars(pvRows) : '<div class="empty">没有数据</div>'}</div><div class="card"><h3>快照新鲜度</h3><div class="dlist">${fresh}</div><div class="mut" style="font-size:12.5px;margin-top:10px">补数据：往 <code>dashboard/pipeline/metrics_manual.csv</code> 加一行（日期、平台、粉丝总数、阅读…），重跑脚本即可。</div></div></section>
+  <section class="sec"><div class="sec-h"><h2>各平台后台给过哪些数</h2><span class="sub">按已有快照统计：✓ 抄到过，— 没抄到过或后台不给；没有的数在表里是空，不是 0</span></div><div class="card" style="padding:0">${availTbl}</div></section>`;
 }
 
 /* ====================== 全部明细 ====================== */
-const F = { platform: new Set(), status: new Set(), series: '', q: '', from: '', to: '', hook: false, due: false, limit: 150 };
+const F = { platform: new Set(), status: new Set(), series: '', q: '', from: '', to: '', hook: false, due: false, limit: 150, sort: 'date', dir: 1 };
+function sorter() {
+  const k = F.sort, dir = F.dir, pi = Object.fromEntries(PLIST.map((p, i) => [p.id, i]));
+  const key = p => k === 'date' ? (p.dtc || '9999') : k === 'platform' ? pi[p.platform] : k === 'status' ? ST_ORDER.indexOf(p.status) : k === 'series' ? (p.sr ? p.sr.name : '') : k === 'code' ? (p.code || '') : (p.title || '');
+  return (a, b) => { const x = key(a), y = key(b); return ((x < y ? -1 : x > y ? 1 : 0) * dir) || byTime(a, b); };
+}
 function applyQS(qs) {
   F.platform = new Set((qs.get('platform') || '').split(',').filter(Boolean)); F.status = new Set((qs.get('status') || '').split(',').filter(Boolean));
   F.series = qs.get('series') || ''; F.q = qs.get('q') || ''; F.from = qs.get('from') || ''; F.to = qs.get('to') || ''; F.hook = qs.get('hook') === '1'; F.due = qs.get('due') === '1'; F.limit = 150;
@@ -343,7 +374,7 @@ function filtered() {
   const q = F.q.trim().toLowerCase();
   return P.filter(p => (!F.platform.size || F.platform.has(p.platform)) && (!F.status.size || F.status.has(p.status)) && (!F.series || p.series === F.series)
     && (!F.hook || p.hook) && (!F.due || p.due) && (!F.from || (p.date || '') >= F.from) && (!F.to || (p.date || '9999') <= F.to)
-    && (!q || [p.title, p.code, p.collection, p.status_raw].some(s => (s || '').toLowerCase().includes(q)))).sort(byTime);
+    && (!q || [p.title, p.code, p.collection, p.status_raw].some(s => (s || '').toLowerCase().includes(q)))).sort(sorter());
 }
 function viewPosts() {
   const rows = filtered(), shown = rows.slice(0, F.limit), { base, cards, hooks, y27 } = seriesOrdered();
@@ -354,7 +385,7 @@ function viewPosts() {
   const stats = ST_ORDER.map(st => [st, rows.filter(p => p.status === st).length]).filter(x => x[1]);
   return `<section class="sec"><div class="filters"><input type="search" id="fq" placeholder="搜标题 / 编号 / 合集 / 表里原话" value="${esc(F.q)}"><select id="fseries"><option value="">全部系列</option>${sopts}</select><input type="date" id="ffrom" value="${F.from}" title="起"><input type="date" id="fto" value="${F.to}" title="止"><button type="button" class="btn" id="fclear">清除</button><button type="button" class="btn" id="fcsv">导出 CSV</button></div><div class="fchips">${pchips}</div><div class="fchips">${schips}</div>
   <div class="count">共 <b>${rows.length}</b> 条${stats.length ? ' · ' + stats.map(([st, n]) => `${stName(st)} ${n}`).join('，') : ''}${rows.length > shown.length ? `，先显示 ${shown.length} 条` : ''}</div>
-  <div class="card" style="padding:0"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>日期</th><th>时间</th><th>平台</th><th>编号</th><th>标题</th><th>系列</th><th>状态</th><th>合集</th><th>来源</th></tr></thead><tbody>${shown.map(p => `<tr class="row" data-id="${esc(p.id)}"><td class="num" style="white-space:nowrap">${p.date ? mdw(p.date) : '—'}</td><td class="num">${p.time ? esc(p.time) : '—'}${p.time_approx ? '<span class="approx">约</span>' : ''}</td><td>${ppill(p.platform)}</td><td>${p.code ? `<code>${esc(p.code)}</code>` : ''}</td><td class="title-cell"><div class="ell" title="${esc(p.title)}">${esc(p.title)}${p.hook ? '<span class="hookmark">钩子</span>' : ''}</div></td><td style="white-space:nowrap">${p.sr ? esc(p.sr.short || p.sr.name) : ''}</td><td style="white-space:nowrap">${pill(p.status, p.due)}</td><td class="mut coll" title="${esc(p.collection || '')}">${esc(p.collection || '')}</td><td class="mut" style="font-size:12px;white-space:nowrap">${esc(p.source || '')}</td></tr>`).join('')}</tbody></table></div></div>${rows.length > shown.length ? `<button type="button" class="btn btn-more" id="fmore">再显示 150 条（还有 ${rows.length - shown.length} 条）</button>` : ''}</section>`;
+  <div class="card" style="padding:0"><div class="tbl-wrap"><table class="tbl"><thead><tr>${[['date', '日期'], ['', '时间'], ['platform', '平台'], ['code', '编号'], ['title', '标题'], ['series', '系列'], ['status', '状态'], ['', '合集'], ['', '来源']].map(([k, l]) => k ? `<th><button type="button" class="sortbtn${F.sort === k ? ' on' : ''}" data-sort="${k}">${l}${F.sort === k ? (F.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>` : `<th>${l}</th>`).join('')}</tr></thead><tbody>${shown.map(p => `<tr class="row" data-id="${esc(p.id)}"><td class="num" style="white-space:nowrap">${p.date ? mdw(p.date) : '—'}</td><td class="num">${p.time ? esc(p.time) : '—'}${p.time_approx ? '<span class="approx">约</span>' : ''}</td><td>${ppill(p.platform)}</td><td>${p.code ? `<code>${esc(p.code)}</code>` : ''}</td><td class="title-cell"><div class="ell" title="${esc(p.title)}">${esc(p.title)}${p.hook ? '<span class="hookmark">钩子</span>' : ''}</div></td><td style="white-space:nowrap">${p.sr ? esc(p.sr.short || p.sr.name) : ''}</td><td style="white-space:nowrap">${pill(p.status, p.due)}</td><td class="mut coll" title="${esc(p.collection || '')}">${esc(p.collection || '')}</td><td class="mut" style="font-size:12px;white-space:nowrap">${esc(p.source || '')}</td></tr>`).join('')}</tbody></table></div></div>${rows.length > shown.length ? `<button type="button" class="btn btn-more" id="fmore">再显示 150 条（还有 ${rows.length - shown.length} 条）</button>` : ''}</section>`;
 }
 function exportCSV(rows) {
   const cols = [['日期', p => p.date], ['时间', p => p.time], ['平台', p => p.pl.name], ['编号', p => p.code], ['标题', p => p.title], ['系列', p => p.sr ? p.sr.name : p.series],
@@ -419,6 +450,7 @@ const toggle = (set, v) => { if (set.has(v)) set.delete(v); else set.add(v); };
 let qt = 0;
 function bind() {
   $('#app').addEventListener('click', e => {
+    const sb = e.target.closest('[data-sort]'); if (sb) { if (F.sort === sb.dataset.sort) F.dir = -F.dir; else { F.sort = sb.dataset.sort; F.dir = 1; } render(); return; }
     const go = e.target.closest('[data-go]'); if (go) { location.hash = go.dataset.go; return; }
     const row = e.target.closest('[data-id]'); if (row) { openPost(row.dataset.id); return; }
     const cal = e.target.closest('[data-cal]'); if (cal) { const n = +cal.dataset.cal; if (n === 0) state.calMonth = TODAY.slice(0, 7); else { const [y, m] = state.calMonth.split('-').map(Number); state.calMonth = new Date(Date.UTC(y, m - 1 + n, 1)).toISOString().slice(0, 7); } render(); return; }
