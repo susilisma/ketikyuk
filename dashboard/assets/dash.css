@@ -275,6 +275,17 @@ pre{background:var(--que-bg);padding:10px 12px;border-radius:8px;overflow:auto;f
   .chip#asof{font-size:11px;padding:3px 8px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* 今天要动手的 / 扫码批次 / 日历订阅 / 提示 */
+.tagr{font-size:11px;color:var(--warn);border:1px solid currentColor;border-radius:999px;padding:0 6px;line-height:16px}
+.card.act{border-left:4px solid var(--warn)}.card.act.act-muted{border-left-color:var(--mut)}.card.act.act-bad{border-left-color:var(--bad)}
+.batch+.batch{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.batch-h{font-size:13.5px;margin-bottom:6px;color:var(--mut)}.batch-h b{color:var(--ink)}.batch-h .bad{color:var(--bad);font-weight:700}
+.icsrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.icsrow code{font-size:12px;word-break:break-all;flex:1 1 220px;background:var(--bg);padding:6px 8px;border-radius:6px}
+.linkbtn{background:none;border:0;color:var(--acc);cursor:pointer;font:inherit;font-size:13px;padding:0;margin-left:6px;text-decoration:underline;white-space:nowrap}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:60;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.offline{background:var(--due-bg);color:var(--due-fg);border-radius:var(--r2);padding:8px 12px;margin:10px 16px 0;font-size:13px}@media (min-width:1212px){.offline{max-width:1148px;margin:10px auto 0}}
+.chip#asof.stale{color:var(--bad);border-color:var(--bad)}
 
 /* 追加：日历两栏、可点的 KPI、矩阵感叹号 */
 .cal-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:14px}

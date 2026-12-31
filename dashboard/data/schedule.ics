@@ -1,0 +1,1818 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ketikyuk//content dashboard//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ketikyuk 内容排期
+X-WR-TIMEZONE:Asia/Jakarta
+X-WR-CALDESC:全平台内容看板的排期，时间是 WIB（雅加达
+ ）
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:rednote-pitfalls-2-2026-12-30-09-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T020000Z
+DTEND:20261230T023000Z
+SUMMARY:[rednote 英文] Indonesia company setup pitfalls (2/5)
+DESCRIPTION:状态：已定时\n编号：pitfalls-2 · 系列：pitfalls\
+ n合集：Indonesia Pitfalls\n表里原话：定时 12-30 09:00
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-pitfalls-3-2026-12-30-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T043000Z
+DTEND:20261230T050000Z
+SUMMARY:[rednote 英文] Indonesia tax and money pitfalls (3/5)
+DESCRIPTION:状态：已定时\n编号：pitfalls-3 · 系列：pitfalls\
+ n合集：Indonesia Pitfalls\n表里原话：定时 12-30 11:30
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-pitfalls-4-2026-12-30-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T070000Z
+DTEND:20261230T073000Z
+SUMMARY:[rednote 英文] Labour pitfalls in Indonesia (4/5)
+DESCRIPTION:状态：已定时\n编号：pitfalls-4 · 系列：pitfalls\
+ n合集：Indonesia Pitfalls\n表里原话：定时 12-30 14:00
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-pitfalls-5-2026-12-30-16-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T093000Z
+DTEND:20261230T100000Z
+SUMMARY:[rednote 英文] Import\, product and data pitfalls (5/5)
+DESCRIPTION:状态：已定时\n编号：pitfalls-5 · 系列：pitfalls\
+ n合集：Indonesia Pitfalls\n表里原话：定时 12-30 16:30
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-T07-2026-12-30-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T120000Z
+DTEND:20261230T123000Z
+SUMMARY:[头条文章] 印尼公司登记新规：年度报告逾期不
+ 交，法律部系统封锁访问（钩子·译文解读）（钩子）
+DESCRIPTION:状态：已定时\n编号：T07 · 系列：hooks\n表里原
+ 话：已定时（后台「将于 12-30 20:00 发布」北京时间，Sh
+ owTime 1798632000 核过；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S1-3-2026-12-30-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T120000Z
+DTEND:20261230T123000Z
+SUMMARY:[头条文章] 2027进出口：5个新节点
+DESCRIPTION:状态：已定时\n编号：S1-3 · 系列：S1\n表里原
+ 话：已定时（后台显示 12-30 20:00 北京时间，即 19:00 WIB
+ ）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S1-3-2026-12-30-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T120000Z
+DTEND:20261230T123000Z
+SUMMARY:[公众号文章] 2027进出口：5个新节点
+DESCRIPTION:状态：已定时\n编号：S1-3 · 系列：S1\n合集：
+ 印尼2027新规日历\n表里原话：已定时 12-30 19:00 WIB，不
+ 开群发（她 12-26 14:35 前扫码，14:36 在「定时发表」列
+ 表里核过），内容是 v4 版
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S1-3-2026-12-30-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T120000Z
+DTEND:20261230T123000Z
+SUMMARY:[公众号贴图] 2027进出口：5个新节点
+DESCRIPTION:状态：已定时\n编号：S1-3 · 系列：S1\n表里原
+ 话：已定时 12-30 19:00 WIB（她 12-26 14:35 前扫码，14:36 在
+ 「定时发表」列表里核过），内容是 v4 版
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S1-3-2026-12-30-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T120000Z
+DTEND:20261230T123000Z
+SUMMARY:[小红书] 2027进出口：5个新节点
+DESCRIPTION:状态：已定时\n编号：S1-3 · 系列：S1\n合集：
+ 印尼2027新规日历\n表里原话：已定时（后台显示北京时
+ 间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-T07-2026-12-30-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T130000Z
+DTEND:20261230T133000Z
+SUMMARY:[公众号文章] 钩子 T07 译文解读·避坑（钩子）
+DESCRIPTION:状态：已定时\n编号：T07 · 系列：hooks\n表里原
+ 话：已定时（按 9.1 排期表；后台状态以其他表为准）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-T07-2026-12-30-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T130000Z
+DTEND:20261230T133000Z
+SUMMARY:[公众号贴图] 钩子 T07 译文解读·避坑（钩子）
+DESCRIPTION:状态：已定时\n编号：T07 · 系列：hooks\n表里原
+ 话：已定时（按 9.1 排期表；后台状态以其他表为准）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-T07-2026-12-30-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261230T130000Z
+DTEND:20261230T133000Z
+SUMMARY:[小红书] 印尼公司登记：年度报告不交会被锁（
+ 钩子）
+DESCRIPTION:状态：已定时\n编号：T07 · 系列：hooks\n合集：
+ 印尼投资避坑清单\n表里原话：已定时（后台 2026-12-30 2
+ 1:00 北京时间，8 张图、6 个话题，只有一份；主会话 12
+ -24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S1-1-2026-12-31-09-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T020000Z
+DTEND:20261231T023000Z
+SUMMARY:[rednote 英文] Indonesia 2027: 12 dates to know (1/5)
+DESCRIPTION:状态：已定时\n编号：S1-1 · 系列：S1\n合集：In
+ donesia 2027 Rules\n表里原话：已定时（12-31 09:00 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S1-2-2026-12-31-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T043000Z
+DTEND:20261231T050000Z
+SUMMARY:[rednote 英文] Indonesia tax dates for 2027 (2/5)
+DESCRIPTION:状态：已定时\n编号：S1-2 · 系列：S1\n合集：In
+ donesia 2027 Rules\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S1-3-2026-12-31-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T070000Z
+DTEND:20261231T073000Z
+SUMMARY:[rednote 英文] Import and export: 5 new dates (3/5)
+DESCRIPTION:状态：已定时\n编号：S1-3 · 系列：S1\n合集：In
+ donesia 2027 Rules\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S1-4-2026-12-31-16-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T093000Z
+DTEND:20261231T100000Z
+SUMMARY:[rednote 英文] Product rules: 5 deadlines ahead (4/5)
+DESCRIPTION:状态：已定时\n编号：S1-4 · 系列：S1\n合集：In
+ donesia 2027 Rules\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-T06-2026-12-31-18-10@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T111000Z
+DTEND:20261231T114000Z
+SUMMARY:[知乎] 钩子 T06 译文解读·数据电商（钩子）
+DESCRIPTION:状态：已定时\n编号：T06 · 系列：hooks\n表里原
+ 话：已定时（主会话 12-30，知乎后台核过，正文逐字一
+ 致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S1-4-2026-12-31-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T120000Z
+DTEND:20261231T123000Z
+SUMMARY:[头条文章] 2027印尼产品准入5个期限一张表（4/5）
+DESCRIPTION:状态：已定时\n编号：S1-4 · 系列：S1\n表里原
+ 话：已定时（后台显示 12-31 20:00，ShowTime 1798718400；12-26
+  14:24 换成 v4，时间没变，已过审，修改次数剩 3）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S1-4-2026-12-31-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T120000Z
+DTEND:20261231T123000Z
+SUMMARY:[公众号文章] 2027产品准入：5个期限
+DESCRIPTION:状态：已定时\n编号：S1-4 · 系列：S1\n合集：
+ 印尼2027新规日历\n表里原话：已定时 12-31 19:00 WIB，不
+ 开群发
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S1-4-2026-12-31-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T120000Z
+DTEND:20261231T123000Z
+SUMMARY:[公众号贴图] 2027产品准入：5个期限
+DESCRIPTION:状态：已定时\n编号：S1-4 · 系列：S1\n表里原
+ 话：已定时 12-31 19:00 WIB
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S1-4-2026-12-31-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T120000Z
+DTEND:20261231T123000Z
+SUMMARY:[小红书] 2027产品准入：5个期限
+DESCRIPTION:状态：已定时\n编号：S1-4 · 系列：S1\n合集：
+ 印尼2027新规日历\n表里原话：已定时（后台显示北京时
+ 间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-T07-2026-12-31-20-12@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20261231T131200Z
+DTEND:20261231T134200Z
+SUMMARY:[知乎] 钩子 T07 译文解读·避坑（钩子）
+DESCRIPTION:状态：已定时\n编号：T07 · 系列：hooks\n表里原
+ 话：已定时（主会话 12-30，知乎后台核过，正文逐字一
+ 致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S1-5-2027-01-01-09-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T020000Z
+DTEND:20270101T023000Z
+SUMMARY:[rednote 英文] Indonesia's 2027 minimum wage is live
+DESCRIPTION:状态：已定时\n编号：S1-5 · 系列：S1\n合集：In
+ donesia 2027 Rules\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-A3-2027-01-01-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T043000Z
+DTEND:20270101T050000Z
+SUMMARY:[rednote 英文] New labour law: 3 things bosses miss（钩子）
+DESCRIPTION:状态：已定时\n编号：A3 · 系列：cards\n合集：I
+ ndonesia Fact Cards\n表里原话：已定时（后台显示 WIB）（
+ 排完时审核中）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-A1-2027-01-01-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T070000Z
+DTEND:20270101T073000Z
+SUMMARY:[rednote 英文] Missing one document? No filing date（钩子）
+DESCRIPTION:状态：已定时\n编号：A1 · 系列：cards\n合集：I
+ ndonesia Fact Cards\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S1-5-2027-01-01-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T090000Z
+DTEND:20270101T093000Z
+SUMMARY:[知乎] 今天起印尼最低工资涨了
+DESCRIPTION:状态：已定时\n编号：S1-5 · 系列：S1\n表里原
+ 话：已定时（主会话 12-30，知乎后台核过，正文逐字一
+ 致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-A2-2027-01-01-16-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T093000Z
+DTEND:20270101T100000Z
+SUMMARY:[rednote 英文] Halal deadline: which year is it?（钩子）
+DESCRIPTION:状态：已定时\n编号：A2 · 系列：cards\n合集：I
+ ndonesia Fact Cards\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S1-5-2027-01-01-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T120000Z
+DTEND:20270101T123000Z
+SUMMARY:[头条文章] 2027年印尼最低工资今天生效：7省一览
+ （5/5）
+DESCRIPTION:状态：已定时\n编号：S1-5 · 系列：S1\n表里原
+ 话：已定时（后台「将于 2027-01-01 20:00 发布」，北京时
+ 间；编号 7722458463858590218，正文和文件逐字一致，已过
+ 审）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-T04-2027-01-01-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T120000Z
+DTEND:20270101T123000Z
+SUMMARY:[头条微头条] 印尼进口新规：忘报月报，手里的
+ 批文也被冻…（7 张图）（钩子）
+DESCRIPTION:状态：排队\n编号：T04 · 系列：hooks\n表里原话
+ ：待当天发（12-27 错过；同上，补到 1-1 发；草稿还在
+ 草稿箱）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S1-5-2027-01-01-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T120000Z
+DTEND:20270101T123000Z
+SUMMARY:[公众号文章] 今天起印尼最低工资涨了
+DESCRIPTION:状态：已定时\n编号：S1-5 · 系列：S1\n合集：
+ 印尼2027新规日历\n表里原话：已定时 1-1 19:00 WIB，不开
+ 群发（她 12-26 上午扫码，07:48 在「定时发表」列表里
+ 核过）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S1-5-2027-01-01-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T120000Z
+DTEND:20270101T123000Z
+SUMMARY:[公众号贴图] 今天起印尼最低工资涨了
+DESCRIPTION:状态：已定时\n编号：S1-5 · 系列：S1\n表里原
+ 话：已定时 1-1 19:00 WIB（她 12-26 上午扫码，07:48 在「定
+ 时发表」列表里核过）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S1-5-2027-01-01-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270101T120000Z
+DTEND:20270101T123000Z
+SUMMARY:[小红书] 今天起印尼最低工资涨了
+DESCRIPTION:状态：已定时\n编号：S1-5 · 系列：S1\n合集：
+ 印尼2027新规日历\n表里原话：已定时（后台显示北京时
+ 间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-B7-2027-01-02-09-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T020000Z
+DTEND:20270102T023000Z
+SUMMARY:[rednote 英文] Severance after 3 years: how much?（钩子）
+DESCRIPTION:状态：已定时\n编号：B7 · 系列：cards\n合集：I
+ ndonesia Fact Cards\n表里原话：已定时（后台显示 WIB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-B6-2027-01-02-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T043000Z
+DTEND:20270102T050000Z
+SUMMARY:[rednote 英文] Cost of one employee in 2027（钩子）
+DESCRIPTION:状态：已定时\n编号：B6 · 系列：cards\n合集：I
+ ndonesia Fact Cards\n表里原话：已定时（后台显示 WIB）（
+ 排完时审核中）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T01-2027-01-02-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T070000Z
+DTEND:20270102T073000Z
+SUMMARY:[rednote 英文] Indonesia's labour law: 7 key provisions（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T01 · 系列：hooks\n合集：
+ Hire in Indonesia\n表里原话：已定时（后台 2027/1/2 14:00 WIB
+ ，7 张图、5 个话题，只有一份；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T02-2027-01-02-16-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T093000Z
+DTEND:20270102T100000Z
+SUMMARY:[rednote 英文] Indonesia tightens paid-up capital rules（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T02 · 系列：hooks\n合集：
+ Invest in Indonesia\n表里原话：已定时（后台 2027/1/2 16:30 WI
+ B，8 张图、2 个话题（字数已满），只有一份；主会话 
+ 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-B6-2027-01-02-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T120000Z
+DTEND:20270102T123000Z
+SUMMARY:[头条微头条] 2027年在印尼雇一名员工，一年要花
+ 多少？…（4 张图）（钩子）
+DESCRIPTION:状态：排队\n编号：B6 · 系列：cards\n表里原话
+ ：待当天发
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-B6-2027-01-02-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T120000Z
+DTEND:20270102T123000Z
+SUMMARY:[公众号贴图] 在印尼雇一个人，一年花多少（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：B6 · 系列：cards\n表里原
+ 话：已定时 1-2 19:00 WIB（不群发；她 12-31 扫码，16:57 在
+ 「定时发表」列表里核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-B6-2027-01-02-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270102T120000Z
+DTEND:20270102T123000Z
+SUMMARY:[小红书] 在印尼雇一个人，一年花多少（钩子）
+DESCRIPTION:状态：已定时\n编号：B6 · 系列：cards\n合集：
+ 印尼法规速查卡\n表里原话：已定时（后台显示北京时
+ 间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T03-2027-01-03-09-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T020000Z
+DTEND:20270103T023000Z
+SUMMARY:[rednote 英文] Indonesia's 0.5% tax: how long is left?（钩子
+ ）
+DESCRIPTION:状态：已定时\n编号：T03 · 系列：hooks\n合集：
+ Tax in Indonesia\n表里原话：已定时（后台 2027/1/3 09:00 WIB
+ ，8 张图、6 个话题，只有一份；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S1-chart-2027-01-03-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T043000Z
+DTEND:20270103T050000Z
+SUMMARY:[rednote 英文] Indonesia 2027 rules in one chart
+DESCRIPTION:状态：已定时\n编号：S1-chart · 系列：S1\n合集
+ ：Indonesia 2027 Rules\n表里原话：已定时（后台显示 WIB）
+ （排完时审核中）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T04-2027-01-03-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T070000Z
+DTEND:20270103T073000Z
+SUMMARY:[rednote 英文] Missed report can freeze another licence（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T04 · 系列：hooks\n合集：
+ Import to Indonesia\n表里原话：已定时（后台 2027/1/3 14:00 WI
+ B，8 张图、2 个话题，只有一份；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-T11-2027-01-03-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T090000Z
+DTEND:20270103T093000Z
+SUMMARY:[知乎] 钩子 T11 译文解读·新规日历2027（钩子）
+DESCRIPTION:状态：排队\n编号：T11 · 系列：hooks\n表里原话
+ ：待排（钩子，见表头 v12 说明）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T05-2027-01-03-16-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T093000Z
+DTEND:20270103T100000Z
+SUMMARY:[rednote 英文] Indonesia halal: imported food from 2028（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T05 · 系列：hooks\n合集：
+ Sell in Indonesia\n表里原话：已定时（后台 2027/1/3 16:30 WIB
+ ，8 张图、6 个话题，只有一份；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-S1-chart-2027-01-03-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T120000Z
+DTEND:20270103T123000Z
+SUMMARY:[头条微头条] 2027年印尼要记的日期，按月份排好
+ …（8 张图）
+DESCRIPTION:状态：排队\n编号：S1-chart · 系列：S1\n表里原
+ 话：待当天发
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S1-chart-2027-01-03-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T120000Z
+DTEND:20270103T123000Z
+SUMMARY:[公众号贴图] 一张图看2027印尼新规日历
+DESCRIPTION:状态：已定时\n编号：S1-chart · 系列：S1\n表里
+ 原话：已定时 1-3 19:00 WIB（不群发；她 12-31 扫码，16:57 
+ 在「定时发表」列表里核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S1-chart-2027-01-03-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T120000Z
+DTEND:20270103T123000Z
+SUMMARY:[小红书] 一张图看2027印尼新规日历
+DESCRIPTION:状态：已定时\n编号：S1-chart · 系列：S1\n合集
+ ：印尼2027新规日历\n表里原话：已定时（后台显示北京
+ 时间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-T11-2027-01-03-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T130000Z
+DTEND:20270103T133000Z
+SUMMARY:[头条文章] 新劳动法过渡条款译文：2027年10月28日
+ 前要做完的事（钩子·译文解读）（钩子）
+DESCRIPTION:状态：已定时\n编号：T11 · 系列：hooks\n表里原
+ 话：已定时（后台「将于 2027-01-03 21:00 发布」北京时间
+ ，审核中，只有一篇；主会话 12-28 14:32 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-T11-2027-01-03-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T130000Z
+DTEND:20270103T133000Z
+SUMMARY:[头条微头条] 印尼《劳动保护法》（UU 27/2026）2026
+ 年10…（6 张图）（钩子）
+DESCRIPTION:状态：排队\n编号：T11 · 系列：hooks\n表里原话
+ ：待当天发（草稿 12-30 17:38 已存进头条草稿箱，文字
+ 逐字一致、6 张图，从草稿箱点「编辑」发，不用再传
+ 文件）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-T11-2027-01-03-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T130000Z
+DTEND:20270103T133000Z
+SUMMARY:[公众号文章] 钩子 T11 译文解读·新规日历2027（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T11 · 系列：hooks\n表里原
+ 话：已定时 1-3 20:00 WIB（12-31 扫码，列表里核过）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-T11-2027-01-03-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T130000Z
+DTEND:20270103T133000Z
+SUMMARY:[公众号贴图] 钩子 T11 译文解读·新规日历2027（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T11 · 系列：hooks\n表里原
+ 话：已定时 1-3 20:00 WIB（12-31 扫码，列表里核过）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-T11-2027-01-03-21-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270103T140000Z
+DTEND:20270103T143000Z
+SUMMARY:[小红书] 新劳动法过渡条款：10月28日前做完（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T11 · 系列：hooks\n合集：
+ 印尼2027新规日历\n表里原话：已定时（后台显示 2027-01-
+ 03 22:00 北京时间，6 张图、6 个话题，只有一份）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T06-2027-01-04-09-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T020000Z
+DTEND:20270104T023000Z
+SUMMARY:[rednote 英文] Indonesia e-commerce rules: 7 provisions（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T06 · 系列：hooks\n合集：
+ Digital in Indonesia\n表里原话：已定时（后台 2027/1/4 09:00 W
+ IB，8 张图、4 个话题，只有一份；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S2-1-2027-01-04-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T043000Z
+DTEND:20270104T050000Z
+SUMMARY:[rednote 英文] New labour law: what's still missing
+DESCRIPTION:状态：已定时\n编号：S2-1 · 系列：S2\n合集：La
+ bour Law Year One\n表里原话：已定时，已过审（后台显示 W
+ IB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T07-2027-01-04-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T070000Z
+DTEND:20270104T073000Z
+SUMMARY:[rednote 英文] Indonesia: no annual report\, no access（钩子
+ ）
+DESCRIPTION:状态：已定时\n编号：T07 · 系列：hooks\n合集：
+ Indonesia Pitfalls\n表里原话：已定时（后台 2027/1/4 14:00 WIB
+ ，9 张图、4 个话题，只有一份；主会话 12-24 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S2-1-2027-01-04-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T090000Z
+DTEND:20270104T093000Z
+SUMMARY:[知乎] 新劳动法第一年：还缺哪些细则
+DESCRIPTION:状态：排队\n编号：S2-1 · 系列：S2\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T11-2027-01-04-16-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T093000Z
+DTEND:20270104T100000Z
+SUMMARY:[rednote 英文] Labour law transition rules\, translated（钩
+ 子）
+DESCRIPTION:状态：已定时\n编号：T11 · 系列：hooks\n合集：
+ Indonesia 2027 Rules\n表里原话：已定时（后台显示 2027/1/4 1
+ 6:30 WIB，7 张图、2 个话题，只有一份）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S2-1-2027-01-04-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T120000Z
+DTEND:20270104T123000Z
+SUMMARY:[头条文章] 新劳动法实施第一年：还缺哪些细则
+ （1/5）
+DESCRIPTION:状态：已定时\n编号：S2-1 · 系列：S2\n表里原
+ 话：已定时（后台「将于 2027-01-04 20:00 发布」北京时间
+ ，ShowTime 1799064000 核过；每日排期 12-30 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S2-1-2027-01-04-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T120000Z
+DTEND:20270104T123000Z
+SUMMARY:[公众号文章] 新劳动法第一年：还缺哪些细则
+DESCRIPTION:状态：已定时\n编号：S2-1 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时 1-4 19:00 WIB
+ （开群发通知；她 12-31 扫码，16:57 在「定时发表」列
+ 表里核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S2-1-2027-01-04-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T120000Z
+DTEND:20270104T123000Z
+SUMMARY:[公众号贴图] 新劳动法第一年：还缺哪些细则
+DESCRIPTION:状态：已定时\n编号：S2-1 · 系列：S2\n表里原
+ 话：已定时 1-4 19:00 WIB（不群发；她 12-31 扫码，16:57 在
+ 「定时发表」列表里核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S2-1-2027-01-04-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270104T120000Z
+DTEND:20270104T123000Z
+SUMMARY:[小红书] 新劳动法第一年：还缺哪些细则
+DESCRIPTION:状态：已定时\n编号：S2-1 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时（后台显示
+ 北京时间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S2-2-2027-01-05-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270105T043000Z
+DTEND:20270105T050000Z
+SUMMARY:[rednote 英文] Which jobs can still be outsourced?
+DESCRIPTION:状态：已定时\n编号：S2-2 · 系列：S2\n合集：La
+ bour Law Year One\n表里原话：已定时，已过审（后台显示 W
+ IB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S2-2-2027-01-05-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270105T090000Z
+DTEND:20270105T093000Z
+SUMMARY:[知乎] 哪些岗位还能外包？10月28日前调整
+DESCRIPTION:状态：排队\n编号：S2-2 · 系列：S2\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S2-2-2027-01-05-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270105T120000Z
+DTEND:20270105T123000Z
+SUMMARY:[头条文章] 哪些岗位还能外包：10月28日前调整（2
+ /5）
+DESCRIPTION:状态：已定时\n编号：S2-2 · 系列：S2\n表里原
+ 话：已定时（后台「将于 2027-01-05 20:00 发布」北京时间
+ ，ShowTime 1799150400 核过；每日排期 12-30 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S2-2-2027-01-05-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270105T120000Z
+DTEND:20270105T123000Z
+SUMMARY:[公众号文章] 哪些岗位还能外包？10月28日前调整
+DESCRIPTION:状态：已定时\n编号：S2-2 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时 1-5 19:00 WIB
+ （不群发；她 12-31 扫码，16:57 在「定时发表」列表里
+ 核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S2-2-2027-01-05-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270105T120000Z
+DTEND:20270105T123000Z
+SUMMARY:[公众号贴图] 哪些岗位还能外包？10月28日前调整
+DESCRIPTION:状态：已定时\n编号：S2-2 · 系列：S2\n表里原
+ 话：已定时 1-5 19:00 WIB（不群发；她 12-31 扫码，16:57 在
+ 「定时发表」列表里核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S2-2-2027-01-05-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270105T120000Z
+DTEND:20270105T123000Z
+SUMMARY:[小红书] 哪些岗位还能外包？10月28日前调整
+DESCRIPTION:状态：已定时\n编号：S2-2 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时（后台显示
+ 北京时间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S2-3-2027-01-06-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270106T043000Z
+DTEND:20270106T050000Z
+SUMMARY:[rednote 英文] The severance reserve: save now?
+DESCRIPTION:状态：已定时\n编号：S2-3 · 系列：S2\n合集：La
+ bour Law Year One\n表里原话：已定时，已过审（后台显示 W
+ IB）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S2-3-2027-01-06-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270106T090000Z
+DTEND:20270106T093000Z
+SUMMARY:[知乎] 遣散费储备金：要提前存钱吗
+DESCRIPTION:状态：排队\n编号：S2-3 · 系列：S2\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S2-3-2027-01-06-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270106T120000Z
+DTEND:20270106T123000Z
+SUMMARY:[头条文章] 遣散费储备金：老板要提前存钱吗（3/
+ 5）
+DESCRIPTION:状态：已定时\n编号：S2-3 · 系列：S2\n表里原
+ 话：已定时（主会话 12-30；后台「将于 2027-01-06 20:00 发
+ 布」，正文逐字一致，个人观点，没勾首发）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S2-3-2027-01-06-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270106T120000Z
+DTEND:20270106T123000Z
+SUMMARY:[公众号文章] 遣散费储备金：要提前存钱吗
+DESCRIPTION:状态：已定时\n编号：S2-3 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时 1-6 19:00 WIB
+ （不群发；她 12-31 扫码，16:57 在「定时发表」列表里
+ 核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S2-3-2027-01-06-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270106T120000Z
+DTEND:20270106T123000Z
+SUMMARY:[公众号贴图] 遣散费储备金：要提前存钱吗
+DESCRIPTION:状态：已定时\n编号：S2-3 · 系列：S2\n表里原
+ 话：已定时 1-6 19:00 WIB（不群发；她 12-31 扫码，16:57 在
+ 「定时发表」列表里核过，内容和最新稿逐字一致）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S2-3-2027-01-06-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270106T120000Z
+DTEND:20270106T123000Z
+SUMMARY:[小红书] 遣散费储备金：要提前存钱吗
+DESCRIPTION:状态：已定时\n编号：S2-3 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时（后台显示
+ 北京时间 20:00）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S2-4-2027-01-07-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270107T043000Z
+DTEND:20270107T050000Z
+SUMMARY:[rednote 英文] 8 labour mistakes that risk jail
+DESCRIPTION:状态：已定时\n编号：S2-4 · 系列：S2\n合集：La
+ bour Law Year One\n表里原话：已定时（后台显示 2027/1/7 11:3
+ 0 WIB；12-26 03:55 WIB 已换成 v7 的 9 张图，重开核过，只
+ 有一份）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S2-4-2027-01-07-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270107T090000Z
+DTEND:20270107T093000Z
+SUMMARY:[知乎] 这8件事做错，老板可能坐牢
+DESCRIPTION:状态：排队\n编号：S2-4 · 系列：S2\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S2-4-2027-01-07-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270107T120000Z
+DTEND:20270107T123000Z
+SUMMARY:[头条文章] 这8件事做错，老板可能坐牢（4/5）
+DESCRIPTION:状态：排队\n编号：S2-4 · 系列：S2\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S2-4-2027-01-07-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270107T120000Z
+DTEND:20270107T123000Z
+SUMMARY:[公众号文章] 这8件事做错，老板可能坐牢
+DESCRIPTION:状态：草稿·时间是估的\n编号：S2-4 · 系列：S
+ 2\n合集：印尼新劳动法实施追踪\n表里原话：草稿 100001
+ 430，正文 12-26 03:58 WIB 已换成 v3，重开核过（原创、合
+ 集、创作来源没动）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S2-4-2027-01-07-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270107T120000Z
+DTEND:20270107T123000Z
+SUMMARY:[公众号贴图] 这8件事做错，老板可能坐牢
+DESCRIPTION:状态：草稿·时间是估的\n编号：S2-4 · 系列：S
+ 2\n表里原话：草稿 100001479，8 张图 12-26 03:59 WIB 已整套
+ 换成 v3，重开核过
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S2-4-2027-01-07-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270107T120000Z
+DTEND:20270107T123000Z
+SUMMARY:[小红书] 这8件事做错，老板可能坐牢
+DESCRIPTION:状态：已定时\n编号：S2-4 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时（12-25 20:57 W
+ IB 主会话补排；后台显示 2027-01-07 20:00 北京时间；12-26 
+ 03:54 WIB 8 张图已换成 v3，重开核过，只有一份）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S2-5-2027-01-08-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270108T043000Z
+DTEND:20270108T050000Z
+SUMMARY:[rednote 英文] Labour inspection: how to prepare
+DESCRIPTION:状态：已定时\n编号：S2-5 · 系列：S2\n合集：La
+ bour Law Year One\n表里原话：已定时（后台显示 2027/1/8 11:3
+ 0 WIB，10 张图，只有一份；12-25 21:46 WIB 看过，已过审）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S2-5-2027-01-08-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270108T090000Z
+DTEND:20270108T093000Z
+SUMMARY:[知乎] 劳动监察上门，要准备什么
+DESCRIPTION:状态：排队\n编号：S2-5 · 系列：S2\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S2-5-2027-01-08-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270108T120000Z
+DTEND:20270108T123000Z
+SUMMARY:[头条文章] 劳动监察上门，要准备什么（5/5）
+DESCRIPTION:状态：排队\n编号：S2-5 · 系列：S2\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-S2-5-2027-01-08-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270108T120000Z
+DTEND:20270108T123000Z
+SUMMARY:[公众号文章] 劳动监察上门，要准备什么
+DESCRIPTION:状态：草稿·时间是估的\n编号：S2-5 · 系列：S
+ 2\n合集：印尼新劳动法实施追踪\n表里原话：草稿 100001
+ 434，正文和摘要 12-25 21:28 WIB 整篇换成 `新劳动法第一
+ 年_05_劳动监察_v4`（存草稿、重开核过，2729 字一致；
+ 原创、合集、创作来源没动）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S2-5-2027-01-08-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270108T120000Z
+DTEND:20270108T123000Z
+SUMMARY:[公众号贴图] 劳动监察上门，要准备什么
+DESCRIPTION:状态：草稿·时间是估的\n编号：S2-5 · 系列：S
+ 2\n表里原话：草稿 100001491，文字和图 12-25 21:30 WIB 整套
+ 换成 v4（10 张：封面竖版＋p1–p9，存草稿、重开核过
+ ）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S2-5-2027-01-08-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270108T120000Z
+DTEND:20270108T123000Z
+SUMMARY:[小红书] 劳动监察上门，要准备什么
+DESCRIPTION:状态：已定时\n编号：S2-5 · 系列：S2\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时（后台显示 
+ 2027-01-08 20:00 北京时间，10 张图，只有一份；12-25 21:46 W
+ IB 看过，已过审）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-No.06-2027-01-09-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270109T043000Z
+DTEND:20270109T050000Z
+SUMMARY:[rednote 英文] LKPM report due January 15
+DESCRIPTION:状态：已定时\n编号：No.06 · 系列：cards\n合集
+ ：Indonesia Fact Cards\n表里原话：已定时（后台显示 2027/1/
+ 9 11:30 WIB，7 张图，只有一份；12-26 13:52 WIB 看过，还在
+ 审核中）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-No.06-2027-01-09-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270109T120000Z
+DTEND:20270109T123000Z
+SUMMARY:[头条微头条] 2027年1月15日前，外资公司要在OSS系
+ 统交2…（6 张图）
+DESCRIPTION:状态：排队\n编号：No.06 · 系列：cards\n表里原
+ 话：待当天发
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-No.06-2027-01-09-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270109T120000Z
+DTEND:20270109T123000Z
+SUMMARY:[小红书] 1月15日前，外资公司要交投资报告
+DESCRIPTION:状态：已定时\n编号：No.06 · 系列：cards\n合集
+ ：印尼法规速查卡\n表里原话：已定时（后台 2027-01-09 2
+ 0:00 北京时间，6 张图、2 个话题，合集「印尼法规速查
+ 卡」，只有一份；主会话 12-28 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S2-chart-2027-01-10-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T043000Z
+DTEND:20270110T050000Z
+SUMMARY:[rednote 英文] Labour law year one in one chart
+DESCRIPTION:状态：已定时\n编号：S2-chart · 系列：S2\n合集
+ ：Labour Law Year One\n表里原话：已定时（后台 2027/1/10 11:3
+ 0 WIB，7 张图、2 个话题，合集 Labour Law Year One，只有一
+ 份；主会话 12-28 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-T12-2027-01-10-14-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T070000Z
+DTEND:20270110T073000Z
+SUMMARY:[rednote 英文] Labour inspection rules: annotated text（钩子
+ ）
+DESCRIPTION:状态：已定时\n编号：T12 · 系列：hooks\n合集：
+ Labour Law Year One\n表里原话：已定时（后台 2027/1/10 14:00 W
+ IB，9 张图、5 个话题，#labourinspection 没有现成的，跳过
+ ；只有一份；主会话 12-28 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-T12-2027-01-10-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T090000Z
+DTEND:20270110T093000Z
+SUMMARY:[知乎] 钩子 T12 译文解读·新劳动法第一年（钩子
+ ）
+DESCRIPTION:状态：排队\n编号：T12 · 系列：hooks\n表里原话
+ ：待排（钩子，见表头 v12 说明）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-S2-chart-2027-01-10-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T120000Z
+DTEND:20270110T123000Z
+SUMMARY:[头条微头条] 新劳动法实施第一年，要记的日期
+ 、规则和要做的事放在一起…（7 张图）
+DESCRIPTION:状态：排队\n编号：S2-chart · 系列：S2\n表里原
+ 话：待当天发
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-S2-chart-2027-01-10-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T120000Z
+DTEND:20270110T123000Z
+SUMMARY:[公众号贴图] 一张图看新劳动法第一年
+DESCRIPTION:状态：草稿·时间是估的\n编号：S2-chart · 系列
+ ：S2\n表里原话：草稿 100001502
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S2-chart-2027-01-10-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T120000Z
+DTEND:20270110T123000Z
+SUMMARY:[小红书] 一张图看新劳动法第一年
+DESCRIPTION:状态：已定时\n编号：S2-chart · 系列：S2\n合集
+ ：印尼新劳动法实施追踪\n表里原话：已定时（后台 202
+ 7-01-10 20:00 北京时间，7 张图、2 个话题，只有一份；主
+ 会话 12-28 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-T12-2027-01-10-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T130000Z
+DTEND:20270110T133000Z
+SUMMARY:[头条文章] 印尼劳动监察新规：检查怎么走，条
+ 文译文和解读（钩子·译文解读）（钩子）
+DESCRIPTION:状态：排队\n编号：T12 · 系列：hooks\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-micro-T12-2027-01-10-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T130000Z
+DTEND:20270110T133000Z
+SUMMARY:[头条微头条] 印尼人力部 Permenaker 11/2026《劳动监
+ …（7 张图）（钩子）
+DESCRIPTION:状态：排队\n编号：T12 · 系列：hooks\n表里原话
+ ：待当天发
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-article-T12-2027-01-10-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T130000Z
+DTEND:20270110T133000Z
+SUMMARY:[公众号文章] 钩子 T12 译文解读·新劳动法第一年
+ （钩子）
+DESCRIPTION:状态：排队\n编号：T12 · 系列：hooks\n表里原话
+ ：待新建，等扫码（扫码窗口 1-4 至 1-9，另约）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:wechat-image-T12-2027-01-10-20-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T130000Z
+DTEND:20270110T133000Z
+SUMMARY:[公众号贴图] 钩子 T12 译文解读·新劳动法第一年
+ （钩子）
+DESCRIPTION:状态：排队\n编号：T12 · 系列：hooks\n表里原话
+ ：待新建，等扫码（扫码窗口 1-4 至 1-9，另约）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-T12-2027-01-10-21-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270110T140000Z
+DTEND:20270110T143000Z
+SUMMARY:[小红书] 劳动监察新规：条文译文和解读（钩子
+ ）
+DESCRIPTION:状态：已定时\n编号：T12 · 系列：hooks\n合集：
+ 印尼新劳动法实施追踪\n表里原话：已定时（后台 2027-0
+ 1-10 22:00 北京时间，7 张图、6 个话题，只有一份；主会
+ 话 12-28 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S3-1-2027-01-11-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270111T043000Z
+DTEND:20270111T050000Z
+SUMMARY:[rednote 英文] Indonesia's export rules from Jan 1
+DESCRIPTION:状态：已定时\n编号：S3-1 · 系列：S3\n合集：In
+ donesia Exports\n表里原话：已定时（后台 2027/1/11 11:30 WIB
+ ，11 张图、2 个话题，新建了合集 Indonesia Exports；只有
+ 一份；主会话 12-28 做）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S3-1-2027-01-11-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270111T090000Z
+DTEND:20270111T093000Z
+SUMMARY:[知乎] 资源出口 1/5
+DESCRIPTION:状态：排队\n编号：S3-1 · 系列：S3\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S3-1-2027-01-11-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270111T120000Z
+DTEND:20270111T123000Z
+SUMMARY:[头条文章] 1月1日起，印尼资源出口有新规（1/5）
+DESCRIPTION:状态：排队\n编号：S3-1 · 系列：S3\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S3-1-2027-01-11-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270111T120000Z
+DTEND:20270111T123000Z
+SUMMARY:[小红书] 1月1日起，印尼资源出口有新规
+DESCRIPTION:状态：已定时\n编号：S3-1 · 系列：S3\n合集：
+ 印尼资源出口新规\n表里原话：已定时（主会话 12-30；
+ 后台 2027-01-11 20:00 北京时间，10 张图、2 个话题，新建
+ 了合集「印尼资源出口新规」）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S3-2-2027-01-12-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270112T043000Z
+DTEND:20270112T050000Z
+SUMMARY:[rednote 英文] Ferroalloy exports: what changes
+DESCRIPTION:状态：已定时\n编号：S3-2 · 系列：S3\n合集：In
+ donesia Exports\n表里原话：已定时（主会话 12-30；后台 202
+ 7/1/12 11:30 WIB，8 张图、2 个话题，合集 Indonesia Exports）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S3-2-2027-01-12-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270112T090000Z
+DTEND:20270112T093000Z
+SUMMARY:[知乎] 资源出口 2/5
+DESCRIPTION:状态：排队\n编号：S3-2 · 系列：S3\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S3-2-2027-01-12-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270112T120000Z
+DTEND:20270112T123000Z
+SUMMARY:[头条文章] 铁合金出口：1月1日起的新要求（2/5）
+DESCRIPTION:状态：排队\n编号：S3-2 · 系列：S3\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S3-2-2027-01-12-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270112T120000Z
+DTEND:20270112T123000Z
+SUMMARY:[小红书] 铁合金出口：1月1日起的新要求
+DESCRIPTION:状态：已定时\n编号：S3-2 · 系列：S3\n合集：
+ 印尼资源出口新规\n表里原话：已定时（主会话 12-30；
+ 后台 2027-01-12 20:00 北京时间，9 张图、2 个话题，合集
+ 「印尼资源出口新规」）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S3-3-2027-01-13-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270113T043000Z
+DTEND:20270113T050000Z
+SUMMARY:[rednote 英文] Palm oil exports: what's on hold
+DESCRIPTION:状态：已定时\n编号：S3-3 · 系列：S3\n合集：In
+ donesia Exports\n表里原话：已定时（主会话 12-30；后台 202
+ 7/1/13 11:30 WIB，10 张图、2 个话题，合集 Indonesia Exports）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S3-3-2027-01-13-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270113T090000Z
+DTEND:20270113T093000Z
+SUMMARY:[知乎] 资源出口 3/5
+DESCRIPTION:状态：排队\n编号：S3-3 · 系列：S3\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S3-3-2027-01-13-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270113T120000Z
+DTEND:20270113T123000Z
+SUMMARY:[头条文章] 棕榈油出口审批：哪些暂停了（3/5）
+DESCRIPTION:状态：排队\n编号：S3-3 · 系列：S3\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S3-3-2027-01-13-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270113T120000Z
+DTEND:20270113T123000Z
+SUMMARY:[小红书] 棕榈油出口审批：哪些暂停了
+DESCRIPTION:状态：已定时\n编号：S3-3 · 系列：S3\n合集：
+ 印尼资源出口新规\n表里原话：已定时（主会话 12-30；
+ 后台 2027-01-13 20:00 北京时间，9 张图、2 个话题，合集
+ 「印尼资源出口新规」）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:rednote-S3-4-2027-01-14-11-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270114T043000Z
+DTEND:20270114T050000Z
+SUMMARY:[rednote 英文] Coal exports: is your ET still valid?
+DESCRIPTION:状态：已定时\n编号：S3-4 · 系列：S3\n合集：In
+ donesia Exports\n表里原话：已定时（12-31 知乎定时任务会
+ 话，她在场；后台显示 2027/1/14 11:30 WIB，审核中，9 张
+ 图、2 个话题，合集「Indonesia Exports」）
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:zhihu-S3-4-2027-01-14-16-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270114T090000Z
+DTEND:20270114T093000Z
+SUMMARY:[知乎] 资源出口 4/5
+DESCRIPTION:状态：排队\n编号：S3-4 · 系列：S3\n表里原话
+ ：待排
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-article-S3-4-2027-01-14-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270114T120000Z
+DTEND:20270114T123000Z
+SUMMARY:[头条文章] 煤炭出口新规：已登记的还有效吗（4/
+ 5）
+DESCRIPTION:状态：排队\n编号：S3-4 · 系列：S3\n表里原话
+ ：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:xhs-S3-4-2027-01-14-19-00@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART:20270114T120000Z
+DTEND:20270114T123000Z
+SUMMARY:[小红书] 煤炭出口新规：已登记的还有效吗
+DESCRIPTION:状态：排队\n编号：S3-4 · 系列：S3\n合集：印
+ 尼资源出口新规\n表里原话：待定时
+URL:https://ketikyuk.com/dashboard/#ops
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-01@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· T04 印尼进口新规：忘报月报，
+ 手里的批文也被冻…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-02@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· B6 2027年在印尼雇一名员工，一
+ 年要花多少？…（4 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-03@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S1-chart 2027年印尼要记的日期，
+ 按月份排好…（8 张图）\n· T11 印尼《劳动保护法》（U
+ U 27/2026）2026年10…（6 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-09@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.06 2027年1月15日前，外资公司
+ 要在OSS系统交2…（6 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-10@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S2-chart 新劳动法实施第一年，
+ 要记的日期、规则和要做的事放在一起…（7 张图）\n·
+  T12 印尼人力部 Permenaker 11/2026《劳动监…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-16@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.07 1月要办的一件事：1月31日
+ 前，雇主要给固定员工开2…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-17@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S3-chart 2027年印尼资源出口新规
+ ，日期、每种商品要的文件和交易…（7 张图）\n· T13 
+ 印尼铁合金出口的规矩改了。贸易部长条例 Permenda…（
+ 9 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-23@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.08 春节过节费该发给谁？印
+ 尼的宗教节日津贴 THR 按员工本…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-24@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S4-chart 在印尼卖货要哪些许可
+ ，四张登记排在一起看（本周「在印尼卖…（8 张图）\
+ n· T14 印尼卖货许可标准改了一版。贸易部长条例 Permen
+ da…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-30@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.09 在印尼做生意，开PT PMA还
+ 是先设代表处？先看你要不要…（5 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-01-31@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S5-chart 2027年派外籍员工去印尼
+ ，要记的日期、规则和要交的钱放…（9 张图）\n· T15 
+ 印尼《劳动保护法》（UU 27/2026）2026年10…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-06@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.10 在印尼开一家外资公司（P
+ T PMA），从名称预留到首次 …（6 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-07@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S6-chart 印尼进口主动申报新规 
+ PMK 89/2026 2027年…（10 张图）\n· T16 印尼财政部 PMK 89/202
+ 6《自愿申报与自愿缴纳》…（9 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-13@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.11 在印尼找本地人代持股份
+ ，合法吗？一句话：不合法。（3 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-14@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S7-chart 2027年印尼产品准入的新
+ 节点，放在一起看（本周「产品准…（11 张图）\n· T17 
+ 印尼食品药品监督管理局（BPOM）2026年第26号条例…（9 
+ 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-20@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.12 2027年开斋节定在3月10日（
+ 周三）、11日（周四），…（7 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-21@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S8-chart 印尼本地成分TKDN，门槛
+ 、算法和日期放在一起（本周「本…（9 张图）\n· T18 
+ 印尼工业部 Permenperin 35/2025《TK…（8 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-27@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:微头条今天手发 1 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· No.13 一票货进印尼，清关时要
+ 交三种税，由海关在放行前一并征收：…（4 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 1 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micro-2027-02-28@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:微头条今天手发 2 条
+DESCRIPTION:微头条没有定时，只能当天从草稿箱发；发前
+ 重勾「个人观点」。\n· S9-chart 开斋节前后，印尼企业
+ 要记的日期、规则和要做的事放在一起（…（9 张图）\
+ n· T19 家里请保姆、司机、阿姨的，看这部法：印尼《
+ 家…（8 张图）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:微头条今天手发 2 条
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qr-2027-01-04-0@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:公众号扫码：一次定 7 篇
+DESCRIPTION:最晚 2027-01-07 19:00 前要扫。\n· 公众号文章 S2-4
+  这8件事做错，老板可能坐牢（2027-01-07 发）\n· 公众号
+ 贴图 S2-4 这8件事做错，老板可能坐牢（2027-01-07 发）\n
+ · 公众号文章 S2-5 劳动监察上门，要准备什么（2027-01-0
+ 8 发）\n· 公众号贴图 S2-5 劳动监察上门，要准备什么
+ （2027-01-08 发）\n· 公众号贴图 S2-chart 一张图看新劳动
+ 法第一年（2027-01-10 发）\n· 公众号文章 T12 钩子 T12 译
+ 文解读·新劳动法第一年（2027-01-10 发）\n· 公众号贴图
+  T12 钩子 T12 译文解读·新劳动法第一年（2027-01-10 发）
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:公众号扫码：一次定 7 篇
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S1-coll-2027-01-03-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:头条建合集：「印尼2027新规日历」，简介「2027年
+ 印尼要记的新规日期，按月份讲清楚，附法规出处。」
+ ；按 1/5 到 5/5 加 5 篇：2027年印尼要记的12个日期一张
+ 表（1/5）、2027年印尼报税要记的4个日子（2/5）、2027印
+ 尼进出口5个新节点：1月到4月一张表（3/5）、2027印尼
+ 产品准入5个期限一张表（4/5）、2027年印尼最低工资今
+ 天生效：7省一览（5/5）
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼2027新规日历」，简介「202
+ 7年印尼要记的新规日期，按月份讲清楚，附法规出处
+ 。」；按 1/5 到 5/5 加 5 篇：2027年印尼要记的12个日期
+ 一张表（1/5）、2027年印尼报税要记的4个日子（2/5）、2
+ 027印尼进出口5个新节点：1月到4月一张表（3/5）、2027
+ 印尼产品准入5个期限一张表（4/5）、2027年印尼最低工
+ 资今天生效：7省一览（5/5）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S2-coll-2027-01-09-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:头条建合集：「印尼新劳动法实施追踪」，简介
+ 「印尼新劳动法实施第一年：细则、外包、遣散费储备
+ 金、刑责、劳动监察，附法规出处。」；按 1/5 到 5/5 
+ 加上面 S2-1 至 S2-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼新劳动法实施追踪」，简
+ 介「印尼新劳动法实施第一年：细则、外包、遣散费储
+ 备金、刑责、劳动监察，附法规出处。」；按 1/5 到 5/5
+  加上面 S2-1 至 S2-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S3-coll-2027-01-16-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:头条建合集：「印尼资源出口新规」，简介「印
+ 尼资源出口新规：出口国企、铁合金、棕榈油、煤炭、
+ 大宗商品交易所，附法规出处。」；按 1/5 到 5/5 加上
+ 面 S3-1 至 S3-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼资源出口新规」，简介「
+ 印尼资源出口新规：出口国企、铁合金、棕榈油、煤炭
+ 、大宗商品交易所，附法规出处。」；按 1/5 到 5/5 加
+ 上面 S3-1 至 S3-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S4-coll-2027-01-23-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:头条建合集：「在印尼卖货的许可清单」，简介
+ 「在印尼卖货要办的登记和许可：经销商、说明书保修
+ 卡、仓库、加盟，附法规出处。」；按 1/5 到 5/5 加上
+ 面 S4-1 至 S4-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「在印尼卖货的许可清单」，简
+ 介「在印尼卖货要办的登记和许可：经销商、说明书保
+ 修卡、仓库、加盟，附法规出处。」；按 1/5 到 5/5 加
+ 上面 S4-1 至 S4-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S5-coll-2027-01-30-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:头条建合集：「印尼外籍员工与签证」，简介「20
+ 27年印尼外籍员工规则：两项核准、个人雇用刑责、禁
+ 止岗位、补偿金与签证费、个税，附法规出处。」；按
+  1/5 到 5/5 加上面 S5-1 至 S5-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼外籍员工与签证」，简介
+ 「2027年印尼外籍员工规则：两项核准、个人雇用刑责
+ 、禁止岗位、补偿金与签证费、个税，附法规出处。」
+ ；按 1/5 到 5/5 加上面 S5-1 至 S5-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S6-coll-2027-02-06-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:头条建合集：「印尼海关估价与主动申报」，简
+ 介「印尼海关估价与主动申报：2027年2月9日起的新规、
+ 特许权费、免费模具、事后定价、稽查，附法规出处。
+ 」；按 1/5 到 5/5 加上面 S6-1 至 S6-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼海关估价与主动申报」，
+ 简介「印尼海关估价与主动申报：2027年2月9日起的新规
+ 、特许权费、免费模具、事后定价、稽查，附法规出处
+ 。」；按 1/5 到 5/5 加上面 S6-1 至 S6-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S7-coll-2027-02-13-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:头条建合集：「印尼产品准入新节点」，简介「20
+ 27年印尼产品准入的新节点：清真豁免、BPA限量、食品
+ 厂许可、非处方药渠道、轮胎化肥SNI，附法规出处。」
+ ；按 1/5 到 5/5 加上面 S7-1 至 S7-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼产品准入新节点」，简介
+ 「2027年印尼产品准入的新节点：清真豁免、BPA限量、
+ 食品厂许可、非处方药渠道、轮胎化肥SNI，附法规出处
+ 。」；按 1/5 到 5/5 加上面 S7-1 至 S7-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S8-coll-2027-02-20-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:头条建合集：「印尼本地成分TKDN」，简介「印尼
+ 本地成分TKDN：谁要算、怎么算、手机平板、光伏、电
+ 动车，附法规出处。」；按 1/5 到 5/5 加上面 S8-1 至 S8-5
+  的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼本地成分TKDN」，简介「印
+ 尼本地成分TKDN：谁要算、怎么算、手机平板、光伏、
+ 电动车，附法规出处。」；按 1/5 到 5/5 加上面 S8-1 至 S
+ 8-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toutiao-coll-S9-coll-2027-02-27-@ketikyuk.com
+DTSTAMP:20261231T121743Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:头条建合集：「印尼开斋节用工与THR」，简介「
+ 印尼开斋节用工与THR：期限、怎么算、罚则、加班与集
+ 体休假、家政工，附法规出处。」；按 1/5 到 5/5 加上
+ 面 S9-1 至 S9-5 的 5 篇文章
+DESCRIPTION:5 篇都发出后才能建；不算发布量。
+URL:https://ketikyuk.com/dashboard/#ops
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:头条建合集：「印尼开斋节用工与THR」，简介
+ 「印尼开斋节用工与THR：期限、怎么算、罚则、加班与
+ 集体休假、家政工，附法规出处。」；按 1/5 到 5/5 加
+ 上面 S9-1 至 S9-5 的 5 篇文章
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

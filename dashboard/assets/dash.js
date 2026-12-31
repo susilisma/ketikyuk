@@ -42,9 +42,27 @@ const D = {}; let PL = {}, PLIST = [], P = [], ACTIVE = [], SERIES = {}, GROUPS 
 async function load() {
   const v = new Date().toISOString().slice(0, 13);
   const names = ['meta', 'platforms', 'series', 'posts', 'snapshots', 'plan', 'activity', 'collections'];
-  const res = await Promise.all(names.map(n => fetch(`data/${n}.json?v=${v}`, { cache: 'no-cache' })
-    .then(r => { if (!r.ok) throw new Error(`data/${n}.json ${r.status}`); return r.json(); })));
+  // 先走网络；没网（印尼、大陆的手机经常打不开 GitHub Pages）就用上次成功读到的缓存
+  const cache = ('caches' in window) ? await caches.open('dash-data-v1').catch(() => null) : null;
+  // 八个文件要么全用新的、要么全用缓存，不混（混了会出现帖子指向不存在的系列、平台）
+  const fresh = await Promise.allSettled(names.map(async n => {
+    const r = await fetch(`data/${n}.json?v=${v}`, { cache: 'no-cache' });
+    if (!r.ok) throw new Error(`data/${n}.json ${r.status}`);
+    return r;
+  }));
+  let res, fromCache = false;
+  if (fresh.every(r => r.status === 'fulfilled')) {
+    res = await Promise.all(fresh.map((r, i) => { if (cache) cache.put(`data/${names[i]}.json`, r.value.clone()).catch(() => { /* 存不进去就算了 */ }); return r.value.json(); }));
+  } else {
+    const reason = fresh.find(r => r.status === 'rejected').reason;
+    if (!(reason instanceof TypeError)) throw reason;  // 404/500 不是「没网」：照常报错，别拿旧缓存冒充
+    const cached = cache ? await Promise.all(names.map(n => cache.match(`data/${n}.json`).catch(() => null))) : [];
+    if (cached.length !== names.length || cached.some(c => !c)) throw reason;
+    res = await Promise.all(cached.map(c => c.json()));
+    fromCache = true;
+  }
   names.forEach((n, i) => { D[n] = res[i]; });
+  D.fromCache = fromCache;
   PLIST = D.platforms; PL = Object.fromEntries(PLIST.map(p => [p.id, p]));
   SERIES = Object.fromEntries(D.series.map(s => [s.id, s]));
   P = D.posts.filter(p => PL[p.platform]);
@@ -85,9 +103,41 @@ function health(pl, s) {
   if (s.days <= 0) return ['h-ok', '今天有发'];
   if (s.days <= 2) return ['h-ok', `${s.days} 天前有发`];
   if (s.days <= 6) return ['h-warn', `${s.days} 天没发`];
+  if (s.due) return ['h-warn', `${s.days} 天没记已发`];  // 有定时已过没确认的：多半是表没改，不是真没发
   return ['h-bad', `${s.days} 天没发`];
 }
 const byTime = (a, b) => (a.dtc || '').localeCompare(b.dtc || '') || a.platform.localeCompare(b.platform);
+/* 各平台最多能提前几天建定时（公众号 6、头条文章 7、小红书/rednote 14、知乎 2）——和 platforms.json 的「窗口」一致 */
+const WIN = { wechat_article: 6, wechat_image: 6, toutiao_article: 7, xhs: 14, rednote: 14, zhihu: 2 };
+/* 按钟点算的窗口（小时）：头条 7 天、小红书/rednote 14 天、知乎 48 小时都是从建定时那一刻起算；公众号的选择器按天，不在这里 */
+const WIN_H = { toutiao_article: 168, xhs: 336, rednote: 336, zhihu: 48 };
+const WIN_MIN_H = { toutiao_article: 2 };  // 头条文章只能定「2 小时后」的
+const tsOf = s => Date.parse(s.replace(' ', 'T') + ':00Z');
+const hoursAhead = p => p.dtc ? (tsOf(p.dtc) - tsOf(NOW)) / 36e5 : null;
+const winOpenNow = p => WIN_H[p.platform] ? (p.dtc != null && hoursAhead(p) <= WIN_H[p.platform] && hoursAhead(p) >= (WIN_MIN_H[p.platform] || 0)) : p.date <= addDays(TODAY, WIN[p.platform]);
+const IS_WECHAT_UA = /MicroMessenger/i.test(navigator.userAgent);
+let SUMMARY_TEXT = '';
+function toast(msg) {
+  let t = $('#toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2800);
+}
+async function copyText(text, okMsg) {
+  try { await navigator.clipboard.writeText(text); toast(okMsg || '已复制'); return true; } catch (e) { /* 退回到 execCommand */ }
+  const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0'; document.body.appendChild(ta); ta.select();
+  let ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; } ta.remove();
+  toast(ok ? (okMsg || '已复制') : '复制失败，请长按文字手动复制'); return ok;
+}
+/* 公众号扫码批次：按发布时间排，批次日 = 这批里最晚才能定的那篇的「发布日 − 6 天」，最晚 = 这批里最早要发的那篇 */
+function qrBatches(real) {
+  const items = real.filter(p => p.pl.needs_qr && (p.status === 'draft' || p.status === 'queued') && p.date && !p.due).sort(byTime);
+  const out = [];
+  items.forEach(p => {
+    const earliest = addDays(p.date, -(WIN[p.platform] || 6)), b = out[out.length - 1];
+    if (b && earliest <= b.deadlineDate) { b.items.push(p); if (earliest > b.day) b.day = earliest; }
+    else out.push({ day: earliest, deadlineDate: p.date, deadline: p.dtc, items: [p] });
+  });
+  return out;
+}
 
 /* ====================== SVG 图表 ====================== */
 function svgStackBars(cols, opt = {}) {
@@ -164,7 +214,7 @@ function svgLines(series, xs) {
 
 /* ====================== 公共片段 ====================== */
 function itemRow(p, extra) {
-  return `<div class="item" data-id="${esc(p.id)}"><div class="t">${p.time ? esc(p.time) : '—'}${p.time_approx ? '<span class="approx">约</span>' : ''}<small>${md(p.date)}</small></div><div class="b"><span class="ti" title="${esc(p.title)}">${esc(p.title)}${p.hook ? '<span class="hookmark">钩子</span>' : ''}</span><div class="me">${ppill(p.platform)}${p.code ? `<code>${esc(p.code)}</code>` : ''}${pill(p.status, p.due)}${p.sr ? `<span>${esc(p.sr.short || p.sr.name)}</span>` : ''}${extra ? `<span>${extra}</span>` : ''}</div></div></div>`;
+  return `<div class="item" data-id="${esc(p.id)}"><div class="t">${p.time ? esc(p.time) : '—'}${p.time_approx ? '<span class="approx">约</span>' : ''}<small>${md(p.date)}</small></div><div class="b"><span class="ti" title="${esc(p.title)}">${esc(p.title)}${p.hook ? '<span class="hookmark">钩子</span>' : ''}</span><div class="me">${ppill(p.platform)}${p.code ? `<code>${esc(p.code)}</code>` : ''}${pill(p.status, p.due)}${p.review ? '<span class="tagr" title="表里写着后台还在审核">审核中</span>' : ''}${p.sr ? `<span>${esc(p.sr.short || p.sr.name)}</span>` : ''}${extra ? `<span>${extra}</span>` : ''}</div></div></div>`;
 }
 const tile = t => `<div class="kpi kpi-${t.cls}"${t.go ? ` data-go="${t.go}" role="link" tabindex="0"` : ''}><div class="kpi-k">${esc(t.k)}</div><div class="kpi-v num">${fmt(t.v)}${t.delta != null ? `<span class="delta ${t.delta > 0 ? 'up' : t.delta < 0 ? 'down' : 'flat'}">${t.delta > 0 ? '▲' : t.delta < 0 ? '▼' : '•'} ${fmt(Math.abs(t.delta))}</span>` : ''}</div><div class="kpi-s" title="${esc(t.sub)}">${esc(t.sub)}</div></div>`;
 
@@ -190,18 +240,30 @@ function attention(real, stats) {
   const chips = [];
   const due = real.filter(p => p.due).length;
   if (due) chips.push({ t: `${due} 条到时间·待确认`, go: 'posts?due=1', cls: 'warn', title: '定时时间已过、表里还没改成已发' });
-  const WIN = { wechat_article: 6, wechat_image: 6, toutiao_article: 7, xhs: 14, rednote: 14, zhihu: 2 };
   const over = real.filter(p => p.status === 'scheduled' && WIN[p.platform] && p.date > addDays(TODAY, WIN[p.platform]));
   if (over.length) chips.push({ t: `${over.length} 条写着已定时但超出平台定时窗口`, go: 'posts?status=scheduled', cls: 'bad', title: '平台不允许提前这么久定时，多半是表写错了：' + over.slice(0, 6).map(p => `${p.pl.short} ${p.code || p.title.slice(0, 12)} ${md(p.date)}`).join('；') });
-  const zd = {}; real.filter(p => p.platform === 'zhihu' && p.date >= TODAY && PENDING.has(p.status)).forEach(p => { zd[p.date] = (zd[p.date] || 0) + 1; });
-  const zover = Object.entries(zd).filter(([, n]) => n > 4);
-  if (zover.length) chips.push({ t: `知乎 ${zover.length} 天排了超过 4 篇`, go: 'calendar', cls: 'bad', title: '知乎 24 小时最多 4 篇：' + zover.map(([d, n]) => `${md(d)} ${n} 篇`).join('，') });
-  const qr = real.filter(p => p.pl.needs_qr && p.status === 'draft' && !p.due && p.date && p.date <= addDays(TODAY, 6)).length;
-  if (qr) chips.push({ t: `公众号 ${qr} 篇草稿等扫码`, go: 'ops', cls: 'warn', title: '6 天内要发、还没定时的公众号草稿' });
-  const stale = GROUPS.filter(g => { const s = snapsFor(g); return s.length && daysBetween(s[s.length - 1].asof.slice(0, 10), TODAY) >= 7; });
+  // 知乎：滚动 24 小时最多 4 篇（昨天起已发的也算进去）
+  const zs = real.filter(p => p.platform === 'zhihu' && p.dtc && p.date >= addDays(TODAY, -1) && (PENDING.has(p.status) || p.status === 'published')).map(p => p.dtc).sort();
+  let zbad = null;
+  for (let i = 4; i < zs.length; i++) { if (tsOf(zs[i]) - tsOf(zs[i - 4]) < 864e5) { zbad = zs[i]; break; } }
+  if (zbad) chips.push({ t: '知乎 24 小时内排了超过 4 篇', go: 'calendar', cls: 'bad', title: `知乎滚动 24 小时最多 4 篇：${md(zbad.slice(0, 10))} ${zbad.slice(11)} 那篇之前 24 小时里已经有 4 篇` });
+  const rd = {}; real.filter(p => p.platform === 'rednote' && p.date >= TODAY && PENDING.has(p.status)).forEach(p => { rd[p.date] = (rd[p.date] || 0) + 1; });
+  const rover = Object.entries(rd).filter(([, n]) => n > 4);
+  if (rover.length) chips.push({ t: `rednote ${rover.length} 天排了超过 4 条`, go: 'calendar', cls: 'bad', title: 'rednote 每天最多 4 条：' + rover.map(([d, n]) => `${md(d)} ${n} 条`).join('，') });
+  const mt = real.filter(p => p.platform === 'toutiao_micro' && p.status === 'queued' && p.date && p.date <= TODAY);
+  const microToday = mt.filter(p => p.date === TODAY).length, microMissed = mt.length - microToday;
+  if (microToday) chips.push({ t: `微头条今天 ${microToday} 条要手发`, go: 'ops', cls: 'warn', title: '微头条没有定时，只能当天从草稿箱发' });
+  if (microMissed) chips.push({ t: `微头条 ${microMissed} 条错过了没发`, go: 'ops', cls: 'bad', title: '排的日子已经过了、表里还写着排队：补发或把表改掉' });
+  const qb = qrBatches(real);
+  if (qb.length) { const b = qb[0]; chips.push({ t: `公众号${b.day <= TODAY ? '今天可以扫码' : `下次扫码 ${md(b.day)}`}：${b.items.length} 篇`, go: 'ops', cls: b.deadlineDate <= addDays(TODAY, 2) ? 'bad' : 'warn', title: `这一批最晚 ${md(b.deadlineDate)} ${b.deadline ? b.deadline.slice(11) : ''} 前要扫：` + b.items.map(p => `${p.pl.short} ${p.code || p.title.slice(0, 10)}`).join('、') }); }
+  const collReady = P.filter(p => p.pl.task && p.status !== 'published' && p.date && p.date <= TODAY).length;
+  if (collReady) chips.push({ t: `头条 ${collReady} 个合集到日子可以建了`, go: 'ops', cls: 'muted', title: '5 篇都发出后才能建' });
+  const stale = GROUPS.filter(g => PLIST.some(p => p.group === g && !p.task && p.schedule !== 'blocked')).filter(g => { const s = snapsFor(g); return s.length && daysBetween(s[s.length - 1].asof.slice(0, 10), TODAY) >= 7; });
   if (stale.length) chips.push({ t: `${stale.length} 个账号的快照超过 7 天`, go: 'analytics', cls: 'muted', title: stale.map(g => PLIST.find(p => p.group === g).short).join('、') });
-  const silent = ACTIVE.filter(pl => stats[pl.id].days != null && stats[pl.id].days >= 7);
-  if (silent.length) chips.push({ t: `${silent.map(pl => pl.short).join('、')} 7 天以上没发`, go: 'ops', cls: 'warn' });
+  const quiet = ACTIVE.filter(pl => stats[pl.id].days != null && stats[pl.id].days >= 7);
+  const silent = quiet.filter(pl => !stats[pl.id].due), lagging = quiet.filter(pl => stats[pl.id].due);
+  if (silent.length) chips.push({ t: `${silent.map(pl => pl.short).join('、')} 7 天以上没发`, go: 'ops', cls: 'warn', title: '表里没有这几个平台 7 天内的已发记录，也没有到时间待确认的' });
+  if (lagging.length) chips.push({ t: `${lagging.map(pl => pl.short).join('、')} 表里 7 天没记已发`, go: 'posts?due=1', cls: 'muted', title: '有定时已过的条目还没确认，不一定是没发：' + lagging.map(pl => `${pl.short} ${stats[pl.id].due} 条`).join('，') });
   const paused = real.filter(p => p.status === 'paused').length;
   if (paused) chips.push({ t: `${paused} 条暂停中`, go: 'posts?status=paused', cls: 'muted', title: '排期表写了「停」' });
   return chips.length ? `<div class="attn"><span class="attn-l">需要注意</span>${chips.map(c => `<span class="attn-chip a-${c.cls}" data-go="${c.go}" role="link" tabindex="0" title="${esc(c.title || '')}">${esc(c.t)}</span>`).join('')}</div>` : '';
@@ -227,11 +289,14 @@ function viewOverview() {
   ];
   const stats = Object.fromEntries(ACTIVE.map(pl => [pl.id, pstats(pl.id)]));
   const d = thisW - lastW, cmp = d === 0 ? '和上周持平' : d > 0 ? `比上周多 ${d} 条` : `比上周少 ${-d} 条`;
-  const silent = ACTIVE.filter(pl => stats[pl.id].days != null && stats[pl.id].days >= 7).map(pl => pl.short);
+  const quiet = ACTIVE.filter(pl => stats[pl.id].days != null && stats[pl.id].days >= 7);
+  const silent = quiet.filter(pl => !stats[pl.id].due).map(pl => pl.short), lagging = quiet.filter(pl => stats[pl.id].due).map(pl => pl.short);
   const dueBy = ACTIVE.map(pl => [pl.short, stats[pl.id].due]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
   const summary = `<b>本周小结</b>（${md(wk0)}–${md(wk1)}）：已发 <b>${thisW}</b> 条，${cmp}；今天排了 <b>${todayN}</b> 条；未来 7 天还有 <b>${next7}</b> 条已定时或排队。`
     + (due ? ` 有 <b>${due}</b> 条定时时间已过、排期表还没改成已发（${dueBy.map(x => `${x[0]} ${x[1]}`).join('、')}），要去后台确认。` : ' 后台和排期表一致。')
-    + (silent.length ? ` <b>${silent.join('、')}</b> 已经 7 天以上没有新发布。` : ' 每个平台 7 天内都有发布。');
+    + (silent.length ? ` <b>${silent.join('、')}</b> 已经 7 天以上没有新发布。` : '')
+    + (lagging.length ? ` <b>${lagging.join('、')}</b> 表里 7 天以上没记已发，多半是定时已过还没确认。` : '')
+    + (!silent.length && !lagging.length ? ' 每个平台 7 天内都有发布。' : '');
   const cards = ACTIVE.map(pl => {
     const s = stats[pl.id], [hc, ht] = health(pl, s), f = followers(pl.group);
     return `<div class="pcard" style="--c:${pl.color}" data-go="posts?platform=${pl.id}" role="link" tabindex="0">
@@ -244,7 +309,8 @@ function viewOverview() {
       </div></div>`;
   });
   const inactive = PLIST.filter(pl => !pl.task && !ACTIVE.includes(pl)).map(pl => `<div class="pcard" style="--c:${pl.color};opacity:.8"><div class="pcard-h"><div><div class="pcard-n">${esc(pl.name)}</div><div class="pcard-a">${esc(pl.account)}</div></div><span class="health h-none">${esc(pl.window)}</span></div><div class="pcard-f" style="margin-top:10px"><span style="white-space:normal">${esc(pl.limits)}</span></div></div>`);
-  return `<section class="sec"><div class="kpis">${tiles.map(tile).join('')}</div>${attention(real, stats)}<div class="summary">${summary}</div></section>
+  SUMMARY_TEXT = summary.replace(/<[^>]+>/g, '');
+  return `<section class="sec"><div class="kpis">${tiles.map(tile).join('')}</div>${attention(real, stats)}<div class="summary">${summary} <button type="button" class="linkbtn" id="copysum" title="复制成一段纯文字，可以直接发到微信或 Lark 当周报">复制小结</button></div></section>
   <section class="sec"><div class="sec-h"><h2>各平台状态</h2><span class="sub">点卡片看该平台明细 · 粉丝数来自复盘快照，不是实时</span></div><div class="pcards">${cards.join('')}${inactive.join('')}</div></section>
   <section class="sec grid2"><div class="card"><h3>每周发布节奏</h3><div class="mut" style="font-size:12.5px;margin-bottom:6px">按周（周一起）数每个平台的条数；红虚线是本周，浅色是未来的排期</div>${cadence()}<div class="legend">${ACTIVE.map(pl => `<span><i style="background:${pl.color}"></i>${esc(pl.short)}</span>`).join('')}</div></div>
   <div class="card"><h3>全部条目状态 <small>不含头条合集任务</small></h3>${donutStatus(real)}</div></section>`;
@@ -257,17 +323,37 @@ function windowsTable() {
 }
 function viewOps() {
   const real = P.filter(p => !p.pl.task);
-  const today = real.filter(p => p.date === TODAY).sort(byTime);
+  const today = real.filter(p => p.date === TODAY && p.status !== 'skipped').sort(byTime);
   const due = real.filter(p => p.due).sort((a, b) => b.dtc.localeCompare(a.dtc));
   const days = []; for (let i = 1; i <= 7; i++) { const d = addDays(TODAY, i); days.push({ d, items: real.filter(p => p.date === d && p.status !== 'skipped').sort(byTime) }); }
-  const qr = real.filter(p => p.pl.needs_qr && !p.due && (p.status === 'draft' || (p.status === 'queued' && /扫码/.test(p.status_raw || '')))).sort(byTime);
   const paused = real.filter(p => p.status === 'paused').sort(byTime);
   const tasks = P.filter(p => p.pl.task && p.status !== 'published').sort(byTime);
   const dueGroups = ACTIVE.map(pl => ({ pl, items: due.filter(p => p.platform === pl.id) })).filter(g => g.items.length).sort((a, b) => b.items.length - a.items.length);
+  // 今天要动手的：不是「已定时」就能自动发出去的那些
+  const qb = qrBatches(real);
+  const acts = [];
+  const micro = real.filter(p => p.platform === 'toutiao_micro' && p.status === 'queued' && p.date && p.date <= TODAY).sort(byTime);
+  const microNow = micro.filter(p => p.date === TODAY), microMiss = micro.filter(p => p.date < TODAY);
+  if (microNow.length) acts.push({ k: '微头条今天手发', note: '微头条没有定时，只能当天从草稿箱发；发前重勾「个人观点」', cls: 'warn', items: microNow.map(p => [p, `今天 ${p.dtc ? p.dtc.slice(11) : ''}${p.due ? '（已到手发时间，表里还没记已发）' : ''}`]) });
+  if (microMiss.length) acts.push({ k: '微头条错过的', note: '排的日子过了、表里还写着排队：补发，或者把表改成不发', cls: 'bad', items: microMiss.map(p => [p, `${md(p.date)} 的，错过了`]) });
+  if (qb.length && qb[0].day <= TODAY) acts.push({ k: '公众号今天可以扫码', note: `这一批 ${qb[0].items.length} 篇一次扫完，最晚 ${md(qb[0].deadlineDate)} ${qb[0].deadline ? qb[0].deadline.slice(11) : ''} 前`, cls: 'warn', items: qb[0].items.map(p => [p, `${md(p.date)} 发`]) });
+  const tooClose = real.filter(p => p.platform === 'toutiao_article' && p.status === 'queued' && !p.due && p.dtc && hoursAhead(p) >= 0 && hoursAhead(p) < (WIN_MIN_H.toutiao_article || 0)).sort(byTime);
+  if (tooClose.length) acts.push({ k: '头条文章来不及定时', note: '头条只能定 2 小时后的时间：直接发，或者把表里的时间改晚', cls: 'bad', items: tooClose.map(p => [p, `${p.dtc.slice(11)} 发，离现在不到 2 小时`]) });
+  const collReady = tasks.filter(p => p.date && p.date <= TODAY);
+  if (collReady.length) acts.push({ k: '头条建合集', note: '5 篇都发出后才能建；不算发布量', cls: 'muted', items: collReady.map(p => [p, '']) });
+  const winOpen = real.filter(p => p.status === 'queued' && !p.due && WIN[p.platform] && !p.pl.needs_qr && p.platform !== 'toutiao_micro' && p.date && p.date >= TODAY && winOpenNow(p)).sort(byTime);
+  if (winOpen.length) acts.push({ k: '窗口已开，可以建定时', note: '还在排队、但离发布时间已经进了平台允许提前的范围（头条 7 天、小红书 14 天、知乎 48 小时，按钟点算）', cls: 'muted', items: winOpen.map(p => [p, `${md(p.date)} ${p.dtc ? p.dtc.slice(11) : ''} 发 · 最多提前 ${p.platform === 'zhihu' ? '48 小时' : `${WIN[p.platform]} 天`}`]) });
+  const actHtml = acts.length ? acts.map(g => `<div class="card act act-${g.cls}"><h3>${esc(g.k)} <small>${g.items.length}</small></h3><div class="mut" style="font-size:12.5px;margin-bottom:8px">${esc(g.note)}</div><div class="day-list">${g.items.map(([p, x]) => itemRow(p, esc(x))).join('')}</div></div>`).join('') : '<div class="empty">今天没有要动手的：已定时的会自动发</div>';
+  const qrCard = `<div class="card"><h3>公众号扫码计划 <small>${qb.reduce((a, b) => a + b.items.length, 0)} 篇待定</small></h3><div class="mut" style="font-size:12.5px;margin-bottom:8px">公众号定时最多提前 6 天、每次都要她本人扫码，所以把能一起定的凑成一批：批次日 = 这批里最晚才能定的那篇的「发布日 − 6 天」，最晚 = 这批里最早要发的那篇</div>${qb.length ? qb.map((b, i) => `<div class="batch"><div class="batch-h"><b>${i === 0 ? '下次扫码' : `第 ${i + 1} 批`}：${b.day <= TODAY ? '今天就能扫' : `${md(b.day)} 起`}</b> · 一次定 ${b.items.length} 篇 · <span class="${b.deadlineDate <= addDays(TODAY, 2) ? 'bad' : ''}">最晚 ${md(b.deadlineDate)} ${b.deadline ? b.deadline.slice(11) : ''} 前</span></div><div class="day-list">${b.items.map(p => itemRow(p, `${md(p.date)} 发 · ${addDays(p.date, -(WIN[p.platform] || 6)) <= TODAY ? '现在就能定' : `${md(addDays(p.date, -(WIN[p.platform] || 6)))} 起可定`}`)).join('')}</div></div>`).join('') : '<div class="empty">公众号没有等扫码的草稿</div>'}</div>`;
+  const icsUrl = new URL('data/schedule.ics', location.href).href;
+  const icsCard = `<div class="card"><h3>订阅到手机日历 <small>${fmtFull(D.meta.ics_events)} 条</small></h3><div class="mut" style="font-size:12.5px;margin-bottom:8px">未来 60 天的已定时、草稿和两周内的排队条目，加上扫码日、微头条手发日、建合集日（这三种在 iPhone 日历里带提醒；Google 日历对订阅日历用它自己的通知设置）。iPhone：设置 → 日历 → 账户 → 添加订阅日历，贴这个地址；Google 日历：其他日历 → 通过网址添加。日历每隔几小时自动刷新。</div><div class="icsrow"><code id="icsurl">${esc(icsUrl)}</code><button type="button" class="btn" id="icscopy">复制地址</button><a class="btn" href="${esc(icsUrl.replace(/^https?:/, 'webcal:'))}" style="text-decoration:none">在日历里打开</a></div></div>`;
+  const lastRun = {}; D.activity.forEach(a => { if (!lastRun[a.log] || a.ts > lastRun[a.log]) lastRun[a.log] = a.ts; });
+  const runLine = Object.entries(lastRun).map(([k, v]) => `${esc(k)} ${esc(v.slice(5))}`).join(' · ');
   return `<section class="sec"><div class="sec-h"><h2>今天 · ${mdw(TODAY)}</h2><span class="sub">现在 ${NOW.slice(11)} WIB · ${today.length} 条</span></div>${today.length ? `<div class="day-list">${today.map(p => itemRow(p)).join('')}</div>` : '<div class="empty">今天没有排任何内容</div>'}</section>
+  <section class="sec"><div class="sec-h"><h2>今天要动手的</h2><span class="sub">不是「已定时」就能自动发出去的那些</span></div><div class="grid2">${actHtml}</div></section>
   <section class="sec"><div class="sec-h"><h2>到时间·待后台确认 <span class="pill st-due">${due.length}</span></h2><span class="sub">定时时间已过、排期表还写着已定时/排队：后台看一眼，发出去了就把表改成已发，没发的补发</span></div>${due.length ? dueGroups.map(g => `<details class="fold"${g.items.length <= 12 ? ' open' : ''}><summary><span>${ppill(g.pl.id)} ${g.items.length} 条</span><small>${md(g.items[g.items.length - 1].date)} – ${md(g.items[0].date)}</small></summary><div class="day-list">${g.items.map(p => itemRow(p)).join('')}</div></details>`).join('') : '<div class="empty">没有过期未确认的</div>'}</section>
   <section class="sec grid2">
-    <div class="card"><h3>要扫码的（公众号）<small>${qr.length}</small></h3><div class="mut" style="font-size:12.5px;margin-bottom:8px">公众号定时最多提前 6 天，每次定时都要她扫码；这里是还没定上的草稿</div>${qr.length ? `<div class="day-list">${qr.map(p => itemRow(p, p.date ? (daysBetween(TODAY, p.date) > 6 ? `${md(addDays(p.date, -6))} 起可定时` : '现在就能定时') : '')).join('')}</div>` : '<div class="empty">没有等扫码的</div>'}</div>
+    ${qrCard}
     <div class="card"><h3>各平台定时窗口</h3>${windowsTable()}</div>
   </section>
   <section class="sec"><div class="sec-h"><h2>未来 7 天</h2><span class="sub">${sum(days, d => d.items.length)} 条</span></div>${days.map(d => `<div class="group-h"><b style="color:var(--ink)">${mdw(d.d)}</b><span>${d.items.length} 条</span></div>${d.items.length ? `<div class="day-list">${d.items.map(p => itemRow(p)).join('')}</div>` : '<div class="empty" style="padding:8px">空</div>'}`).join('')}</section>
@@ -275,7 +361,8 @@ function viewOps() {
     <div class="card"><h3>暂停中 <small>${paused.length}</small></h3><div class="mut" style="font-size:12.5px;margin-bottom:8px">排期表写了「停」，多数在等新规出来再改</div>${paused.length ? `<details class="fold"><summary><span>展开</span></summary><div class="day-list">${paused.map(p => itemRow(p)).join('')}</div></details>` : '<div class="empty">没有暂停的</div>'}</div>
     <div class="card"><h3>头条合集任务 <small>${tasks.length}</small></h3><div class="mut" style="font-size:12.5px;margin-bottom:8px">头条的合集要等 5 篇都发出后才能建，不算发布量</div>${tasks.length ? `<details class="fold"><summary><span>展开</span></summary><div class="day-list">${tasks.map(p => itemRow(p)).join('')}</div></details>` : '<div class="empty">没有待建的合集</div>'}</div>
   </section>
-  <section class="sec"><div class="sec-h"><h2>最近操作记录</h2><span class="sub">来自三份运行记录，最新 12 条</span></div><div class="feed">${D.activity.slice(0, 12).map(a => `<div class="f"><b>${esc(a.title)}</b><span>${esc(a.summary)}</span><small>${esc(a.log)} · ${esc(a.ts)}</small></div>`).join('')}</div></section>`;
+  <section class="sec">${icsCard}</section>
+  <section class="sec"><div class="sec-h"><h2>最近操作记录</h2><span class="sub">最近一次：${runLine || '没有记录'} · 下面是最新 12 条</span></div><div class="feed">${D.activity.slice(0, 12).map(a => `<div class="f"><b>${esc(a.title)}</b><span>${esc(a.summary)}</span><small>${esc(a.log)} · ${esc(a.ts)}</small></div>`).join('')}</div></section>`;
 }
 
 /* ====================== 排期日历 ====================== */
@@ -334,7 +421,7 @@ function viewAnalytics() {
   const fm = state.fMetric;
   const lines = rows.map(r => ({ name: r.pls[0].name, color: r.pls[0].color, points: r.snaps.filter(s => s[fm] != null).map(s => ({ x: s.asof.slice(0, 10), y: s[fm] })) })).filter(l => l.points.length);
   const inter = l => { if (!l) return null; const vs = [l.likes, l.favorites, l.comments, l.shares, l.wow].filter(v => v != null); return vs.length ? sum(vs) : null; };
-  const tbl = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>平台</th><th class="r">粉丝</th><th class="r">变化</th><th class="r">阅读/观看</th><th class="r">曝光</th><th class="r">互动</th><th>统计区间</th><th>快照</th></tr></thead><tbody>${rows.map(r => { const l = r.latest; return `<tr><td style="white-space:nowrap">${ppill(r.pls[0].id)}${r.pls.length > 1 ? ` <small>+${r.pls.slice(1).map(p => esc(p.short)).join('+')}</small>` : ''}</td><td class="r num"><b>${r.f ? fmtFull(r.f.cur.followers) : '—'}</b></td><td class="r num">${r.f && r.f.delta != null ? `<span class="delta ${r.f.delta > 0 ? 'up' : r.f.delta < 0 ? 'down' : 'flat'}">${r.f.delta > 0 ? '+' : ''}${r.f.delta}</span><br><small>较 ${md(r.f.prev.asof)}</small>` : '—'}</td><td class="r num">${l ? fmt(l.views) : '—'}</td><td class="r num">${l ? fmt(l.exposure) : '—'}</td><td class="r num">${l ? fmt(inter(l)) : '—'}</td><td class="mut" style="font-size:12px;min-width:160px">${l ? esc(l.window || '') : ''}</td><td class="mut num" style="font-size:12px;white-space:nowrap">${l ? md(l.asof) + (l.status && l.status !== '正常' ? `<br>${esc(l.status)}` : '') : '没有'}</td></tr>`; }).join('')}</tbody></table></div>`;
+  const tbl = `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>平台</th><th class="r">粉丝</th><th class="r">变化</th><th class="r">阅读/观看</th><th class="r">曝光</th><th class="r">互动</th><th>统计区间</th><th>快照</th></tr></thead><tbody>${rows.map(r => { const l = r.latest; return `<tr><td style="white-space:nowrap">${ppill(r.pls[0].id)}${r.pls.length > 1 ? ` <small>+${r.pls.slice(1).map(p => esc(p.short)).join('+')}</small>` : ''}</td><td class="r num"><b>${r.f ? fmtFull(r.f.cur.followers) : '—'}</b></td><td class="r num">${r.f && r.f.delta != null ? `<span class="delta ${r.f.delta > 0 ? 'up' : r.f.delta < 0 ? 'down' : 'flat'}">${r.f.delta > 0 ? '+' : ''}${r.f.delta}</span><br><small>较 ${md(r.f.prev.asof)}</small>` : '—'}</td><td class="r num">${l ? fmt(l.views) : '—'}</td><td class="r num"${l && l.approx ? ' title="后台给的是约数（如 2.4万）"' : ''}>${l ? (l.approx ? '≈' : '') + fmt(l.exposure) : '—'}</td><td class="r num">${l ? fmt(inter(l)) : '—'}</td><td class="mut" style="font-size:12px;min-width:160px">${l ? esc(l.window || '') : ''}</td><td class="mut num" style="font-size:12px;white-space:nowrap">${l ? md(l.asof) + (l.status && l.status !== '正常' ? `<br>${esc(l.status)}` : '') : '没有'}</td></tr>`; }).join('')}</tbody></table></div>`;
   const funnels = rows.filter(r => r.latest && (r.latest.exposure != null || r.latest.views != null)).map(r => {
     const l = r.latest, steps = [['曝光/展现', l.exposure], ['阅读/观看', l.views], ['互动（赞+藏+评+转）', inter(l)], ['净增粉丝', l.net]].filter(s => s[1] != null);
     return `<div class="card"><h3>${ppill(r.pls[0].id)} <small>${esc(l.window || '')} · 截至 ${md(l.asof)}</small></h3>${hbars(steps.map(s => ({ label: s[0], v: s[1], color: r.pls[0].color })))}${l.views && l.exposure ? `<div class="mut" style="font-size:12.5px;margin-top:6px">点击率 ${(l.views / l.exposure * 100).toFixed(1)}%</div>` : ''}</div>`;
@@ -391,8 +478,14 @@ function exportCSV(rows) {
   const cols = [['日期', p => p.date], ['时间', p => p.time], ['平台', p => p.pl.name], ['编号', p => p.code], ['标题', p => p.title], ['系列', p => p.sr ? p.sr.name : p.series],
     ['状态', p => stName(p.status) + (p.due ? '（到时间待确认）' : '')], ['表里原话', p => p.status_raw], ['合集', p => p.collection], ['钩子', p => p.hook ? '是' : ''], ['来源', p => p.source],
     ['阅读', p => p.metrics && p.metrics.views], ['点赞', p => p.metrics && p.metrics.likes], ['收藏', p => p.metrics && p.metrics.favorites], ['评论', p => p.metrics && p.metrics.comments], ['数据截至', p => p.metrics && p.metrics.asof], ['链接', p => p.url]];
-  const cell = v => { const s = v == null ? '' : String(v); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
-  const csv = '\ufeff' + [cols.map(c => c[0]).join(',')].concat(rows.map(p => cols.map(c => cell(c[1](p))).join(','))).join('\r\n');
+  const cell = (v, sep) => { const s = v == null ? '' : String(v); if (sep === '\t') return s.replace(/[\t\r\n]+/g, ' '); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const table = sep => [cols.map(c => c[0]).join(sep)].concat(rows.map(p => cols.map(c => cell(c[1](p), sep)).join(sep))).join('\r\n');
+  if (IS_WECHAT_UA || !('download' in document.createElement('a'))) {
+    // 微信内置浏览器不让下载文件：复制成制表符分隔的文本，贴到 Excel、WPS 或备忘录都成表
+    copyText(table('\t'), `微信里不能下载文件，已把 ${rows.length} 行复制成文本；要文件请点右上角「在浏览器打开」`);
+    return;
+  }
+  const csv = '\ufeff' + table(',');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = `看板明细_${TODAY}.csv`;
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 800);
 }
@@ -463,6 +556,8 @@ function bind() {
     if (e.target.closest('[data-fhook]')) { F.hook = !F.hook; pushF(); return; }
     if (e.target.id === 'fclear') { F.platform.clear(); F.status.clear(); F.series = ''; F.q = ''; F.from = ''; F.to = ''; F.hook = false; F.due = false; pushF(); return; }
     if (e.target.id === 'fcsv') { exportCSV(filtered()); return; }
+    if (e.target.id === 'copysum') { copyText(`${SUMMARY_TEXT}\n（${TODAY} ${NOW.slice(11)} WIB 看板，数据截至 ${D.meta.built_at}）`, '本周小结已复制成文字'); return; }
+    if (e.target.id === 'icscopy') { copyText($('#icsurl').textContent, '日历地址已复制'); return; }
     if (e.target.id === 'fmore') { F.limit += 150; render(); }
   });
   $('#app').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-go],[data-id]')) { e.preventDefault(); e.target.click(); } });
@@ -490,6 +585,9 @@ function bind() {
     $('#app').innerHTML = `<div class="err">数据没读到：${esc(e.message)}<br><small>如果是本地双击打开的，要用 http 服务来看；浏览器不让 file:// 读 JSON。</small></div>`; return;
   }
   const chip = $('#asof'); chip.textContent = `数据截至 ${D.meta.built_at.slice(5)} WIB`; chip.title = D.meta.sources.map(s => `${s.label} v${s.version}（${s.mtime}）`).join('\n');
+  const ageH = (Date.parse(NOW.replace(' ', 'T') + ':00Z') - Date.parse(D.meta.built_at.replace(' ', 'T') + ':00Z')) / 36e5;
+  if (ageH > 36) { chip.classList.add('stale'); chip.title = `看板数据 ${Math.floor(ageH / 24)} 天没重新生成了（在仓库里跑 build_dashboard.py 并推送）\n` + chip.title; }
+  if (D.fromCache) $('#app').insertAdjacentHTML('beforebegin', `<div class="offline" role="alert">现在没连上网，显示的是上次打开时存下的数据（生成于 ${esc(D.meta.built_at)} WIB）。</div>`);
   route();
 })();
 })();
