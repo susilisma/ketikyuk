@@ -1,0 +1,33 @@
+{
+ "id": "PERMENKKP-2026-22",
+ "source": "portal",
+ "portal": "kkp",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permenkkp-no-22-tahun-2026",
+ "form": "PERMENKKP",
+ "form_long": "Peraturan Menteri Kelautan dan Perikanan",
+ "number": "22",
+ "number_raw": "22",
+ "year": 2026,
+ "title": "Peraturan Menteri Kelautan dan Perikanan Nomor 22 Tahun 2026 tentang Neraca Komoditas Perikanan dan Komoditas Pergaraman",
+ "about": "Neraca Komoditas Perikanan dan Komoditas Pergaraman",
+ "issuer": "Kementerian Kelautan dan Perikanan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-29",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permenkkp-no-22-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2027-01-01",
+ "fetched_at": "2027-01-01T07:06:35"
+}

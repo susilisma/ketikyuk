@@ -1,0 +1,33 @@
+{
+ "id": "PERDIRJENBC-2026-16",
+ "source": "portal",
+ "portal": "kemenkeu",
+ "portal_name": "JDIH Kemenkeu",
+ "url": "https://jdih.kemenkeu.go.id/dok/per-16bc2026",
+ "form": "PERDIRJENBC",
+ "form_long": "Peraturan Direktur Jenderal Bea dan Cukai",
+ "number": "16",
+ "number_raw": "PER-16/BC/2026",
+ "year": 2026,
+ "title": "Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-16/BC/2026 tentang Tata Cara Penyerahan, Penatausahaan, Perbaikan, dan Pembatalan Pemberitahuan Rencana Kedatangan Sarana Pengangkut, Manifes Kedatangan Sarana Pengangkut, dan Manifes Keberangkatan Sarana Pengangkut",
+ "about": "Tata Cara Penyerahan, Penatausahaan, Perbaikan, dan Pembatalan Pemberitahuan Rencana Kedatangan Sarana Pengangkut, Manifes Kedatangan Sarana Pengangkut, dan Manifes Keberangkatan Sarana Pengangkut",
+ "issuer": "Direktorat Jenderal Bea dan Cukai",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-16",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-12-16",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemenkeu.go.id/api/download/6328111d-a52f-4306-8a69-d8b3d397d82a/PER-16_BC_2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2027-01-01",
+ "fetched_at": "2027-01-01T07:06:00"
+}

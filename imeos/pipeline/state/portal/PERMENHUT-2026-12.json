@@ -1,0 +1,33 @@
+{
+ "id": "PERMENHUT-2026-12",
+ "source": "portal",
+ "portal": "kemenhut",
+ "portal_name": "peraturan.go.id",
+ "url": "https://peraturan.go.id/id/permenhut-no-12-tahun-2026",
+ "form": "PERMENHUT",
+ "form_long": "Peraturan Menteri Kehutanan",
+ "number": "12",
+ "number_raw": "12",
+ "year": 2026,
+ "title": "Peraturan Menteri Kehutanan Nomor 12 Tahun 2026 tentang Tata Hutan, Penyusunan Rencana Pengelolaan Hutan, dan Pemanfaatan Hutan",
+ "about": "Tata Hutan, Penyusunan Rencana Pengelolaan Hutan, dan Pemanfaatan Hutan",
+ "issuer": "Kementerian Kehutanan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-23",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": null,
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://peraturan.go.id/files/permenhut-no-12-tahun-2026.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2027-01-01",
+ "fetched_at": "2027-01-01T07:06:48"
+}

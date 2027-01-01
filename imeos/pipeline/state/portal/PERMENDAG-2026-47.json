@@ -1,0 +1,40 @@
+{
+ "id": "PERMENDAG-2026-47",
+ "source": "portal",
+ "portal": "kemendag",
+ "portal_name": "JDIH Kemendag",
+ "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-47-tahun-2026-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-24-tahun-2024-tentang-kegiatan-tera-dan-tera-ulang-alat-ukur-alat-takar-alat-timbang-dan-alat-perlengkapan-metrologi-legal",
+ "form": "PERMENDAG",
+ "form_long": "Peraturan Menteri Perdagangan",
+ "number": "47",
+ "number_raw": "47",
+ "year": 2026,
+ "title": "Peraturan Menteri Perdagangan Nomor 47 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan Nomor 24 Tahun 2024 tentang Kegiatan Tera dan Tera Ulang Alat Ukur Alat Takar Alat Timbang dan Alat Perlengkapan Metrologi Legal",
+ "about": "Perubahan atas Peraturan Menteri Perdagangan Nomor 24 Tahun 2024 tentang Kegiatan Tera dan Tera Ulang Alat Ukur Alat Takar Alat Timbang dan Alat Perlengkapan Metrologi Legal",
+ "issuer": "Kementerian Perdagangan",
+ "subject": "",
+ "field": "",
+ "date_enacted": "2026-12-30",
+ "date_promulgated": null,
+ "date_effective": null,
+ "date_listed": "2026-12-30",
+ "gazette": null,
+ "status_bpk": null,
+ "relations": [
+  {
+   "type": "Mengubah",
+   "target": "PERMENDAG-2024-24",
+   "label": "PERMENDAG 24/2024",
+   "source": "portal-title"
+  }
+ ],
+ "abstract": "",
+ "note": "",
+ "citations": [],
+ "pdf": [
+  "https://jdih.kemendag.go.id/uploads/peraturan/2026/1798709235_32006b54b0b825ec9af6.pdf"
+ ],
+ "detail_read": true,
+ "first_seen": "2027-01-01",
+ "fetched_at": "2027-01-01T07:05:30"
+}
