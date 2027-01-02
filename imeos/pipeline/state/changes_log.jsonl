@@ -993,3 +993,10 @@
 {"id": "PERMENATRBPN-2026-12", "kind": "portal_new", "portal": "atrbpn", "title": "Peraturan Menteri Agraria dan Tata Ruang/Badan Pertanahan Nasional Nomor 12 Tahun 2026 tentang Statuta Politeknik Agraria Stpn", "seen": "2027-01-01"}
 {"id": "PERMENHUT-2026-12", "kind": "portal_new", "portal": "kemenhut", "title": "Peraturan Menteri Kehutanan Nomor 12 Tahun 2026 tentang Tata Hutan, Penyusunan Rencana Pengelolaan Hutan, dan Pemanfaatan Hutan", "seen": "2027-01-01"}
 {"id": "PERMENDAG-2026-46", "kind": "portal_new", "portal": "setneg", "title": "Peraturan Menteri Perdagangan Nomor 46 Tahun 2026 tentang Advokasi Pembelajaran di Bidang Perdagangan", "seen": "2027-01-01"}
+{"kind": "new", "id": "PERMENTAN-2026-18", "bpk_id": 362468, "seen": "2027-01-02"}
+{"kind": "new", "id": "PERMENTAN-2026-19", "bpk_id": 362469, "seen": "2027-01-02"}
+{"kind": "new", "id": "PERMENTAN-2026-20", "bpk_id": 362470, "seen": "2027-01-02"}
+{"kind": "new", "id": "PERMENTAN-2026-21", "bpk_id": 362471, "seen": "2027-01-02"}
+{"kind": "new", "id": "PERMENTAN-2026-22", "bpk_id": 362472, "seen": "2027-01-02"}
+{"id": "PERMENTAN-2026-18", "kind": "portal_on_bpk", "portal": "kementan", "seen": "2027-01-02"}
+{"id": "PERMENTAN-2026-22", "kind": "portal_on_bpk", "portal": "kementan", "seen": "2027-01-02"}
